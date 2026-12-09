@@ -38,19 +38,23 @@ export const seasonRow = z
     competitionType,
     competition: z.string().min(1),
     apps: z.number().int().nonnegative(),
-    starts: z.number().int().nonnegative(),
-    minutes: z.number().int().nonnegative(),
     goals: z.number().int().nonnegative(),
-    assists: z.number().int().nonnegative(),
-    penaltyGoals: z.number().int().nonnegative().default(0),
-    freeKickGoals: z.number().int().nonnegative().default(0),
-    hatTricks: z.number().int().nonnegative().default(0),
+    /**
+     * Các trường dưới đây có thể THIẾU khi nguồn không cung cấp (vd. bảng sự nghiệp trên Wikipedia
+     * chỉ có trận + bàn). Thiếu ≠ 0: mọi tổng có dòng thiếu sẽ thành null và hiển thị "—".
+     */
+    starts: z.number().int().nonnegative().optional(),
+    minutes: z.number().int().nonnegative().optional(),
+    assists: z.number().int().nonnegative().optional(),
+    penaltyGoals: z.number().int().nonnegative().optional(),
+    freeKickGoals: z.number().int().nonnegative().optional(),
+    hatTricks: z.number().int().nonnegative().optional(),
     /** xG/xA không phải mùa nào cũng có (dữ liệu cũ) → để trống thay vì ghi 0. */
     xg: z.number().nonnegative().optional(),
     xa: z.number().nonnegative().optional(),
   })
-  .refine((r) => r.starts <= r.apps, { message: 'starts không được lớn hơn apps' })
-  .refine((r) => r.penaltyGoals + r.freeKickGoals <= r.goals, {
+  .refine((r) => r.starts === undefined || r.starts <= r.apps, { message: 'starts không được lớn hơn apps' })
+  .refine((r) => (r.penaltyGoals ?? 0) + (r.freeKickGoals ?? 0) <= r.goals, {
     message: 'penaltyGoals + freeKickGoals không được lớn hơn goals',
   })
   .refine((r) => r.competitionType.startsWith('intl') === (r.teamType === 'national'), {

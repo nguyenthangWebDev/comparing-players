@@ -16,7 +16,7 @@ export function leadersGaPer90(players: Player[], minMinutes: number, limit = 5)
   return players
     .map((p) => {
       const t = aggregate(filterRows(p, DEFAULT_FILTER));
-      return { player: p, value: t.minutes >= minMinutes ? ((t.goals + t.assists) * 90) / t.minutes : -1 };
+      return { player: p, value: t.minutes !== null && t.assists !== null && t.minutes >= minMinutes ? ((t.goals + t.assists) * 90) / t.minutes : -1 };
     })
     .filter((r) => r.value >= 0)
     .sort((x, y) => y.value - x.value)

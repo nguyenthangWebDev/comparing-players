@@ -8,7 +8,7 @@ export default function SeasonTable({ player, rows, side, lang }: { player: Play
   const { t } = tr;
   const seasons = bySeason(player, rows).reverse();
   const total = aggregate(rows);
-  const f = (n: number) => tr.num(n);
+  const f = (n: number | null) => (n === null ? '—' : tr.num(n));
   const teamName = (s: (typeof seasons)[number]) =>
     s.teams.map((team) => (rows.some((r) => r.team === team && r.teamType === 'national') ? tr.country(team) : team)).join(', ');
   return (

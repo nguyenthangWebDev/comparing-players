@@ -1,4 +1,5 @@
 ---
+import SourceNote from '../../../components/SourceNote.astro';
 import Base from '../../../layouts/Base.astro';
 import CompareView from '../../../components/CompareView';
 import { getPlayers, BUILD_DATE } from '../../../lib/data';
@@ -44,7 +45,8 @@ const updated = [a.dataSource.updatedAt, b.dataSource.updatedAt].sort()[0];
 ---
 <Base lang={lang} title={title} description={description} jsonLd={jsonLd}>
   <h1 class="sr-only">{a.name} vs {b.name}</h1>
-  {demo && <p class="banner">⚠ {t('data.demo')}</p>}
+  {demo && <p class="banner">⚠ {[a, b].every((p) => p.dataSource.type === 'demo') ? t('data.demo') : t('data.mixed', { names: [a, b].filter((p) => p.dataSource.type !== 'demo').map((p) => p.name).join(' & ') })}</p>}
   <CompareView client:load a={a} b={b} nowIso={BUILD_DATE} lang={lang} />
   <p class="t-body-sm muted">{t('data.updated', { date: tr.date(updated) })}</p>
+  <SourceNote players={[a, b]} lang={lang} />
 </Base>

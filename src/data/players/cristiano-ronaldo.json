@@ -1,0 +1,1245 @@
+{
+  "slug": "cristiano-ronaldo",
+  "name": "Cristiano Ronaldo",
+  "fullName": "Cristiano Ronaldo dos Santos Aveiro",
+  "birthDate": "1985-02-05",
+  "nationality": "PT",
+  "position": "FW",
+  "foot": "right",
+  "currentTeam": "Al-Nassr",
+  "externalIds": {
+    "wikipedia": "Cristiano_Ronaldo"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Includes reserve teams; \"Other\" = super cups, Club World Cup and similar; competitive internationals include qualifiers.",
+    "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+    "updatedAt": "2026-12-08"
+  },
+  "seasons": [
+    {
+      "season": "2002-2003",
+      "team": "Sporting CP B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda Divisão B",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 25,
+      "goals": 3
+    },
+    {
+      "season": "2002-2003",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2002-2003",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 29,
+      "goals": 4
+    },
+    {
+      "season": "2003-2004",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2003-2004",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 33,
+      "goals": 5
+    },
+    {
+      "season": "2004-2005",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2004-2005",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 33,
+      "goals": 9
+    },
+    {
+      "season": "2005-2006",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2005-2006",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 17
+    },
+    {
+      "season": "2006-2007",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2006-2007",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "2007-2008",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 31
+    },
+    {
+      "season": "2007-2008",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2007-2008",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 8
+    },
+    {
+      "season": "2007-2008",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 33,
+      "goals": 18
+    },
+    {
+      "season": "2008-2009",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2008-2009",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 4
+    },
+    {
+      "season": "2008-2009",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2009-2010",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 26
+    },
+    {
+      "season": "2009-2010",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 7
+    },
+    {
+      "season": "2010-2011",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 40
+    },
+    {
+      "season": "2010-2011",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 7
+    },
+    {
+      "season": "2010-2011",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 6
+    },
+    {
+      "season": "2011-2012",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 38,
+      "goals": 46
+    },
+    {
+      "season": "2011-2012",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2011-2012",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 10
+    },
+    {
+      "season": "2011-2012",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 34
+    },
+    {
+      "season": "2012-2013",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 7
+    },
+    {
+      "season": "2012-2013",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 12
+    },
+    {
+      "season": "2012-2013",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2013-2014",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 31
+    },
+    {
+      "season": "2013-2014",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2013-2014",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 17
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 35,
+      "goals": 48
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 10
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 36,
+      "goals": 35
+    },
+    {
+      "season": "2015-2016",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 16
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 25
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 12
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 4
+    },
+    {
+      "season": "2017-2018",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 27,
+      "goals": 26
+    },
+    {
+      "season": "2017-2018",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 15
+    },
+    {
+      "season": "2017-2018",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2018-2019",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 31,
+      "goals": 21
+    },
+    {
+      "season": "2018-2019",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 6
+    },
+    {
+      "season": "2018-2019",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 31
+    },
+    {
+      "season": "2019-2020",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2019-2020",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 29
+    },
+    {
+      "season": "2020-2021",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2020-2021",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 30,
+      "goals": 18
+    },
+    {
+      "season": "2021-2022",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 6
+    },
+    {
+      "season": "2022-2023",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Saudi Pro League",
+      "apps": 16,
+      "goals": 14
+    },
+    {
+      "season": "2022-2023",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Saudi Pro League",
+      "apps": 31,
+      "goals": 35
+    },
+    {
+      "season": "2023-2024",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 6
+    },
+    {
+      "season": "2023-2024",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 7,
+      "goals": 6
+    },
+    {
+      "season": "2024-2025",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Saudi Pro League",
+      "apps": 30,
+      "goals": 25
+    },
+    {
+      "season": "2024-2025",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 8
+    },
+    {
+      "season": "2024-2025",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Saudi Pro League",
+      "apps": 30,
+      "goals": 28
+    },
+    {
+      "season": "2025-2026",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Saudi Pro League",
+      "apps": 13,
+      "goals": 10
+    },
+    {
+      "season": "2026-2027",
+      "team": "Al-Nassr",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2003",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2004",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 11,
+      "goals": 7
+    },
+    {
+      "season": "2004",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2005",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2005",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2006",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2007",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "2007",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2008",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2010",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2010",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2011",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "2011",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2012",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2012",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2013",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 6,
+      "goals": 7
+    },
+    {
+      "season": "2013",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2014",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2014",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2015",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2015",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 10
+    },
+    {
+      "season": "2016",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2017",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 10
+    },
+    {
+      "season": "2017",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2018",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "2018",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2019",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 14
+    },
+    {
+      "season": "2020",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2020",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 11,
+      "goals": 11
+    },
+    {
+      "season": "2021",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2022",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "2023",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 10
+    },
+    {
+      "season": "2024",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 5
+    },
+    {
+      "season": "2024",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2025",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 8
+    },
+    {
+      "season": "2026",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2026",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 0
+    }
+  ]
+}

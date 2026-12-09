@@ -1,0 +1,24 @@
+---
+import type { Player } from '../lib/schema';
+import { useTranslations, type Lang } from '../i18n';
+
+/** Ghi nguồn cho các cầu thủ có số liệu thật (bắt buộc với dữ liệu CC BY-SA từ Wikipedia). */
+interface Props { players: Player[]; lang: Lang }
+const { players, lang } = Astro.props;
+const tr = useTranslations(lang);
+const { t } = tr;
+const sourced = players.filter((p) => p.dataSource.type !== 'demo' && p.dataSource.url);
+---
+{sourced.length > 0 && (
+  <p class="t-body-sm muted source-note">
+    {t('data.source')}:{' '}
+    {sourced.map((p, i) => (
+      <>
+        {i > 0 && ' · '}
+        <a href={p.dataSource.url} rel="noopener" target="_blank">{p.dataSource.url!.includes('wikipedia.org') ? `Wikipedia — ${p.name}` : p.name}</a>
+        {' '}({t('data.asOf', { date: tr.date(p.dataSource.updatedAt) })})
+      </>
+    ))}
+    {sourced.some((p) => p.dataSource.url!.includes('wikipedia.org')) && <>. {t('data.wikipediaNote')}</>}
+  </p>
+)}

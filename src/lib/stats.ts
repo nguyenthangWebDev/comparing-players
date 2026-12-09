@@ -78,15 +78,19 @@ export function sameAgeLimit(a: Player, b: Player, now: Date = new Date()): numb
 
 // ---------- Tổng hợp ----------
 
+/** Trường có thể thiếu ở dữ liệu nguồn: tổng = null nếu có dòng nào thiếu. */
+export const OPTIONAL_COUNTS = ['starts', 'minutes', 'assists', 'penaltyGoals', 'freeKickGoals', 'hatTricks'] as const;
+type OptionalCount = (typeof OPTIONAL_COUNTS)[number];
+
 export interface Totals {
   apps: number;
-  starts: number;
-  minutes: number;
   goals: number;
-  assists: number;
-  penaltyGoals: number;
-  freeKickGoals: number;
-  hatTricks: number;
+  starts: number | null;
+  minutes: number | null;
+  assists: number | null;
+  penaltyGoals: number | null;
+  freeKickGoals: number | null;
+  hatTricks: number | null;
   /** null nếu có dòng thiếu xG — tránh so sánh số liệu không đầy đủ. */
   xg: number | null;
   xa: number | null;
@@ -95,25 +99,27 @@ export interface Totals {
 
 export function aggregate(rows: SeasonRow[]): Totals {
   const t: Totals = {
-    apps: 0, starts: 0, minutes: 0, goals: 0, assists: 0,
+    apps: 0, goals: 0, starts: 0, minutes: 0, assists: 0,
     penaltyGoals: 0, freeKickGoals: 0, hatTricks: 0,
     xg: 0, xa: 0, seasons: new Set(rows.map((r) => r.season)).size,
   };
   for (const r of rows) {
     t.apps += r.apps;
-    t.starts += r.starts;
-    t.minutes += r.minutes;
     t.goals += r.goals;
-    t.assists += r.assists;
-    t.penaltyGoals += r.penaltyGoals;
-    t.freeKickGoals += r.freeKickGoals;
-    t.hatTricks += r.hatTricks;
+    for (const k of OPTIONAL_COUNTS) {
+      const v = r[k as OptionalCount];
+      t[k] = t[k] === null || v === undefined ? null : t[k]! + v;
+    }
     t.xg = t.xg === null || r.xg === undefined ? null : t.xg + r.xg;
     t.xa = t.xa === null || r.xa === undefined ? null : t.xa + r.xa;
   }
   if (rows.length === 0) t.xg = t.xa = null;
   return t;
 }
+
+/** Cộng có xét thiếu: null nếu một vế null. */
+export const add = (x: number | null, y: number | null) => (x === null || y === null ? null : x + y);
+export const sub = (x: number | null, y: number | null) => (x === null || y === null ? null : x - y);
 
 // ---------- Chỉ số so sánh ----------
 
@@ -129,21 +135,21 @@ export interface Metric {
   value: (t: Totals) => number | null;
 }
 
-const per = (num: number, den: number) => (den > 0 ? num / den : null);
-const per90 = (num: number, minutes: number) => (minutes > 0 ? (num * 90) / minutes : null);
+const per = (num: number | null, den: number | null) => (num !== null && den !== null && den > 0 ? num / den : null);
+const per90 = (num: number | null, minutes: number | null) => (num !== null && minutes !== null && minutes > 0 ? (num * 90) / minutes : null);
 
 export const METRICS: Metric[] = [
   { key: 'goals', label: 'metric.goals', group: 'volume', better: 'higher', format: 'int', value: (t) => t.goals },
   { key: 'assists', label: 'metric.assists', group: 'volume', better: 'higher', format: 'int', value: (t) => t.assists },
-  { key: 'ga', label: 'metric.ga', group: 'volume', better: 'higher', format: 'int', value: (t) => t.goals + t.assists },
+  { key: 'ga', label: 'metric.ga', group: 'volume', better: 'higher', format: 'int', value: (t) => add(t.goals, t.assists) },
   { key: 'apps', label: 'metric.apps', group: 'volume', better: 'higher', format: 'int', value: (t) => t.apps },
   { key: 'hatTricks', label: 'metric.hatTricks', group: 'volume', better: 'higher', format: 'int', value: (t) => t.hatTricks },
   { key: 'freeKickGoals', label: 'metric.freeKickGoals', group: 'volume', better: 'higher', format: 'int', value: (t) => t.freeKickGoals },
   { key: 'penaltyGoals', label: 'metric.penaltyGoals', group: 'volume', better: 'higher', format: 'int', value: (t) => t.penaltyGoals },
   { key: 'goalsPerGame', label: 'metric.goalsPerGame', group: 'efficiency', better: 'higher', format: 'dec2', value: (t) => per(t.goals, t.apps) },
   { key: 'minutesPerGoal', label: 'metric.minutesPerGoal', group: 'efficiency', better: 'lower', format: 'int', value: (t) => per(t.minutes, t.goals) },
-  { key: 'gaPer90', label: 'metric.gaPer90', group: 'efficiency', better: 'higher', format: 'dec2', value: (t) => per90(t.goals + t.assists, t.minutes) },
-  { key: 'npgPer90', label: 'metric.npgPer90', group: 'efficiency', better: 'higher', format: 'dec2', value: (t) => per90(t.goals - t.penaltyGoals, t.minutes) },
+  { key: 'gaPer90', label: 'metric.gaPer90', group: 'efficiency', better: 'higher', format: 'dec2', value: (t) => per90(add(t.goals, t.assists), t.minutes) },
+  { key: 'npgPer90', label: 'metric.npgPer90', group: 'efficiency', better: 'higher', format: 'dec2', value: (t) => per90(sub(t.goals, t.penaltyGoals), t.minutes) },
   { key: 'xg', label: 'metric.xg', group: 'advanced', better: 'higher', format: 'dec1', value: (t) => t.xg },
   { key: 'goalsMinusXg', label: 'metric.goalsMinusXg', group: 'advanced', better: 'higher', format: 'signed1', value: (t) => (t.xg === null ? null : t.goals - t.xg) },
   { key: 'xa', label: 'metric.xa', group: 'advanced', better: 'higher', format: 'dec1', value: (t) => t.xa },
@@ -158,20 +164,24 @@ export interface MetricComparison {
   winner: Winner;
 }
 
-export function compareTotals(a: Totals, b: Totals): MetricComparison[] {
-  return METRICS.map((metric) => {
-    const va = metric.value(a);
-    const vb = metric.value(b);
-    let winner: Winner = null;
-    if (va !== null && vb !== null) {
-      // làm tròn theo định dạng hiển thị để "hòa" khớp với những gì người dùng thấy
-      const ra = roundForFormat(va, metric.format);
-      const rb = roundForFormat(vb, metric.format);
-      winner = ra === rb ? 'tie' : (ra > rb) === (metric.better === 'higher') ? 'a' : 'b';
-    }
-    return { metric, a: va, b: vb, winner };
-  });
+/** So sánh hai giá trị đã tính sẵn theo quy tắc của một chỉ số (dùng cho cả chỉ số dẫn xuất). */
+export function compareValues(metric: Metric, va: number | null, vb: number | null): MetricComparison {
+  let winner: Winner = null;
+  if (va !== null && vb !== null) {
+    // làm tròn theo định dạng hiển thị để "hòa" khớp với những gì người dùng thấy
+    const ra = roundForFormat(va, metric.format);
+    const rb = roundForFormat(vb, metric.format);
+    winner = ra === rb ? 'tie' : (ra > rb) === (metric.better === 'higher') ? 'a' : 'b';
+  }
+  return { metric, a: va, b: vb, winner };
 }
+
+export function compareTotals(a: Totals, b: Totals): MetricComparison[] {
+  return METRICS.map((metric) => compareValues(metric, metric.value(a), metric.value(b)));
+}
+
+/** Cả hai bên đều có số liệu (nguồn không thiếu trường này). */
+export const comparable = (c: MetricComparison) => c.a !== null && c.b !== null;
 
 const DECIMALS: Record<MetricFormat, number> = { int: 0, dec2: 2, dec1: 1, signed1: 1 };
 

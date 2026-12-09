@@ -10,6 +10,7 @@
     "check": "astro sync && tsc --noEmit",
     "test": "vitest run",
     "data:demo": "node scripts/generate-demo-data.mjs",
+    "data:wikipedia": "node scripts/import-wikipedia.mjs",
     "build:preview": "node scripts/build-preview.mjs",
     "data:update": "tsx pipeline/update.ts",
     "api-football": "tsx pipeline/api-football.ts"

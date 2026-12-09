@@ -63,6 +63,8 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
   const leftRows = filterRows(left, filter);
   const rightRows = filterRows(right, filter);
   const comparison = compareTotals(aggregate(leftRows), aggregate(rightRows));
+  /** Chỉ số mà nguồn của CẢ HAI không có (vd. phút với dữ liệu Wikipedia) — ẩn đi và ghi chú. */
+  const hiddenMetrics = comparison.filter((c) => c.metric.group !== 'advanced' && c.a === null && c.b === null).length;
   const decided = comparison.filter((c) => c.winner === 'a' || c.winner === 'b');
   const winsA = decided.filter((c) => c.winner === 'a').length;
   const winsB = decided.filter((c) => c.winner === 'b').length;
@@ -195,7 +197,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
             <p class="muted">{t('compare.empty')}</p>
           ) : (
             GROUPS.map((g) => {
-              const rows = comparison.filter((c) => c.metric.group === g && (g !== 'advanced' || c.a !== null || c.b !== null));
+              const rows = comparison.filter((c) => c.metric.group === g && (c.a !== null || c.b !== null));
               if (!rows.length) return null;
               return (
                 <div class="mgroup" key={g} id={g === 'efficiency' ? 'efficiency' : undefined}>
@@ -205,6 +207,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
               );
             })
           )}
+          {hiddenMetrics > 0 && <p class="t-body-sm muted">{t('compare.hiddenMetrics', { n: hiddenMetrics })}</p>}
         </div>
       </section>
 
@@ -271,8 +274,8 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
           const items: [string, string, boolean][] = [
             [t('milestone.bestSeason'), best ? `${tr.tn('unit.goals', best.goals)} (${best.season})` : '—', (best?.goals ?? 0) > (bestO?.goals ?? 0)],
             [t('milestone.bestRate'), rateS ? `${formatValue(rateS.value, 'dec2', tr.tag)} (${rateS.season})` : '—', (rateS?.value ?? 0) > (rateO?.value ?? 0)],
-            [t('metric.hatTricks'), tr.num(tot.hatTricks), tot.hatTricks > totO.hatTricks],
-            [t('milestone.national', { country: tr.country(p.nationality) }), tr.tn('unit.goals', nat), nat > natO],
+            [t('metric.hatTricks'), tot.hatTricks === null ? '—' : tr.num(tot.hatTricks), (tot.hatTricks ?? -1) > (totO.hatTricks ?? -1)],
+            [t('milestone.national', { country: tr.country(p.nationality) }), tr.tn('unit.goals', nat ?? 0), (nat ?? 0) > (natO ?? 0)],
           ];
           return (
             <article class="tile tile-md col gap-md" key={p.slug}>

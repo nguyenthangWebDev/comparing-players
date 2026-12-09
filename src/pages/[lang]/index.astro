@@ -1,4 +1,5 @@
 ---
+import SourceNote from '../../components/SourceNote.astro';
 import Base from '../../layouts/Base.astro';
 import HomeHero from '../../components/HomeHero';
 import type { PlayerOption } from '../../components/PlayerSearch';
@@ -8,8 +9,8 @@ import { compareHref } from '../../lib/pairs';
 import { localeHref } from '../../lib/paths';
 import { initials } from '../../lib/search';
 import { recentContributions } from '../../lib/home';
-import { careerGoalLeaders, competitionBreakdown, latestSeasonForm, records, scoringStyle } from '../../lib/insights';
-import { DEFAULT_FILTER, aggregate, compareTotals, currentAge, filterRows, formatValue, type MetricComparison } from '../../lib/stats';
+import { careerGoalLeaders, clubNationalSplit, competitionBreakdown, latestSeasonForm, records, scoringStyle } from '../../lib/insights';
+import { DEFAULT_FILTER, aggregate, comparable, compareTotals, compareValues, currentAge, filterRows, formatValue, type MetricComparison } from '../../lib/stats';
 import { useTranslations, type Lang } from '../../i18n';
 import { langPaths } from '../../lib/i18n-paths';
 import { BUILD_DATE } from '../../lib/data';
@@ -41,9 +42,23 @@ const decided = comparison.filter((c) => c.winner === 'a' || c.winner === 'b');
 const winsA = decided.filter((c) => c.winner === 'a').length;
 const winsB = decided.length - winsA;
 const leader = winsA === winsB ? null : winsA > winsB ? { p: fa, side: 'a', n: winsA } : { p: fb, side: 'b', n: winsB };
-const pick = (key: string) => comparison.find((c) => c.metric.key === key)!;
-const SCORE_KEYS = ['goals', 'assists', 'gaPer90', 'apps'];
-const EXTRA_KEYS = ['hatTricks', 'freeKickGoals', 'penaltyGoals', 'goalsPerGame'];
+// ----- Theo đấu trường (cũng dùng làm chỉ số dẫn xuất khi nguồn thiếu phút/kiến tạo) -----
+const brA = competitionBreakdown(fa);
+const brB = competitionBreakdown(fb);
+const BR_METRIC = { league: 'leagueGoals', continental: 'continentalGoals', cups: 'cupGoals', national: 'nationalGoals' } as const;
+const derived: MetricComparison[] = brA.map((ra, i) =>
+  compareValues({ key: BR_METRIC[ra.key], label: `metric.${BR_METRIC[ra.key]}`, group: 'volume', better: 'higher', format: 'int', value: () => null }, ra.goals, brB[i].goals),
+);
+const all = [...comparison, ...derived];
+const pick = (key: string) => {
+  const c = all.find((x) => x.metric.key === key);
+  if (!c) throw new Error(`Chỉ số không tồn tại: ${key}`);
+  return c;
+};
+/** Ưu tiên theo thứ tự, chỉ lấy chỉ số mà CẢ HAI bên có số liệu (Wikipedia không có phút/kiến tạo). */
+const choose = (keys: string[], n: number, skip: string[] = []) => keys.filter((k) => !skip.includes(k) && comparable(pick(k))).slice(0, n);
+const SCORE_KEYS = choose(['goals', 'assists', 'gaPer90', 'apps', 'goalsPerGame', 'nationalGoals'], 4);
+const EXTRA_KEYS = choose(['hatTricks', 'freeKickGoals', 'penaltyGoals', 'goalsPerGame', 'nationalGoals', 'leagueGoals', 'continentalGoals', 'cupGoals'], 4, SCORE_KEYS);
 const rel = (c: MetricComparison) => {
   if ((c.winner !== 'a' && c.winner !== 'b') || !c.a || !c.b) return null;
   const [w, l] = c.winner === 'a' ? [c.a, c.b] : [c.b, c.a];
@@ -55,18 +70,31 @@ const widths = (c: MetricComparison) => {
   return [`${((c.a ?? 0) / max) * 100}%`, `${((c.b ?? 0) / max) * 100}%`];
 };
 
-// ----- Theo đấu trường, cách ghi bàn -----
-const brA = competitionBreakdown(fa);
-const brB = competitionBreakdown(fb);
+// ----- Cách ghi bàn -----
 const BR_LABEL = { league: 'filter.comp.league', continental: 'filter.comp.continental', cups: 'filter.comp.cups', national: 'filter.scope.national' };
 const styleA = scoringStyle(ta);
 const styleB = scoringStyle(tb);
-const STYLE_ROWS = [
-  { key: 'nonPenalty', label: t('style.nonPenalty') },
-  { key: 'penalty', label: t('style.penalty') },
-  { key: 'freeKick', label: t('style.freeKick') },
-  { key: 'openPlay', label: t('style.openPlay') },
-] as const;
+const styleMissing = ([[fa, styleA], [fb, styleB]] as const).filter(([, st]) => st.penalty === null).map(([p]) => p.name);
+/**
+ * Khi nguồn không tách được kiểu bàn thắng cho cả hai (vd. Wikipedia), ô này chuyển sang
+ * phân bổ CLB / đội tuyển — số liệu cả hai bên đều có — thay vì bốn dòng "—".
+ */
+const styleFallback = styleMissing.length === 2;
+const split = (p: typeof fa) => {
+  const g = clubNationalSplit(p, 'goals');
+  const a = clubNationalSplit(p, 'apps');
+  return { club: g.club, national: g.national, clubRate: a.club ? g.club! / a.club : null, nationalRate: a.national ? g.national! / a.national : null };
+};
+const [spA, spB] = [split(fa), split(fb)];
+type StyleRow = { label: string; a: number | null; b: number | null; dec?: boolean };
+const STYLE_ROWS: StyleRow[] = styleFallback
+  ? [
+      { label: t('home.split.club'), a: spA.club, b: spB.club },
+      { label: t('home.split.national'), a: spA.national, b: spB.national },
+      { label: t('home.split.clubRate'), a: spA.clubRate, b: spB.clubRate, dec: true },
+      { label: t('home.split.nationalRate'), a: spA.nationalRate, b: spB.nationalRate, dec: true },
+    ]
+  : (['nonPenalty', 'penalty', 'freeKick', 'openPlay'] as const).map((k) => ({ label: t(`style.${k}`), a: styleA[k], b: styleB[k] }));
 
 // ----- Hàng dưới -----
 const recent = recentContributions(players, logs, 4);
@@ -76,10 +104,11 @@ const recs = records(players);
 const playerLink = (slug: string) => localeHref(lang, `/players/${slug}/`);
 const teamLabel = (team: string, type: string) => (type === 'national' ? tr.country(team) : team);
 const hasDemo = players.some((p) => p.dataSource.type === 'demo');
+const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) => p.name);
 ---
 <Base lang={lang} title={t('seo.home.title')} description={t('seo.home.desc')}
   jsonLd={{ '@context': 'https://schema.org', '@type': 'WebSite', name: t('site.name'), inLanguage: lang }}>
-  {hasDemo && <p class="banner">⚠ {t('data.demo')}</p>}
+  {hasDemo && <p class="banner">⚠ {realNames.length ? t('data.mixed', { names: realNames.join(' & ') }) : t('data.demo')}</p>}
 
   <HomeHero client:load players={options} lang={lang} left={fa.slug} right={fb.slug} quick={quick}
     kicker={t('home.kicker')} title={t('home.title')} subtitle={t('home.subtitle')} />
@@ -93,7 +122,7 @@ const hasDemo = players.some((p) => p.dataSource.type === 'demo');
           ? <span class={`badge badge-${leader.side} num`}>{t('compare.leads', { name: leader.p.name.split(' ').at(-1)!, n: leader.n, total: decided.length })}</span>
           : <span class="badge badge-tie num">{t('compare.level', { n: winsA, total: decided.length })}</span>}
       </div>
-      <a class="link-more" href={localeHref(lang, compareHref(fa.slug, fb.slug))}>{t('home.featured.full', { n: comparison.filter((c) => c.a !== null).length })} →</a>
+      <a class="link-more" href={localeHref(lang, compareHref(fa.slug, fb.slug))}>{t('home.featured.full', { n: comparison.filter(comparable).length })} →</a>
     </div>
 
     <div class="faceoff">
@@ -184,29 +213,32 @@ const hasDemo = players.some((p) => p.dataSource.type === 'demo');
 
     <article class="tile span-5 col gap-md num">
       <div class="row between">
-        <h3 class="t-hl-sm">{t('home.style')}</h3>
-        <span class="t-label-sm muted">{t('home.style.note')}</span>
+        <h3 class="t-hl-sm">{t(styleFallback ? 'home.split' : 'home.style')}</h3>
+        <span class="t-label-sm muted">{t(styleFallback ? 'home.split.note' : 'home.style.note')}</span>
       </div>
       <div class="col gap-md">
         {STYLE_ROWS.map((r) => {
-          const a = styleA[r.key];
-          const b = styleB[r.key];
-          const max = Math.max(a, b) || 1;
+          const { a, b } = r;
+          const fmt = (v: number | null) => (v === null ? '—' : r.dec ? formatValue(v, 'dec2', tr.tag) : tr.num(v));
+          const max = Math.max(a ?? 0, b ?? 0) || 1;
+          const aWin = a !== null && b !== null && a > b;
+          const bWin = a !== null && b !== null && b > a;
           return (
             <div class="col" style="gap:4px">
               <div class="row between" style="align-items:baseline">
-                <span class={`t-hl-sm ${a > b ? 'c-a' : ''}`}>{tr.num(a)}</span>
+                <span class={`t-hl-sm ${aWin ? 'c-a' : a === null ? 'muted' : ''}`}>{fmt(a)}</span>
                 <span class="t-body-sm muted">{r.label}</span>
-                <span class={`t-hl-sm ${b > a ? 'c-b' : ''}`}>{tr.num(b)}</span>
+                <span class={`t-hl-sm ${bWin ? 'c-b' : b === null ? 'muted' : ''}`}>{fmt(b)}</span>
               </div>
               <div class="dbar" aria-hidden="true">
-                <span><i class={b > a ? 'lose' : ''} style={`width:${(a / max) * 100}%`} /></span>
-                <span><i class={a > b ? 'lose' : ''} style={`width:${(b / max) * 100}%`} /></span>
+                <span><i class={bWin ? 'lose' : ''} style={`width:${((a ?? 0) / max) * 100}%`} /></span>
+                <span><i class={aWin ? 'lose' : ''} style={`width:${((b ?? 0) / max) * 100}%`} /></span>
               </div>
             </div>
           );
         })}
       </div>
+      {styleMissing.length > 0 && !styleFallback && <p class="t-body-sm muted">{t('home.style.missing', { names: styleMissing.join(', ') })}</p>}
     </article>
   </section>
 
@@ -309,7 +341,7 @@ const hasDemo = players.some((p) => p.dataSource.type === 'demo');
       <div class="bento bento-sm-2" style="gap:12px">
         {recs.map((r) => {
           const side = sideOf(r.player.slug);
-          const value = r.kind === 'gaPer90' ? formatValue(r.value, 'dec2', tr.tag)
+          const value = r.kind === 'gaPer90' || r.kind === 'goalsPerGame' ? formatValue(r.value, 'dec2', tr.tag)
             : r.kind === 'hatTricks' ? tr.num(r.value) : tr.tn('unit.goals', r.value);
           return (
             <a class="record" href={playerLink(r.player.slug)} style="text-decoration:none">
@@ -322,4 +354,5 @@ const hasDemo = players.some((p) => p.dataSource.type === 'demo');
       </div>
     </article>
   </section>
+  <SourceNote players={[fa, fb]} lang={lang} />
 </Base>

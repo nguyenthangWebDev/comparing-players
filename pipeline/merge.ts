@@ -30,8 +30,9 @@ const round1 = (x: number) => Math.round(x * 10) / 10;
 function applyTo(row: SeasonRow, m: Match, sign: 1 | -1) {
   const c = contribution(m);
   for (const k of COUNTED) {
-    row[k] += sign * c[k];
-    if (row[k] < 0) throw new Error(`Dòng ${rowKey(row)}: ${k} bị âm sau khi áp trận ${m.id}`);
+    const next = (row[k] ?? 0) + sign * c[k];
+    row[k] = next;
+    if (next < 0) throw new Error(`Dòng ${rowKey(row)}: ${k} bị âm sau khi áp trận ${m.id}`);
   }
   // xG/xA: chỉ giữ khi mọi trận đều có; thiếu một trận là cả dòng "không đầy đủ".
   row.xg = row.xg === undefined || m.xg === undefined ? undefined : round1(row.xg + sign * m.xg);

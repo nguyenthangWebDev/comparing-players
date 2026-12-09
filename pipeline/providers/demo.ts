@@ -43,8 +43,8 @@ export function generateDemoMatches(p: Player, since: string, until: string) {
   if (!league) return [];
   const continental = latestClubRow(p, 'continental');
   const format = seasonFormat(league.season);
-  const rate = league.minutes > 0 ? (league.goals * 90) / league.minutes : 0.3;
-  const assistRate = league.minutes > 0 ? (league.assists * 90) / league.minutes : 0.15;
+  const rate = league.minutes ? (league.goals * 90) / league.minutes : 0.3;
+  const assistRate = league.minutes && league.assists !== undefined ? (league.assists * 90) / league.minutes : 0.15;
   const matchDay = 6 - (p.slug.length % 2); // thứ Bảy hoặc Chủ nhật tùy cầu thủ
   const out: unknown[] = [];
 

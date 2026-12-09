@@ -147,3 +147,27 @@ describe('tìm cầu thủ', () => {
   });
   it('chữ cái đầu', () => expect(initials('Tomás Arriaga Ruiz')).toBe('TA'));
 });
+
+describe('số liệu thiếu (nguồn chỉ có trận + bàn)', () => {
+  const partial = (o: Partial<SeasonRow>): SeasonRow => {
+    const { starts, minutes, assists, penaltyGoals, freeKickGoals, hatTricks, xg, xa, ...rest } = row(o);
+    void starts; void minutes; void assists; void penaltyGoals; void freeKickGoals; void hatTricks; void xg; void xa;
+    return rest;
+  };
+  it('một dòng thiếu là cả tổng thành null, không phải 0', () => {
+    const t = aggregate([row({}), partial({ season: '2021-2022' })]);
+    expect(t.goals).toBe(10);
+    expect(t.apps).toBe(20);
+    expect(t.assists).toBeNull();
+    expect(t.minutes).toBeNull();
+    expect(t.hatTricks).toBeNull();
+  });
+  it('chỉ số dựa trên trường thiếu không có người thắng', () => {
+    const c = compareTotals(aggregate([partial({ goals: 9 })]), aggregate([partial({ goals: 7 })]));
+    const by = (k: string) => c.find((x) => x.metric.key === k)!;
+    expect(by('goals').winner).toBe('a');
+    expect(by('goalsPerGame').a).toBeCloseTo(0.9);
+    expect(by('gaPer90').winner).toBeNull();
+    expect(by('assists').a).toBeNull();
+  });
+});

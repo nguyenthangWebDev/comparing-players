@@ -78,7 +78,7 @@ function buildRows(stats: any[], nationality: string, nationalTeamId: number | u
     const same = rows.find((r) => rowKey(r) === rowKey(row));
     if (same) {
       // API đôi khi tách một giải thành nhiều dòng (vd. đổi số áo) → gộp lại.
-      for (const k of ['apps', 'starts', 'minutes', 'goals', 'assists', 'penaltyGoals'] as const) same[k] += row[k];
+      for (const k of ['apps', 'starts', 'minutes', 'goals', 'assists', 'penaltyGoals'] as const) same[k] = (same[k] ?? 0) + (row[k] ?? 0);
     } else rows.push(row);
   }
   return rows;
