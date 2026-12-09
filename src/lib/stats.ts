@@ -69,12 +69,23 @@ export function filterRows(p: Player, f: StatsFilter): SeasonRow[] {
   return p.seasons.filter((r) => {
     if (f.scope !== 'all' && r.teamType !== f.scope) return false;
     if (r.competitionType === 'club_friendly') return false;
-    if (!f.includeFriendlies && r.competitionType === 'intl_friendly') return false;
+    // intl_mixed có lẫn giao hữu, không tách được → cũng loại khi chỉ tính trận chính thức
+    if (!f.includeFriendlies && (r.competitionType === 'intl_friendly' || r.competitionType === 'intl_mixed')) return false;
     if (!f.includeReserves && r.reserve) return false;
     if (f.competition !== 'all' && !PRESET_TYPES[f.competition].includes(r.competitionType)) return false;
     if (f.maxAge !== null && ageAt(p.birthDate, seasonStart(r.season)) >= f.maxAge + 1) return false;
     return true;
   });
+}
+
+/**
+ * Bộ lọc này có bỏ mất các trận ĐTQG "không tách giao hữu" (intl_mixed) của cầu thủ không?
+ * Dùng để hiện ghi chú thay vì để người xem tưởng cầu thủ không có trận/bàn nào.
+ */
+export function dropsMixedIntl(p: Player, f: StatsFilter): boolean {
+  if (f.scope === 'club') return false;
+  if (!p.seasons.some((r) => r.competitionType === 'intl_mixed')) return false;
+  return !f.includeFriendlies || f.competition === 'intl_tournament';
 }
 
 /**

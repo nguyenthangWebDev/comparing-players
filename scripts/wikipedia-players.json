@@ -1,0 +1,166 @@
+{
+  "$comment": "Trang Wikipedia tiếng Anh cần nhập. Trường tùy chọn ghi đè giá trị đọc từ infobox: slug, name, fullName, position, foot, nationality, birthDate.",
+  "players": [
+    {
+      "page": "Lionel_Messi",
+      "slug": "lionel-messi",
+      "name": "Lionel Messi",
+      "fullName": "Lionel Andrés Messi",
+      "position": "W",
+      "foot": "left"
+    },
+    {
+      "page": "Cristiano_Ronaldo",
+      "slug": "cristiano-ronaldo",
+      "name": "Cristiano Ronaldo",
+      "fullName": "Cristiano Ronaldo dos Santos Aveiro",
+      "position": "FW",
+      "foot": "right"
+    },
+    {
+      "page": "Kylian_Mbappé"
+    },
+    {
+      "page": "Erling_Haaland"
+    },
+    {
+      "page": "Robert_Lewandowski"
+    },
+    {
+      "page": "Neymar"
+    },
+    {
+      "page": "Mohamed_Salah"
+    },
+    {
+      "page": "Harry_Kane"
+    },
+    {
+      "page": "Karim_Benzema"
+    },
+    {
+      "page": "Luis_Suárez_(Uruguayan_footballer)"
+    },
+    {
+      "page": "Zlatan_Ibrahimović"
+    },
+    {
+      "page": "Kevin_De_Bruyne"
+    },
+    {
+      "page": "Luka_Modrić"
+    },
+    {
+      "page": "Vinícius_Júnior"
+    },
+    {
+      "page": "Jude_Bellingham"
+    },
+    {
+      "page": "Lamine_Yamal"
+    },
+    {
+      "page": "Son_Heung-min"
+    },
+    {
+      "page": "Antoine_Griezmann"
+    },
+    {
+      "page": "Thomas_Müller"
+    },
+    {
+      "page": "Sergio_Agüero"
+    },
+    {
+      "page": "Wayne_Rooney"
+    },
+    {
+      "page": "Thierry_Henry"
+    },
+    {
+      "page": "Didier_Drogba"
+    },
+    {
+      "page": "Samuel_Eto'o"
+    },
+    {
+      "page": "Raúl_(footballer)"
+    },
+    {
+      "page": "Ronaldinho"
+    },
+    {
+      "page": "Kaká"
+    },
+    {
+      "page": "Andrés_Iniesta"
+    },
+    {
+      "page": "Xavi_(footballer,_born_1980)"
+    },
+    {
+      "page": "Gareth_Bale"
+    },
+    {
+      "page": "Eden_Hazard"
+    },
+    {
+      "page": "Pedri"
+    },
+    {
+      "page": "Rodri_(footballer,_born_1996)"
+    },
+    {
+      "page": "Phil_Foden"
+    },
+    {
+      "page": "Bukayo_Saka"
+    },
+    {
+      "page": "Cole_Palmer"
+    },
+    {
+      "page": "Florian_Wirtz"
+    },
+    {
+      "page": "Jamal_Musiala"
+    },
+    {
+      "page": "Victor_Osimhen"
+    },
+    {
+      "page": "Lautaro_Martínez"
+    },
+    {
+      "page": "Julián_Álvarez"
+    },
+    {
+      "page": "Ousmane_Dembélé"
+    },
+    {
+      "page": "Edinson_Cavani"
+    },
+    {
+      "page": "Romelu_Lukaku"
+    },
+    {
+      "page": "Raphinha"
+    },
+    {
+      "page": "Federico_Valverde",
+      "position": "CM"
+    },
+    {
+      "page": "Bruno_Fernandes"
+    },
+    {
+      "page": "Virgil_van_Dijk"
+    },
+    {
+      "page": "Alexander_Isak"
+    },
+    {
+      "page": "Viktor_Gyökeres"
+    }
+  ]
+}

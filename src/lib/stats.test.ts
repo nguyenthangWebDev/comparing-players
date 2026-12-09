@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Player, SeasonRow } from './schema';
 import {
+  dropsMixedIntl,
   DEFAULT_FILTER, aggregate, ageAt, bySeason, compareTotals, cumulativeGoalsByAge,
   decidedMetrics, filterRows, formatValue, sameAgeLimit, seasonStart,
 } from './stats';
@@ -49,6 +50,16 @@ describe('filterRows', () => {
     const q = mk('q', '2000-01-01', [row({ team: 'Barcelona B', reserve: true }), row({})]);
     expect(filterRows(q, DEFAULT_FILTER)).toHaveLength(1);
     expect(filterRows(q, { ...DEFAULT_FILTER, includeReserves: true })).toHaveLength(2);
+  });
+  it('ĐTQG không tách giao hữu (intl_mixed): tính mặc định, loại khi chỉ tính trận chính thức, và báo lại', () => {
+    const m = mk('m', '2000-01-01', [row({}), row({ season: '2021', teamType: 'national', competitionType: 'intl_mixed' })]);
+    expect(filterRows(m, DEFAULT_FILTER)).toHaveLength(2);
+    expect(dropsMixedIntl(m, DEFAULT_FILTER)).toBe(false);
+    expect(filterRows(m, { ...DEFAULT_FILTER, includeFriendlies: false })).toHaveLength(1);
+    expect(dropsMixedIntl(m, { ...DEFAULT_FILTER, includeFriendlies: false })).toBe(true);
+    expect(dropsMixedIntl(m, { ...DEFAULT_FILTER, competition: 'intl_tournament' })).toBe(true);
+    expect(dropsMixedIntl(m, { ...DEFAULT_FILTER, scope: 'club', includeFriendlies: false })).toBe(false);
+    expect(dropsMixedIntl(p, { ...DEFAULT_FILTER, includeFriendlies: false })).toBe(false);
   });
   it('lọc theo phạm vi và giải', () => {
     expect(filterRows(p, { ...DEFAULT_FILTER, scope: 'national' })).toHaveLength(2);
@@ -123,8 +134,11 @@ describe('URL', () => {
     expect(parsePair('leo-vs-rui')).toEqual(['leo', 'rui']);
     expect(parsePair('leo')).toBeNull();
     expect(allPairs(['c', 'a', 'b'])).toEqual([['a', 'b'], ['a', 'c'], ['b', 'c']]);
-    expect(compareHref('leo', 'rui')).toBe('/compare/leo-vs-rui/');
-    expect(compareHref('rui', 'leo')).toBe('/compare/leo-vs-rui/?swap=1');
+    // Cặp nổi bật (featured.json) có trang dựng sẵn; slug cặp theo thứ tự chữ cái
+    expect(compareHref('cristiano-ronaldo', 'lionel-messi')).toBe('/compare/cristiano-ronaldo-vs-lionel-messi/');
+    expect(compareHref('lionel-messi', 'cristiano-ronaldo')).toBe('/compare/cristiano-ronaldo-vs-lionel-messi/?swap=1');
+    // Cặp khác: trang so sánh động
+    expect(compareHref('pedri', 'kaka')).toBe('/compare/?a=pedri&b=kaka');
   });
   it('bộ lọc ↔ query string', () => {
     const f = { scope: 'club', competition: 'league', includeFriendlies: false, includeReserves: true, maxAge: 21 } as const;

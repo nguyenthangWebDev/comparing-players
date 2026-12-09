@@ -1,0 +1,438 @@
+{
+  "slug": "alexander-isak",
+  "name": "Alexander Isak",
+  "fullName": "Alexander Isak",
+  "birthDate": "1999-09-21",
+  "nationality": "SE",
+  "position": "ST",
+  "currentTeam": "Liverpool",
+  "externalIds": {
+    "wikipedia": "Alexander_Isak"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Isak",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "team": "AIK",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Allsvenskan",
+      "apps": 24,
+      "goals": 10
+    },
+    {
+      "season": "2016",
+      "team": "AIK",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 3
+    },
+    {
+      "season": "2016",
+      "team": "AIK",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Borussia Dortmund II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga West",
+      "apps": 1,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2018-2019",
+      "team": "Borussia Dortmund II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga West",
+      "apps": 11,
+      "goals": 5,
+      "reserve": true
+    },
+    {
+      "season": "2016-2017",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Willem II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 16,
+      "goals": 13,
+      "reserve": true
+    },
+    {
+      "season": "2018-2019",
+      "team": "Willem II",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1,
+      "reserve": true
+    },
+    {
+      "season": "2019-2020",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 37,
+      "goals": 9
+    },
+    {
+      "season": "2019-2020",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 7
+    },
+    {
+      "season": "2020-2021",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 17
+    },
+    {
+      "season": "2020-2021",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 6
+    },
+    {
+      "season": "2021-2022",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2022-2023",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 22,
+      "goals": 10
+    },
+    {
+      "season": "2022-2023",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 30,
+      "goals": 21
+    },
+    {
+      "season": "2023-2024",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 23
+    },
+    {
+      "season": "2024-2025",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 13,
+      "goals": 7
+    },
+    {
+      "season": "2026-2027",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2017",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2019",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2020",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 4
+    },
+    {
+      "season": "2022",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "2025",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    }
+  ]
+}

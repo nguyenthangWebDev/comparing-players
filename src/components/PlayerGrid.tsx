@@ -71,7 +71,7 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
                     <a href={localeHref(lang, `/players/${c.slug}/`)} class="ellipsis" style={{ textDecoration: 'none' }}>
                       <h2 class="t-hl-sm" style={{ display: 'inline' }}>{c.name}</h2>
                     </a>
-                    <span class="t-body-sm muted ellipsis">{c.team} · {c.country}</span>
+                    <span class="t-body-sm muted ellipsis">{c.team ? `${c.team} · ${c.country}` : c.country}</span>
                   </div>
                 </div>
                 <button type="button" class={`pill pill-sm shrink-0 ${side ? `pill-${side}` : ''}`} aria-pressed={side !== null} onClick={() => toggle(c.slug)}>

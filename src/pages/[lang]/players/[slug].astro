@@ -30,7 +30,7 @@ const tot = aggregate(allRows);
 const title = t('seo.player.title', { name: p.name });
 /** Số đếm có thể thiếu (nguồn không có) → "—", không bao giờ ghi 0 thay. */
 const n = (v: number | null) => (v === null ? '—' : tr.num(v));
-const seoArgs = { name: p.fullName, position: tr.position(p.position), team: p.currentTeam, goals: tr.num(tot.goals), apps: tr.num(tot.apps) };
+const seoArgs = { name: p.fullName, position: tr.position(p.position), team: p.currentTeam || tr.country(p.nationality), goals: tr.num(tot.goals), apps: tr.num(tot.apps) };
 const description = tot.assists === null
   ? t('seo.player.descBasic', seoArgs)
   : t('seo.player.desc', { ...seoArgs, assists: tr.num(tot.assists) });
@@ -72,7 +72,7 @@ const natTot = aggregate(natRows);
           <span class="pill pill-sm" style="cursor:default"><span class="dot dot-live" aria-hidden="true" /> {tr.tn('player.seasons', tot.seasons)}</span>
         </div>
         <h1 class="t-display">{p.name}</h1>
-        <p class="t-body-md muted num">{p.fullName} · {t('unit.age', { n: currentAge(p, now) })} · {p.currentTeam} · {tr.country(p.nationality)}</p>
+        <p class="t-body-md muted num">{p.fullName} · {t('unit.age', { n: currentAge(p, now) })}{p.currentTeam ? ` · ${p.currentTeam}` : ''} · {tr.country(p.nationality)}</p>
       </div>
     </div>
     {rival && <a class="btn btn-primary btn-round" href={localeHref(lang, compareHref(p.slug, rival.slug))}>{t('player.compareVs', { name: rival.name })} →</a>}

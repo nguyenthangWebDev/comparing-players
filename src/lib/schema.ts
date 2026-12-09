@@ -12,6 +12,8 @@ export const COMPETITION_TYPES = [
   'intl_tournament',
   'intl_qualifier',
   'intl_friendly',
+  /** Trận ĐTQG mà nguồn không tách chính thức / giao hữu (vd. bảng theo năm của Wikipedia). */
+  'intl_mixed',
 ] as const;
 
 export const competitionType = z.enum(COMPETITION_TYPES);

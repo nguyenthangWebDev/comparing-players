@@ -45,6 +45,11 @@ jobs:
           cache: npm
       - run: npm ci
 
+      - name: Nhập lại thống kê từ Wikipedia
+        # Đọc lại bảng "Career statistics" của mọi cầu thủ trong scripts/wikipedia-players.json.
+        # Trang nào không khớp tổng thì giữ nguyên dữ liệu cũ; chỉ dừng nếu không đọc được trang nào.
+        run: npm run data:wikipedia
+
       - name: Lấy và nạp các trận mới
         # Dữ liệu nhập đi qua biến môi trường và được kiểm tra định dạng — không chèn thẳng vào lệnh.
         env:
@@ -65,13 +70,13 @@ jobs:
 
       - name: Commit dữ liệu mới
         run: |
-          if git diff --quiet; then
+          git add src/data pipeline/review
+          if git diff --cached --quiet; then
             echo "Không có thay đổi."
             exit 0
           fi
           git config user.name "data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data pipeline/review
           git commit -m "data: cập nhật $(date -u +%F)"
           git push
         # Hosting (Cloudflare Pages / Vercel / Netlify) nối với repo sẽ tự deploy khi có commit mới.

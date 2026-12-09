@@ -1,111 +1,134 @@
 #!/usr/bin/env node
 /**
- * Nhập thống kê sự nghiệp THẬT từ bảng "Career statistics" trên Wikipedia tiếng Anh (CC BY-SA 4.0).
+ * Nhập thống kê sự nghiệp THẬT từ bảng "Career statistics" trên Wikipedia tiếng Anh (CC BY-SA 4.0)
+ * cho mọi cầu thủ trong scripts/wikipedia-players.json.
  *
- *   node scripts/import-wikipedia.mjs                 # tải từ Wikipedia rồi ghi src/data/players/*.json
- *   node scripts/import-wikipedia.mjs --from <dir>    # đọc <dir>/<Trang>.json đã tải sẵn (định dạng action=parse)
- *   node scripts/import-wikipedia.mjs --check         # chỉ phân tích và đối chiếu, không ghi file
+ *   node scripts/import-wikipedia.mjs                      # tải (có cache) rồi ghi src/data/players/*.json
+ *   node scripts/import-wikipedia.mjs --only Lionel_Messi  # chỉ một số trang (phân tách bằng dấu phẩy)
+ *   node scripts/import-wikipedia.mjs --cache <dir>        # thư mục cache wikitext (mặc định .cache/wikipedia)
+ *   node scripts/import-wikipedia.mjs --offline            # chỉ dùng cache, không gọi mạng
+ *   node scripts/import-wikipedia.mjs --check              # phân tích + đối chiếu, không ghi file
  *
- * Bảng Wikipedia chỉ có số TRẬN và BÀN THẮNG, nên mọi trường khác (phút, kiến tạo, pen, đá phạt,
- * hat-trick, đá chính) được để trống — giao diện hiện "—" thay vì số 0 sai.
- * Script tự đối chiếu tổng đã cộng với dòng "Career total"/"Total" của chính bảng; lệch là dừng.
+ * Bảng Wikipedia chỉ có số TRẬN và BÀN THẮNG; các trường khác để trống (giao diện hiện "—").
+ * Mỗi cầu thủ được đối chiếu với dòng tổng của chính bảng; lệch là bỏ qua cầu thủ đó và GIỮ NGUYÊN
+ * file cũ — một trang Wikipedia bị sửa hỏng không làm hỏng dữ liệu đang chạy.
  */
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-const PLAYERS = [
-  {
-    page: 'Lionel_Messi',
-    slug: 'lionel-messi',
-    name: 'Lionel Messi',
-    fullName: 'Lionel Andrés Messi',
-    birthDate: '1987-06-24',
-    nationality: 'AR',
-    position: 'W',
-    foot: 'left',
-    seniorTeam: 'Argentina national football team',
-  },
-  {
-    page: 'Cristiano_Ronaldo',
-    slug: 'cristiano-ronaldo',
-    name: 'Cristiano Ronaldo',
-    fullName: 'Cristiano Ronaldo dos Santos Aveiro',
-    birthDate: '1985-02-05',
-    nationality: 'PT',
-    position: 'FW',
-    foot: 'right',
-    seniorTeam: 'Portugal national football team',
-  },
-];
-
-/** Nhóm cột trên bảng CLB → loại giải trong schema. */
-const CLUB_GROUPS = {
-  League: { type: 'league' },
-  'National cup': { type: 'domestic_cup', competition: 'National cup' },
-  'League cup': { type: 'league_cup', competition: 'League cup' },
-  Continental: { type: 'continental', competition: 'Continental' },
-  Other: { type: 'super_cup', competition: 'Other (super cups, Club World Cup, …)' },
-};
-/** Nhóm cột trên bảng đội tuyển. "Competitive" gộp giải chính thức + vòng loại (Wikipedia không tách). */
-const INTL_GROUPS = {
-  Competitive: { type: 'intl_tournament', competition: 'Competitive internationals' },
-  Friendly: { type: 'intl_friendly', competition: 'Friendlies' },
-};
-
 const args = process.argv.slice(2);
-const fromDir = args.includes('--from') ? args[args.indexOf('--from') + 1] : null;
-const checkOnly = args.includes('--check');
+const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
+const CACHE = arg('--cache') ?? '.cache/wikipedia';
+const OFFLINE = args.includes('--offline');
+const CHECK = args.includes('--check');
+const ONLY = arg('--only')?.split(',');
+const MAX_AGE_HOURS = Number(arg('--max-age') ?? 20); // cache cũ hơn thì tải lại
+const UA = 'comparing-players-data-import/0.1';
+
+const CONFIG = JSON.parse(readFileSync('scripts/wikipedia-players.json', 'utf8'));
+
+// ---------- tải wikitext (cache + lịch sự với máy chủ Wikipedia) ----------
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let lastFetch = 0;
+
+async function fetchRaw(title) {
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const wait = lastFetch + 1500 - Date.now();
+    if (wait > 0) await sleep(wait);
+    lastFetch = Date.now();
+    const res = await fetch(`https://en.wikipedia.org/w/index.php?title=${encodeURIComponent(title)}&action=raw`, { headers: { 'User-Agent': UA } });
+    if (res.ok) return res.text();
+    if (res.status === 429 || res.status >= 500) { await sleep(15000 * (attempt + 1)); continue; }
+    throw new Error(`HTTP ${res.status}`);
+  }
+  throw new Error('quá nhiều lần bị từ chối (429)');
+}
 
 async function loadWikitext(page) {
-  if (fromDir) return JSON.parse(readFileSync(join(fromDir, `${page}.json`), 'utf8')).parse.wikitext;
-  const url = `https://en.wikipedia.org/w/api.php?action=parse&page=${page}&prop=wikitext&formatversion=2&format=json`;
-  const res = await fetch(url, { headers: { 'User-Agent': 'comparing-players-data-import/0.1' } });
-  if (!res.ok) throw new Error(`${page}: HTTP ${res.status}`);
-  return (await res.json()).parse.wikitext;
+  mkdirSync(CACHE, { recursive: true });
+  const file = join(CACHE, `${page.replace(/\//g, '_')}.wiki`);
+  const fresh = existsSync(file) && (OFFLINE || Date.now() - statMtime(file) < MAX_AGE_HOURS * 3600e3);
+  if (fresh) return readFileSync(file, 'utf8');
+  if (OFFLINE) throw new Error('không có trong cache');
+  let title = page, text = '';
+  for (let hop = 0; hop < 3; hop++) {
+    text = await fetchRaw(title);
+    const redirect = text.match(/^#REDIRECT\s*\[\[([^\]|#]+)/i);
+    if (!redirect) break;
+    title = redirect[1].trim();
+  }
+  writeFileSync(file, text);
+  return text;
 }
+import { statSync } from 'node:fs';
+const statMtime = (f) => statSync(f).mtimeMs;
 
 // ---------- làm sạch wikitext ----------
 
-/** Xóa một template {{name...}} (kể cả lồng nhau); keep=true giữ lại tham số cuối (dùng cho nowrap). */
+/** Vị trí kết thúc của template bắt đầu tại i ("{{"), tính cả lồng nhau. */
+function templateEnd(s, i) {
+  let depth = 0;
+  for (; i < s.length; i++) {
+    if (s.startsWith('{{', i)) { depth++; i++; } else if (s.startsWith('}}', i)) { depth--; i++; if (depth === 0) return i + 1; }
+  }
+  return s.length;
+}
+
+/** Vị trí "|" đầu tiên không nằm trong template/liên kết lồng nhau. */
+function topLevelPipe(s) {
+  let depth = 0;
+  for (let i = 0; i < s.length; i++) {
+    const two = s.slice(i, i + 2);
+    if (two === '{{' || two === '[[') { depth++; i++; } else if (two === '}}' || two === ']]') { depth--; i++; } else if (s[i] === '|' && depth === 0) return i;
+  }
+  return s.length - 1;
+}
+
+/** Xóa template theo tên; keep=true giữ lại tham số cuối (dùng cho nowrap, small…). */
 function stripTemplates(s, names, keep = false) {
   const re = new RegExp(`\\{\\{\\s*(?:${names.join('|')})\\s*[|}]`, 'gi');
   let m;
   while ((m = re.exec(s))) {
-    let depth = 0, i = m.index;
-    for (; i < s.length; i++) {
-      if (s.startsWith('{{', i)) { depth++; i++; } else if (s.startsWith('}}', i)) { depth--; i++; if (depth === 0) break; }
-    }
-    const inner = s.slice(m.index + 2, i - 1);
-    const repl = keep ? inner.slice(inner.indexOf('|') + 1) : '';
-    s = s.slice(0, m.index) + repl + s.slice(i + 1);
+    const end = templateEnd(s, m.index);
+    const inner = s.slice(m.index + 2, end - 2);
+    const repl = keep ? inner.slice(topLevelPipe(inner) + 1) : '';
+    s = s.slice(0, m.index) + repl + s.slice(end);
     re.lastIndex = m.index;
   }
   return s;
 }
 
 function clean(s) {
-  s = s.replace(/<ref[^>]*\/>/g, '').replace(/<ref[^>]*>[\s\S]*?<\/ref>/g, '');
-  s = stripTemplates(s, ['efn', 'efn-ua', 'sfn', 'refn', 'sfnp', 'cn', 'citation needed']);
-  return stripTemplates(s, ['nowrap'], true);
+  s = s.replace(/<!--[\s\S]*?-->/g, '');
+  s = s.replace(/<ref[^>]*\/>/gi, '').replace(/<ref[^>]*>[\s\S]*?<\/ref>/gi, '');
+  s = stripTemplates(s, ['efn', 'efn-ua', 'efn-lr', 'efn-lg', 'sfn', 'sfnp', 'refn', 'cn', 'citation needed', 'ref label', 'note label', 'rp', 'dagger', 'sup']);
+  s = stripTemplates(s, ['nowrap', 'small', 'center', 'nobold', 'sort', 'sortname', 'flagicon'], true);
+  return s.replace(/<\/?(small|span|sup|br|b|i)[^>]*>/gi, '').replace(/'''?/g, '');
 }
 
 /** [[Đích|Chữ]] → {text, target}. */
 function link(cell) {
   const m = cell.match(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/);
-  return m ? { target: m[1].trim(), text: (m[2] ?? m[1]).trim() } : { target: null, text: cell.trim() };
+  return m ? { target: m[1].trim(), text: (m[2] ?? m[1]).trim() } : { target: null, text: cell.replace(/\[\[|\]\]/g, '').trim() };
 }
 
-function section(wikitext, title) {
-  const start = wikitext.search(new RegExp(`^===\\s*${title}\\s*===`, 'm'));
-  if (start < 0) throw new Error(`Không thấy mục ${title}`);
-  const tStart = wikitext.indexOf('{|', start);
-  const tEnd = wikitext.indexOf('\n|}', tStart);
-  return clean(wikitext.slice(tStart, tEnd));
+/** Bảng đầu tiên sau tiêu đề (cấp bất kỳ) khớp regex, trong phạm vi mục "Career statistics". */
+function tableAfter(wikitext, heading) {
+  const career = wikitext.search(/^==\s*Career statistics\s*==/im);
+  if (career < 0) throw new Error('không có mục "Career statistics"');
+  const rest = wikitext.slice(career);
+  const h = rest.search(new RegExp(`^={3,4}\\s*${heading}\\s*={3,4}`, 'im'));
+  if (h < 0) throw new Error(`không có mục ${heading}`);
+  const start = rest.indexOf('{|', h);
+  const next = rest.slice(h + 3).search(/^==[^=]/m);
+  if (start < 0 || (next >= 0 && start > h + 3 + next)) throw new Error(`mục ${heading} không có bảng`);
+  return { table: clean(rest.slice(start, rest.indexOf('\n|}', start))), heading: rest.slice(h, start) };
 }
 
 // ---------- phân tích bảng ----------
 
-const ATTR = /^\s*((?:rowspan|colspan|scope|style|class)\s*=\s*"?[^"|\[]*"?\s*)+\|(?!\|)/i;
+const ATTR = /^\s*((?:rowspan|colspan|scope|style|class|align|width|data-sort-value)\s*=\s*("[^"]*"|[^\s|]*)\s*)+\|(?!\|)/i;
 
 function parseCell(raw) {
   let span = 1, rowspan = 1;
@@ -115,158 +138,356 @@ function parseCell(raw) {
     rowspan = Number(m[0].match(/rowspan\s*=\s*"?(\d+)/i)?.[1] ?? 1);
     raw = raw.slice(m[0].length);
   }
-  return { text: raw.trim(), span, rowspan };
+  // "1|||0": ô thứ hai có phần thuộc tính rỗng ("|0") → nội dung là "0"
+  return { text: raw.replace(/^\|(?!\|)/, '').trim(), span, rowspan };
 }
 
-/** Trả về các hàng: { header: bool, cells: [{text, span, rowspan}] }. */
+/** Các hàng: { header, cells: [{text, span, rowspan}] }. */
 function rows(table) {
   const out = [];
   for (const block of table.split(/\n\|-[^\n]*/)) {
-    const lines = block.split('\n').filter((l) => /^[|!]/.test(l) && !/^\|[+}]/.test(l));
+    const lines = block.split('\n').filter((l) => /^[|!]/.test(l) && !/^\|[+}]/.test(l) && !/^\{\|/.test(l));
     if (!lines.length) continue;
     const cells = [];
-    for (const l of lines) for (const c of l.slice(l.startsWith("||") || l.startsWith("!!") ? 2 : 1).split(l[0] === '!' ? /!!|\|\|/ : /\|\|/)) cells.push(parseCell(c));
-    out.push({ header: lines[0][0] === '!', cells });
+    for (const l of lines) {
+      const body = l.slice(l.startsWith('||') || l.startsWith('!!') ? 2 : 1);
+      for (const c of body.split(l[0] === '!' ? /!!|\|\|/ : /\|\|/)) cells.push(parseCell(c));
+    }
+    out.push({ header: lines.every((l) => l[0] === '!'), firstHeader: lines[0][0] === '!', cells });
   }
   return out;
 }
 
-/** Hàng tiêu đề đầu tiên → tên từng cột (nhóm có colspan được nhân ra). */
-function columns(table) {
-  const first = rows(table)[0];
+/**
+ * Cột của bảng từ 1–2 hàng tiêu đề: [{group, sub}]. Ô có rowspan=2 ở hàng 1 là cột đơn;
+ * ô có colspan ở hàng 1 là nhóm, tên cột con lấy lần lượt từ hàng 2.
+ */
+function columns(rs) {
+  const [h1, h2] = rs;
   const cols = [];
-  for (const c of first.cells) {
-    const label = c.text.replace(/\{\{.*$/, '').trim();
-    for (let i = 0; i < c.span; i++) cols.push(c.span > 1 ? `${label}#${i}` : label);
+  const subs = h2 && h2.header ? h2.cells.flatMap((c) => Array(c.span).fill(c.text)) : [];
+  let si = 0;
+  for (const c of h1.cells) {
+    const label = link(c.text).text.replace(/\{\{.*$/, '').trim();
+    if (c.span === 1 && (c.rowspan > 1 || !subs.length)) cols.push({ group: label, sub: label });
+    else for (let i = 0; i < c.span; i++) cols.push({ group: label, sub: subs[si++] ?? '' });
   }
-  return cols;
+  return { cols, headerRows: subs.length ? 2 : 1 };
 }
 
 const num = (s) => {
-  const t = s.replace(/,/g, '').trim();
-  if (t === '—' || t === '–' || t === '-' || t === '') return null;
-  if (!/^\d+$/.test(t)) throw new Error(`Ô không phải số: "${s}"`);
+  const t = link(s).text.replace(/[,\s]/g, '').replace(/^\((\d+)\)$/, '$1');
+  if (/^(—|–|-|−|n\/a|)$/i.test(t)) return null;
+  if (!/^\d+$/.test(t)) throw new Error(`ô không phải số: "${s}"`);
   return Number(t);
 };
 
-/** Bung colspan; ô "—" gộp 2 cột thành 2 ô trống. */
 const expand = (cells) => cells.flatMap((c) => Array.from({ length: c.span }, () => c.text));
 
-const seasonLabel = (s) => {
-  const t = link(s).text;
-  const m = t.match(/^(\d{4})[–-](\d{2,4})$/);
-  if (m) return `${m[1]}-${m[2].length === 2 ? m[1].slice(0, 2) + m[2] : m[2]}`.replace(/^(\d{2})(\d{2})-\d{2}(00)$/, (_, a, b) => `${a}${b}-${Number(a) + 1}00`);
-  if (/^\d{4}$/.test(t)) return t;
-  throw new Error(`Mùa không đọc được: ${s}`);
+function seasonLabel(s) {
+  const t = link(s).text.replace(/\s/g, '');
+  let m = t.match(/^(\d{4})[–\-/](\d{2}|\d{4})$/);
+  if (m) {
+    const y = Number(m[1]);
+    const end = m[2].length === 2 ? Math.floor(y / 100) * 100 + Number(m[2]) + (Number(m[2]) < y % 100 ? 100 : 0) : Number(m[2]);
+    if (end !== y + 1) throw new Error(`mùa lạ: ${s}`);
+    return `${y}-${end}`;
+  }
+  if ((m = t.match(/^(\d{4})$/))) return m[1];
+  throw new Error(`mùa không đọc được: "${s}"`);
+}
+
+/** Tên nhóm cột trên bảng CLB → loại giải. */
+function clubGroupType(label) {
+  const l = label.toLowerCase();
+  if (/^total$/.test(l)) return 'total';
+  if (/league cup|efl cup|coupe de la ligue|copa de la liga|taça da liga/.test(l)) return 'league_cup';
+  if (/^league$|^division$/.test(l)) return 'league';
+  if (/cup|pokal|coppa|copa|coupe|taça|knvb/.test(l) && !/champions|uefa|europe|continental|club world/.test(l)) return 'domestic_cup';
+  if (/continental|europe|uefa|champions|libertadores|sudamericana|concacaf|afc|caf/.test(l)) return 'continental';
+  if (/other|state/.test(l)) return 'super_cup';
+  return null;
+}
+const CLUB_COMPETITION = {
+  domestic_cup: 'National cup', league_cup: 'League cup', continental: 'Continental',
+  super_cup: 'Other (super cups, Club World Cup, …)',
 };
 
-/** Bảng CLB → các dòng mùa, kèm tổng để đối chiếu. */
+/** Đội trẻ / đội B: "Barcelona B", "Sporting CP B", "Real Madrid Castilla", "... U19"… */
+const isReserve = (team) => /\s(B|C|II|III)$|\b(U-?\d{2}|Juvenil|Youth|Primavera|Castilla|Atlètic|Atlético B|Reserves|Jong)\b/i.test(team);
+
 function parseClub(table) {
-  const cols = columns(table);
+  const rs = rows(table);
+  const { cols, headerRows } = columns(rs);
   const width = cols.length;
-  const out = [];
-  let club = null, left = 0, total = null;
-  for (const r of rows(table)) {
-    const cells = expand(r.cells);
-    if (r.header) {
-      if (/Career total/i.test(r.cells[0].text)) total = cells.slice(-2).map(num);
-      continue;
-    }
-    if (cells.length === width) {
-      club = link(r.cells[0].text).text;
-      left = r.cells[0].rowspan;
-      cells.shift();
-    } else if (cells.length !== width - 1 || left <= 0) throw new Error(`Hàng CLB lạ (${cells.length} ô): ${cells.join(' | ')}`);
-    left--;
-    const season = seasonLabel(cells[0]);
-    const division = link(cells[1]).text;
-    for (const [group, spec] of Object.entries(CLUB_GROUPS)) {
-      const i = cols.indexOf(group === 'League' ? 'League#1' : `${group}#0`);
-      if (i < 0) continue;
-      const apps = num(cells[i - 1]), goals = num(cells[i]);
-      if (!apps) continue; // "—" hoặc 0 trận: không có dòng
-      const row = { season, team: club, teamType: 'club', competitionType: spec.type, competition: spec.competition ?? division, apps, goals: goals ?? 0 };
-      if (isReserve(club)) row.reserve = true; // giữ lại, nhưng giao diện mặc định không cộng
-      out.push(row);
-    }
+  const groups = [...new Set(cols.map((c) => c.group))].slice(2);
+  const plan = [];
+  for (const g of groups) {
+    const type = clubGroupType(g);
+    if (!type) throw new Error(`nhóm cột CLB không rõ: "${g}"`);
+    if (type === 'total') continue;
+    const idx = (sub) => cols.findIndex((c) => c.group === g && new RegExp(`^${sub}$`, 'i').test(c.sub));
+    const apps = idx('apps?'), goals = idx('goals?'), div = idx('division|league');
+    if (apps < 0 || goals < 0) throw new Error(`nhóm "${g}" thiếu cột Apps/Goals`);
+    plan.push({ type, apps, goals, div, label: /state/i.test(g) ? 'State league' : null });
   }
-  return { rows: out, total };
-}
-
-/** Bảng đội tuyển → chỉ đội tuyển quốc gia chính (bỏ U15/U17/U20/U21/U23). */
-function parseIntl(table, seniorTarget, code) {
-  const cols = columns(table);
-  const width = cols.length;
+  const tg = groups.find((g) => clubGroupType(g) === 'total');
+  const totApps = cols.findIndex((c) => c.group === tg && /^apps?$/i.test(c.sub));
+  const totGoals = cols.findIndex((c) => c.group === tg && /^goals?$/i.test(c.sub));
+  let rowTotals = [0, 0];
   const out = [];
-  let team = null, left = 0, total = null;
-  for (const r of rows(table)) {
+  let club = null, total = null;
+  for (const r of rs.slice(headerRows)) {
     const cells = expand(r.cells);
-    if (r.header) {
-      if (team === seniorTarget && /^Total$/i.test(r.cells[0].text) && !total) total = cells.slice(-2).map(num);
+    if (r.firstHeader) {
+      if (/career total/i.test(r.cells[0].text)) total = cells.slice(-2).map(num);
       continue;
     }
-    if (cells.length === width) {
-      team = link(r.cells[0].text).target;
-      left = r.cells[0].rowspan;
-      cells.shift();
-    } else if (cells.length !== width - 1 || left <= 0) throw new Error(`Hàng đội tuyển lạ (${cells.length} ô): ${cells.join(' | ')}`);
-    left--;
-    if (team !== seniorTarget) continue;
-    const season = seasonLabel(cells[0]);
-    for (const [group, spec] of Object.entries(INTL_GROUPS)) {
-      const i = cols.indexOf(`${group}#0`); // chỉ số trong cols = chỉ số ô "trận" sau khi bỏ cột đầu + 1
-      const apps = num(cells[i - 1]), goals = num(cells[i]);
+    let row;
+    if (cells.length === width) { club = link(r.cells[0].text).text.replace(/^→\s*/, '').replace(/\s*\(loan\)$/i, ''); row = cells; }
+    else if (cells.length === width - 1 && club) row = [club, ...cells];
+    else throw new Error(`hàng CLB lạ (${cells.length}/${width} ô): ${cells.slice(0, 4).join(' | ')}`);
+    if (/total/i.test(row[1])) continue;
+    const season = seasonLabel(row[1]);
+    // Mỗi hàng phải tự khớp: tổng các giải = cột Total của chính hàng đó
+    if (totApps >= 0) {
+      const [ta, tgoals] = [num(row[totApps]) ?? 0, num(row[totGoals]) ?? 0];
+      const sa = plan.reduce((a, p) => a + (num(row[p.apps]) ?? 0), 0);
+      const sg = plan.reduce((a, p) => a + (num(row[p.goals]) ?? 0), 0);
+      if (sa !== ta || sg !== tgoals) throw new Error(`${club} ${season}: các cột cộng lại ${sa}/${sg} ≠ cột Total ${ta}/${tgoals}`);
+      rowTotals = [rowTotals[0] + ta, rowTotals[1] + tgoals];
+    }
+    for (const p of plan) {
+      const apps = num(row[p.apps]), goals = num(row[p.goals]);
       if (!apps) continue;
-      out.push({ season, team: code, teamType: 'national', competitionType: spec.type, competition: spec.competition, apps, goals: goals ?? 0 });
+      const competition = p.type === 'league' ? (p.div >= 0 ? link(row[p.div]).text : '') || 'League' : p.label ?? CLUB_COMPETITION[p.type];
+      const out1 = { season, team: club, teamType: 'club', competitionType: p.type, competition, apps, goals: goals ?? 0 };
+      if (isReserve(club)) out1.reserve = true;
+      out.push(out1);
     }
   }
-  return { rows: out, total };
+  return { rows: out, total, rowTotals: totApps >= 0 ? rowTotals : null };
 }
 
-/** Đội trẻ / đội B: "Barcelona B", "Barcelona C", "Sporting CP B", "... Juvenil A", "... U19". */
-const isReserve = (team) => /\s(B|C|II)$|\b(U\d{2}|Juvenil|Youth|Primavera)\b/.test(team);
+/** Đội tuyển chính: "Argentina national football team" (không phải under-21, Olympic…). */
+const seniorCountry = (target) => {
+  const m = target?.match(/^(.+?) (?:men's )?national (?:association )?(?:football|soccer) team$/i);
+  return m && !/under|olympic|youth|\bU-?\d/i.test(target) ? m[1] : null;
+};
+
+function parseIntl(table) {
+  const rs = rows(table);
+  const { cols, headerRows } = columns(rs);
+  const width = cols.length;
+  const find = (group, sub) => cols.findIndex((c) => group.test(c.group) && sub.test(c.sub));
+  const comp = { apps: find(/competitive|official/i, /apps?/i), goals: find(/competitive|official/i, /goals?/i) };
+  const fr = { apps: find(/friendl/i, /apps?/i), goals: find(/friendl/i, /goals?/i) };
+  const split = comp.apps >= 0 && fr.apps >= 0;
+  // Bảng không tách giao hữu: lấy cột Apps/Goals tổng (cột cuối cùng mang tên đó)
+  const allApps = cols.map((c, i) => (/^apps?$/i.test(c.sub) ? i : -1)).filter((i) => i >= 0).at(-1);
+  const allGoals = cols.map((c, i) => (/^goals?$/i.test(c.sub) ? i : -1)).filter((i) => i >= 0).at(-1);
+  if (allApps === undefined || allGoals === undefined) throw new Error('bảng đội tuyển thiếu cột Apps/Goals');
+  const yearCol = cols.findIndex((c) => /year|season/i.test(c.group));
+  if (yearCol < 0) throw new Error('bảng đội tuyển không có cột năm');
+
+  const out = [];
+  let team = null, country = null, total = null, seniorDone = false;
+  for (const r of rs.slice(headerRows)) {
+    const cells = expand(r.cells);
+    if (r.firstHeader) {
+      const label = r.cells[0].text;
+      if (/total/i.test(label) && country && team === country && !seniorDone) {
+        total = [num(cells.at(allApps - width) ?? ''), num(cells.at(allGoals - width) ?? '')];
+        seniorDone = true;
+      }
+      // Một số bảng ghi tên đội ở ô tiêu đề hàng
+      const c = seniorCountry(link(label).target);
+      if (c && cells.length < width) { team = c; country ??= c; }
+      continue;
+    }
+    let row;
+    if (cells.length === 1 && seniorCountry(link(r.cells[0].text).target) !== undefined && link(r.cells[0].text).target) {
+      const c = seniorCountry(link(r.cells[0].text).target);
+      team = c ?? link(r.cells[0].text).target;
+      if (c && !country) country = c;
+      // hàng chỉ có tên đội (rowspan), các hàng sau thiếu cột đầu
+      continue;
+    }
+    if (cells.length === width) {
+      const target = link(r.cells[0].text).target;
+      const c = seniorCountry(target);
+      team = c ?? target ?? r.cells[0].text;
+      if (c && !country) country = c;
+      row = cells;
+    } else if (cells.length === width - 1 && team) row = [team, ...cells];
+    else throw new Error(`hàng đội tuyển lạ (${cells.length}/${width} ô): ${cells.slice(0, 4).join(' | ')}`);
+    if (!country || team !== country || seniorDone) continue;
+    if (/total/i.test(row[yearCol])) continue;
+    const season = seasonLabel(row[yearCol]);
+    const push = (type, competition, a, g) => {
+      const apps = num(row[a]), goals = num(row[g]);
+      if (apps) out.push({ season, team: country, teamType: 'national', competitionType: type, competition, apps, goals: goals ?? 0 });
+    };
+    if (split) {
+      push('intl_tournament', 'Competitive internationals', comp.apps, comp.goals);
+      push('intl_friendly', 'Friendlies', fr.apps, fr.goals);
+    } else {
+      push('intl_mixed', 'Internationals (incl. friendlies)', allApps, allGoals);
+    }
+  }
+  return { rows: out, total, country };
+}
+
+// ---------- infobox ----------
+
+function infobox(wikitext) {
+  const i = wikitext.search(/\{\{\s*Infobox (?:football|soccer) biography/i);
+  if (i < 0) throw new Error('không có infobox cầu thủ');
+  const body = wikitext.slice(i + 2, templateEnd(wikitext, i) - 2);
+  // Tách tham số theo "|" ở cấp ngoài cùng
+  const params = {};
+  let depth = 0, cur = '';
+  const parts = [];
+  for (let k = 0; k < body.length; k++) {
+    const two = body.slice(k, k + 2);
+    if (two === '{{' || two === '[[') { depth++; cur += two; k++; continue; }
+    if (two === '}}' || two === ']]') { depth--; cur += two; k++; continue; }
+    if (body[k] === '|' && depth === 0) { parts.push(cur); cur = ''; continue; }
+    cur += body[k];
+  }
+  parts.push(cur);
+  for (const p of parts.slice(1)) {
+    const eq = p.indexOf('=');
+    if (eq > 0) params[p.slice(0, eq).trim().toLowerCase()] = p.slice(eq + 1).trim();
+  }
+  return params;
+}
+
+const POSITIONS = [
+  [/goalkeeper/i, 'GK'], [/centre[- ]back|center[- ]back|sweeper/i, 'CB'], [/full[- ]back|wing[- ]back|left[- ]back|right[- ]back/i, 'FB'],
+  [/defender/i, 'CB'], [/defensive midfielder/i, 'DM'], [/attacking midfielder/i, 'AM'], [/winger/i, 'W'],
+  [/midfielder/i, 'CM'], [/striker|centre[- ]forward|center[- ]forward/i, 'ST'], [/forward/i, 'FW'],
+];
+/** Vị trí được nhắc ĐẦU TIÊN trong infobox (vị trí chính), không phải mẫu khớp đầu tiên trong danh sách. */
+const position = (s) => POSITIONS.map(([re, code]) => [s.search(re), code]).filter(([i]) => i >= 0)
+  .sort((a, b) => a[0] - b[0] || 0)[0]?.[1];
+
+function birthDate(s) {
+  const m = s.match(/\{\{\s*(?:birth date(?: and age)?|bda|dob)\s*\|(?:[a-z]+=[^|]*\|)*\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i);
+  if (!m) throw new Error('không đọc được ngày sinh');
+  return `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
+}
+
+// ---------- quốc gia → mã ----------
+
+const COUNTRY_ALIASES = {
+  France: 'FR', England: 'GB-ENG', Scotland: 'GB-SCT', Wales: 'GB-WLS', 'Northern Ireland': 'GB-NIR',
+  'Republic of Ireland': 'IE', 'Ivory Coast': 'CI', 'United States': 'US', 'Czech Republic': 'CZ',
+  Turkey: 'TR', 'South Korea': 'KR', 'North Korea': 'KP', 'DR Congo': 'CD', 'Congo DR': 'CD',
+  'Cape Verde': 'CV', 'North Macedonia': 'MK', Russia: 'RU', Iran: 'IR', Syria: 'SY', 'Bosnia and Herzegovina': 'BA',
+};
+const NAME_TO_CODE = (() => {
+  const dn = new Intl.DisplayNames(['en'], { type: 'region' });
+  const map = {};
+  for (let a = 65; a <= 90; a++) for (let b = 65; b <= 90; b++) {
+    const code = String.fromCharCode(a, b);
+    try { const n = dn.of(code); if (n && n !== code) map[n] = code; } catch {}
+  }
+  return { ...map, ...COUNTRY_ALIASES };
+})();
+
+// ---------- tiện ích ----------
+
+const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ø/g, 'o').replace(/ł/g, 'l')
+  .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+function updatedDate(heading) {
+  const m = heading.match(/\{\{\s*updated\s*\|(?:\s*match played\s*)?([^}]+)\}\}/i);
+  const d = m && new Date(`${m[1].replace(/\[\[|\]\]/g, '').trim()} UTC`);
+  return d && !isNaN(d) ? d.toISOString().slice(0, 10) : new Date().toISOString().slice(0, 10);
+}
 
 const sum = (rs) => [rs.reduce((a, r) => a + r.apps, 0), rs.reduce((a, r) => a + r.goals, 0)];
 
-function updatedDate(wikitext, title) {
-  const s = wikitext.slice(wikitext.search(new RegExp(`^===\\s*${title}\\s*===`, 'm')));
-  const m = s.match(/\{\{updated\|(?:match played )?(\d{1,2} \w+ \d{4})/i);
-  return m ? new Date(`${m[1]} UTC`).toISOString().slice(0, 10) : new Date().toISOString().slice(0, 10);
+// ---------- chạy ----------
+
+const report = { ok: [], failed: [] };
+for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))) {
+  const { page } = entry;
+  try {
+    const wikitext = await loadWikitext(page);
+    const info = infobox(wikitext);
+    const club = tableAfter(wikitext, 'Club');
+    const intl = tableAfter(wikitext, 'International');
+    const c = parseClub(club.table);
+    const n = parseIntl(intl.table);
+
+    const [ca, cg] = sum(c.rows);
+    const [ia, ig] = sum(n.rows);
+    if (!c.rows.length) throw new Error('bảng CLB trống');
+    const notes = [];
+    if (c.total && (ca !== c.total[0] || cg !== c.total[1])) {
+      // Từng hàng đã khớp cột Total của nó; nếu dòng "Career total" lệch so với chính các hàng
+      // thì dòng tổng đó mới là chỗ sai (chưa ai cập nhật) → dùng tổng các hàng và ghi chú.
+      if (c.rowTotals && c.rowTotals[0] === ca && c.rowTotals[1] === cg && Math.abs(ca - c.total[0]) + Math.abs(cg - c.total[1]) <= 6) {
+        notes.push(`dòng "Career total" của nguồn ghi ${c.total.join('/')}, cộng từng mùa ra ${ca}/${cg}`);
+      } else throw new Error(`tổng CLB ${ca}/${cg} ≠ bảng ${c.total.join('/')}`);
+    }
+    if (n.total && (ia !== n.total[0] || ig !== n.total[1])) throw new Error(`tổng ĐTQG ${ia}/${ig} ≠ bảng ${n.total.join('/')}`);
+    // Đối chiếu thêm với số trận/bàn ĐTQG trong infobox (do người khác cập nhật riêng)
+    const caps = Object.keys(info).filter((k) => /^national_team\d+$/.test(k) && seniorCountry(link(info[k]).target) === n.country);
+    for (const k of caps) {
+      const i = k.match(/\d+$/)[0];
+      const [a, g] = [Number(link(clean(info[`national_caps${i}`] ?? '')).text.replace(/\{\{[^}]*\}\}/g, '').replace(/\D/g, '')), Number(link(clean(info[`national_goals${i}`] ?? '')).text.replace(/\{\{[^}]*\}\}/g, '').replace(/\D/g, ''))];
+      if (a && (a !== ia || g !== ig)) notes.push(`infobox ghi ĐTQG ${a}/${g}, bảng ${ia}/${ig}`);
+    }
+
+    const country = entry.nationality ?? NAME_TO_CODE[n.country];
+    if (!country) throw new Error(`không có mã quốc gia cho "${n.country}"`);
+    for (const r of n.rows) r.team = NAME_TO_CODE[n.country] ?? country;
+    const name = entry.name ?? (clean((info.name ?? '').split(/<br\s*\/?>/i)[0]).replace(/\{\{[\s\S]*?\}\}/g, '').trim() || page.replace(/_\(.*\)$/, '').replace(/_/g, ' '));
+    const pos = entry.position ?? position(clean(info.position ?? ''));
+    if (!pos) throw new Error(`không rõ vị trí: "${info.position}"`);
+    const currentRaw = clean(info.currentclub ?? info.current_club ?? '').trim();
+    // currentclub của người đã giải nghệ thường là đội họ đang làm HLV → chỉ nhận nếu trùng CLB cuối trong bảng
+    const lastClub = c.rows.filter((r) => !r.reserve).at(-1)?.team ?? '';
+    const cur = currentRaw ? link(currentRaw).text : '';
+    const norm = (x) => x.toLowerCase().replace(/\b(fc|cf|sc|ac|f\.c\.)\b|[^a-z0-9à-ÿ ]/g, '').trim();
+    const current = cur && (norm(lastClub).includes(norm(cur)) || norm(cur).includes(norm(lastClub))) ? cur : '';
+
+    const data = {
+      slug: entry.slug ?? slugify(name),
+      name,
+      fullName: entry.fullName ?? (link(clean(info.full_name ?? info.fullname ?? '')).text || name),
+      birthDate: entry.birthDate ?? birthDate(info.birth_date ?? ''),
+      nationality: country,
+      position: pos,
+      ...(entry.foot ? { foot: entry.foot } : {}),
+      currentTeam: current,
+      externalIds: { wikipedia: page },
+      dataSource: {
+        type: 'import',
+        note: 'Wikipedia "Career statistics" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); "Other" = super cups, Club World Cup and similar.' +
+          (n.rows.some((r) => r.competitionType === 'intl_mixed') ? ' International friendlies are not split out by the source.' : ' Competitive internationals include qualifiers.'),
+        url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page)}`,
+        updatedAt: updatedDate(club.heading),
+      },
+      seasons: [...c.rows, ...n.rows],
+    };
+    report.ok.push(`${data.slug}: CLB ${ca}/${cg} · ĐTQG ${ia}/${ig}${n.total ? '' : ' (bảng không có dòng tổng)'} · ${data.seasons.length} dòng${notes.length ? ' ⚠ ' + notes.join('; ') : ''}`);
+    if (CHECK) continue;
+    writeFileSync(`src/data/players/${data.slug}.json`, JSON.stringify(data, null, 2) + '\n');
+    const log = `src/data/matches/${data.slug}.json`;
+    if (!existsSync(log)) writeFileSync(log, JSON.stringify({ player: data.slug, matches: [] }, null, 2) + '\n');
+  } catch (e) {
+    report.failed.push(`${page}: ${e.message}`);
+  }
 }
 
-for (const p of PLAYERS) {
-  const wikitext = await loadWikitext(p.page);
-  const club = parseClub(section(wikitext, 'Club'));
-  const intl = parseIntl(section(wikitext, 'International'), p.seniorTeam, p.nationality);
-
-  const [ca, cg] = sum(club.rows);
-  const [ia, ig] = sum(intl.rows);
-  if (!club.total || ca !== club.total[0] || cg !== club.total[1]) throw new Error(`${p.slug}: tổng CLB ${ca}/${cg} ≠ bảng ${club.total}`);
-  if (!intl.total || ia !== intl.total[0] || ig !== intl.total[1]) throw new Error(`${p.slug}: tổng ĐTQG ${ia}/${ig} ≠ bảng ${intl.total}`);
-
-  const lastClub = club.rows.at(-1).team;
-  const updatedAt = updatedDate(wikitext, 'Club');
-  const data = {
-    slug: p.slug,
-    name: p.name,
-    fullName: p.fullName,
-    birthDate: p.birthDate,
-    nationality: p.nationality,
-    position: p.position,
-    foot: p.foot,
-    currentTeam: lastClub,
-    externalIds: { wikipedia: p.page },
-    dataSource: {
-      type: 'import',
-      note: 'Wikipedia "Career statistics" (CC BY-SA 4.0): apps and goals only. Reserve teams are kept but flagged (not counted by default); "Other" = super cups, Club World Cup and similar; competitive internationals include qualifiers.',
-      url: `https://en.wikipedia.org/wiki/${p.page}`,
-      updatedAt,
-    },
-    seasons: [...club.rows, ...intl.rows],
-  };
-  console.log(`${p.slug}: CLB ${ca} trận/${cg} bàn · ĐTQG ${ia}/${ig} · ${data.seasons.length} dòng · cập nhật ${updatedAt} · CLB hiện tại ${lastClub}`);
-  if (checkOnly) continue;
-  writeFileSync(`src/data/players/${p.slug}.json`, JSON.stringify(data, null, 2) + '\n');
-  const log = `src/data/matches/${p.slug}.json`;
-  if (!existsSync(log)) writeFileSync(log, JSON.stringify({ player: p.slug, matches: [] }, null, 2) + '\n');
+console.log(`✓ ${report.ok.length} cầu thủ`);
+for (const l of report.ok) console.log('  ' + l);
+if (report.failed.length) {
+  console.log(`✗ ${report.failed.length} bỏ qua (giữ nguyên dữ liệu cũ nếu có):`);
+  for (const l of report.failed) console.log('  ' + l);
 }
+if (!report.ok.length) process.exit(1);

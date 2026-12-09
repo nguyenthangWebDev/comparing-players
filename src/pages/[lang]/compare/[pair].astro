@@ -3,7 +3,7 @@ import SourceNote from '../../../components/SourceNote.astro';
 import Base from '../../../layouts/Base.astro';
 import CompareView from '../../../components/CompareView';
 import { getPlayers, BUILD_DATE } from '../../../lib/data';
-import { allPairs, pairSlug } from '../../../lib/pairs';
+import { PRERENDERED_PAIRS, allPairs, pairSlug } from '../../../lib/pairs';
 import { DEFAULT_FILTER, aggregate, filterRows } from '../../../lib/stats';
 import { LOCALES, useTranslations, type Lang } from '../../../i18n';
 import type { Player } from '../../../lib/schema';
@@ -11,10 +11,10 @@ import type { Player } from '../../../lib/schema';
 export async function getStaticPaths() {
   const players = await getPlayers();
   const bySlug = new Map(players.map((p) => [p.slug, p]));
-  // Giai đoạn 1: sinh sẵn MỌI cặp × mọi ngôn ngữ. Khi số trang quá lớn, chuyển sang
-  // render theo yêu cầu + cache CDN (xem docs/DESIGN.md §6).
+  // Chỉ dựng sẵn các cặp nổi bật; cặp khác mở qua /compare/?a=…&b=… (xem lib/pairs.ts).
+  const pairs = allPairs(players.map((p) => p.slug)).filter(([a, b]) => PRERENDERED_PAIRS.has(pairSlug(a, b)));
   return LOCALES.flatMap((lang) =>
-    allPairs(players.map((p) => p.slug)).map(([a, b]) => ({
+    pairs.map(([a, b]) => ({
       params: { lang, pair: pairSlug(a, b) },
       props: { a: bySlug.get(a)!, b: bySlug.get(b)! },
     })),

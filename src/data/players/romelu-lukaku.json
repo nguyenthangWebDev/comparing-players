@@ -1,0 +1,731 @@
+{
+  "slug": "romelu-lukaku",
+  "name": "Romelu Lukaku",
+  "fullName": "Romelu Lukaku Bolingoli",
+  "birthDate": "1993-05-13",
+  "nationality": "BE",
+  "position": "ST",
+  "currentTeam": "Fenerbahçe",
+  "externalIds": {
+    "wikipedia": "Romelu_Lukaku"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Romelu_Lukaku",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2008-2009",
+      "team": "Anderlecht",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Belgian First Division",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Anderlecht",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Belgian Pro League",
+      "apps": 33,
+      "goals": 15
+    },
+    {
+      "season": "2009-2010",
+      "team": "Anderlecht",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Anderlecht",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 4
+    },
+    {
+      "season": "2010-2011",
+      "team": "Anderlecht",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Belgian Pro League",
+      "apps": 37,
+      "goals": 16
+    },
+    {
+      "season": "2010-2011",
+      "team": "Anderlecht",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Anderlecht",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 4
+    },
+    {
+      "season": "2011-2012",
+      "team": "Anderlecht",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Belgian Pro League",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2011-2012",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "West Bromwich Albion",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 35,
+      "goals": 17
+    },
+    {
+      "season": "2012-2013",
+      "team": "West Bromwich Albion",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "West Bromwich Albion",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 31,
+      "goals": 15
+    },
+    {
+      "season": "2013-2014",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 36,
+      "goals": 10
+    },
+    {
+      "season": "2014-2015",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2014-2015",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 8
+    },
+    {
+      "season": "2015-2016",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 37,
+      "goals": 18
+    },
+    {
+      "season": "2015-2016",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2015-2016",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2016-2017",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 37,
+      "goals": 25
+    },
+    {
+      "season": "2016-2017",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Everton",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 16
+    },
+    {
+      "season": "2017-2018",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "2017-2018",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "2017-2018",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 32,
+      "goals": 12
+    },
+    {
+      "season": "2018-2019",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 23
+    },
+    {
+      "season": "2019-2020",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 9
+    },
+    {
+      "season": "2020-2021",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 24
+    },
+    {
+      "season": "2020-2021",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2021-2022",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 26,
+      "goals": 8
+    },
+    {
+      "season": "2021-2022",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 25,
+      "goals": 10
+    },
+    {
+      "season": "2022-2023",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 32,
+      "goals": 13
+    },
+    {
+      "season": "2023-2024",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 7
+    },
+    {
+      "season": "2024-2025",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 14
+    },
+    {
+      "season": "2024-2025",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Fenerbahçe",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 13,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Fenerbahçe",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2011",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2012",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2013",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2014",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 6
+    },
+    {
+      "season": "2015",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 11
+    },
+    {
+      "season": "2017",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 9
+    },
+    {
+      "season": "2018",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 14
+    },
+    {
+      "season": "2019",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 7
+    },
+    {
+      "season": "2020",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "2021",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 11
+    },
+    {
+      "season": "2022",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 15
+    },
+    {
+      "season": "2024",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2025",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "2026",
+      "team": "BE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 5
+    }
+  ]
+}

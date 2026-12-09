@@ -3,7 +3,7 @@ import type { Player } from '../lib/schema';
 import {
   DEFAULT_FILTER, aggregate, compareTotals, cumulativeGoalsByAge, currentAge, filterRows, formatValue,
   sameAgeLimit, type CompetitionPreset, type Scope, type StatsFilter,
-  decidedMetrics,
+  decidedMetrics, dropsMixedIntl,
 } from '../lib/stats';
 import { filterFromParams, filterToParams } from '../lib/url-state';
 import { useTranslations, type Lang } from '../i18n';
@@ -67,6 +67,8 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
   /** Chỉ số mà nguồn của CẢ HAI không có (vd. phút với dữ liệu Wikipedia) — ẩn đi và ghi chú. */
   const hiddenMetrics = comparison.filter((c) => c.metric.group !== 'advanced' && c.a === null && c.b === null).length;
   const decided = decidedMetrics(comparison);
+  /** Cầu thủ có trận ĐTQG bị bộ lọc bỏ vì nguồn không tách giao hữu. */
+  const mixedDropped = [left, right].filter((p) => dropsMixedIntl(p, filter)).map((p) => p.name);
   const winsA = decided.filter((c) => c.winner === 'a').length;
   const winsB = decided.filter((c) => c.winner === 'b').length;
 
@@ -108,7 +110,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
                       <a href={localeHref(lang, `/players/${p.slug}/`)}><h2 class="t-hl-md">{p.name}</h2></a>
                     </div>
                     <p class="t-body-sm muted num">
-                      {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam} · {tr.country(p.nationality)}
+                      {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)}{p.currentTeam ? ` · ${p.currentTeam}` : ''} · {tr.country(p.nationality)}
                     </p>
                   </div>
                 </div>
@@ -209,6 +211,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
             })
           )}
           {hiddenMetrics > 0 && <p class="t-body-sm muted">{t('compare.hiddenMetrics', { n: hiddenMetrics })}</p>}
+          {mixedDropped.length > 0 && <p class="t-body-sm muted" role="note">{t('compare.mixedIntl', { names: mixedDropped.join(', ') })}</p>}
         </div>
       </section>
 

@@ -99,7 +99,7 @@ export function Combo({ id, side, label, players, value, onChange, lang }: {
               <span class="av av-sm" aria-hidden="true">{initials(p.name)}</span>
               <span class="combo-text">
                 <strong class="fw-600">{p.name}</strong>
-                <span class="meta">{p.team} · {p.meta}</span>
+                <span class="meta">{p.team ? `${p.team} · ${p.meta}` : p.meta}</span>
               </span>
             </li>
           ))}

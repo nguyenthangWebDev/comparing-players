@@ -1,3 +1,4 @@
+import featuredJson from '../data/featured.json';
 /**
  * URL so sánh chuẩn hóa: /compare/<a>-vs-<b>/ với a < b theo thứ tự chữ cái.
  * Mỗi cặp chỉ có 1 URL → không trùng nội dung (tốt cho SEO).
@@ -25,8 +26,18 @@ export function allPairs(slugs: string[]): [string, string][] {
   return out;
 }
 
+/**
+ * Các cặp được dựng sẵn thành trang riêng (tốt cho SEO): cặp nổi bật trong featured.json.
+ * Mọi cặp khác dùng trang so sánh chung /compare/?a=…&b=…, nạp dữ liệu khi mở —
+ * số cặp tăng theo bình phương số cầu thủ nên không thể dựng sẵn tất cả.
+ */
+export const PRERENDERED_PAIRS: ReadonlySet<string> = new Set(
+  (featuredJson.pairs as [string, string][]).map(([a, b]) => pairSlug(a, b)),
+);
+
 /** Đường dẫn tới trang so sánh, giữ thứ tự trái/phải mà người dùng chọn. */
 export function compareHref(left: string, right: string): string {
   const slug = pairSlug(left, right);
+  if (!PRERENDERED_PAIRS.has(slug)) return `/compare/?a=${encodeURIComponent(left)}&b=${encodeURIComponent(right)}`;
   return `/compare/${slug}/` + (slug.startsWith(left + PAIR_SEPARATOR) ? '' : '?swap=1');
 }

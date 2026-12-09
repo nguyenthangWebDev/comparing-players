@@ -1,0 +1,380 @@
+{
+  "slug": "victor-osimhen",
+  "name": "Victor Osimhen",
+  "fullName": "Victor James Osimhen",
+  "birthDate": "1998-12-29",
+  "nationality": "NG",
+  "position": "ST",
+  "currentTeam": "Galatasaray",
+  "externalIds": {
+    "wikipedia": "Victor_Osimhen"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Victor_Osimhen",
+    "updatedAt": "2026-11-03"
+  },
+  "seasons": [
+    {
+      "season": "2016-2017",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 12,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Charleroi",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Belgian Pro League",
+      "apps": 25,
+      "goals": 12
+    },
+    {
+      "season": "2018-2019",
+      "team": "Charleroi",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Charleroi",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 9,
+      "goals": 7
+    },
+    {
+      "season": "2019-2020",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 27,
+      "goals": 13
+    },
+    {
+      "season": "2019-2020",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 24,
+      "goals": 10
+    },
+    {
+      "season": "2020-2021",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 27,
+      "goals": 14
+    },
+    {
+      "season": "2021-2022",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2022-2023",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 32,
+      "goals": 26
+    },
+    {
+      "season": "2022-2023",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "2023-2024",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 25,
+      "goals": 15
+    },
+    {
+      "season": "2023-2024",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 30,
+      "goals": 26
+    },
+    {
+      "season": "2024-2025",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 5
+    },
+    {
+      "season": "2024-2025",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 6
+    },
+    {
+      "season": "2025-2026",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 22,
+      "goals": 15
+    },
+    {
+      "season": "2025-2026",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 7
+    },
+    {
+      "season": "2026-2027",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 8,
+      "goals": 9
+    },
+    {
+      "season": "2026-2027",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2017",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2020",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "2022",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 5
+    },
+    {
+      "season": "2023",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "2024",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "2025",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 9
+    },
+    {
+      "season": "2026",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 3
+    }
+  ]
+}

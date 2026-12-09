@@ -1,0 +1,517 @@
+{
+  "slug": "ousmane-dembele",
+  "name": "Ousmane Dembélé",
+  "fullName": "Masour Ousmane Dembélé",
+  "birthDate": "1997-05-15",
+  "nationality": "FR",
+  "position": "FW",
+  "currentTeam": "Paris Saint-Germain",
+  "externalIds": {
+    "wikipedia": "Ousmane_Dembélé"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9",
+    "updatedAt": "2026-12-08"
+  },
+  "seasons": [
+    {
+      "season": "2014-2015",
+      "team": "Rennes II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "CFA2",
+      "apps": 18,
+      "goals": 13,
+      "reserve": true
+    },
+    {
+      "season": "2015-2016",
+      "team": "Rennes II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "CFA2",
+      "apps": 4,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2015-2016",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 26,
+      "goals": 12
+    },
+    {
+      "season": "2015-2016",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 6
+    },
+    {
+      "season": "2016-2017",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2016-2017",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2016-2017",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 17,
+      "goals": 3
+    },
+    {
+      "season": "2017-2018",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 8
+    },
+    {
+      "season": "2018-2019",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2018-2019",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 6
+    },
+    {
+      "season": "2020-2021",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2020-2021",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 21,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 25,
+      "goals": 5
+    },
+    {
+      "season": "2022-2023",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 26,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 29,
+      "goals": 21
+    },
+    {
+      "season": "2024-2025",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 15,
+      "goals": 8
+    },
+    {
+      "season": "2024-2025",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 22,
+      "goals": 10
+    },
+    {
+      "season": "2025-2026",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 8
+    },
+    {
+      "season": "2025-2026",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2026-2027",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2026-2027",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2018",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2022",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2025",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 6
+    }
+  ]
+}

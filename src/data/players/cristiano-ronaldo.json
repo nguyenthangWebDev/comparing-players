@@ -12,7 +12,7 @@
   },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are kept but flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar; competitive internationals include qualifiers.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. Competitive internationals include qualifiers.",
     "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
     "updatedAt": "2026-12-08"
   },

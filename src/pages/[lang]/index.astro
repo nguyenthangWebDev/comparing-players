@@ -8,6 +8,7 @@ import { getPlayers, getMatches, getFeatured } from '../../lib/data';
 import { compareHref } from '../../lib/pairs';
 import { localeHref } from '../../lib/paths';
 import { initials } from '../../lib/search';
+import { playerOptions } from '../../lib/options';
 import { recentContributions } from '../../lib/home';
 import { careerGoalLeaders, clubNationalSplit, competitionBreakdown, latestSeasonForm, records, scoringStyle } from '../../lib/insights';
 import { DEFAULT_FILTER, aggregate, comparable, compareTotals, compareValues, currentAge, decidedMetrics, filterRows, formatValue, type MetricComparison } from '../../lib/stats';
@@ -28,14 +29,7 @@ const now = new Date(BUILD_DATE);
 const short: [string, string] = [initials(fa.name), initials(fb.name)];
 const sideOf = (slug: string) => (slug === fa.slug ? 'a' : slug === fb.slug ? 'b' : null);
 
-const options: PlayerOption[] = players.map((p) => {
-  const tot = aggregate(filterRows(p, DEFAULT_FILTER));
-  return {
-    slug: p.slug, name: p.name, fullName: p.fullName, team: p.currentTeam,
-    meta: `${tr.position(p.position)} · ${tr.country(p.nationality)}`,
-    hasMinutes: tot.minutes !== null, hasAssists: tot.assists !== null,
-  };
-});
+const options = playerOptions(players, tr);
 const quick = featured.slice(0, 3).map(([x, y]) => [x.slug, y.slug, `${x.name.split(' ').at(-1)} vs ${y.name.split(' ').at(-1)}`]) as [string, string, string][];
 
 // ----- Cặp nổi bật -----
@@ -99,7 +93,9 @@ function buildView(includeFriendlies: boolean) {
 const viewOff = buildView(false);
 const viewOn = buildView(true);
 /** Nút giao hữu chỉ hiện khi bật/tắt thực sự đổi số liệu của cặp này. */
-const friendliesMatter = viewOff.comparison.some((c, i) => c.a !== viewOn.comparison[i].a || c.b !== viewOn.comparison[i].b);
+// Ẩn nút nếu nguồn của một bên không tách giao hữu ĐTQG — tắt đi sẽ xóa sạch số ĐTQG của bên đó, gây hiểu sai
+const hasMixed = [fa, fb].some((p) => p.seasons.some((r) => r.competitionType === 'intl_mixed'));
+const friendliesMatter = !hasMixed && viewOff.comparison.some((c, i) => c.a !== viewOn.comparison[i].a || c.b !== viewOn.comparison[i].b);
 // Mặc định: có giao hữu ĐTQG ("on"); "off" = chỉ trận chính thức
 const views = friendliesMatter ? ([['on', viewOn], ['off', viewOff]] as const) : ([['on', viewOn]] as const);
 
@@ -165,7 +161,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
             <span class={`av av-${i ? 'b' : 'a'}`} aria-hidden="true">{initials(p.name)}</span>
             <div class="col">
               <h2 class="t-hl-md">{p.name}</h2>
-              <p class="t-body-sm muted num">{t('unit.age', { n: currentAge(p, now) })} · {p.currentTeam} · {tr.country(p.nationality)}</p>
+              <p class="t-body-sm muted num">{t('unit.age', { n: currentAge(p, now) })}{p.currentTeam ? ` · ${p.currentTeam}` : ''} · {tr.country(p.nationality)}</p>
             </div>
           </a>
         </>

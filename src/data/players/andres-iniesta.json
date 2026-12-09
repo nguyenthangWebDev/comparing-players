@@ -1,0 +1,978 @@
+{
+  "slug": "andres-iniesta",
+  "name": "Andrés Iniesta",
+  "fullName": "Andrés Iniesta Luján",
+  "birthDate": "1984-05-11",
+  "nationality": "ES",
+  "position": "CM",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Andrés_Iniesta"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. Competitive internationals include qualifiers.",
+    "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2000-2001",
+      "team": "Barcelona B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 10,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2001-2002",
+      "team": "Barcelona B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 25,
+      "goals": 2,
+      "reserve": true
+    },
+    {
+      "season": "2001-2002",
+      "team": "Barcelona B",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2002-2003",
+      "team": "Barcelona B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 14,
+      "goals": 3,
+      "reserve": true
+    },
+    {
+      "season": "2002-2003",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2003-2004",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2003-2004",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 37,
+      "goals": 2
+    },
+    {
+      "season": "2004-2005",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 37,
+      "goals": 6
+    },
+    {
+      "season": "2006-2007",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2006-2007",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 31,
+      "goals": 3
+    },
+    {
+      "season": "2007-2008",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 26,
+      "goals": 4
+    },
+    {
+      "season": "2008-2009",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2009-2010",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 1
+    },
+    {
+      "season": "2009-2010",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 8
+    },
+    {
+      "season": "2010-2011",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 27,
+      "goals": 2
+    },
+    {
+      "season": "2011-2012",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2011-2012",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2011-2012",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 31,
+      "goals": 3
+    },
+    {
+      "season": "2012-2013",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2012-2013",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 35,
+      "goals": 3
+    },
+    {
+      "season": "2013-2014",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 24,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2014-2015",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 28,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 23,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2018",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 23,
+      "goals": 6
+    },
+    {
+      "season": "2019",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2020",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 26,
+      "goals": 4
+    },
+    {
+      "season": "2020",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2020",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 23,
+      "goals": 6
+    },
+    {
+      "season": "2021",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2022",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 24,
+      "goals": 2
+    },
+    {
+      "season": "2022",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "Vissel Kobe",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Emirates",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "UAE Pro League",
+      "apps": 20,
+      "goals": 5
+    },
+    {
+      "season": "2023-2024",
+      "team": "Emirates",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Emirates",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2007",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2008",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2008",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2010",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2011",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2011",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2012",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2012",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2013",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2013",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2015",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2015",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2018",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 0
+    }
+  ]
+}

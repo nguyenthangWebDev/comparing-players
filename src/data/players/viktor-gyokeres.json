@@ -1,0 +1,417 @@
+{
+  "slug": "viktor-gyokeres",
+  "name": "Viktor Gyökeres",
+  "fullName": "Viktor Einar Gyökeres",
+  "birthDate": "1998-06-04",
+  "nationality": "SE",
+  "position": "ST",
+  "currentTeam": "Arsenal",
+  "externalIds": {
+    "wikipedia": "Viktor_Gyökeres"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "team": "Brommapojkarna",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Superettan",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "Brommapojkarna",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2016",
+      "team": "Brommapojkarna",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1",
+      "apps": 19,
+      "goals": 7
+    },
+    {
+      "season": "2016",
+      "team": "Brommapojkarna",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2017",
+      "team": "Brommapojkarna",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Superettan",
+      "apps": 29,
+      "goals": 13
+    },
+    {
+      "season": "2017",
+      "team": "Brommapojkarna",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Brighton & Hove Albion U21",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2018-2019",
+      "team": "Brighton & Hove Albion",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Brighton & Hove Albion",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Brighton & Hove Albion",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "FC St. Pauli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 26,
+      "goals": 7
+    },
+    {
+      "season": "2019-2020",
+      "team": "FC St. Pauli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Swansea City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Swansea City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Coventry City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 19,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "Coventry City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 45,
+      "goals": 17
+    },
+    {
+      "season": "2021-2022",
+      "team": "Coventry City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Coventry City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 46,
+      "goals": 21
+    },
+    {
+      "season": "2022-2023",
+      "team": "Coventry City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Coventry City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 33,
+      "goals": 29
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 6
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "2024-2025",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 33,
+      "goals": 39
+    },
+    {
+      "season": "2024-2025",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "2024-2025",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "2024-2025",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 6
+    },
+    {
+      "season": "2024-2025",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 36,
+      "goals": 14
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 5
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2024",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 10
+    },
+    {
+      "season": "2025",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 12
+    }
+  ]
+}

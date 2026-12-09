@@ -7,3 +7,4 @@ dist/
 dist-preview/
 pipeline/.cache/
 !.env.example
+.cache/

@@ -1,0 +1,839 @@
+{
+  "slug": "ronaldinho",
+  "name": "Ronaldinho",
+  "fullName": "Ronaldo de Assis Moreira",
+  "birthDate": "1980-03-21",
+  "nationality": "BR",
+  "position": "AM",
+  "currentTeam": "Ravenna",
+  "externalIds": {
+    "wikipedia": "Ronaldinho"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. Competitive internationals include qualifiers.",
+    "url": "https://en.wikipedia.org/wiki/Ronaldinho",
+    "updatedAt": "2026-11-15"
+  },
+  "seasons": [
+    {
+      "season": "1998",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 14,
+      "goals": 1
+    },
+    {
+      "season": "1998",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "1998",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1998",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 15,
+      "goals": 3
+    },
+    {
+      "season": "1999",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 17,
+      "goals": 4
+    },
+    {
+      "season": "1999",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 17,
+      "goals": 15
+    },
+    {
+      "season": "1999",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1999",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1999",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2000",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 21,
+      "goals": 14
+    },
+    {
+      "season": "2000",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 13,
+      "goals": 11
+    },
+    {
+      "season": "2000",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2001",
+      "team": "Grêmio",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2001-2002",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 28,
+      "goals": 9
+    },
+    {
+      "season": "2001-2002",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2001-2002",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2002-2003",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 27,
+      "goals": 8
+    },
+    {
+      "season": "2002-2003",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2002-2003",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2003-2004",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 15
+    },
+    {
+      "season": "2003-2004",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2003-2004",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2004-2005",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 35,
+      "goals": 9
+    },
+    {
+      "season": "2004-2005",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 17
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 7
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 21
+    },
+    {
+      "season": "2006-2007",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2006-2007",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 17,
+      "goals": 8
+    },
+    {
+      "season": "2007-2008",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 8
+    },
+    {
+      "season": "2008-2009",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2009-2010",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 12
+    },
+    {
+      "season": "2009-2010",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2010-2011",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2011",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 31,
+      "goals": 14
+    },
+    {
+      "season": "2011",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 13,
+      "goals": 4
+    },
+    {
+      "season": "2011",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2011",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2012",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2012",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2012",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2012",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 32,
+      "goals": 9
+    },
+    {
+      "season": "2013",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 14,
+      "goals": 7
+    },
+    {
+      "season": "2013",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2013",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2013",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 4
+    },
+    {
+      "season": "2013",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2014",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2014",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Querétaro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Liga MX",
+      "apps": 25,
+      "goals": 8
+    },
+    {
+      "season": "2014-2015",
+      "team": "Querétaro",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Ravenna",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie C",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1999",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 7
+    },
+    {
+      "season": "1999",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2000",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2000",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2001",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2001",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2002",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2002",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2003",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2003",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2004",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2004",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "2005",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 5
+    },
+    {
+      "season": "2005",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2006",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2007",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2008",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2012",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 0
+    }
+  ]
+}
