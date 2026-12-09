@@ -1,8 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
-import { href } from '../lib/paths';
+import { LOCALES, DEFAULT_LANG, useTranslations } from '../i18n';
+import { localeHref } from '../lib/paths';
+const { t } = useTranslations(DEFAULT_LANG);
 ---
-<Base title="Không tìm thấy trang" description="Trang không tồn tại.">
-  <h1>404 — Không tìm thấy trang</h1>
-  <p><a href={href('/')}>Về trang chủ để chọn 2 cầu thủ</a></p>
+<Base lang={DEFAULT_LANG} title={t('notFound.title')} description={t('notFound.title')}>
+  <section class="stack" style="padding:48px 0">
+    {LOCALES.map((l) => {
+      const tr = useTranslations(l);
+      return (
+        <div lang={l}>
+          <h1 style="font-size:1.5rem">404 — {tr.t('notFound.title')}</h1>
+          <p><a href={localeHref(l, '/')}>{tr.t('notFound.back')}</a></p>
+        </div>
+      );
+    })}
+  </section>
 </Base>

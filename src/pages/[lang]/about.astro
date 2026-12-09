@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { useTranslations, type Lang } from '../../i18n';
+import { langPaths } from '../../lib/i18n-paths';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const { t } = useTranslations(lang);
+const rules = ['about.rule.friendlies', 'about.rule.seasons', 'about.rule.sameAge', 'about.rule.xg', 'about.rule.tie'] as const;
+---
+<Base lang={lang} title={t('seo.about.title')} description={t('seo.about.desc')}>
+  <article class="card stack page prose">
+    <h1>{t('about.title')}</h1>
+    <p>{t('about.intro')}</p>
+    <h2>{t('about.rules')}</h2>
+    <ul>{rules.map((k) => <li>{t(k)}</li>)}</ul>
+    <h2>{t('about.updates')}</h2>
+    <p>{t('about.updates.body')}</p>
+    <h2>{t('about.sources')}</h2>
+    <p>{t('about.sources.body')}</p>
+  </article>
+</Base>

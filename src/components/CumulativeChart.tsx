@@ -1,6 +1,6 @@
 import { useRef, useState } from 'preact/hooks';
 import type { CumulativePoint } from '../lib/stats';
-import { t } from '../i18n';
+import { useTranslations, type Lang } from '../i18n';
 
 export interface ChartSeries {
   name: string;
@@ -32,7 +32,9 @@ function valueAt(points: CumulativePoint[], age: number): number | null {
   return points[points.length - 1].goals;
 }
 
-export default function CumulativeChart({ series }: { series: ChartSeries[] }) {
+export default function CumulativeChart({ series, lang }: { series: ChartSeries[]; lang: Lang }) {
+  const tr = useTranslations(lang);
+  const { t } = tr;
   const svgRef = useRef<SVGSVGElement>(null);
   const [hoverAge, setHoverAge] = useState<number | null>(null);
 
@@ -93,7 +95,7 @@ export default function CumulativeChart({ series }: { series: ChartSeries[] }) {
           {yTicks.map((v) => (
             <g key={v}>
               <line x1={M.left} x2={M.left + IW} y1={sy(v)} y2={sy(v)} class="grid" />
-              <text x={M.left - 8} y={sy(v)} class="tick" text-anchor="end" dominant-baseline="middle">{Math.round(v)}</text>
+              <text x={M.left - 8} y={sy(v)} class="tick" text-anchor="end" dominant-baseline="middle">{tr.num(v)}</text>
             </g>
           ))}
           {xTicks.map((a) => (
@@ -114,7 +116,7 @@ export default function CumulativeChart({ series }: { series: ChartSeries[] }) {
               <circle cx={sx(p.age)} cy={sy(p.goals)} r={4} class={`end end-${s.side}`} />
               <text x={labelX} y={y} class="end-label" dominant-baseline="middle">
                 <tspan>{s.name}</tspan>
-                <tspan x={labelX} dy="1.2em" class="end-value">{p.goals}</tspan>
+                <tspan x={labelX} dy="1.2em" class="end-value">{tr.num(p.goals)}</tspan>
               </text>
             </g>
           ))}
@@ -132,10 +134,10 @@ export default function CumulativeChart({ series }: { series: ChartSeries[] }) {
         </svg>
         {hoverAge !== null && (
           <div class="tooltip small" style={{ left: `${tipLeft}%` }} role="status">
-            <strong>{t('player.age', { age: hoverAge.toFixed(1) })}</strong>
+            <strong>{t('unit.age', { n: tr.num(hoverAge, { maximumFractionDigits: 1, minimumFractionDigits: 1 }) })}</strong>
             {hoverValues.map(({ s, v }) => (
               <div key={s.side}>
-                <span class={`dot dot-${s.side}`} /> {s.name}: <strong class="num">{v === null ? '—' : Math.round(v)}</strong>
+                <span class={`dot dot-${s.side}`} /> {s.name}: <strong class="num">{v === null ? '—' : tr.num(Math.round(v))}</strong>
               </div>
             ))}
           </div>

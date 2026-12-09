@@ -1,0 +1,74 @@
+---
+import Base from '../../../layouts/Base.astro';
+import SeasonTable from '../../../components/SeasonTable';
+import { getPlayers, BUILD_DATE } from '../../../lib/data';
+import { compareHref } from '../../../lib/pairs';
+import { localeHref } from '../../../lib/paths';
+import { initials } from '../../../lib/search';
+import { DEFAULT_FILTER, aggregate, currentAge, filterRows } from '../../../lib/stats';
+import { LOCALES, useTranslations, type Lang } from '../../../i18n';
+import type { Player } from '../../../lib/schema';
+
+export async function getStaticPaths() {
+  const players = await getPlayers();
+  return LOCALES.flatMap((lang) =>
+    players.map((p) => ({ params: { lang, slug: p.slug }, props: { player: p, others: players.filter((o) => o.slug !== p.slug) } })),
+  );
+}
+
+const lang = Astro.params.lang as Lang;
+const tr = useTranslations(lang);
+const { t } = tr;
+const { player: p, others } = Astro.props as { player: Player; others: Player[] };
+const now = new Date(BUILD_DATE);
+const clubRows = filterRows(p, { ...DEFAULT_FILTER, scope: 'club' });
+const natRows = filterRows(p, { ...DEFAULT_FILTER, scope: 'national' });
+const tot = aggregate(filterRows(p, DEFAULT_FILTER));
+const title = t('seo.player.title', { name: p.name });
+const description = t('seo.player.desc', {
+  name: p.fullName, position: tr.position(p.position), team: p.currentTeam,
+  goals: tr.num(tot.goals), assists: tr.num(tot.assists), apps: tr.num(tot.apps),
+});
+const jsonLd = { '@context': 'https://schema.org', '@type': 'Person', name: p.fullName, birthDate: p.birthDate, nationality: p.nationality };
+const tiles: [string, number][] = [
+  [t('metric.goals'), tot.goals],
+  [t('metric.assists'), tot.assists],
+  [t('metric.apps'), tot.apps],
+  [t('metric.hatTricks'), tot.hatTricks],
+];
+---
+<Base lang={lang} title={title} description={description} jsonLd={jsonLd}>
+  <div class="stack page">
+    {p.dataSource.type === 'demo' && <p class="banner">⚠ {t('data.demo')}</p>}
+    <header class="player-head">
+      <span class="avatar avatar-xl" aria-hidden="true">{initials(p.name)}</span>
+      <div>
+        <h1>{p.name}</h1>
+        <p class="muted">{p.fullName} · {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam} · {tr.country(p.nationality)}</p>
+      </div>
+    </header>
+
+    <div class="grid tiles">
+      {tiles.map(([label, v]) => (
+        <div class="card"><div class="muted small">{label}</div><div class="num tile-value">{tr.num(v)}</div></div>
+      ))}
+    </div>
+
+    <section class="card">
+      <h2>{t('player.compareWith')}</h2>
+      <div class="chips">
+        {others.map((o) => <a class="btn" href={localeHref(lang, compareHref(p.slug, o.slug))}>{o.name}</a>)}
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>{t('player.club')}</h2>
+      <SeasonTable player={p} rows={clubRows} lang={lang} />
+    </section>
+    <section class="card">
+      <h2>{t('player.national')} · {tr.country(p.nationality)}</h2>
+      <SeasonTable player={p} rows={natRows} lang={lang} />
+    </section>
+    <p class="muted small">{t('data.updated', { date: tr.date(p.dataSource.updatedAt) })}</p>
+  </div>
+</Base>

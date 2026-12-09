@@ -19,20 +19,32 @@ Dự án lấy cảm hứng từ messivsronaldo.app nhưng mở rộng sang **2 
 | Không có biểu đồ tiến độ theo thời gian | Biểu đồ **bàn thắng cộng dồn theo tuổi** |
 | Link chỉ dẫn tới trang, không giữ bộ lọc | Mọi trạng thái nằm trong query string → **chia sẻ đúng góc nhìn** |
 | Số liệu khác nhau giữa các trang | Mọi con số tính từ **một nguồn duy nhất** (dữ liệu theo mùa × giải) |
-| Chỉ tiếng Anh | Tiếng Việt trước, sẵn cấu trúc i18n |
+| Chỉ tiếng Anh | Tiếng Việt, tiếng Anh, tiếng Tây Ban Nha (`/vi/`, `/en/`, `/es/`) |
+| Cập nhật thủ công | Luồng cập nhật tự động mỗi ngày, có kiểm tra và hàng chờ duyệt |
 
 ## 2. Kiến trúc
 
 ```
 src/
   data/players/*.json     Dữ liệu — 1 file / cầu thủ, kiểm tra schema lúc build
+  data/matches/*.json     Nhật ký trận do luồng cập nhật ghi
+  data/meta.json          Lần cập nhật gần nhất, nguồn, ngày đã nạp tới
+  data/featured.json      Cặp nổi bật trên trang chủ
+  data/overrides.json     Sửa tay số liệu của nguồn
   lib/schema.ts           Schema zod (nguồn sự thật về cấu trúc dữ liệu)
   lib/stats.ts            Bộ tính toán thuần TS: lọc, tổng hợp, chỉ số, theo tuổi
   lib/pairs.ts            URL cặp chuẩn hóa
   lib/url-state.ts        Bộ lọc ↔ query string
   components/             Preact islands: CompareView, CumulativeChart, PlayerPicker, SeasonTable
-  pages/                  /, /compare/[pair]/, /players/, /players/[slug]/, /about/
-  i18n/                   Chuỗi giao diện
+  pages/[lang]/           /vi|en|es/ + compare/[pair]/, players/, players/[slug]/, about/
+  pages/index.astro       "/" → chuyển tới ngôn ngữ phù hợp
+  i18n/                   vi.ts (gốc), en.ts, es.ts + công cụ Intl
+pipeline/
+  update.ts               Chạy cập nhật: lấy → kiểm tra → giữ bất thường → cộng dồn → ghi
+  merge.ts, anomalies.ts  Logic thuần, có test
+  providers/              demo (giả lập), api-football (khung), thêm nguồn mới ở đây
+  review/pending.json     Trận bị giữ chờ duyệt
+.github/workflows/        ci.yml (test + build), daily-update.yml (cron hằng ngày)
 ```
 
 - **Astro** sinh HTML tĩnh: số liệu mặc định được render sẵn (SEO, chia sẻ link có preview).
@@ -61,6 +73,37 @@ khi có dữ liệu theo trận, thêm `matches[]` và cho `stats.ts` tổng h�
 
 Ràng buộc kiểm tra lúc build: `starts ≤ apps`, `penaltyGoals + freeKickGoals ≤ goals`,
 giải `intl_*` chỉ đi với đội tuyển, định dạng mùa/ngày hợp lệ.
+
+## 3b. Đa ngôn ngữ
+
+- URL: `/<lang>/...` cho mọi trang; `/` đọc lựa chọn đã lưu → ngôn ngữ trình duyệt → tiếng Việt.
+- `hreflang` cho cả 3 ngôn ngữ + `x-default`, `og:locale`, `<html lang>`.
+- Chuỗi giao diện: `src/i18n/vi.ts` là gốc; `en.ts`, `es.ts` có kiểu `Dict` nên **thiếu khóa là build lỗi**.
+  Số nhiều viết `"{n} goal|{n} goals"`, chọn bằng `Intl.PluralRules`.
+- Dữ liệu **không chứa chữ của ngôn ngữ nào**: quốc tịch/đội tuyển là mã ISO (`PT`), vị trí là mã (`FW`);
+  tên hiển thị do `Intl.DisplayNames` và từ điển. Tên CLB và giải là tên riêng, giữ nguyên.
+- Số, ngày theo `Intl` (`1.234` / `0,61` cho vi và es; `1,234` / `0.61` cho en).
+- Thêm ngôn ngữ: tạo `src/i18n/<mã>.ts`, thêm vào `LOCALES` — mọi trang tự sinh.
+- Khi có nhiều ngôn ngữ hơn: đưa chuỗi lên Crowdin/Tolgee/Weblate (máy dịch trước, người duyệt sau).
+
+## 3c. Cập nhật hằng ngày
+
+```
+GitHub Actions cron 04:23 UTC
+  → pipeline/update.ts: lấy trận đã kết thúc từ (coveredUntil + 1) tới hôm qua
+  → kiểm tra schema (sai → báo lỗi, job đỏ)
+  → áp overrides.json (sửa tay)
+  → kiểm tra bất thường: ≥ 6 bàn, > 125 phút, ngày tương lai, đội mới (chuyển nhượng?), sai định dạng mùa…
+      → giữ trong pipeline/review/pending.json, hiện cảnh báo; duyệt bằng --approve <id>
+  → cộng dồn vào dòng mùa (idempotent; nguồn sửa số liệu → chỉ áp phần chênh lệch)
+  → npm test + npm run build (dữ liệu sai → không commit)
+  → commit lên main → hosting tự deploy
+```
+
+- Đổi nguồn: đặt biến `DATA_PROVIDER` (Settings → Secrets and variables → Actions), thêm secret API key.
+- `providers/api-football.ts` là **khung chưa chạy thử với API thật**: cần kiểm tra endpoint, ánh xạ mã giải,
+  giới hạn request và điều khoản hiển thị lại dữ liệu trước khi dùng.
+- Lịch chạy chỉ hoạt động khi workflow nằm trên nhánh mặc định.
 
 ## 4. Quy ước tính toán
 
@@ -104,11 +147,16 @@ Khi lớn:
 
 **Giai đoạn 2 — Tăng trưởng**
 - [ ] Ảnh OG riêng cho mỗi cặp (satori → PNG) để chia sẻ mạng xã hội đẹp
-- [ ] Tìm kiếm cầu thủ (combobox) thay cho `<select>` khi danh sách dài
-- [ ] Tiếng Anh (`/en/...`) + `hreflang`
+- [x] Tìm kiếm cầu thủ (combobox, không phân biệt dấu)
+- [x] Tiếng Anh, tiếng Tây Ban Nha + `hreflang`
+- [x] Trang chủ mới: cặp nổi bật, trận gần đây, bảng xếp hạng, thời điểm cập nhật
+- [x] Luồng cập nhật hằng ngày (nguồn giả lập) + CI
+- [ ] Nối nguồn dữ liệu thật (API có giấy phép) và nhập 10–20 cầu thủ đầu tiên
+- [ ] Cặp nổi bật theo lượt xem thật (analytics) thay cho danh sách biên tập
 - [ ] Danh hiệu cá nhân & tập thể (Quả bóng vàng, vô địch...)
 - [ ] Trang "kỷ lục" và bài viết để kéo SEO
 - [ ] Script nhập CSV → JSON có kiểm tra
+- [ ] Thêm ngôn ngữ: pt, fr, ar (giao diện phải sang trái), id, th
 
 **Giai đoạn 3 — Khác biệt**
 - [ ] Dữ liệu theo trận: so sánh theo đối thủ, trận lớn, sân nhà/khách, độ tuổi chính xác

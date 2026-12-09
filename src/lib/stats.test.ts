@@ -14,7 +14,7 @@ const row = (o: Partial<SeasonRow>): SeasonRow => ({
 });
 
 const mk = (slug: string, birthDate: string, seasons: SeasonRow[]): Player => ({
-  slug, name: slug, fullName: slug, birthDate, nationality: 'X', position: 'FW', currentTeam: 'A',
+  slug, name: slug, fullName: slug, birthDate, nationality: 'XX', position: 'FW', currentTeam: 'A', externalIds: {},
   dataSource: { type: 'demo', updatedAt: '2026-01-01' }, seasons,
 });
 
@@ -83,7 +83,11 @@ describe('aggregate & compare', () => {
   it('định dạng', () => {
     expect(formatValue(1234, 'int')).toBe('1,234');
     expect(formatValue(2.345, 'signed1')).toBe('+2.3');
+    expect(formatValue(-0.04, 'signed1')).toBe('0.0');
     expect(formatValue(null, 'dec2')).toBe('—');
+    expect(formatValue(1234, 'int', 'vi-VN')).toBe('1.234');
+    expect(formatValue(0.614, 'dec2', 'vi-VN')).toBe('0,61');
+    expect(formatValue(0.614, 'dec2', 'es-ES')).toBe('0,61');
   });
 });
 
@@ -122,4 +126,24 @@ describe('URL', () => {
     expect(filterToParams(DEFAULT_FILTER).toString()).toBe('');
     expect(filterFromParams(new URLSearchParams('scope=hack&age=999')).scope).toBe('all');
   });
+});
+
+import { initials, normalize, searchPlayers } from './search';
+describe('tìm cầu thủ', () => {
+  const items = [
+    { slug: 'tomas', name: 'Tomás Arriaga', fullName: 'Tomás Arriaga Ruiz', team: 'Valdora CF' },
+    { slug: 'leo', name: 'Leo Varela', fullName: 'Leonardo Varela Sosa', team: 'Harbor City SC' },
+    { slug: 'rui', name: 'Rui Monteiro', fullName: 'Rui Alexandre Monteiro', team: 'Al-Fajr Club' },
+  ];
+  it('không phân biệt dấu', () => {
+    expect(normalize('Tomás')).toBe('tomas');
+    expect(searchPlayers(items, 'tomas').map((x) => x.slug)).toEqual(['tomas']);
+  });
+  it('ưu tiên khớp đầu tên, rồi đầu từ, rồi đội', () => {
+    expect(searchPlayers(items, 'var').map((x) => x.slug)).toEqual(['leo']);
+    expect(searchPlayers(items, 'r').map((x) => x.slug)).toEqual(['rui', 'tomas', 'leo']); // Rui: đầu tên; Tomás: từ "Ruiz"; Leo: chỉ chứa "r"
+    expect(searchPlayers(items, 'harbor').map((x) => x.slug)).toEqual(['leo']);
+    expect(searchPlayers(items, '').length).toBe(3);
+  });
+  it('chữ cái đầu', () => expect(initials('Tomás Arriaga Ruiz')).toBe('TA'));
 });

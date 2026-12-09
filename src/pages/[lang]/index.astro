@@ -1,0 +1,158 @@
+---
+import Base from '../../layouts/Base.astro';
+import PlayerSearch, { type PlayerOption } from '../../components/PlayerSearch';
+import MetricRow from '../../components/MetricRow';
+import { getPlayers, getMatches, getFeatured, META, BUILD_DATE } from '../../lib/data';
+import { compareHref } from '../../lib/pairs';
+import { localeHref } from '../../lib/paths';
+import { initials } from '../../lib/search';
+import { leadersGaPer90, leadersGoalsBeforeAge, recentContributions } from '../../lib/home';
+import { DEFAULT_FILTER, aggregate, compareTotals, currentAge, filterRows, formatValue } from '../../lib/stats';
+import { useTranslations, type Lang } from '../../i18n';
+import { langPaths } from '../../lib/i18n-paths';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const tr = useTranslations(lang);
+const { t } = tr;
+
+const players = await getPlayers();
+const logs = await getMatches();
+const featured = getFeatured(players);
+const [fa, fb] = featured[0];
+const now = new Date(BUILD_DATE);
+
+const options: PlayerOption[] = players.map((p) => ({
+  slug: p.slug, name: p.name, fullName: p.fullName, team: p.currentTeam,
+  meta: `${tr.position(p.position)} · ${tr.country(p.nationality)}`,
+}));
+
+const HERO_METRICS = ['goals', 'assists', 'goalsPerGame', 'gaPer90'];
+const heroRows = compareTotals(aggregate(filterRows(fa, DEFAULT_FILTER)), aggregate(filterRows(fb, DEFAULT_FILTER)))
+  .filter((c) => HERO_METRICS.includes(c.metric.key));
+
+const recent = recentContributions(players, logs, 8);
+const MIN_MINUTES = 3000;
+const boards = [
+  { title: t('home.leaders.u21'), rows: leadersGoalsBeforeAge(players, 21), fmt: (v: number) => tr.num(v) },
+  {
+    title: t('home.leaders.gaPer90'), note: t('home.leaders.minMinutes', { n: tr.num(MIN_MINUTES) }),
+    rows: leadersGaPer90(players, MIN_MINUTES), fmt: (v: number) => formatValue(v, 'dec2', tr.tag),
+  },
+];
+const hasDemo = players.some((p) => p.dataSource.type === 'demo');
+const playerLink = (slug: string) => localeHref(lang, `/players/${slug}/`);
+---
+<Base lang={lang} title={t('seo.home.title')} description={t('seo.home.desc')}
+  jsonLd={{ '@context': 'https://schema.org', '@type': 'WebSite', name: t('site.name'), inLanguage: lang }}>
+  <section slot="band" class="hero">
+    <svg class="hero-pitch" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="3">
+        <rect x="40" y="30" width="1120" height="460" />
+        <line x1="600" y1="30" x2="600" y2="490" />
+        <circle cx="600" cy="260" r="84" />
+        <rect x="40" y="150" width="150" height="220" /><rect x="40" y="208" width="52" height="104" />
+        <rect x="1010" y="150" width="150" height="220" /><rect x="1108" y="208" width="52" height="104" />
+        <path d="M190 212a62 62 0 0 1 0 96M1010 212a62 62 0 0 0 0 96" />
+      </g>
+      <circle cx="600" cy="260" r="5" fill="currentColor" />
+    </svg>
+    <div class="container hero-inner">
+      <p class="hero-kicker">{t('home.kicker')}</p>
+      <h1 class="hero-title">{t('home.title')}</h1>
+      <p class="hero-sub">{t('home.subtitle')}</p>
+      <div class="hero-search">
+        <PlayerSearch client:load players={options} lang={lang} left={fa.slug} right={fb.slug} />
+      </div>
+      <p class="hero-updated small">
+        <span class="live-dot" aria-hidden="true" /> {t('data.updated', { date: tr.dateTime(META.lastUpdated) })}
+      </p>
+    </div>
+  </section>
+
+  <div class="home stack">
+    {hasDemo && <p class="banner">⚠ {t('data.demo')}</p>}
+
+    <section class="card featured" aria-labelledby="h-featured">
+      <h2 id="h-featured" class="eyebrow muted small">{t('home.featured')}</h2>
+      <div class="featured-heads">
+        {[fa, fb].map((p, i) => (
+          <a class={`fhead fhead-${i ? 'b' : 'a'}`} href={playerLink(p.slug)}>
+            <span class={`avatar avatar-lg ring-${i ? 'b' : 'a'}`} aria-hidden="true">{initials(p.name)}</span>
+            <span>
+              <strong class="fname">{p.name}</strong>
+              <span class="muted small block">{t('unit.age', { n: currentAge(p, now) })} · {p.currentTeam}</span>
+            </span>
+          </a>
+        ))}
+        <span class="vs" aria-hidden="true">VS</span>
+      </div>
+      <div>{heroRows.map((c) => <MetricRow c={c} tr={tr} />)}</div>
+      <p class="featured-cta"><a class="btn btn-primary" href={localeHref(lang, compareHref(fa.slug, fb.slug))}>{t('home.featured.cta')} →</a></p>
+    </section>
+
+    <div class="home-cols">
+      <section class="card" aria-labelledby="h-recent">
+        <h2 id="h-recent">{t('home.recent')}</h2>
+        {recent.length === 0 ? <p class="muted">{t('home.recent.empty')}</p> : (
+          <ol class="recent">
+            {recent.map(({ player, match }) => (
+              <li>
+                <time class="muted small num" datetime={match.date}>{tr.shortDate(match.date)}</time>
+                <a class="recent-player" href={playerLink(player.slug)}>
+                  <span class="avatar" aria-hidden="true">{initials(player.name)}</span>
+                  <span>
+                    <strong>{player.name}</strong>
+                    <span class="muted small block">
+                      {match.teamType === 'national' ? tr.country(match.team) : match.team} · {t('match.vs', { opponent: match.teamType === 'national' ? tr.country(match.opponent) : match.opponent })} ({t(match.home ? 'match.home' : 'match.away')})
+                    </span>
+                  </span>
+                </a>
+                <span class="recent-stat num">
+                  {match.goals > 0 && <span>{tr.tn('unit.goals', match.goals)}</span>}
+                  {match.assists > 0 && <span class="muted">{tr.tn('unit.assists', match.assists)}</span>}
+                </span>
+              </li>
+            ))}
+          </ol>
+        )}
+      </section>
+
+      <section class="card" aria-labelledby="h-leaders">
+        <h2 id="h-leaders">{t('home.leaders')}</h2>
+        {boards.map((board) => {
+          const max = Math.max(...board.rows.map((r) => r.value), 1);
+          return (
+            <div class="board">
+              <h3 class="small">{board.title}{board.note && <span class="muted"> · {board.note}</span>}</h3>
+              <ol>
+                {board.rows.map((r, i) => (
+                  <li>
+                    <span class="rank muted num">{i + 1}</span>
+                    <a href={playerLink(r.player.slug)}>{r.player.name}</a>
+                    <span class="lbar" aria-hidden="true"><span style={`width:${(r.value / max) * 100}%`} /></span>
+                    <span class="num lval">{board.fmt(r.value)}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          );
+        })}
+      </section>
+    </div>
+
+    <section aria-labelledby="h-popular">
+      <h2 id="h-popular">{t('home.popular')}</h2>
+      <div class="grid pairs">
+        {featured.map(([x, y]) => (
+          <a class="card pair-link" href={localeHref(lang, compareHref(x.slug, y.slug))}>
+            <span class="dot dot-a" />{x.name}
+            <span class="muted">vs</span>
+            <span class="dot dot-b" />{y.name}
+          </a>
+        ))}
+      </div>
+      <p><a href={localeHref(lang, '/players/')}>{t('home.allPlayers')} →</a></p>
+    </section>
+  </div>
+</Base>

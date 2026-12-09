@@ -165,22 +165,30 @@ export function compareTotals(a: Totals, b: Totals): MetricComparison[] {
     let winner: Winner = null;
     if (va !== null && vb !== null) {
       // làm tròn theo định dạng hiển thị để "hòa" khớp với những gì người dùng thấy
-      const ra = Number(formatValue(va, metric.format).replace(/[^\d.-]/g, ''));
-      const rb = Number(formatValue(vb, metric.format).replace(/[^\d.-]/g, ''));
+      const ra = roundForFormat(va, metric.format);
+      const rb = roundForFormat(vb, metric.format);
       winner = ra === rb ? 'tie' : (ra > rb) === (metric.better === 'higher') ? 'a' : 'b';
     }
     return { metric, a: va, b: vb, winner };
   });
 }
 
-export function formatValue(v: number | null, format: MetricFormat): string {
+const DECIMALS: Record<MetricFormat, number> = { int: 0, dec2: 2, dec1: 1, signed1: 1 };
+
+export function roundForFormat(v: number, format: MetricFormat): number {
+  const f = 10 ** DECIMALS[format];
+  return Math.round(v * f) / f;
+}
+
+/** Định dạng theo ngôn ngữ: "1.234" / "0,61" (vi), "1,234" / "0.61" (en). */
+export function formatValue(v: number | null, format: MetricFormat, locale = 'en-GB'): string {
   if (v === null || !Number.isFinite(v)) return '—';
-  switch (format) {
-    case 'int': return Math.round(v).toLocaleString('en-US');
-    case 'dec2': return v.toFixed(2);
-    case 'dec1': return v.toFixed(1);
-    case 'signed1': return (v > 0 ? '+' : '') + v.toFixed(1);
-  }
+  const d = DECIMALS[format];
+  return new Intl.NumberFormat(locale, {
+    minimumFractionDigits: d,
+    maximumFractionDigits: d,
+    signDisplay: format === 'signed1' ? 'exceptZero' : 'auto',
+  }).format(roundForFormat(v, format));
 }
 
 // ---------- Theo mùa & theo tuổi ----------

@@ -2,11 +2,12 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { Player } from '../lib/schema';
 import {
   DEFAULT_FILTER, aggregate, compareTotals, cumulativeGoalsByAge, currentAge, filterRows,
-  formatValue, sameAgeLimit, type CompetitionPreset, type MetricComparison, type Scope, type StatsFilter,
+  sameAgeLimit, type CompetitionPreset, type Scope, type StatsFilter,
 } from '../lib/stats';
 import { filterFromParams, filterToParams } from '../lib/url-state';
-import { href } from '../lib/paths';
-import { t } from '../i18n';
+import { useTranslations, type Lang } from '../i18n';
+import { localeHref } from '../lib/paths';
+import MetricRow from './MetricRow';
 import CumulativeChart from './CumulativeChart';
 import SeasonTable from './SeasonTable';
 
@@ -16,13 +17,16 @@ interface Props {
   b: Player;
   /** Ngày build, để server và trình duyệt tính tuổi giống nhau khi hydrate */
   nowIso: string;
+  lang: Lang;
 }
 
 const SCOPES: Scope[] = ['all', 'club', 'national'];
 const PRESETS: CompetitionPreset[] = ['all', 'league', 'continental', 'cups', 'intl_tournament'];
 const GROUPS = ['volume', 'efficiency', 'advanced'] as const;
 
-export default function CompareView({ a, b, nowIso }: Props) {
+export default function CompareView({ a, b, nowIso, lang }: Props) {
+  const tr = useTranslations(lang);
+  const { t } = tr;
   const now = useMemo(() => new Date(nowIso), [nowIso]);
   const [filter, setFilter] = useState<StatsFilter>(DEFAULT_FILTER);
   const [swapped, setSwapped] = useState(false);
@@ -55,18 +59,18 @@ export default function CompareView({ a, b, nowIso }: Props) {
 
   return (
     <div class="compare stack">
-      <section class="heads" aria-label="Cầu thủ">
+      <section class="heads" aria-label={t('compare.players')}>
         {[left, right].map((p, i) => (
-          <a class={`card head head-${i ? 'b' : 'a'}`} href={href(`/players/${p.slug}/`)} key={p.slug}>
+          <a class={`card head head-${i ? 'b' : 'a'}`} href={localeHref(lang, `/players/${p.slug}/`)} key={p.slug}>
             <span class="head-name"><span class={`dot dot-${i ? 'b' : 'a'}`} aria-hidden="true" /> {p.name}</span>
             <span class="muted small">
-              {t('player.age', { age: currentAge(p, now) })} · {p.position} · {p.currentTeam} · {p.nationality}
+              {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam} · {tr.country(p.nationality)}
             </span>
             <span class="head-wins small">{t('compare.wins', { n: i ? winsB : winsA, total: decided.length })}</span>
           </a>
         ))}
         <button
-          type="button" class="btn swap" title={t('picker.swap')} aria-label={t('picker.swap')}
+          type="button" class="btn swap" title={t('search.swap')} aria-label={t('search.swap')}
           onClick={() => {
             const params = new URLSearchParams(location.search);
             if (swapped) params.delete('swap'); else params.set('swap', '1');
@@ -77,7 +81,7 @@ export default function CompareView({ a, b, nowIso }: Props) {
         >⇄</button>
       </section>
 
-      <section class="filters card" aria-label="Bộ lọc">
+      <section class="filters card" aria-label={t('filter.group')}>
         <div class="seg" role="group" aria-label={t('filter.scope')}>
           {SCOPES.map((s) => (
             <button type="button" key={s} class="btn" aria-pressed={filter.scope === s} onClick={() => update({ scope: s, competition: 'all' })}>
@@ -121,7 +125,7 @@ export default function CompareView({ a, b, nowIso }: Props) {
           GROUPS.map((g) => (
             <div class="metric-group" key={g}>
               <h3 class="muted small group-title">{t(`group.${g}`)}</h3>
-              {comparison.filter((c) => c.metric.group === g).map((c) => <MetricRow c={c} key={c.metric.key} />)}
+              {comparison.filter((c) => c.metric.group === g).map((c) => <MetricRow c={c} tr={tr} key={c.metric.key} />)}
             </div>
           ))
         )}
@@ -135,14 +139,15 @@ export default function CompareView({ a, b, nowIso }: Props) {
             { name: left.name, side: 'a', points: cumulativeGoalsByAge(left, leftRows, now) },
             { name: right.name, side: 'b', points: cumulativeGoalsByAge(right, rightRows, now) },
           ]}
+          lang={lang}
         />
       </section>
 
       <section class="card" aria-labelledby="h-seasons">
         <h2 id="h-seasons">{t('compare.seasons')}</h2>
         <div class="season-tables">
-          <SeasonTable player={left} rows={leftRows} side="a" />
-          <SeasonTable player={right} rows={rightRows} side="b" />
+          <SeasonTable player={left} rows={leftRows} side="a" lang={lang} />
+          <SeasonTable player={right} rows={rightRows} side="b" lang={lang} />
         </div>
       </section>
 
@@ -163,44 +168,12 @@ export default function CompareView({ a, b, nowIso }: Props) {
         .filters .spacer { flex:1; }
         .filters .hint { flex-basis:100%; margin:0; }
         .group-title { text-transform: uppercase; letter-spacing:.06em; margin: 16px 0 4px; }
-        .mrow { display:grid; grid-template-columns: 4.5rem 1fr 4.5rem; gap: 2px 10px; align-items:center; padding:6px 0; border-bottom:1px solid var(--grid); }
-        .mrow:last-child { border-bottom:0; }
-        .mrow .label { grid-column: 1 / -1; text-align:center; font-size:.85rem; color: var(--text-secondary); }
-        .mrow .val { font-size:1.05rem; }
-        .mrow .val-a { text-align:left; }
-        .mrow .val-b { text-align:right; }
-        .mrow .win { font-weight:800; }
-        .mrow .bars { display:grid; grid-template-columns: 1fr 1fr; gap:2px; height:10px; }
-        .mrow .bar-a { justify-self:end; background: var(--series-a); border-radius: 4px 0 0 4px; height:100%; }
-        .mrow .bar-b { justify-self:start; background: var(--series-b); border-radius: 0 4px 4px 0; height:100%; }
-        .mrow .bar-lose { opacity:.45; }
         .season-tables { display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap:16px; }
         @media (max-width: 720px) {
           .season-tables { grid-template-columns: 1fr; }
           .heads .swap { top: auto; bottom: -20px; }
         }
       `}</style>
-    </div>
-  );
-}
-
-function MetricRow({ c }: { c: MetricComparison }) {
-  const max = Math.max(Math.abs(c.a ?? 0), Math.abs(c.b ?? 0)) || 1;
-  const w = (v: number | null) => `${(Math.abs(v ?? 0) / max) * 100}%`;
-  const fa = formatValue(c.a, c.metric.format);
-  const fb = formatValue(c.b, c.metric.format);
-  const lower = c.metric.better === 'lower';
-  return (
-    <div class="mrow num">
-      <div class="label">
-        {t(c.metric.label)}{lower && <span title={t('metric.lowerBetter')}> ↓</span>}
-      </div>
-      <span class={`val val-a ${c.winner === 'a' ? 'win' : ''}`}>{fa}</span>
-      <div class="bars" aria-hidden="true">
-        <div class={`bar-a ${c.winner === 'b' ? 'bar-lose' : ''}`} style={{ width: w(c.a) }} title={fa} />
-        <div class={`bar-b ${c.winner === 'a' ? 'bar-lose' : ''}`} style={{ width: w(c.b) }} title={fb} />
-      </div>
-      <span class={`val val-b ${c.winner === 'b' ? 'win' : ''}`}>{fb}</span>
     </div>
   );
 }

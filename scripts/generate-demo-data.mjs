@@ -71,61 +71,58 @@ function buildPlayer(p) {
     const age = ageAt(p.birthDate, `${y}-07-01`);
     const rate = p.peakRate * form(age) * 0.75;
     const base = { season: String(y), team: p.nationality, teamType: 'national' };
-    seasons.push(makeRow(r, { ...base, competitionType: y % 2 === 0 ? 'intl_tournament' : 'intl_qualifier', competition: y % 2 === 0 ? 'Giải đấu quốc tế' : 'Vòng loại' }, rate, 6, p.assistRatio));
-    seasons.push(makeRow(r, { ...base, competitionType: 'intl_friendly', competition: 'Giao hữu quốc tế' }, rate, 3, p.assistRatio));
+    seasons.push(makeRow(r, { ...base, competitionType: y % 2 === 0 ? 'intl_tournament' : 'intl_qualifier', competition: y % 2 === 0 ? 'Nations Cup' : 'Nations Cup Qualifiers' }, rate, 6, p.assistRatio));
+    seasons.push(makeRow(r, { ...base, competitionType: 'intl_friendly', competition: 'International Friendly' }, rate, 3, p.assistRatio));
   }
   const { seed, stints, intlFrom, peakRate, assistRatio, ...profile } = p;
   return {
     ...profile,
-    dataSource: {
-      type: 'demo',
-      note: 'Cầu thủ hư cấu, số liệu sinh ngẫu nhiên để minh họa giao diện.',
-      updatedAt: UPDATED_AT,
-    },
+    externalIds: { demo: p.slug },
+    dataSource: { type: 'demo', updatedAt: UPDATED_AT },
     seasons,
   };
 }
 
-const UCL = 'Cúp châu lục';
+const UCL = 'Continental Champions Cup';
 const players = [
   {
     seed: 10, slug: 'leo-varela', name: 'Leo Varela', fullName: 'Leonardo Varela Sosa',
-    birthDate: '1994-06-12', nationality: 'Argentina', position: 'Tiền đạo cánh', foot: 'left',
+    birthDate: '1994-06-12', nationality: 'AR', position: 'W', foot: 'left',
     currentTeam: 'Harbor City SC', peakRate: 0.95, assistRatio: 0.55, intlFrom: 2013,
     stints: [
-      { team: 'Valdora CF', from: 2011, to: 2021, format: 'split', league: 'Liga Valdora', cup: 'Cúp Valdora', continental: UCL, level: 1 },
-      { team: 'Lumière FC', from: 2021, to: 2023, format: 'split', league: 'Ligue Lumière', cup: 'Cúp Lumière', continental: UCL, level: 0.85 },
+      { team: 'Valdora CF', from: 2011, to: 2021, format: 'split', league: 'Liga Valdora', cup: 'Copa Valdora', continental: UCL, level: 1 },
+      { team: 'Lumière FC', from: 2021, to: 2023, format: 'split', league: 'Ligue Lumière', cup: 'Coupe Lumière', continental: UCL, level: 0.85 },
       { team: 'Harbor City SC', from: 2023, to: 2027, format: 'calendar', league: 'Harbor League', cup: 'Harbor Cup', level: 0.95 },
     ],
   },
   {
     seed: 20, slug: 'rui-monteiro', name: 'Rui Monteiro', fullName: 'Rui Alexandre Monteiro',
-    birthDate: '1992-02-05', nationality: 'Bồ Đào Nha', position: 'Tiền đạo', foot: 'right',
+    birthDate: '1992-02-05', nationality: 'PT', position: 'FW', foot: 'right',
     currentTeam: 'Al-Fajr Club', peakRate: 0.92, assistRatio: 0.3, intlFrom: 2011,
     stints: [
-      { team: 'Sporting Calvera', from: 2009, to: 2010, format: 'split', league: 'Liga Calvera', cup: 'Cúp Calvera', level: 0.8 },
-      { team: 'Northbridge United', from: 2010, to: 2016, format: 'split', league: 'Northbridge Premier', cup: 'Cúp Northbridge', continental: UCL, level: 1 },
-      { team: 'Real Serrano', from: 2016, to: 2020, format: 'split', league: 'Liga Serrano', cup: 'Cúp Serrano', continental: UCL, level: 1.05 },
+      { team: 'Sporting Calvera', from: 2009, to: 2010, format: 'split', league: 'Liga Calvera', cup: 'Taça Calvera', level: 0.8 },
+      { team: 'Northbridge United', from: 2010, to: 2016, format: 'split', league: 'Northbridge Premier', cup: 'Northbridge Cup', continental: UCL, level: 1 },
+      { team: 'Real Serrano', from: 2016, to: 2020, format: 'split', league: 'Liga Serrano', cup: 'Copa Serrano', continental: UCL, level: 1.05 },
       { team: 'AC Torrevento', from: 2020, to: 2022, format: 'split', league: 'Serie Torrevento', cup: 'Coppa Torrevento', continental: UCL, level: 0.95 },
-      { team: 'Al-Fajr Club', from: 2022, to: 2027, format: 'split', league: 'Fajr Pro League', cup: 'Cúp Fajr', level: 1.1 },
+      { team: 'Al-Fajr Club', from: 2022, to: 2027, format: 'split', league: 'Fajr Pro League', cup: 'Fajr Cup', level: 1.1 },
     ],
   },
   {
     seed: 30, slug: 'kai-lindqvist', name: 'Kai Lindqvist', fullName: 'Kai Erling Lindqvist',
-    birthDate: '2000-07-21', nationality: 'Na Uy', position: 'Trung phong', foot: 'left',
+    birthDate: '2000-07-21', nationality: 'NO', position: 'ST', foot: 'left',
     currentTeam: 'Northbridge United', peakRate: 1.0, assistRatio: 0.2, intlFrom: 2019,
     stints: [
       { team: 'Rosendal BK', from: 2017, to: 2019, format: 'calendar', league: 'Rosendal Liga', cup: 'Rosendal Cup', level: 0.9 },
       { team: 'FC Ostmark', from: 2019, to: 2022, format: 'split', league: 'Ostmark Liga', cup: 'Ostmark Pokal', continental: UCL, level: 1.05 },
-      { team: 'Northbridge United', from: 2022, to: 2027, format: 'split', league: 'Northbridge Premier', cup: 'Cúp Northbridge', continental: UCL, level: 1 },
+      { team: 'Northbridge United', from: 2022, to: 2027, format: 'split', league: 'Northbridge Premier', cup: 'Northbridge Cup', continental: UCL, level: 1 },
     ],
   },
   {
     seed: 40, slug: 'tomas-arriaga', name: 'Tomás Arriaga', fullName: 'Tomás Arriaga Ruiz',
-    birthDate: '2007-07-13', nationality: 'Tây Ban Nha', position: 'Tiền đạo cánh', foot: 'left',
+    birthDate: '2007-07-13', nationality: 'ES', position: 'W', foot: 'left',
     currentTeam: 'Valdora CF', peakRate: 0.85, assistRatio: 0.8, intlFrom: 2024,
     stints: [
-      { team: 'Valdora CF', from: 2023, to: 2027, format: 'split', league: 'Liga Valdora', cup: 'Cúp Valdora', continental: UCL, level: 1.1 },
+      { team: 'Valdora CF', from: 2023, to: 2027, format: 'split', league: 'Liga Valdora', cup: 'Copa Valdora', continental: UCL, level: 1.1 },
     ],
   },
 ];

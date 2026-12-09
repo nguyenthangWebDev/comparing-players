@@ -16,6 +16,16 @@ export const COMPETITION_TYPES = [
 
 export const competitionType = z.enum(COMPETITION_TYPES);
 
+/** Mã vị trí — tên hiển thị nằm trong từ điển i18n (position.*). */
+export const POSITIONS = ['GK', 'CB', 'FB', 'DM', 'CM', 'AM', 'W', 'FW', 'ST'] as const;
+
+/**
+ * Mã quốc gia/đội tuyển: ISO 3166-1 alpha-2 ("AR", "PT"), hoặc mã vùng cho các đội tuyển
+ * không phải quốc gia ISO ("GB-ENG", "GB-SCT", "GB-WLS", "GB-NIR"). Tên hiển thị theo
+ * ngôn ngữ do Intl.DisplayNames / từ điển lo — dữ liệu không chứa chữ của ngôn ngữ nào.
+ */
+export const countryCode = z.string().regex(/^[A-Z]{2}(-[A-Z]{3})?$/, 'mã quốc gia dạng "AR" hoặc "GB-ENG"');
+
 /**
  * Một dòng = thống kê của 1 cầu thủ, trong 1 mùa, cho 1 đội, ở 1 giải.
  * season: "2019-2020" (mùa kiểu châu Âu) hoặc "2019" (mùa theo năm dương lịch / đội tuyển).
@@ -45,6 +55,9 @@ export const seasonRow = z
   })
   .refine((r) => r.competitionType.startsWith('intl') === (r.teamType === 'national'), {
     message: 'competitionType intl_* chỉ dành cho teamType "national"',
+  })
+  .refine((r) => r.teamType !== 'national' || countryCode.safeParse(r.team).success, {
+    message: 'Với đội tuyển, team phải là mã quốc gia (ví dụ "AR")',
   });
 
 export const player = z.object({
@@ -52,10 +65,12 @@ export const player = z.object({
   name: z.string(),
   fullName: z.string(),
   birthDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
-  nationality: z.string(),
-  position: z.string(),
+  nationality: countryCode,
+  position: z.enum(POSITIONS),
   foot: z.enum(['left', 'right', 'both']).optional(),
   currentTeam: z.string(),
+  /** Mã cầu thủ ở các nhà cung cấp dữ liệu, để luồng cập nhật tự động tìm đúng người. */
+  externalIds: z.record(z.string(), z.union([z.string(), z.number()])).default({}),
   dataSource: z.object({
     /** demo = dữ liệu minh họa; manual = nhập tay đã kiểm chứng; import = nhập từ nguồn có giấy phép */
     type: z.enum(['demo', 'manual', 'import']),
@@ -66,6 +81,50 @@ export const player = z.object({
   seasons: z.array(seasonRow).min(1),
 });
 
+/**
+ * Một trận đấu của một cầu thủ, do luồng cập nhật hằng ngày nạp vào.
+ * Được cộng dồn vào dòng mùa tương ứng (season, team, competitionType, competition).
+ */
+export const match = z
+  .object({
+    /** Mã trận duy nhất theo nhà cung cấp, ví dụ "demo:2026-12-06:leo-varela" */
+    id: z.string().min(1),
+    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    season: z.string().regex(/^\d{4}(-\d{4})?$/),
+    team: z.string().min(1),
+    teamType: z.enum(['club', 'national']),
+    competitionType,
+    competition: z.string().min(1),
+    opponent: z.string().min(1),
+    home: z.boolean(),
+    started: z.boolean(),
+    minutes: z.number().int().min(0).max(130),
+    goals: z.number().int().nonnegative(),
+    assists: z.number().int().nonnegative(),
+    penaltyGoals: z.number().int().nonnegative().default(0),
+    freeKickGoals: z.number().int().nonnegative().default(0),
+    xg: z.number().nonnegative().optional(),
+    xa: z.number().nonnegative().optional(),
+  })
+  .refine((m) => m.penaltyGoals + m.freeKickGoals <= m.goals, { message: 'penaltyGoals + freeKickGoals > goals' });
+
+export const matchLog = z.object({
+  player: z.string(),
+  matches: z.array(match),
+});
+
+/** Trạng thái lần cập nhật gần nhất — hiển thị "Cập nhật lúc ..." trên trang. */
+export const dataMeta = z.object({
+  lastUpdated: z.string().datetime(),
+  provider: z.string(),
+  /** Ngày (UTC) mà dữ liệu đã được nạp đầy đủ tới — lần chạy sau bắt đầu từ ngày kế tiếp. */
+  coveredUntil: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+});
+
+export type Match = z.infer<typeof match>;
+export type MatchLog = z.infer<typeof matchLog>;
+export type DataMeta = z.infer<typeof dataMeta>;
+export type Position = (typeof POSITIONS)[number];
 export type CompetitionType = z.infer<typeof competitionType>;
 export type SeasonRow = z.infer<typeof seasonRow>;
 export type Player = z.infer<typeof player>;

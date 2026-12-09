@@ -1,0 +1,52 @@
+---
+import Base from '../../../layouts/Base.astro';
+import CompareView from '../../../components/CompareView';
+import { getPlayers, BUILD_DATE } from '../../../lib/data';
+import { allPairs, pairSlug } from '../../../lib/pairs';
+import { DEFAULT_FILTER, aggregate, filterRows } from '../../../lib/stats';
+import { LOCALES, useTranslations, type Lang } from '../../../i18n';
+import type { Player } from '../../../lib/schema';
+
+export async function getStaticPaths() {
+  const players = await getPlayers();
+  const bySlug = new Map(players.map((p) => [p.slug, p]));
+  // Giai đoạn 1: sinh sẵn MỌI cặp × mọi ngôn ngữ. Khi số trang quá lớn, chuyển sang
+  // render theo yêu cầu + cache CDN (xem docs/DESIGN.md §6).
+  return LOCALES.flatMap((lang) =>
+    allPairs(players.map((p) => p.slug)).map(([a, b]) => ({
+      params: { lang, pair: pairSlug(a, b) },
+      props: { a: bySlug.get(a)!, b: bySlug.get(b)! },
+    })),
+  );
+}
+
+const lang = Astro.params.lang as Lang;
+const tr = useTranslations(lang);
+const { t } = tr;
+const { a, b } = Astro.props as { a: Player; b: Player };
+const ta = aggregate(filterRows(a, DEFAULT_FILTER));
+const tb = aggregate(filterRows(b, DEFAULT_FILTER));
+const title = t('seo.compare.title', { a: a.name, b: b.name });
+const description = t('seo.compare.desc', {
+  a: a.name, ga: tr.num(ta.goals), aa: tr.num(ta.assists), pa: tr.num(ta.apps),
+  b: b.name, gb: tr.num(tb.goals), ab: tr.num(tb.assists), pb: tr.num(tb.apps),
+});
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  inLanguage: lang,
+  name: title,
+  description,
+  about: [a, b].map((p) => ({ '@type': 'Person', name: p.fullName, birthDate: p.birthDate, nationality: p.nationality })),
+};
+const demo = [a, b].some((p) => p.dataSource.type === 'demo');
+const updated = [a.dataSource.updatedAt, b.dataSource.updatedAt].sort()[0];
+---
+<Base lang={lang} title={title} description={description} jsonLd={jsonLd}>
+  <div class="stack page">
+    <h1 class="sr-only">{a.name} vs {b.name}</h1>
+    {demo && <p class="banner">⚠ {t('data.demo')}</p>}
+    <CompareView client:load a={a} b={b} nowIso={BUILD_DATE} lang={lang} />
+    <p class="muted small">{t('data.updated', { date: tr.date(updated) })}</p>
+  </div>
+</Base>

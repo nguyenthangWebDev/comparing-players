@@ -1,0 +1,73 @@
+name: Cập nhật dữ liệu hằng ngày
+
+on:
+  schedule:
+    # 04:23 UTC mỗi ngày (11:23 giờ Việt Nam) — sau khi các trận châu Âu/châu Mỹ tối qua đã xong.
+    # Phút lẻ để tránh giờ cao điểm của GitHub; lịch chỉ chạy trên nhánh mặc định.
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+    inputs:
+      since:
+        description: 'Từ ngày (YYYY-MM-DD), để trống = tiếp nối lần trước'
+        required: false
+      until:
+        description: 'Tới ngày (YYYY-MM-DD), để trống = hôm qua'
+        required: false
+      approve:
+        description: 'Duyệt các trận đang bị giữ (mã trận, cách nhau bởi dấu phẩy)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Đặt ở Settings → Secrets and variables → Actions:
+      #   biến DATA_PROVIDER = demo | api-football,  secret API_FOOTBALL_KEY
+      DATA_PROVIDER: ${{ vars.DATA_PROVIDER || 'demo' }}
+      API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Lấy và nạp các trận mới
+        # Dữ liệu nhập đi qua biến môi trường và được kiểm tra định dạng — không chèn thẳng vào lệnh.
+        env:
+          IN_SINCE: ${{ inputs.since }}
+          IN_UNTIL: ${{ inputs.until }}
+          IN_APPROVE: ${{ inputs.approve }}
+        run: |
+          args=()
+          date_re='^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
+          if [ -n "$IN_SINCE" ]; then [[ "$IN_SINCE" =~ $date_re ]] || { echo "since sai định dạng"; exit 1; }; args+=(--since "$IN_SINCE"); fi
+          if [ -n "$IN_UNTIL" ]; then [[ "$IN_UNTIL" =~ $date_re ]] || { echo "until sai định dạng"; exit 1; }; args+=(--until "$IN_UNTIL"); fi
+          if [ -n "$IN_APPROVE" ]; then [[ "$IN_APPROVE" =~ ^[A-Za-z0-9:,._-]+$ ]] || { echo "approve sai định dạng"; exit 1; }; args+=(--approve "$IN_APPROVE"); fi
+          npm run data:update -- "${args[@]}"
+
+      # Không đẩy dữ liệu lên nếu test hoặc build (kiểm tra schema) thất bại
+      - run: npm test
+      - run: npm run build
+
+      - name: Commit dữ liệu mới
+        run: |
+          if git diff --quiet; then
+            echo "Không có thay đổi."
+            exit 0
+          fi
+          git config user.name "data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data pipeline/review
+          git commit -m "data: cập nhật $(date -u +%F)"
+          git push
+        # Hosting (Cloudflare Pages / Vercel / Netlify) nối với repo sẽ tự deploy khi có commit mới.

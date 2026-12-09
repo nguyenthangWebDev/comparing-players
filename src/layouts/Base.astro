@@ -1,24 +1,33 @@
 ---
 import '../styles/global.css';
-import { t } from '../i18n';
-import { href, RELATIVE_LINKS } from '../lib/paths';
+import { LOCALES, LOCALE_TAG, useTranslations, type Lang } from '../i18n';
+import { href, localeHref, stripLocale, RELATIVE_LINKS } from '../lib/paths';
 
 interface Props {
+  lang: Lang;
   title: string;
   description: string;
   /** Dữ liệu có cấu trúc schema.org (JSON-LD) */
   jsonLd?: Record<string, unknown>;
 }
-const { title, description, jsonLd } = Astro.props;
-const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
-const path = Astro.url.pathname;
+const { lang, title, description, jsonLd } = Astro.props;
+const { t } = useTranslations(lang);
+const site = Astro.site ?? Astro.url;
+/** Đường dẫn không có tiền tố ngôn ngữ, ví dụ "/compare/a-vs-b/" */
+const logical = stripLocale(Astro.url.pathname, LOCALES);
+const canonical = new URL(`/${lang}${logical}`, site).href;
+const depth = Astro.url.pathname.split('/').filter(Boolean).length;
+const navItems = [
+  { path: '/players/', label: t('nav.players') },
+  { path: '/about/', label: t('nav.about') },
+];
 ---
 <!doctype html>
-<html lang="vi">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     {RELATIVE_LINKS && (
-      <script is:inline define:vars={{ up: '../'.repeat(path.split('/').filter(Boolean).length) || './' }}>
+      <script is:inline define:vars={{ up: '../'.repeat(depth) || './' }}>
         // Bản xem trước: mọi đường dẫn tương đối tính từ gốc site, bất kể trang đang ở độ sâu nào.
         const b = document.createElement('base');
         b.href = new URL(up, location.href).href;
@@ -27,15 +36,19 @@ const path = Astro.url.pathname;
     )}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
-    <meta name="claude:search" content="Trang web so sánh thống kê bóng đá giữa hai cầu thủ: bàn thắng, kiến tạo, hiệu suất, theo mùa và ở cùng độ tuổi. Người xem chọn hai cầu thủ, lọc theo CLB, đội tuyển hoặc giải đấu, xem thanh so sánh hai bên và biểu đồ bàn thắng cộng dồn theo tuổi. Kiểu trang head-to-head như các trang Messi vs Ronaldo." />
+    <meta name="claude:search" content="Trang web so sánh thống kê bóng đá giữa hai cầu thủ: bàn thắng, kiến tạo, hiệu suất, theo mùa và ở cùng độ tuổi, bằng tiếng Việt, tiếng Anh và tiếng Tây Ban Nha. Người xem tìm và chọn hai cầu thủ, lọc theo CLB, đội tuyển hoặc giải đấu, xem thanh so sánh hai bên, biểu đồ bàn thắng cộng dồn theo tuổi, trận gần đây và bảng xếp hạng. Kiểu trang head-to-head như các trang Messi vs Ronaldo." />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={new URL(`/${l}${logical}`, site).href} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(`/${'vi'}${logical}`, site).href} />
     <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t('site.name')} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={LOCALE_TAG[lang].replace('-', '_')} />
+    {LOCALES.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={LOCALE_TAG[l].replace('-', '_')} />)}
     <meta name="twitter:card" content="summary_large_image" />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <script is:inline>
@@ -46,16 +59,31 @@ const path = Astro.url.pathname;
   <body>
     <header class="site-header">
       <div class="container">
-        <a class="brand" href={href('/')}>⚽ {t('site.name')}</a>
-        <nav aria-label="Chính">
-          <a href={href('/players/')} aria-current={path.startsWith('/players') ? 'page' : undefined}>{t('nav.players')}</a>
-          <a href={href('/about/')} aria-current={path.startsWith('/about') ? 'page' : undefined}>{t('nav.about')}</a>
+        <a class="brand" href={localeHref(lang, '/')}>
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--series-a)"/><path d="M16 1a15 15 0 0 1 0 30z" fill="var(--series-b)"/></svg>
+          {t('site.name')}
+        </a>
+        <nav aria-label={t('nav.main')}>
+          {navItems.map((n) => (
+            <a href={localeHref(lang, n.path)} aria-current={logical.startsWith(n.path) ? 'page' : undefined}>{n.label}</a>
+          ))}
         </nav>
-        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Đổi giao diện sáng/tối">◐</button>
+        <div class="lang-switch" role="group" aria-label={t('nav.language')}>
+          {LOCALES.map((l) => (
+            <a href={localeHref(l, logical)} hreflang={l} lang={l} data-lang={l}
+               aria-current={l === lang ? 'true' : undefined} title={useTranslations(l).t('lang.name')}>{l.toUpperCase()}</a>
+          ))}
+        </div>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label={t('theme.toggle')} title={t('theme.toggle')}>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+        </button>
       </div>
     </header>
-    <main class="container">
-      <slot />
+    <main>
+      <slot name="band" />
+      <div class="container">
+        <slot />
+      </div>
     </main>
     <footer class="site-footer">
       <div class="container">
@@ -71,6 +99,10 @@ const path = Astro.url.pathname;
         root.dataset.theme = dark ? 'light' : 'dark';
         try { localStorage.setItem('theme', root.dataset.theme); } catch {}
       });
+      // Nhớ ngôn ngữ người dùng chọn để trang gốc "/" chuyển đúng lần sau
+      document.querySelectorAll<HTMLAnchorElement>('.lang-switch a').forEach((a) =>
+        a.addEventListener('click', () => { try { localStorage.setItem('lang', a.dataset.lang!); } catch {} }),
+      );
     </script>
   </body>
 </html>
