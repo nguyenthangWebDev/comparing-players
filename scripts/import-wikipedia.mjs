@@ -3,26 +3,37 @@
  * Nhập thống kê sự nghiệp THẬT từ bảng "Career statistics" trên Wikipedia tiếng Anh (CC BY-SA 4.0)
  * cho mọi cầu thủ trong scripts/wikipedia-players.json.
  *
- *   node scripts/import-wikipedia.mjs                      # tải (có cache) rồi ghi src/data/players/*.json
- *   node scripts/import-wikipedia.mjs --only Lionel_Messi  # chỉ một số trang (phân tách bằng dấu phẩy)
- *   node scripts/import-wikipedia.mjs --cache <dir>        # thư mục cache wikitext (mặc định .cache/wikipedia)
- *   node scripts/import-wikipedia.mjs --offline            # chỉ dùng cache, không gọi mạng
- *   node scripts/import-wikipedia.mjs --check              # phân tích + đối chiếu, không ghi file
+ * Ghi vào CSDL (db/): Postgres qua DATABASE_URL, hoặc PGlite ở .data/pglite khi chạy local.
+ * Sau đó `npm run db:export` xuất ra src/data/players/*.json cho web.
+ *
+ *   npm run data:wikipedia                          # chỉ tải trang đã thay đổi từ lần trước
+ *   npm run data:wikipedia -- --only Lionel_Messi   # chỉ một số trang (phân tách bằng dấu phẩy)
+ *   npm run data:wikipedia -- --force               # tải lại hết, kể cả người đã giải nghệ
+ *   npm run data:wikipedia -- --cache <dir>         # nơi lưu bản wikitext đã tải (mặc định .cache/wikipedia)
+ *   npm run data:wikipedia -- --offline             # chỉ đọc bản đã lưu, không gọi mạng (để thử parser)
+ *   npm run data:wikipedia -- --check               # phân tích + đối chiếu, không ghi gì
+ *
+ * Tiết kiệm yêu cầu tới Wikipedia:
+ *  - Cầu thủ đã giải nghệ (players.status = 'retired') không được hỏi lại, trừ khi --force.
+ *  - Trang đã nhập: hỏi kèm If-Modified-Since → trang chưa đổi thì Wikipedia trả 304, không tải lại.
  *
  * Bảng Wikipedia chỉ có số TRẬN và BÀN THẮNG; các trường khác để trống (giao diện hiện "—").
  * Mỗi cầu thủ được đối chiếu với dòng tổng của chính bảng; lệch là bỏ qua cầu thủ đó và GIỮ NGUYÊN
- * file cũ — một trang Wikipedia bị sửa hỏng không làm hỏng dữ liệu đang chạy.
+ * dữ liệu cũ trong CSDL — một trang Wikipedia bị sửa hỏng không làm hỏng dữ liệu đang chạy.
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { openDb } from '../db/client.ts';
+import { migrate } from '../db/migrate.ts';
+import { getRevisions, playerIndex, savePlayer, setRevision, touchRevision } from '../db/repo.ts';
 
 const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
 const CACHE = arg('--cache') ?? '.cache/wikipedia';
 const OFFLINE = args.includes('--offline');
 const CHECK = args.includes('--check');
+const FORCE = args.includes('--force');
 const ONLY = arg('--only')?.split(',');
-const MAX_AGE_HOURS = Number(arg('--max-age') ?? 20); // cache cũ hơn thì tải lại
 const UA = 'comparing-players-data-import/0.1';
 
 const CONFIG = JSON.parse(readFileSync('scripts/wikipedia-players.json', 'utf8'));
@@ -32,37 +43,48 @@ const CONFIG = JSON.parse(readFileSync('scripts/wikipedia-players.json', 'utf8')
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let lastFetch = 0;
 
-async function fetchRaw(title) {
+/**
+ * Tải wikitext thô. ifModifiedSince (ISO) → nếu trang chưa đổi, Wikipedia trả 304 và hàm trả null.
+ * Trả về cả Last-Modified để lần sau hỏi lại.
+ */
+async function fetchRaw(title, ifModifiedSince = null) {
   for (let attempt = 0; attempt < 5; attempt++) {
     const wait = lastFetch + 1500 - Date.now();
     if (wait > 0) await sleep(wait);
     lastFetch = Date.now();
-    const res = await fetch(`https://en.wikipedia.org/w/index.php?title=${encodeURIComponent(title)}&action=raw`, { headers: { 'User-Agent': UA } });
-    if (res.ok) return res.text();
+    const headers = { 'User-Agent': UA };
+    if (ifModifiedSince) headers['If-Modified-Since'] = new Date(ifModifiedSince).toUTCString();
+    const res = await fetch(`https://en.wikipedia.org/w/index.php?title=${encodeURIComponent(title)}&action=raw`, { headers });
+    if (res.status === 304) return null;
+    if (res.ok) {
+      const lm = res.headers.get('last-modified');
+      return { text: await res.text(), lastModified: lm ? new Date(lm).toISOString() : null };
+    }
     if (res.status === 429 || res.status >= 500) { await sleep(15000 * (attempt + 1)); continue; }
     throw new Error(`HTTP ${res.status}`);
   }
   throw new Error('quá nhiều lần bị từ chối (429)');
 }
 
-async function loadWikitext(page) {
+/** Wikitext của trang (đi theo chuyển hướng). Trả null nếu trang không đổi kể từ `since`. */
+async function loadWikitext(page, since = null, resolved = null) {
   mkdirSync(CACHE, { recursive: true });
   const file = join(CACHE, `${page.replace(/\//g, '_')}.wiki`);
-  const fresh = existsSync(file) && (OFFLINE || Date.now() - statMtime(file) < MAX_AGE_HOURS * 3600e3);
-  if (fresh) return readFileSync(file, 'utf8');
-  if (OFFLINE) throw new Error('không có trong cache');
-  let title = page, text = '';
-  for (let hop = 0; hop < 3; hop++) {
-    text = await fetchRaw(title);
-    const redirect = text.match(/^#REDIRECT\s*\[\[([^\]|#]+)/i);
-    if (!redirect) break;
-    title = redirect[1].trim();
+  if (OFFLINE) {
+    if (!existsSync(file)) throw new Error('không có trong cache');
+    return { text: readFileSync(file, 'utf8'), title: resolved ?? page, lastModified: null };
   }
-  writeFileSync(file, text);
-  return text;
+  let title = resolved ?? page, got = null;
+  for (let hop = 0; hop < 3; hop++) {
+    got = await fetchRaw(title, hop === 0 ? since : null);
+    if (got === null) return null;
+    const redirect = got.text.match(/^#REDIRECT\s*\[\[([^\]|#]+)/i);
+    if (!redirect) break;
+    title = redirect[1].trim().replace(/ /g, '_');
+  }
+  writeFileSync(file, got.text);
+  return { text: got.text, title, lastModified: got.lastModified };
 }
-import { statSync } from 'node:fs';
-const statMtime = (f) => statSync(f).mtimeMs;
 
 // ---------- làm sạch wikitext ----------
 
@@ -411,11 +433,25 @@ const sum = (rs) => [rs.reduce((a, r) => a + r.apps, 0), rs.reduce((a, r) => a +
 
 // ---------- chạy ----------
 
-const report = { ok: [], failed: [] };
+const db = CHECK ? null : await openDb();
+if (db) await migrate(db);
+const known = new Map(db ? (await playerIndex(db)).filter((p) => p.externalIds.wikipedia).map((p) => [p.externalIds.wikipedia, p]) : []);
+const revisions = db ? await getRevisions(db, 'wikipedia') : new Map();
+
+const report = { ok: [], failed: [], unchanged: [], retired: [], saved: { insert: 0, update: 0, unchanged: 0 } };
 for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))) {
   const { page } = entry;
+  const existing = known.get(page);
+  if (existing?.status === 'retired' && !FORCE && !ONLY) { report.retired.push(existing.slug); continue; }
+  const rev = revisions.get(page);
   try {
-    const wikitext = await loadWikitext(page);
+    const loaded = await loadWikitext(page, existing && !FORCE ? rev?.revisionAt ?? null : null, rev?.resolvedTitle ?? null);
+    if (loaded === null) {
+      report.unchanged.push(existing.slug);
+      await touchRevision(db, 'wikipedia', page);
+      continue;
+    }
+    const wikitext = loaded.text;
     const info = infobox(wikitext);
     const club = tableAfter(wikitext, 'Club');
     const intl = tableAfter(wikitext, 'International');
@@ -476,18 +512,29 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
     };
     report.ok.push(`${data.slug}: CLB ${ca}/${cg} · ĐTQG ${ia}/${ig}${n.total ? '' : ' (bảng không có dòng tổng)'} · ${data.seasons.length} dòng${notes.length ? ' ⚠ ' + notes.join('; ') : ''}`);
     if (CHECK) continue;
-    writeFileSync(`src/data/players/${data.slug}.json`, JSON.stringify(data, null, 2) + '\n');
-    const log = `src/data/matches/${data.slug}.json`;
-    if (!existsSync(log)) writeFileSync(log, JSON.stringify({ player: data.slug, matches: [] }, null, 2) + '\n');
+    const saved = await savePlayer(db, data, { source: 'wikipedia' });
+    report.saved[saved.action]++;
+    if (saved.action === 'update') {
+      const d = (k) => `${saved.after[k][0] - saved.before[k][0] >= 0 ? '+' : ''}${saved.after[k][0] - saved.before[k][0]} trận/${saved.after[k][1] - saved.before[k][1] >= 0 ? '+' : ''}${saved.after[k][1] - saved.before[k][1]} bàn`;
+      report.ok[report.ok.length - 1] += ` → cập nhật (CLB ${d('club')}, ĐTQG ${d('national')})`;
+    }
+    // Chỉ ghi nhớ phiên bản khi đã lưu thành công → trang lỗi sẽ được thử lại lần sau
+    if (loaded.lastModified) {
+      await setRevision(db, 'wikipedia', { page, slug: data.slug, revisionId: null, revisionAt: loaded.lastModified, resolvedTitle: loaded.title });
+    }
   } catch (e) {
     report.failed.push(`${page}: ${e.message}`);
   }
 }
 
-console.log(`✓ ${report.ok.length} cầu thủ`);
+await db?.close();
+console.log(`✓ ${report.ok.length} trang đọc được` + (CHECK ? '' : ` — thêm ${report.saved.insert}, cập nhật ${report.saved.update}, giữ nguyên ${report.saved.unchanged}`));
 for (const l of report.ok) console.log('  ' + l);
+if (report.unchanged.length) console.log(`= ${report.unchanged.length} trang chưa đổi trên Wikipedia (không tải lại)`);
+if (report.retired.length) console.log(`⏸ ${report.retired.length} cầu thủ đã giải nghệ (không hỏi lại, dùng --force nếu cần): ${report.retired.join(', ')}`);
 if (report.failed.length) {
-  console.log(`✗ ${report.failed.length} bỏ qua (giữ nguyên dữ liệu cũ nếu có):`);
+  console.log(`✗ ${report.failed.length} bỏ qua (giữ nguyên dữ liệu cũ):`);
   for (const l of report.failed) console.log('  ' + l);
 }
-if (!report.ok.length) process.exit(1);
+// Chỉ coi là lỗi khi có trang cần đọc mà không đọc được trang nào
+if (!report.ok.length && report.failed.length) process.exit(1);

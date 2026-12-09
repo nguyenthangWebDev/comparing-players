@@ -22,13 +22,23 @@ npm run dev        # http://localhost:4321
 npm test           # unit test bộ tính toán
 npm run check      # kiểm tra kiểu TypeScript
 npm run build      # xuất trang tĩnh ra dist/
+npm run db:seed      # lần đầu: nạp src/data/players/*.json vào CSDL local (.data/pglite)
+npm run data:wikipedia  # cập nhật từ Wikipedia vào CSDL (chỉ trang đã đổi)
+npm run db:export    # CSDL → src/data/players/*.json cho web
+npm run db:log       # xem nhật ký cập nhật
 npm run data:update  # nạp các trận mới (mặc định nguồn giả lập "demo")
 npm run build:preview  # bản dùng đường dẫn tương đối (chạy dưới đường dẫn con bất kỳ) → dist-preview/
 ```
 
+## Dữ liệu và CSDL
+CSDL Postgres là nơi lưu chính; `src/data/players/*.json` là bản xuất ra cho web dựng tĩnh. Chạy local
+không cần cài gì và không cần tài khoản (PGlite); khi có `DATABASE_URL` thì dùng Postgres/Supabase thật.
+Chi tiết: [`docs/DATABASE.md`](docs/DATABASE.md).
+
 ## Thêm cầu thủ
-Tạo `src/data/players/<slug>.json` theo schema trong `src/lib/schema.ts`. Build sẽ báo lỗi nếu dữ liệu sai.
-Các trang so sánh với mọi cầu thủ khác sẽ tự sinh.
+Thêm tên trang Wikipedia vào `scripts/wikipedia-players.json`, rồi `npm run data:wikipedia && npm run db:export`.
+Trình nhập đối chiếu tổng của bảng; trang không khớp sẽ bị bỏ qua và báo lại.
+Cặp nổi bật (trang dựng sẵn) nằm trong `src/data/featured.json`; mọi cặp khác mở qua `/compare/?a=…&b=…`.
 
 ## Cập nhật dữ liệu
 - Workflow `.github/workflows/daily-update.yml` chạy lúc 04:23 UTC mỗi ngày (cần nằm trên nhánh mặc định), hoặc bấm chạy tay trong tab Actions.

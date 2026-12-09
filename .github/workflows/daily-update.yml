@@ -37,6 +37,8 @@ jobs:
       # nên lịch chạy hằng ngày chỉ có ý nghĩa với gói trả phí — xem docs/API-FOOTBALL.md).
       API_FOOTBALL_SEASONS: ${{ vars.API_FOOTBALL_SEASONS }}
       API_FOOTBALL_MAX_REQUESTS: ${{ vars.API_FOOTBALL_MAX_REQUESTS || '90' }}
+      # CSDL: có secret DATABASE_URL (Supabase/Postgres) thì dùng nó; chưa có thì PGlite ở .data/pglite
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -45,10 +47,23 @@ jobs:
           cache: npm
       - run: npm ci
 
-      - name: Nhập lại thống kê từ Wikipedia
-        # Đọc lại bảng "Career statistics" của mọi cầu thủ trong scripts/wikipedia-players.json.
-        # Trang nào không khớp tổng thì giữ nguyên dữ liệu cũ; chỉ dừng nếu không đọc được trang nào.
+      # Khi chưa có DATABASE_URL: giữ CSDL PGlite giữa các lần chạy, để nhớ trang nào đã nhập
+      # (không tải lại trang chưa đổi). Mất cache cũng không sao — bước dưới nạp lại từ JSON.
+      - uses: actions/cache@v4
+        with:
+          path: .data/pglite
+          key: pglite-${{ github.run_id }}
+          restore-keys: pglite-
+
+      - name: Chuẩn bị CSDL
+        run: npm run db:seed
+
+      - name: Cập nhật từ Wikipedia vào CSDL
+        # Chỉ tải trang đã đổi; bỏ qua người đã giải nghệ; trang không khớp tổng thì giữ dữ liệu cũ.
         run: npm run data:wikipedia
+
+      - name: Xuất CSDL ra JSON cho web
+        run: npm run db:export
 
       - name: Lấy và nạp các trận mới
         # Dữ liệu nhập đi qua biến môi trường và được kiểm tra định dạng — không chèn thẳng vào lệnh.
@@ -63,6 +78,10 @@ jobs:
           if [ -n "$IN_UNTIL" ]; then [[ "$IN_UNTIL" =~ $date_re ]] || { echo "until sai định dạng"; exit 1; }; args+=(--until "$IN_UNTIL"); fi
           if [ -n "$IN_APPROVE" ]; then [[ "$IN_APPROVE" =~ ^[A-Za-z0-9:,._-]+$ ]] || { echo "approve sai định dạng"; exit 1; }; args+=(--approve "$IN_APPROVE"); fi
           npm run data:update -- "${args[@]}"
+
+      - name: Đồng bộ trận mới về CSDL
+        # Luồng trận đấu (API-Football) ghi vào JSON → nạp ngược để CSDL luôn là bản đầy đủ nhất
+        run: npm run db:seed -- --force
 
       # Không đẩy dữ liệu lên nếu test hoặc build (kiểm tra schema) thất bại
       - run: npm test
