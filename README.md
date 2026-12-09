@@ -19,6 +19,7 @@ npm run dev        # http://localhost:4321
 npm test           # unit test bộ tính toán
 npm run check      # kiểm tra kiểu TypeScript
 npm run build      # xuất trang tĩnh ra dist/
+npm run build:preview  # bản dùng đường dẫn tương đối (chạy dưới đường dẫn con bất kỳ) → dist-preview/
 ```
 
 ## Thêm cầu thủ

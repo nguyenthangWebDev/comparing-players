@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import SeasonTable from '../../components/SeasonTable';
 import { getPlayers, BUILD_DATE } from '../../lib/data';
 import { compareHref } from '../../lib/pairs';
+import { href } from '../../lib/paths';
 import { DEFAULT_FILTER, aggregate, currentAge, filterRows } from '../../lib/stats';
 import { formatDate, t } from '../../i18n';
 import type { Player } from '../../lib/schema';
@@ -44,7 +45,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'Person', name: p.fu
     <section class="card">
       <h2>{t('player.compareWith')}</h2>
       <div style="display:flex;flex-wrap:wrap;gap:8px">
-        {others.map((o) => <a class="btn" href={compareHref(p.slug, o.slug)}>{o.name}</a>)}
+        {others.map((o) => <a class="btn" href={href(compareHref(p.slug, o.slug))}>{o.name}</a>)}
       </div>
     </section>
 

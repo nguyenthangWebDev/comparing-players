@@ -1,5 +1,6 @@
 import { useState } from 'preact/hooks';
 import { compareHref } from '../lib/pairs';
+import { href } from '../lib/paths';
 import { t } from '../i18n';
 
 interface Option { slug: string; name: string; currentTeam: string }
@@ -25,7 +26,7 @@ export default function PlayerPicker({ players, left, right }: { players: Option
       class="picker card"
       onSubmit={(e) => {
         e.preventDefault();
-        if (!same) location.href = compareHref(a, b);
+        if (!same) location.href = href(compareHref(a, b));
       }}
     >
       <span class="dot dot-a" aria-hidden="true" />

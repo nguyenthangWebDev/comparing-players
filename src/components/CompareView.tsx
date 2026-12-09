@@ -5,6 +5,7 @@ import {
   formatValue, sameAgeLimit, type CompetitionPreset, type MetricComparison, type Scope, type StatsFilter,
 } from '../lib/stats';
 import { filterFromParams, filterToParams } from '../lib/url-state';
+import { href } from '../lib/paths';
 import { t } from '../i18n';
 import CumulativeChart from './CumulativeChart';
 import SeasonTable from './SeasonTable';
@@ -56,7 +57,7 @@ export default function CompareView({ a, b, nowIso }: Props) {
     <div class="compare stack">
       <section class="heads" aria-label="Cầu thủ">
         {[left, right].map((p, i) => (
-          <a class={`card head head-${i ? 'b' : 'a'}`} href={`/players/${p.slug}/`} key={p.slug}>
+          <a class={`card head head-${i ? 'b' : 'a'}`} href={href(`/players/${p.slug}/`)} key={p.slug}>
             <span class="head-name"><span class={`dot dot-${i ? 'b' : 'a'}`} aria-hidden="true" /> {p.name}</span>
             <span class="muted small">
               {t('player.age', { age: currentAge(p, now) })} · {p.position} · {p.currentTeam} · {p.nationality}

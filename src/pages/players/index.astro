@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { getPlayers, BUILD_DATE } from '../../lib/data';
 import { DEFAULT_FILTER, aggregate, currentAge, filterRows } from '../../lib/stats';
 import { t } from '../../i18n';
+import { href } from '../../lib/paths';
 
 const players = await getPlayers();
 const now = new Date(BUILD_DATE);
@@ -13,7 +14,7 @@ const now = new Date(BUILD_DATE);
     {players.map((p) => {
       const tot = aggregate(filterRows(p, DEFAULT_FILTER));
       return (
-        <a class="card" href={`/players/${p.slug}/`} style="text-decoration:none;display:block">
+        <a class="card" href={href(`/players/${p.slug}/`)} style="text-decoration:none;display:block">
           <strong>{p.name}</strong>
           <div class="muted small">{t('player.age', { age: currentAge(p, now) })} · {p.position} · {p.currentTeam}</div>
           <div class="num small" style="margin-top:8px">{tot.goals} {t('table.goals').toLowerCase()} · {tot.assists} {t('table.assists')} · {tot.apps} {t('table.apps').toLowerCase()}</div>

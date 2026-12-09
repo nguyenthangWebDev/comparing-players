@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { t } from '../i18n';
+import { href, RELATIVE_LINKS } from '../lib/paths';
 
 interface Props {
   title: string;
@@ -16,11 +17,20 @@ const path = Astro.url.pathname;
 <html lang="vi">
   <head>
     <meta charset="utf-8" />
+    {RELATIVE_LINKS && (
+      <script is:inline define:vars={{ up: '../'.repeat(path.split('/').filter(Boolean).length) || './' }}>
+        // Bản xem trước: mọi đường dẫn tương đối tính từ gốc site, bất kể trang đang ở độ sâu nào.
+        const b = document.createElement('base');
+        b.href = new URL(up, location.href).href;
+        document.head.prepend(b);
+      </script>
+    )}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    <meta name="claude:search" content="Trang web so sánh thống kê bóng đá giữa hai cầu thủ: bàn thắng, kiến tạo, hiệu suất, theo mùa và ở cùng độ tuổi. Người xem chọn hai cầu thủ, lọc theo CLB, đội tuyển hoặc giải đấu, xem thanh so sánh hai bên và biểu đồ bàn thắng cộng dồn theo tuổi. Kiểu trang head-to-head như các trang Messi vs Ronaldo." />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t('site.name')} />
     <meta property="og:title" content={title} />
@@ -36,10 +46,10 @@ const path = Astro.url.pathname;
   <body>
     <header class="site-header">
       <div class="container">
-        <a class="brand" href="/">⚽ {t('site.name')}</a>
+        <a class="brand" href={href('/')}>⚽ {t('site.name')}</a>
         <nav aria-label="Chính">
-          <a href="/players/" aria-current={path.startsWith('/players') ? 'page' : undefined}>{t('nav.players')}</a>
-          <a href="/about/" aria-current={path.startsWith('/about') ? 'page' : undefined}>{t('nav.about')}</a>
+          <a href={href('/players/')} aria-current={path.startsWith('/players') ? 'page' : undefined}>{t('nav.players')}</a>
+          <a href={href('/about/')} aria-current={path.startsWith('/about') ? 'page' : undefined}>{t('nav.about')}</a>
         </nav>
         <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Đổi giao diện sáng/tối">◐</button>
       </div>

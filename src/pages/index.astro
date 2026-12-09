@@ -4,6 +4,7 @@ import PlayerPicker from '../components/PlayerPicker';
 import { getPlayers } from '../lib/data';
 import { allPairs, pairSlug } from '../lib/pairs';
 import { t } from '../i18n';
+import { href } from '../lib/paths';
 
 const players = await getPlayers();
 const bySlug = new Map(players.map((p) => [p.slug, p]));
@@ -22,7 +23,7 @@ const hasDemo = players.some((p) => p.dataSource.type === 'demo');
     <h2>{t('home.popular')}</h2>
     <div class="grid">
       {pairs.map(([x, y]) => (
-        <a class="card pair-link" href={`/compare/${pairSlug(x, y)}/`}>
+        <a class="card pair-link" href={href(`/compare/${pairSlug(x, y)}/`)}>
           <span class="dot dot-a" />{bySlug.get(x)!.name}
           <span class="muted">vs</span>
           <span class="dot dot-b" />{bySlug.get(y)!.name}
