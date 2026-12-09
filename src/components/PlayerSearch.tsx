@@ -5,6 +5,9 @@ import { useTranslations, type Lang } from '../i18n';
 export interface PlayerOption extends SearchItem {
   /** Dòng phụ đã dịch sẵn: "Tiền đạo · Bồ Đào Nha" */
   meta: string;
+  /** Nguồn có số phút / kiến tạo (Wikipedia thì không) — để ẩn chế độ "Mỗi 90'" và chữ "kiến tạo". */
+  hasMinutes?: boolean;
+  hasAssists?: boolean;
 }
 
 /** Hai ô chọn cầu thủ (mẫu ARIA combobox) + nút đổi bên. Trạng thái do component cha giữ. */

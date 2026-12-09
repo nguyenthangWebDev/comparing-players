@@ -10,7 +10,7 @@ import { localeHref } from '../../lib/paths';
 import { initials } from '../../lib/search';
 import { recentContributions } from '../../lib/home';
 import { careerGoalLeaders, clubNationalSplit, competitionBreakdown, latestSeasonForm, records, scoringStyle } from '../../lib/insights';
-import { DEFAULT_FILTER, aggregate, comparable, compareTotals, compareValues, currentAge, filterRows, formatValue, type MetricComparison } from '../../lib/stats';
+import { DEFAULT_FILTER, aggregate, comparable, compareTotals, compareValues, currentAge, decidedMetrics, filterRows, formatValue, type MetricComparison } from '../../lib/stats';
 import { useTranslations, type Lang } from '../../i18n';
 import { langPaths } from '../../lib/i18n-paths';
 import { BUILD_DATE } from '../../lib/data';
@@ -28,37 +28,80 @@ const now = new Date(BUILD_DATE);
 const short: [string, string] = [initials(fa.name), initials(fb.name)];
 const sideOf = (slug: string) => (slug === fa.slug ? 'a' : slug === fb.slug ? 'b' : null);
 
-const options: PlayerOption[] = players.map((p) => ({
-  slug: p.slug, name: p.name, fullName: p.fullName, team: p.currentTeam,
-  meta: `${tr.position(p.position)} · ${tr.country(p.nationality)}`,
-}));
+const options: PlayerOption[] = players.map((p) => {
+  const tot = aggregate(filterRows(p, DEFAULT_FILTER));
+  return {
+    slug: p.slug, name: p.name, fullName: p.fullName, team: p.currentTeam,
+    meta: `${tr.position(p.position)} · ${tr.country(p.nationality)}`,
+    hasMinutes: tot.minutes !== null, hasAssists: tot.assists !== null,
+  };
+});
 const quick = featured.slice(0, 3).map(([x, y]) => [x.slug, y.slug, `${x.name.split(' ').at(-1)} vs ${y.name.split(' ').at(-1)}`]) as [string, string, string][];
 
 // ----- Cặp nổi bật -----
-const ta = aggregate(filterRows(fa, DEFAULT_FILTER));
-const tb = aggregate(filterRows(fb, DEFAULT_FILTER));
-const comparison = compareTotals(ta, tb);
-const decided = comparison.filter((c) => c.winner === 'a' || c.winner === 'b');
-const winsA = decided.filter((c) => c.winner === 'a').length;
-const winsB = decided.length - winsA;
-const leader = winsA === winsB ? null : winsA > winsB ? { p: fa, side: 'a', n: winsA } : { p: fb, side: 'b', n: winsB };
-// ----- Theo đấu trường (cũng dùng làm chỉ số dẫn xuất khi nguồn thiếu phút/kiến tạo) -----
-const brA = competitionBreakdown(fa);
-const brB = competitionBreakdown(fb);
 const BR_METRIC = { league: 'leagueGoals', continental: 'continentalGoals', cups: 'cupGoals', national: 'nationalGoals' } as const;
-const derived: MetricComparison[] = brA.map((ra, i) =>
-  compareValues({ key: BR_METRIC[ra.key], label: `metric.${BR_METRIC[ra.key]}`, group: 'volume', better: 'higher', format: 'int', value: () => null }, ra.goals, brB[i].goals),
-);
-const all = [...comparison, ...derived];
-const pick = (key: string) => {
-  const c = all.find((x) => x.metric.key === key);
-  if (!c) throw new Error(`Chỉ số không tồn tại: ${key}`);
-  return c;
-};
-/** Ưu tiên theo thứ tự, chỉ lấy chỉ số mà CẢ HAI bên có số liệu (Wikipedia không có phút/kiến tạo). */
-const choose = (keys: string[], n: number, skip: string[] = []) => keys.filter((k) => !skip.includes(k) && comparable(pick(k))).slice(0, n);
-const SCORE_KEYS = choose(['goals', 'assists', 'gaPer90', 'apps', 'goalsPerGame', 'nationalGoals'], 4);
-const EXTRA_KEYS = choose(['hatTricks', 'freeKickGoals', 'penaltyGoals', 'goalsPerGame', 'nationalGoals', 'leagueGoals', 'continentalGoals', 'cupGoals'], 4, SCORE_KEYS);
+const BR_LABEL = { league: 'filter.comp.league', continental: 'filter.comp.continental', cups: 'filter.comp.cups', national: 'filter.scope.national' };
+type StyleRow = { label: string; a: number | null; b: number | null; dec?: boolean };
+
+/**
+ * Toàn bộ số liệu của cặp nổi bật cho một lựa chọn giao hữu. Trang tĩnh dựng sẵn cả hai bản
+ * (không / có giao hữu); nút bật tắt chỉ đổi bản nào đang hiện.
+ */
+function buildView(includeFriendlies: boolean) {
+  const filter = { ...DEFAULT_FILTER, includeFriendlies };
+  const ta = aggregate(filterRows(fa, filter));
+  const tb = aggregate(filterRows(fb, filter));
+  const comparison = compareTotals(ta, tb);
+  // Theo đấu trường — cũng là chỉ số dẫn xuất khi nguồn thiếu phút/kiến tạo
+  const brA = competitionBreakdown(fa, filter);
+  const brB = competitionBreakdown(fb, filter);
+  const derived: MetricComparison[] = brA.map((ra, i) =>
+    compareValues({ key: BR_METRIC[ra.key], label: `metric.${BR_METRIC[ra.key]}`, group: 'volume', better: 'higher', format: 'int', value: () => null }, ra.goals, brB[i].goals),
+  );
+  const all = [...comparison, ...derived];
+  const pick = (key: string) => {
+    const c = all.find((x) => x.metric.key === key);
+    if (!c) throw new Error(`Chỉ số không tồn tại: ${key}`);
+    return c;
+  };
+  /** Ưu tiên theo thứ tự, chỉ lấy chỉ số mà CẢ HAI bên có số liệu (Wikipedia không có phút/kiến tạo). */
+  const choose = (keys: string[], n: number, skip: string[] = []) => keys.filter((k) => !skip.includes(k) && comparable(pick(k))).slice(0, n);
+  const SCORE_KEYS = choose(['goals', 'assists', 'gaPer90', 'apps', 'goalsPerGame', 'nationalGoals'], 4);
+  const EXTRA_KEYS = choose(['hatTricks', 'freeKickGoals', 'penaltyGoals', 'goalsPerGame', 'nationalGoals', 'leagueGoals', 'continentalGoals', 'cupGoals'], 4, SCORE_KEYS);
+  // "Dẫn x/y": mọi chỉ số đang hiện trên ô (trừ số trận), để tỷ số khớp với những gì người xem thấy
+  const decided = decidedMetrics([...SCORE_KEYS, ...EXTRA_KEYS].map(pick));
+  const winsA = decided.filter((c) => c.winner === 'a').length;
+  const winsB = decided.length - winsA;
+  const leader = winsA === winsB ? null : winsA > winsB ? { p: fa, side: 'a', n: winsA } : { p: fb, side: 'b', n: winsB };
+
+  // Cách ghi bàn — hoặc CLB/đội tuyển khi nguồn không tách kiểu bàn thắng cho cả hai
+  const styleA = scoringStyle(ta);
+  const styleB = scoringStyle(tb);
+  const styleMissing = ([[fa, styleA], [fb, styleB]] as const).filter(([, st]) => st.penalty === null).map(([p]) => p.name);
+  const styleFallback = styleMissing.length === 2;
+  const split = (p: typeof fa) => {
+    const g = clubNationalSplit(p, 'goals', filter);
+    const a = clubNationalSplit(p, 'apps', filter);
+    return { club: g.club, national: g.national, clubRate: a.club ? g.club! / a.club : null, nationalRate: a.national ? g.national! / a.national : null };
+  };
+  const [spA, spB] = [split(fa), split(fb)];
+  const STYLE_ROWS: StyleRow[] = styleFallback
+    ? [
+        { label: t('home.split.club'), a: spA.club, b: spB.club },
+        { label: t('home.split.national'), a: spA.national, b: spB.national },
+        { label: t('home.split.clubRate'), a: spA.clubRate, b: spB.clubRate, dec: true },
+        { label: t('home.split.nationalRate'), a: spA.nationalRate, b: spB.nationalRate, dec: true },
+      ]
+    : (['nonPenalty', 'penalty', 'freeKick', 'openPlay'] as const).map((k) => ({ label: t(`style.${k}`), a: styleA[k], b: styleB[k] }));
+  return { comparison, pick, SCORE_KEYS, EXTRA_KEYS, decided, winsA, leader, brA, brB, styleMissing, styleFallback, STYLE_ROWS, national: [spA.national, spB.national] };
+}
+
+const viewOff = buildView(false);
+const viewOn = buildView(true);
+/** Nút giao hữu chỉ hiện khi bật/tắt thực sự đổi số liệu của cặp này. */
+const friendliesMatter = viewOff.comparison.some((c, i) => c.a !== viewOn.comparison[i].a || c.b !== viewOn.comparison[i].b);
+const views = friendliesMatter ? ([['off', viewOff], ['on', viewOn]] as const) : ([['off', viewOff]] as const);
+
 const rel = (c: MetricComparison) => {
   if ((c.winner !== 'a' && c.winner !== 'b') || !c.a || !c.b) return null;
   const [w, l] = c.winner === 'a' ? [c.a, c.b] : [c.b, c.a];
@@ -69,32 +112,7 @@ const widths = (c: MetricComparison) => {
   const max = Math.max(c.a ?? 0, c.b ?? 0) || 1;
   return [`${((c.a ?? 0) / max) * 100}%`, `${((c.b ?? 0) / max) * 100}%`];
 };
-
-// ----- Cách ghi bàn -----
-const BR_LABEL = { league: 'filter.comp.league', continental: 'filter.comp.continental', cups: 'filter.comp.cups', national: 'filter.scope.national' };
-const styleA = scoringStyle(ta);
-const styleB = scoringStyle(tb);
-const styleMissing = ([[fa, styleA], [fb, styleB]] as const).filter(([, st]) => st.penalty === null).map(([p]) => p.name);
-/**
- * Khi nguồn không tách được kiểu bàn thắng cho cả hai (vd. Wikipedia), ô này chuyển sang
- * phân bổ CLB / đội tuyển — số liệu cả hai bên đều có — thay vì bốn dòng "—".
- */
-const styleFallback = styleMissing.length === 2;
-const split = (p: typeof fa) => {
-  const g = clubNationalSplit(p, 'goals');
-  const a = clubNationalSplit(p, 'apps');
-  return { club: g.club, national: g.national, clubRate: a.club ? g.club! / a.club : null, nationalRate: a.national ? g.national! / a.national : null };
-};
-const [spA, spB] = [split(fa), split(fb)];
-type StyleRow = { label: string; a: number | null; b: number | null; dec?: boolean };
-const STYLE_ROWS: StyleRow[] = styleFallback
-  ? [
-      { label: t('home.split.club'), a: spA.club, b: spB.club },
-      { label: t('home.split.national'), a: spA.national, b: spB.national },
-      { label: t('home.split.clubRate'), a: spA.clubRate, b: spB.clubRate, dec: true },
-      { label: t('home.split.nationalRate'), a: spA.nationalRate, b: spB.nationalRate, dec: true },
-    ]
-  : (['nonPenalty', 'penalty', 'freeKick', 'openPlay'] as const).map((k) => ({ label: t(`style.${k}`), a: styleA[k], b: styleB[k] }));
+const fmtGoals = (v: number | null) => (v === null ? '—' : tr.num(v));
 
 // ----- Hàng dưới -----
 const recent = recentContributions(players, logs, 4);
@@ -104,6 +122,9 @@ const recs = records(players);
 const playerLink = (slug: string) => localeHref(lang, `/players/${slug}/`);
 const teamLabel = (team: string, type: string) => (type === 'national' ? tr.country(team) : team);
 const hasDemo = players.some((p) => p.dataSource.type === 'demo');
+const isDemo = (p: { dataSource: { type: string } }) => p.dataSource.type === 'demo';
+/** Cầu thủ không có số phút thì không tính được (B+KT)/90 — nói rõ thay vì loại âm thầm. */
+const formExcluded = players.filter((p) => !options.find((o) => o.slug === p.slug)?.hasMinutes).map((p) => p.name);
 const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) => p.name);
 ---
 <Base lang={lang} title={t('seo.home.title')} description={t('seo.home.desc')}
@@ -111,18 +132,28 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
   {hasDemo && <p class="banner">⚠ {realNames.length ? t('data.mixed', { names: realNames.join(' & ') }) : t('data.demo')}</p>}
 
   <HomeHero client:load players={options} lang={lang} left={fa.slug} right={fb.slug} quick={quick}
-    kicker={t('home.kicker')} title={t('home.title')} subtitle={t('home.subtitle')} />
+    kicker={t('home.kicker')} title={t('home.title')} subtitle={t('home.subtitle')} subtitleBasic={t('home.subtitle.basic')} />
 
   <!-- Cặp nổi bật -->
   <section aria-labelledby="h-featured" class="tile tile-flush">
     <div class="tile-head">
       <div class="row wrap-row gap-md">
         <h2 id="h-featured" class="t-label-md upper">{t('home.featured')} · {t('home.mode.career')}</h2>
-        {leader
-          ? <span class={`badge badge-${leader.side} num`}>{t('compare.leads', { name: leader.p.name.split(' ').at(-1)!, n: leader.n, total: decided.length })}</span>
-          : <span class="badge badge-tie num">{t('compare.level', { n: winsA, total: decided.length })}</span>}
+        {views.map(([key, { leader, decided, winsA }]) => (
+          <span data-fr={key} hidden={key === 'on'} class="fr-inline">
+            {leader
+              ? <span class={`badge badge-${leader.side} num`}>{t('compare.leads', { name: leader.p.name.split(' ').at(-1)!, n: leader.n, total: decided.length })}</span>
+              : <span class="badge badge-tie num">{t('compare.level', { n: winsA, total: decided.length })}</span>}
+          </span>
+        ))}
+        {friendliesMatter && (
+          <div class="seg" role="group" aria-label={t('filter.friendlies')} data-fr-toggle>
+            <button type="button" aria-pressed="true" data-fr-set="off">{t('home.fr.off')}</button>
+            <button type="button" aria-pressed="false" data-fr-set="on">{t('home.fr.on')}</button>
+          </div>
+        )}
       </div>
-      <a class="link-more" href={localeHref(lang, compareHref(fa.slug, fb.slug))}>{t('home.featured.full', { n: comparison.filter(comparable).length })} →</a>
+      <a class="link-more" data-fr-link href={localeHref(lang, compareHref(fa.slug, fb.slug))}>{t('home.featured.full', { n: viewOff.comparison.filter(comparable).length })} →</a>
     </div>
 
     <div class="faceoff">
@@ -140,107 +171,121 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
       ))}
     </div>
 
-    <div class="score-grid num">
-      {SCORE_KEYS.map((k) => {
-        const c = pick(k);
-        const [wa, wb] = widths(c);
-        const win = c.winner === 'a' || c.winner === 'b' ? c.winner : null;
-        const lead = metricLead(c, tr);
-        const pct = rel(c);
-        const winner = win === 'a' ? fa : win === 'b' ? fb : null;
-        return (
-          <div>
-            <div class="row between gap-xs">
-              <span class="t-label-sm upper muted">{t(c.metric.label)}</span>
-              {win && lead && <span class={`badge badge-${win}`}>{lead} {short[win === 'a' ? 0 : 1]}</span>}
-            </div>
-            <div class="score-nums">
-              <span class={win === 'a' ? 'win-num c-a' : 'lose-num'}>{formatValue(c.a, c.metric.format, tr.tag)}</span>
-              <span class="t-label-sm muted">vs</span>
-              <span class={win === 'b' ? 'win-num c-b' : 'lose-num'}>{formatValue(c.b, c.metric.format, tr.tag)}</span>
-            </div>
-            <div class="dbar" aria-hidden="true">
-              <span><i class={win === 'b' ? 'lose' : ''} style={`width:${wa}`} /></span>
-              <span><i class={win === 'a' ? 'lose' : ''} style={`width:${wb}`} /></span>
-            </div>
-            <span class="row gap-xs t-body-sm muted">
-              {winner && pct ? <><span class={`dot dot-${win}`} aria-hidden="true" />{t('home.ahead', { name: winner.name.split(' ').at(-1)!, pct })}</> : t('home.tied')}
-            </span>
-          </div>
-        );
-      })}
-    </div>
+    {views.map(([key, { pick, SCORE_KEYS, EXTRA_KEYS }]) => (
+      <div data-fr={key} hidden={key === 'on'}>
+        <div class="score-grid num">
+          {SCORE_KEYS.map((k) => {
+            const c = pick(k);
+            const [wa, wb] = widths(c);
+            const win = c.winner === 'a' || c.winner === 'b' ? c.winner : null;
+            const lead = metricLead(c, tr);
+            const pct = rel(c);
+            const winner = win === 'a' ? fa : win === 'b' ? fb : null;
+            return (
+              <div>
+                <div class="row between gap-xs">
+                  <span class="t-label-sm upper muted">{t(c.metric.label)}</span>
+                  {win && lead && <span class={`badge badge-${win}`}>{lead} {short[win === 'a' ? 0 : 1]}</span>}
+                </div>
+                <div class="score-nums">
+                  <span class={win === 'a' ? 'win-num c-a' : 'lose-num'}>{formatValue(c.a, c.metric.format, tr.tag)}</span>
+                  <span class="t-label-sm muted">vs</span>
+                  <span class={win === 'b' ? 'win-num c-b' : 'lose-num'}>{formatValue(c.b, c.metric.format, tr.tag)}</span>
+                </div>
+                <div class="dbar" aria-hidden="true">
+                  <span><i class={win === 'b' ? 'lose' : ''} style={`width:${wa}`} /></span>
+                  <span><i class={win === 'a' ? 'lose' : ''} style={`width:${wb}`} /></span>
+                </div>
+                <span class="row gap-xs t-body-sm muted">
+                  {winner && pct ? <><span class={`dot dot-${win}`} aria-hidden="true" />{t('home.ahead', { name: winner.name.split(' ').at(-1)!, pct })}</> : t('home.tied')}
+                </span>
+              </div>
+            );
+          })}
+        </div>
 
-    <div class="tile-body bento bento-md-2">
-      {EXTRA_KEYS.map((k) => <MetricRow c={pick(k)} tr={tr} short={short} />)}
-    </div>
+        <div class="tile-body bento bento-md-2">
+          {EXTRA_KEYS.map((k) => <MetricRow c={pick(k)} tr={tr} short={short} />)}
+        </div>
+      </div>
+    ))}
+    {friendliesMatter && (
+      <p class="tile-body t-body-sm muted num fr-note">
+        {t('home.fr.note', {
+          off: `${fmtGoals(viewOff.national[0])} vs ${fmtGoals(viewOff.national[1])}`,
+          on: `${fmtGoals(viewOn.national[0])} vs ${fmtGoals(viewOn.national[1])}`,
+        })}
+      </p>
+    )}
   </section>
 
   <!-- Theo đấu trường + cách ghi bàn -->
-  <section class="bento bento-12" aria-label={t('home.byComp')}>
-    <article class="tile tile-flush span-7 col">
-      <header class="tile-head">
-        <h3 class="t-hl-sm">{t('home.byComp')}</h3>
-        <span class="t-label-sm muted">{t('home.byComp.unit')}</span>
-      </header>
-      <div class="table-scroll">
-        <table class="tbl">
-          <thead>
-            <tr>
-              <th scope="col">{t('table.competition')}</th>
-              <th scope="col" class="r"><span class="dot dot-a" aria-hidden="true" /> {fa.name}</th>
-              <th scope="col" class="r"><span class="dot dot-b" aria-hidden="true" /> {fb.name}</th>
-              <th scope="col" class="r">{t('table.ahead')}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {brA.map((ra, i) => {
-              const rb = brB[i];
-              const d = ra.goals - rb.goals;
-              return (
-                <tr>
-                  <td class="fw-500">{t(BR_LABEL[ra.key])}</td>
-                  <td class={`r ${d > 0 ? 'c-a fw-600' : ''}`}>{tr.num(ra.goals)} / {tr.num(ra.apps)}</td>
-                  <td class={`r ${d < 0 ? 'c-b fw-600' : ''}`}>{tr.num(rb.goals)} / {tr.num(rb.apps)}</td>
-                  <td class={`r fw-600 ${d > 0 ? 'c-a' : d < 0 ? 'c-b' : 'muted'}`}>{d === 0 ? '=' : `+${tr.num(Math.abs(d))} ${short[d > 0 ? 0 : 1]}`}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
-    </article>
+  {views.map(([key, { brA, brB, STYLE_ROWS, styleMissing, styleFallback }]) => (
+    <section class="bento bento-12" aria-label={t('home.byComp')} data-fr={key} hidden={key === 'on'}>
+      <article class="tile tile-flush span-7 col">
+        <header class="tile-head">
+          <h3 class="t-hl-sm">{t('home.byComp')}</h3>
+          <span class="t-label-sm muted">{t('home.byComp.unit')}</span>
+        </header>
+        <div class="table-scroll">
+          <table class="tbl">
+            <thead>
+              <tr>
+                <th scope="col">{t('table.competition')}</th>
+                <th scope="col" class="r"><span class="dot dot-a" aria-hidden="true" /> {fa.name}</th>
+                <th scope="col" class="r"><span class="dot dot-b" aria-hidden="true" /> {fb.name}</th>
+                <th scope="col" class="r">{t('table.ahead')}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {brA.map((ra, i) => {
+                const rb = brB[i];
+                const d = ra.goals - rb.goals;
+                return (
+                  <tr>
+                    <td class="fw-500">{t(BR_LABEL[ra.key])}</td>
+                    <td class={`r ${d > 0 ? 'c-a fw-600' : ''}`}>{tr.num(ra.goals)} / {tr.num(ra.apps)}</td>
+                    <td class={`r ${d < 0 ? 'c-b fw-600' : ''}`}>{tr.num(rb.goals)} / {tr.num(rb.apps)}</td>
+                    <td class={`r fw-600 ${d > 0 ? 'c-a' : d < 0 ? 'c-b' : 'muted'}`}>{d === 0 ? '=' : `+${tr.num(Math.abs(d))} ${short[d > 0 ? 0 : 1]}`}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </article>
 
-    <article class="tile span-5 col gap-md num">
-      <div class="row between">
-        <h3 class="t-hl-sm">{t(styleFallback ? 'home.split' : 'home.style')}</h3>
-        <span class="t-label-sm muted">{t(styleFallback ? 'home.split.note' : 'home.style.note')}</span>
-      </div>
-      <div class="col gap-md">
-        {STYLE_ROWS.map((r) => {
-          const { a, b } = r;
-          const fmt = (v: number | null) => (v === null ? '—' : r.dec ? formatValue(v, 'dec2', tr.tag) : tr.num(v));
-          const max = Math.max(a ?? 0, b ?? 0) || 1;
-          const aWin = a !== null && b !== null && a > b;
-          const bWin = a !== null && b !== null && b > a;
-          return (
-            <div class="col" style="gap:4px">
-              <div class="row between" style="align-items:baseline">
-                <span class={`t-hl-sm ${aWin ? 'c-a' : a === null ? 'muted' : ''}`}>{fmt(a)}</span>
-                <span class="t-body-sm muted">{r.label}</span>
-                <span class={`t-hl-sm ${bWin ? 'c-b' : b === null ? 'muted' : ''}`}>{fmt(b)}</span>
+      <article class="tile span-5 col gap-md num">
+        <div class="row between">
+          <h3 class="t-hl-sm">{t(styleFallback ? 'home.split' : 'home.style')}</h3>
+          <span class="t-label-sm muted">{t(styleFallback ? (key === 'on' ? 'home.split.noteOn' : 'home.split.note') : 'home.style.note')}</span>
+        </div>
+        <div class="col gap-md">
+          {STYLE_ROWS.map((r) => {
+            const { a, b } = r;
+            const fmt = (v: number | null) => (v === null ? '—' : r.dec ? formatValue(v, 'dec2', tr.tag) : tr.num(v));
+            const max = Math.max(a ?? 0, b ?? 0) || 1;
+            const aWin = a !== null && b !== null && a > b;
+            const bWin = a !== null && b !== null && b > a;
+            return (
+              <div class="col" style="gap:4px">
+                <div class="row between" style="align-items:baseline">
+                  <span class={`t-hl-sm ${aWin ? 'c-a' : a === null ? 'muted' : ''}`}>{fmt(a)}</span>
+                  <span class="t-body-sm muted">{r.label}</span>
+                  <span class={`t-hl-sm ${bWin ? 'c-b' : b === null ? 'muted' : ''}`}>{fmt(b)}</span>
+                </div>
+                <div class="dbar" aria-hidden="true">
+                  <span><i class={bWin ? 'lose' : ''} style={`width:${((a ?? 0) / max) * 100}%`} /></span>
+                  <span><i class={aWin ? 'lose' : ''} style={`width:${((b ?? 0) / max) * 100}%`} /></span>
+                </div>
               </div>
-              <div class="dbar" aria-hidden="true">
-                <span><i class={bWin ? 'lose' : ''} style={`width:${((a ?? 0) / max) * 100}%`} /></span>
-                <span><i class={aWin ? 'lose' : ''} style={`width:${((b ?? 0) / max) * 100}%`} /></span>
-              </div>
-            </div>
-          );
-        })}
-      </div>
-      {styleMissing.length > 0 && !styleFallback && <p class="t-body-sm muted">{t('home.style.missing', { names: styleMissing.join(', ') })}</p>}
-    </article>
-  </section>
+            );
+          })}
+        </div>
+        {styleMissing.length > 0 && !styleFallback && <p class="t-body-sm muted">{t('home.style.missing', { names: styleMissing.join(', ') })}</p>}
+      </article>
+    </section>
+  ))}
 
   <!-- Trận gần đây · Top ghi bàn · Cặp được quan tâm -->
   <section class="bento bento-md-3">
@@ -256,7 +301,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
             return (
               <li class="recent-item">
                 <div class="grow">
-                  <a class="fw-500 ellipsis" style="display:block" href={playerLink(player.slug)}>{player.name} · {teamLabel(match.team, match.teamType)}</a>
+                  <a class="fw-500 ellipsis" style="display:block" href={playerLink(player.slug)}>{player.name}{isDemo(player) && <> <span class="demo-tag">{t('data.demoTag')}</span></>} · {teamLabel(match.team, match.teamType)}</a>
                   <div class="t-label-sm muted ellipsis">{tr.shortDate(match.date)} · {t('match.vs', { opponent: teamLabel(match.opponent, match.teamType) })} · {match.competition}</div>
                 </div>
                 <span class={`fw-600 shrink-0 ${side ? `c-${side}` : 'muted'}`}>
@@ -281,7 +326,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
           return (
             <li class="col" style="gap:4px">
               <div class="row between gap-sm">
-                <a class="fw-500 ellipsis" href={playerLink(r.player.slug)}>{i + 1}. {r.player.name} <span class="muted">({t('unit.perGame', { v: formatValue(r.apps ? r.goals / r.apps : 0, 'dec2', tr.tag) })})</span></a>
+                <a class="fw-500 ellipsis" href={playerLink(r.player.slug)}>{i + 1}. {r.player.name}{isDemo(r.player) && <> <span class="demo-tag">{t('data.demoTag')}</span></>} <span class="muted">({t('unit.perGame', { v: formatValue(r.apps ? r.goals / r.apps : 0, 'dec2', tr.tag) })})</span></a>
                 <span class={`t-hl-sm ${side ? `c-${side}` : ''}`}>{tr.num(r.goals)}</span>
               </div>
               <div class="hbar" aria-hidden="true"><i class={side ? `fill-${side}` : ''} style={`width:${(r.goals / max) * 100}%`} /></div>
@@ -299,7 +344,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
       <div class="col gap-sm t-body-sm">
         {featured.map(([x, y]) => (
           <a class="pair-row" href={localeHref(lang, compareHref(x.slug, y.slug))}>
-            <span class="ellipsis">{x.name} vs {y.name}</span><span class="muted">→</span>
+            <span class="ellipsis">{x.name} vs {y.name}{(isDemo(x) || isDemo(y)) && <> <span class="demo-tag">{t('data.demoTag')}</span></>}</span><span class="muted">→</span>
           </a>
         ))}
         <a class="pair-row" href={playerLink(fa.slug)}>
@@ -317,13 +362,14 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
         <span class="t-label-sm c-live">{t('home.form.note')}</span>
       </div>
       <div class="col gap-md t-body-sm">
+        {formExcluded.length > 0 && <p class="t-body-sm muted">{t('home.form.excluded', { names: formExcluded.join(', ') })}</p>}
         {form.map((r) => {
           const side = sideOf(r.player.slug);
           const max = form[0].value || 1;
           return (
             <div class="col" style="gap:4px">
               <div class="row between gap-sm">
-                <a class="fw-500 ellipsis" href={playerLink(r.player.slug)}>{r.player.name} · <span class="muted">{r.season}</span></a>
+                <a class="fw-500 ellipsis" href={playerLink(r.player.slug)}>{r.player.name}{isDemo(r.player) && <> <span class="demo-tag">{t('data.demoTag')}</span></>} · <span class="muted">{r.season}</span></a>
                 <span class={`t-hl-sm ${side ? `c-${side}` : ''}`}>{formatValue(r.value, 'dec2', tr.tag)}</span>
               </div>
               <div class="hbar" aria-hidden="true"><i class={side ? `fill-${side}` : ''} style={`width:${(r.value / max) * 100}%`} /></div>
@@ -355,4 +401,20 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
     </article>
   </section>
   <SourceNote players={[fa, fb]} lang={lang} />
+  <script is:inline>
+    // Đổi giữa bản "không giao hữu" và "có giao hữu" của cặp nổi bật (cả hai đã dựng sẵn).
+    document.querySelectorAll('[data-fr-toggle] [data-fr-set]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const v = btn.getAttribute('data-fr-set');
+        document.querySelectorAll('[data-fr]').forEach((el) => { el.hidden = el.getAttribute('data-fr') !== v; });
+        document.querySelectorAll('[data-fr-set]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        // Báo cáo đầy đủ mở với cùng lựa chọn giao hữu
+        document.querySelectorAll('[data-fr-link]').forEach((a) => {
+          const u = new URL(a.href);
+          if (v === 'on') u.searchParams.set('friendlies', '1'); else u.searchParams.delete('friendlies');
+          a.href = u.toString();
+        });
+      });
+    });
+  </script>
 </Base>

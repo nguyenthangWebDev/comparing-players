@@ -361,3 +361,9 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .pill-wrap { white-space: normal; border-radius: 16px; }
 .tile a.fw-500 { text-decoration: none; }
 .tile a.fw-500:hover { text-decoration: underline; }
+
+/* Trang chủ: bật/tắt giao hữu — cả hai bản dựng sẵn, chỉ đổi bản đang hiện */
+[data-fr][hidden] { display: none !important; }
+.fr-inline { display: contents; }
+.fr-note { padding-top: 0; }
+.demo-tag { display: inline-block; vertical-align: middle; font-size: 10px; line-height: 14px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; padding: 0 6px; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); }

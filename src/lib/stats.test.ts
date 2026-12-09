@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { Player, SeasonRow } from './schema';
 import {
   DEFAULT_FILTER, aggregate, ageAt, bySeason, compareTotals, cumulativeGoalsByAge,
-  filterRows, formatValue, sameAgeLimit, seasonStart,
+  decidedMetrics, filterRows, formatValue, sameAgeLimit, seasonStart,
 } from './stats';
 import { allPairs, compareHref, pairSlug, parsePair } from './pairs';
 import { filterFromParams, filterToParams } from './url-state';
@@ -169,5 +169,13 @@ describe('số liệu thiếu (nguồn chỉ có trận + bàn)', () => {
     expect(by('goalsPerGame').a).toBeCloseTo(0.9);
     expect(by('gaPer90').winner).toBeNull();
     expect(by('assists').a).toBeNull();
+  });
+});
+
+describe('tỷ số "dẫn x/y"', () => {
+  it('không tính số trận: đá nhiều trận hơn không phải là hơn', () => {
+    const c = compareTotals(aggregate([row({ apps: 50, goals: 5 })]), aggregate([row({ apps: 10, goals: 5 })]));
+    expect(c.find((x) => x.metric.key === 'apps')!.winner).toBe('a');
+    expect(decidedMetrics(c).some((x) => x.metric.key === 'apps')).toBe(false);
   });
 });

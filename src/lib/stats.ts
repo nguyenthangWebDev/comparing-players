@@ -133,6 +133,11 @@ export interface Metric {
   better: 'higher' | 'lower';
   format: MetricFormat;
   value: (t: Totals) => number | null;
+  /**
+   * false = chỉ số bối cảnh, không tính vào "dẫn x/y chỉ số" (đá nhiều trận hơn không phải là "hơn").
+   * Mặc định: có tính.
+   */
+  counted?: boolean;
 }
 
 const per = (num: number | null, den: number | null) => (num !== null && den !== null && den > 0 ? num / den : null);
@@ -142,7 +147,7 @@ export const METRICS: Metric[] = [
   { key: 'goals', label: 'metric.goals', group: 'volume', better: 'higher', format: 'int', value: (t) => t.goals },
   { key: 'assists', label: 'metric.assists', group: 'volume', better: 'higher', format: 'int', value: (t) => t.assists },
   { key: 'ga', label: 'metric.ga', group: 'volume', better: 'higher', format: 'int', value: (t) => add(t.goals, t.assists) },
-  { key: 'apps', label: 'metric.apps', group: 'volume', better: 'higher', format: 'int', value: (t) => t.apps },
+  { key: 'apps', label: 'metric.apps', group: 'volume', better: 'higher', format: 'int', value: (t) => t.apps, counted: false },
   { key: 'hatTricks', label: 'metric.hatTricks', group: 'volume', better: 'higher', format: 'int', value: (t) => t.hatTricks },
   { key: 'freeKickGoals', label: 'metric.freeKickGoals', group: 'volume', better: 'higher', format: 'int', value: (t) => t.freeKickGoals },
   { key: 'penaltyGoals', label: 'metric.penaltyGoals', group: 'volume', better: 'higher', format: 'int', value: (t) => t.penaltyGoals },
@@ -182,6 +187,10 @@ export function compareTotals(a: Totals, b: Totals): MetricComparison[] {
 
 /** Cả hai bên đều có số liệu (nguồn không thiếu trường này). */
 export const comparable = (c: MetricComparison) => c.a !== null && c.b !== null;
+
+/** Các chỉ số có người thắng rõ ràng và được tính vào tỷ số "dẫn x/y". */
+export const decidedMetrics = (cs: MetricComparison[]) =>
+  cs.filter((c) => c.metric.counted !== false && (c.winner === 'a' || c.winner === 'b'));
 
 const DECIMALS: Record<MetricFormat, number> = { int: 0, dec2: 2, dec1: 1, signed1: 1 };
 

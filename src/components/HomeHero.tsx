@@ -17,21 +17,29 @@ interface Props {
   title: string;
   kicker: string;
   subtitle: string;
+  /** Câu mô tả không nhắc tới kiến tạo, dùng khi cặp đang chọn không có số kiến tạo. */
+  subtitleBasic: string;
 }
 
 /** Hàng bento đầu trang chủ: ô tiêu đề + chế độ xem, ô chọn nhanh 2 cầu thủ. */
-export default function HomeHero({ players, lang, left, right, quick, title, kicker, subtitle }: Props) {
+export default function HomeHero({ players, lang, left, right, quick, title, kicker, subtitle, subtitleBasic }: Props) {
   const { t } = useTranslations(lang);
   const [a, setA] = useState(left);
   const [b, setB] = useState(right);
   const [mode, setMode] = useState<Mode>('career');
   const ready = Boolean(a && b && a !== b);
   const nameOf = (slug: string) => players.find((p) => p.slug === slug)?.name ?? '';
+  const pair = [a, b].map((slug) => players.find((p) => p.slug === slug)).filter((p) => p !== undefined);
+  // Chế độ "Mỗi 90'" chỉ có nghĩa khi CẢ HAI có số phút; thiếu thì ẩn nút và quay về tổng sự nghiệp.
+  const per90Ok = pair.length < 2 || pair.every((p) => p.hasMinutes);
+  const assistsOk = pair.length < 2 || pair.every((p) => p.hasAssists);
+  const modes = MODES.filter((m) => m !== 'per90' || per90Ok);
+  const activeMode: Mode = mode === 'per90' && !per90Ok ? 'career' : mode;
 
   const target = () => {
     const base = localeHref(lang, compareHref(a, b));
-    if (mode === 'sameAge') return base + (base.includes('?') ? '&' : '?') + 'age=same';
-    if (mode === 'per90') return base + '#efficiency';
+    if (activeMode === 'sameAge') return base + (base.includes('?') ? '&' : '?') + 'age=same';
+    if (activeMode === 'per90') return base + '#efficiency';
     return base;
   };
 
@@ -41,12 +49,12 @@ export default function HomeHero({ players, lang, left, right, quick, title, kic
         <div class="col gap-sm">
           <span class="t-label-md upper c-live">{kicker}</span>
           <h1 class="t-display">{title}</h1>
-          <p class="t-body-md muted pretty">{subtitle}</p>
+          <p class="t-body-md muted pretty">{assistsOk ? subtitle : subtitleBasic}</p>
         </div>
         <div class="row wrap-row gap-xs divider-top" role="group" aria-label={t('home.mode.label')}>
           <span class="t-label-sm muted" style={{ marginRight: '4px' }}>{t('home.mode.label')}</span>
-          {MODES.map((m) => (
-            <button key={m} type="button" class="pill pill-muted" aria-pressed={mode === m} onClick={() => setMode(m)}>
+          {modes.map((m) => (
+            <button key={m} type="button" class="pill pill-muted" aria-pressed={activeMode === m} onClick={() => setMode(m)}>
               {t(`home.mode.${m}`)}
             </button>
           ))}

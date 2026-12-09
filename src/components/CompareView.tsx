@@ -3,6 +3,7 @@ import type { Player } from '../lib/schema';
 import {
   DEFAULT_FILTER, aggregate, compareTotals, cumulativeGoalsByAge, currentAge, filterRows, formatValue,
   sameAgeLimit, type CompetitionPreset, type Scope, type StatsFilter,
+  decidedMetrics,
 } from '../lib/stats';
 import { filterFromParams, filterToParams } from '../lib/url-state';
 import { useTranslations, type Lang } from '../i18n';
@@ -65,7 +66,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
   const comparison = compareTotals(aggregate(leftRows), aggregate(rightRows));
   /** Chỉ số mà nguồn của CẢ HAI không có (vd. phút với dữ liệu Wikipedia) — ẩn đi và ghi chú. */
   const hiddenMetrics = comparison.filter((c) => c.metric.group !== 'advanced' && c.a === null && c.b === null).length;
-  const decided = comparison.filter((c) => c.winner === 'a' || c.winner === 'b');
+  const decided = decidedMetrics(comparison);
   const winsA = decided.filter((c) => c.winner === 'a').length;
   const winsB = decided.filter((c) => c.winner === 'b').length;
 

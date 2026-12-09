@@ -3,7 +3,7 @@
  * không có danh hiệu, Quả bóng vàng hay kiểu ghi bàn (đầu, sút xa) vì nguồn dữ liệu chưa có.
  */
 import type { Player, SeasonRow } from './schema';
-import { DEFAULT_FILTER, add, aggregate, bySeason, filterRows, seasonStart, sub, type CompetitionPreset, type Totals } from './stats';
+import { DEFAULT_FILTER, add, aggregate, bySeason, filterRows, seasonStart, sub, type CompetitionPreset, type StatsFilter, type Totals } from './stats';
 
 const per90 = (n: number | null, minutes: number | null) => (n !== null && minutes !== null && minutes > 0 ? (n * 90) / minutes : null);
 
@@ -11,13 +11,13 @@ export type BreakdownKey = 'league' | 'continental' | 'cups' | 'national';
 export interface BreakdownRow { key: BreakdownKey; goals: number; apps: number }
 
 /** Bàn / trận theo nhóm đấu trường (không tính giao hữu). */
-export function competitionBreakdown(p: Player): BreakdownRow[] {
-  const club = (competition: CompetitionPreset) => aggregate(filterRows(p, { ...DEFAULT_FILTER, scope: 'club', competition }));
+export function competitionBreakdown(p: Player, base: StatsFilter = DEFAULT_FILTER): BreakdownRow[] {
+  const club = (competition: CompetitionPreset) => aggregate(filterRows(p, { ...base, scope: 'club', competition }));
   const rows: [BreakdownKey, Totals][] = [
     ['league', club('league')],
     ['continental', club('continental')],
     ['cups', club('cups')],
-    ['national', aggregate(filterRows(p, { ...DEFAULT_FILTER, scope: 'national' }))],
+    ['national', aggregate(filterRows(p, { ...base, scope: 'national' }))],
   ];
   return rows.map(([key, t]) => ({ key, goals: t.goals, apps: t.apps }));
 }
@@ -35,9 +35,9 @@ export function scoringStyle(t: Totals): ScoringStyle {
 }
 
 /** Tách CLB / đội tuyển cho một chỉ số đếm. */
-export function clubNationalSplit(p: Player, key: 'goals' | 'assists' | 'apps') {
-  const club = aggregate(filterRows(p, { ...DEFAULT_FILTER, scope: 'club' }))[key];
-  const national = aggregate(filterRows(p, { ...DEFAULT_FILTER, scope: 'national' }))[key];
+export function clubNationalSplit(p: Player, key: 'goals' | 'assists' | 'apps', base: StatsFilter = DEFAULT_FILTER) {
+  const club = aggregate(filterRows(p, { ...base, scope: 'club' }))[key];
+  const national = aggregate(filterRows(p, { ...base, scope: 'national' }))[key];
   const total = add(club, national);
   return { club, national, total, clubShare: total && club !== null ? club / total : 0 };
 }
