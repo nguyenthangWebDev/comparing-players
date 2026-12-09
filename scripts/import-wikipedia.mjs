@@ -185,7 +185,9 @@ function parseClub(table) {
       if (i < 0) continue;
       const apps = num(cells[i - 1]), goals = num(cells[i]);
       if (!apps) continue; // "—" hoặc 0 trận: không có dòng
-      out.push({ season, team: club, teamType: 'club', competitionType: spec.type, competition: spec.competition ?? division, apps, goals: goals ?? 0 });
+      const row = { season, team: club, teamType: 'club', competitionType: spec.type, competition: spec.competition ?? division, apps, goals: goals ?? 0 };
+      if (isReserve(club)) row.reserve = true; // giữ lại, nhưng giao diện mặc định không cộng
+      out.push(row);
     }
   }
   return { rows: out, total };
@@ -221,6 +223,9 @@ function parseIntl(table, seniorTarget, code) {
   return { rows: out, total };
 }
 
+/** Đội trẻ / đội B: "Barcelona B", "Barcelona C", "Sporting CP B", "... Juvenil A", "... U19". */
+const isReserve = (team) => /\s(B|C|II)$|\b(U\d{2}|Juvenil|Youth|Primavera)\b/.test(team);
+
 const sum = (rs) => [rs.reduce((a, r) => a + r.apps, 0), rs.reduce((a, r) => a + r.goals, 0)];
 
 function updatedDate(wikitext, title) {
@@ -253,7 +258,7 @@ for (const p of PLAYERS) {
     externalIds: { wikipedia: p.page },
     dataSource: {
       type: 'import',
-      note: 'Wikipedia "Career statistics" (CC BY-SA 4.0): apps and goals only. Includes reserve teams; "Other" = super cups, Club World Cup and similar; competitive internationals include qualifiers.',
+      note: 'Wikipedia "Career statistics" (CC BY-SA 4.0): apps and goals only. Reserve teams are kept but flagged (not counted by default); "Other" = super cups, Club World Cup and similar; competitive internationals include qualifiers.',
       url: `https://en.wikipedia.org/wiki/${p.page}`,
       updatedAt,
     },

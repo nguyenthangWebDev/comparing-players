@@ -40,12 +40,18 @@ describe('filterRows', () => {
     row({ season: '2021', teamType: 'national', competitionType: 'intl_friendly' }),
     row({ season: '2030-2031' }),
   ]);
-  it('mặc định loại giao hữu', () => {
-    expect(filterRows(p, DEFAULT_FILTER)).toHaveLength(4);
-    expect(filterRows(p, { ...DEFAULT_FILTER, includeFriendlies: true })).toHaveLength(6);
+  it('giao hữu CLB luôn bị loại; giao hữu ĐTQG mặc định được tính', () => {
+    expect(filterRows(p, DEFAULT_FILTER)).toHaveLength(5);
+    expect(filterRows(p, { ...DEFAULT_FILTER, includeFriendlies: false })).toHaveLength(4);
+    expect(filterRows(p, DEFAULT_FILTER).some((r) => r.competitionType === 'club_friendly')).toBe(false);
+  });
+  it('đội trẻ / đội B mặc định không tính', () => {
+    const q = mk('q', '2000-01-01', [row({ team: 'Barcelona B', reserve: true }), row({})]);
+    expect(filterRows(q, DEFAULT_FILTER)).toHaveLength(1);
+    expect(filterRows(q, { ...DEFAULT_FILTER, includeReserves: true })).toHaveLength(2);
   });
   it('lọc theo phạm vi và giải', () => {
-    expect(filterRows(p, { ...DEFAULT_FILTER, scope: 'national' })).toHaveLength(1);
+    expect(filterRows(p, { ...DEFAULT_FILTER, scope: 'national' })).toHaveLength(2);
     expect(filterRows(p, { ...DEFAULT_FILTER, competition: 'continental' })).toHaveLength(1);
   });
   it('lọc theo tuổi: chỉ các mùa bắt đầu khi chưa quá maxAge', () => {
@@ -121,8 +127,10 @@ describe('URL', () => {
     expect(compareHref('rui', 'leo')).toBe('/compare/leo-vs-rui/?swap=1');
   });
   it('bộ lọc ↔ query string', () => {
-    const f = { scope: 'club', competition: 'league', includeFriendlies: true, maxAge: 21 } as const;
+    const f = { scope: 'club', competition: 'league', includeFriendlies: false, includeReserves: true, maxAge: 21 } as const;
     expect(filterFromParams(filterToParams(f))).toEqual(f);
+    expect(filterToParams({ ...DEFAULT_FILTER, includeFriendlies: false }).toString()).toBe('friendlies=0');
+    expect(filterFromParams(new URLSearchParams('friendlies=1')).includeFriendlies).toBe(true);
     expect(filterToParams(DEFAULT_FILTER).toString()).toBe('');
     expect(filterFromParams(new URLSearchParams('scope=hack&age=999')).scope).toBe('all');
   });

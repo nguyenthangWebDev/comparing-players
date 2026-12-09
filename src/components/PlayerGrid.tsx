@@ -9,7 +9,8 @@ import { useTranslations, type Lang } from '../i18n';
 export type PosGroup = 'fw' | 'mf' | 'df' | 'gk';
 export interface PlayerCard {
   slug: string; name: string; team: string; country: string; position: string; group: PosGroup;
-  goals: number; assists: number; apps: number;
+  /** null = nguồn không có kiến tạo (vd. Wikipedia) */
+  goals: number; assists: number | null; apps: number;
 }
 
 /** Lưới thẻ cầu thủ: tìm, lọc theo tuyến, chọn 2 người rồi so sánh. */
@@ -22,7 +23,8 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
   const [group, setGroup] = useState<PosGroup | 'all'>('all');
   const [picked, setPicked] = useState<string[]>(preselect.slice(0, 2));
   const groups = (['fw', 'mf', 'df', 'gk'] as const).filter((g) => cards.some((c) => c.group === g));
-  const maxRate = Math.max(...cards.map((c) => (c.apps ? (c.goals + c.assists) / c.apps : 0)), 0.01);
+  // Thanh so sánh dùng bàn/trận: chỉ số mọi cầu thủ đều có, nên các thẻ so được với nhau
+  const maxRate = Math.max(...cards.map((c) => (c.apps ? c.goals / c.apps : 0)), 0.01);
 
   const shown = useMemo(() => {
     const q = normalize(query.trim());
@@ -59,7 +61,7 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
         {shown.map((c) => {
           const idx = picked.indexOf(c.slug);
           const side = idx === 0 ? 'a' : idx === 1 ? 'b' : null;
-          const rate = c.apps ? (c.goals + c.assists) / c.apps : 0;
+          const rate = c.apps ? c.goals / c.apps : 0;
           return (
             <article key={c.slug} class="tile tile-md col between gap-md" style={side ? { borderColor: `var(--${side})` } : undefined}>
               <div class="row between gap-sm" style={{ alignItems: 'flex-start' }}>
@@ -80,7 +82,7 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
                 <div class="bento" style={{ gridTemplateColumns: 'repeat(3, minmax(0,1fr))', gap: '8px' }}>
                   {([['goals', c.goals], ['assists', c.assists], ['apps', c.apps]] as const).map(([k, v], i) => (
                     <div key={k}>
-                      <div class={`t-hl-lg ${i === 0 && side ? `c-${side}` : ''}`}>{tr.num(v)}</div>
+                      <div class={`t-hl-lg ${i === 0 && side ? `c-${side}` : v === null ? 'muted' : ''}`}>{v === null ? '—' : tr.num(v)}</div>
                       <div class="t-label-sm muted">{t(`metric.${k}`)}</div>
                     </div>
                   ))}

@@ -100,7 +100,8 @@ const viewOff = buildView(false);
 const viewOn = buildView(true);
 /** Nút giao hữu chỉ hiện khi bật/tắt thực sự đổi số liệu của cặp này. */
 const friendliesMatter = viewOff.comparison.some((c, i) => c.a !== viewOn.comparison[i].a || c.b !== viewOn.comparison[i].b);
-const views = friendliesMatter ? ([['off', viewOff], ['on', viewOn]] as const) : ([['off', viewOff]] as const);
+// Mặc định: có giao hữu ĐTQG ("on"); "off" = chỉ trận chính thức
+const views = friendliesMatter ? ([['on', viewOn], ['off', viewOff]] as const) : ([['on', viewOn]] as const);
 
 const rel = (c: MetricComparison) => {
   if ((c.winner !== 'a' && c.winner !== 'b') || !c.a || !c.b) return null;
@@ -140,7 +141,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
       <div class="row wrap-row gap-md">
         <h2 id="h-featured" class="t-label-md upper">{t('home.featured')} · {t('home.mode.career')}</h2>
         {views.map(([key, { leader, decided, winsA }]) => (
-          <span data-fr={key} hidden={key === 'on'} class="fr-inline">
+          <span data-fr={key} hidden={key === 'off'} class="fr-inline">
             {leader
               ? <span class={`badge badge-${leader.side} num`}>{t('compare.leads', { name: leader.p.name.split(' ').at(-1)!, n: leader.n, total: decided.length })}</span>
               : <span class="badge badge-tie num">{t('compare.level', { n: winsA, total: decided.length })}</span>}
@@ -148,12 +149,12 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
         ))}
         {friendliesMatter && (
           <div class="seg" role="group" aria-label={t('filter.friendlies')} data-fr-toggle>
-            <button type="button" aria-pressed="true" data-fr-set="off">{t('home.fr.off')}</button>
-            <button type="button" aria-pressed="false" data-fr-set="on">{t('home.fr.on')}</button>
+            <button type="button" aria-pressed="true" data-fr-set="on">{t('home.fr.on')}</button>
+            <button type="button" aria-pressed="false" data-fr-set="off">{t('home.fr.off')}</button>
           </div>
         )}
       </div>
-      <a class="link-more" data-fr-link href={localeHref(lang, compareHref(fa.slug, fb.slug))}>{t('home.featured.full', { n: viewOff.comparison.filter(comparable).length })} →</a>
+      <a class="link-more" data-fr-link href={localeHref(lang, compareHref(fa.slug, fb.slug))}>{t('home.featured.full', { n: viewOn.comparison.filter(comparable).length })} →</a>
     </div>
 
     <div class="faceoff">
@@ -172,7 +173,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
     </div>
 
     {views.map(([key, { pick, SCORE_KEYS, EXTRA_KEYS }]) => (
-      <div data-fr={key} hidden={key === 'on'}>
+      <div data-fr={key} hidden={key === 'off'}>
         <div class="score-grid num">
           {SCORE_KEYS.map((k) => {
             const c = pick(k);
@@ -221,7 +222,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
 
   <!-- Theo đấu trường + cách ghi bàn -->
   {views.map(([key, { brA, brB, STYLE_ROWS, styleMissing, styleFallback }]) => (
-    <section class="bento bento-12" aria-label={t('home.byComp')} data-fr={key} hidden={key === 'on'}>
+    <section class="bento bento-12" aria-label={t('home.byComp')} data-fr={key} hidden={key === 'off'}>
       <article class="tile tile-flush span-7 col">
         <header class="tile-head">
           <h3 class="t-hl-sm">{t('home.byComp')}</h3>
@@ -258,7 +259,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
       <article class="tile span-5 col gap-md num">
         <div class="row between">
           <h3 class="t-hl-sm">{t(styleFallback ? 'home.split' : 'home.style')}</h3>
-          <span class="t-label-sm muted">{t(styleFallback ? (key === 'on' ? 'home.split.noteOn' : 'home.split.note') : 'home.style.note')}</span>
+          <span class="t-label-sm muted">{t(styleFallback ? (key === 'off' ? 'home.split.note' : 'home.split.noteOn') : 'home.style.note')}</span>
         </div>
         <div class="col gap-md">
           {STYLE_ROWS.map((r) => {
@@ -411,7 +412,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
         // Báo cáo đầy đủ mở với cùng lựa chọn giao hữu
         document.querySelectorAll('[data-fr-link]').forEach((a) => {
           const u = new URL(a.href);
-          if (v === 'on') u.searchParams.set('friendlies', '1'); else u.searchParams.delete('friendlies');
+          if (v === 'off') u.searchParams.set('friendlies', '0'); else u.searchParams.delete('friendlies');
           a.href = u.toString();
         });
       });

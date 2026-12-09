@@ -37,7 +37,13 @@ export type CompetitionPreset = 'all' | 'league' | 'continental' | 'cups' | 'int
 export interface StatsFilter {
   scope: Scope;
   competition: CompetitionPreset;
+  /**
+   * Tính giao hữu ĐỘI TUYỂN. Giao hữu CLB luôn bị loại (không phải trận chính thức).
+   * Mặc định true — cách đếm phổ biến (FIFA, Wikipedia, messivsronaldo.app đều tính giao hữu ĐTQG).
+   */
   includeFriendlies: boolean;
+  /** Tính đội trẻ / đội B. Mặc định false — các trang thống kê lớn không cộng phần này. */
+  includeReserves: boolean;
   /** Chỉ tính các mùa bắt đầu khi cầu thủ chưa quá tuổi này (so sánh "cùng độ tuổi"). */
   maxAge: number | null;
 }
@@ -45,7 +51,8 @@ export interface StatsFilter {
 export const DEFAULT_FILTER: StatsFilter = {
   scope: 'all',
   competition: 'all',
-  includeFriendlies: false,
+  includeFriendlies: true,
+  includeReserves: false,
   maxAge: null,
 };
 
@@ -56,12 +63,14 @@ const PRESET_TYPES: Record<Exclude<CompetitionPreset, 'all'>, CompetitionType[]>
   intl_tournament: ['intl_tournament'],
 };
 
-const FRIENDLY: CompetitionType[] = ['club_friendly', 'intl_friendly'];
+
 
 export function filterRows(p: Player, f: StatsFilter): SeasonRow[] {
   return p.seasons.filter((r) => {
     if (f.scope !== 'all' && r.teamType !== f.scope) return false;
-    if (!f.includeFriendlies && FRIENDLY.includes(r.competitionType)) return false;
+    if (r.competitionType === 'club_friendly') return false;
+    if (!f.includeFriendlies && r.competitionType === 'intl_friendly') return false;
+    if (!f.includeReserves && r.reserve) return false;
     if (f.competition !== 'all' && !PRESET_TYPES[f.competition].includes(r.competitionType)) return false;
     if (f.maxAge !== null && ageAt(p.birthDate, seasonStart(r.season)) >= f.maxAge + 1) return false;
     return true;
@@ -97,11 +106,20 @@ export interface Totals {
   seasons: number;
 }
 
+/**
+ * Số mùa thi đấu: đếm mùa CLB; năm đội tuyển ("2006") trùng với mùa CLB ("2005-2006") nên
+ * không cộng thêm. Chỉ khi không có dòng CLB nào (lọc riêng đội tuyển) mới đếm theo năm.
+ */
+function countSeasons(rows: SeasonRow[]): number {
+  const club = rows.filter((r) => r.teamType === 'club');
+  return new Set((club.length ? club : rows).map((r) => r.season)).size;
+}
+
 export function aggregate(rows: SeasonRow[]): Totals {
   const t: Totals = {
     apps: 0, goals: 0, starts: 0, minutes: 0, assists: 0,
     penaltyGoals: 0, freeKickGoals: 0, hatTricks: 0,
-    xg: 0, xa: 0, seasons: new Set(rows.map((r) => r.season)).size,
+    xg: 0, xa: 0, seasons: countSeasons(rows),
   };
   for (const r of rows) {
     t.apps += r.apps;

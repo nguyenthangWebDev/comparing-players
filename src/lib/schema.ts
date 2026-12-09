@@ -52,6 +52,8 @@ export const seasonRow = z
     /** xG/xA không phải mùa nào cũng có (dữ liệu cũ) → để trống thay vì ghi 0. */
     xg: z.number().nonnegative().optional(),
     xa: z.number().nonnegative().optional(),
+    /** Đội trẻ / đội B (vd. Barcelona B). Giữ trong dữ liệu nhưng mặc định không cộng vào tổng. */
+    reserve: z.boolean().optional(),
   })
   .refine((r) => r.starts === undefined || r.starts <= r.apps, { message: 'starts không được lớn hơn apps' })
   .refine((r) => (r.penaltyGoals ?? 0) + (r.freeKickGoals ?? 0) <= r.goals, {

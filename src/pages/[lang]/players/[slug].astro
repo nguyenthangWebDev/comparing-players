@@ -6,7 +6,7 @@ import { getPlayers, BUILD_DATE } from '../../../lib/data';
 import { compareHref } from '../../../lib/pairs';
 import { localeHref } from '../../../lib/paths';
 import { initials } from '../../../lib/search';
-import { DEFAULT_FILTER, aggregate, currentAge, filterRows, formatValue } from '../../../lib/stats';
+import { DEFAULT_FILTER, add, aggregate, currentAge, filterRows, formatValue } from '../../../lib/stats';
 import { getFeatured } from '../../../lib/data';
 import { clubNationalSplit, clubSpells, bestRateSeason } from '../../../lib/insights';
 import { LOCALES, useTranslations, type Lang } from '../../../i18n';
@@ -28,10 +28,12 @@ const allRows = filterRows(p, DEFAULT_FILTER);
 const natRows = filterRows(p, { ...DEFAULT_FILTER, scope: 'national' });
 const tot = aggregate(allRows);
 const title = t('seo.player.title', { name: p.name });
-const description = t('seo.player.desc', {
-  name: p.fullName, position: tr.position(p.position), team: p.currentTeam,
-  goals: tr.num(tot.goals), assists: tr.num(tot.assists), apps: tr.num(tot.apps),
-});
+/** Số đếm có thể thiếu (nguồn không có) → "—", không bao giờ ghi 0 thay. */
+const n = (v: number | null) => (v === null ? '—' : tr.num(v));
+const seoArgs = { name: p.fullName, position: tr.position(p.position), team: p.currentTeam, goals: tr.num(tot.goals), apps: tr.num(tot.apps) };
+const description = tot.assists === null
+  ? t('seo.player.descBasic', seoArgs)
+  : t('seo.player.desc', { ...seoArgs, assists: tr.num(tot.assists) });
 const jsonLd = { '@context': 'https://schema.org', '@type': 'Person', name: p.fullName, birthDate: p.birthDate, nationality: p.nationality };
 
 // Đối thủ gợi ý: người cùng cặp nổi bật, nếu không thì người ghi nhiều bàn nhất còn lại
@@ -41,18 +43,21 @@ const rival = pairMate ?? [...others].sort((x, y) => aggregate(filterRows(y, DEF
 
 const pctFmt = (x: number) => tr.num(x, { style: 'percent', maximumFractionDigits: 0 });
 const tiles = (['goals', 'assists', 'apps'] as const).map((k) => ({ k, ...clubNationalSplit(p, k) }));
-const rate = tot.minutes ? ((tot.goals + tot.assists) * 90) / tot.minutes : 0;
+// (B+KT)/90 cần phút và kiến tạo; nguồn thiếu (Wikipedia) thì ô này hiện bàn/trận thay vào.
+const rate = tot.minutes && tot.assists !== null ? ((tot.goals + tot.assists) * 90) / tot.minutes : null;
+const perGame = tot.apps ? tot.goals / tot.apps : 0;
 const bestRate = bestRateSeason(p);
 const spells = clubSpells(p);
-const clubTot = spells.reduce((s, x) => ({ apps: s.apps + x.apps, goals: s.goals + x.goals, assists: s.assists + x.assists }), { apps: 0, goals: 0, assists: 0 });
+const clubTot = spells.reduce<{ apps: number; goals: number; assists: number | null }>(
+  (s, x) => ({ apps: s.apps + x.apps, goals: s.goals + x.goals, assists: add(s.assists, x.assists) }), { apps: 0, goals: 0, assists: 0 });
 const maxSpellGoals = Math.max(...spells.map((x) => x.goals), 1);
 const natComps = [...natRows.reduce((m, r) => {
   const cur = m.get(r.competition) ?? { competition: r.competition, type: r.competitionType, apps: 0, goals: 0, assists: 0, from: r.season, to: r.season };
-  cur.apps += r.apps; cur.goals += r.goals; cur.assists += r.assists;
+  cur.apps += r.apps; cur.goals += r.goals; cur.assists = add(cur.assists, r.assists ?? null);
   if (r.season < cur.from) cur.from = r.season;
   if (r.season > cur.to) cur.to = r.season;
   return m.set(r.competition, cur);
-}, new Map<string, { competition: string; type: string; apps: number; goals: number; assists: number; from: string; to: string }>()).values()].sort((x, y) => y.goals - x.goals);
+}, new Map<string, { competition: string; type: string; apps: number; goals: number; assists: number | null; from: string; to: string }>()).values()].sort((x, y) => y.goals - x.goals);
 const natTot = aggregate(natRows);
 ---
 <Base lang={lang} title={title} description={description} jsonLd={jsonLd}>
@@ -77,25 +82,25 @@ const natTot = aggregate(natRows);
     {tiles.map((x) => (
       <article class="tile tile-md col gap-xs">
         <span class="t-label-md muted">{t(`metric.${x.k}`)}</span>
-        <span class={`t-display ${x.k === 'goals' ? 'c-a' : ''}`}>{tr.num(x.total)}</span>
+        <span class={`t-display ${x.k === 'goals' ? 'c-a' : x.total === null ? 'muted' : ''}`}>{n(x.total)}</span>
         <div class="split" style="margin:4px 0" aria-hidden="true">
           <i class="fill-a" style={`width:${x.clubShare * 100}%`} /><i class="fill-a soft" style={`width:${(1 - x.clubShare) * 100}%`} />
         </div>
-        <span class="t-body-sm muted">{t('player.split', { club: tr.num(x.club), pct: pctFmt(x.clubShare), nat: tr.num(x.national) })}</span>
+        <span class="t-body-sm muted">{x.total === null ? t('player.noSource') : t('player.split', { club: n(x.club), pct: pctFmt(x.clubShare), nat: n(x.national) })}</span>
       </article>
     ))}
     <article class="tile tile-md col gap-xs">
-      <span class="t-label-md muted">{t('metric.gaPer90')}</span>
-      <span class="t-display">{formatValue(rate, 'dec2', tr.tag)}</span>
-      <div class="hbar" style="margin:4px 0" aria-hidden="true"><i class="fill-live" style={`width:${Math.min(rate / 1.5, 1) * 100}%`} /></div>
-      <span class="t-body-sm muted">{bestRate ? t('player.bestRate', { v: formatValue(bestRate.value, 'dec2', tr.tag), season: bestRate.season }) : '—'}</span>
+      <span class="t-label-md muted">{t(rate === null ? 'metric.goalsPerGame' : 'metric.gaPer90')}</span>
+      <span class="t-display">{formatValue(rate ?? perGame, 'dec2', tr.tag)}</span>
+      <div class="hbar" style="margin:4px 0" aria-hidden="true"><i class="fill-live" style={`width:${Math.min((rate ?? perGame) / (rate === null ? 1 : 1.5), 1) * 100}%`} /></div>
+      <span class="t-body-sm muted">{rate === null ? t('player.noMinutes') : bestRate ? t('player.bestRate', { v: formatValue(bestRate.value, 'dec2', tr.tag), season: bestRate.season }) : '—'}</span>
     </article>
   </section>
 
   <section aria-labelledby="club-heading" class="tile tile-flush">
     <header class="tile-head">
       <h2 id="club-heading" class="t-hl-md">{t('player.byClub')}</h2>
-      <span class="t-label-md muted num">{tr.tn('unit.goals', clubTot.goals)} · {tr.tn('unit.assists', clubTot.assists)}</span>
+      <span class="t-label-md muted num">{tr.tn('unit.goals', clubTot.goals)}{clubTot.assists !== null && <> · {tr.tn('unit.assists', clubTot.assists)}</>}</span>
     </header>
     <div class="table-scroll">
       <table class="tbl">
@@ -112,13 +117,13 @@ const natTot = aggregate(natRows);
               <td class="r fw-600">{tr.num(x.apps)}</td>
               <td class="r t-hl-sm c-a">{tr.num(x.goals)}</td>
               <td class="bar-cell"><div class="hbar hbar-8" aria-hidden="true"><i class="fill-a" style={`width:${(x.goals / maxSpellGoals) * 100}%`} /></div></td>
-              <td class="r fw-600">{tr.num(x.assists)}</td>
+              <td class="r fw-600">{n(x.assists)}</td>
             </tr>
           ))}
         </tbody>
         <tfoot><tr>
           <td colspan="2">{t('player.clubTotal')}</td><td class="r">{tr.num(clubTot.apps)}</td><td class="r">{tr.num(clubTot.goals)}</td>
-          <td class="muted">100%</td><td class="r">{tr.num(clubTot.assists)}</td>
+          <td class="muted">100%</td><td class="r">{n(clubTot.assists)}</td>
         </tr></tfoot>
       </table>
     </div>
@@ -143,7 +148,7 @@ const natTot = aggregate(natRows);
                 <td class="muted">{x.from === x.to ? x.from : `${x.from} – ${x.to}`}</td>
                 <td class="r fw-600">{tr.num(x.apps)}</td>
                 <td class="r t-hl-sm c-a">{tr.num(x.goals)}</td>
-                <td class="r fw-600">{tr.num(x.assists)}</td>
+                <td class="r fw-600">{n(x.assists)}</td>
               </tr>
             ))}
           </tbody>
