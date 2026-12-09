@@ -1,0 +1,245 @@
+/**
+ * Bộ tính toán thống kê — thuần TypeScript, không phụ thuộc framework.
+ * Chạy được cả lúc build (sinh HTML tĩnh cho SEO) lẫn trên trình duyệt (bộ lọc tương tác).
+ */
+import type { CompetitionType, Player, SeasonRow } from './schema';
+
+// ---------- Thời gian & tuổi ----------
+
+const YEAR_MS = 365.2425 * 24 * 3600 * 1000;
+
+/** Ngày bắt đầu mùa: "2019-2020" → 01/08/2019, "2019" → 01/01/2019. */
+export function seasonStart(season: string): Date {
+  const [y, y2] = season.split('-').map(Number);
+  return y2 ? new Date(Date.UTC(y, 7, 1)) : new Date(Date.UTC(y, 0, 1));
+}
+
+/** Ngày kết thúc mùa: "2019-2020" → 30/06/2020, "2019" → 31/12/2019. */
+export function seasonEnd(season: string): Date {
+  const [y, y2] = season.split('-').map(Number);
+  return y2 ? new Date(Date.UTC(y2, 5, 30)) : new Date(Date.UTC(y, 11, 31));
+}
+
+export function ageAt(birthDate: string, date: Date): number {
+  return (date.getTime() - new Date(birthDate + 'T00:00:00Z').getTime()) / YEAR_MS;
+}
+
+/** Tuổi tròn hiện tại. */
+export function currentAge(p: Pick<Player, 'birthDate'>, now: Date = new Date()): number {
+  return Math.floor(ageAt(p.birthDate, now));
+}
+
+// ---------- Bộ lọc ----------
+
+export type Scope = 'all' | 'club' | 'national';
+export type CompetitionPreset = 'all' | 'league' | 'continental' | 'cups' | 'intl_tournament';
+
+export interface StatsFilter {
+  scope: Scope;
+  competition: CompetitionPreset;
+  includeFriendlies: boolean;
+  /** Chỉ tính các mùa bắt đầu khi cầu thủ chưa quá tuổi này (so sánh "cùng độ tuổi"). */
+  maxAge: number | null;
+}
+
+export const DEFAULT_FILTER: StatsFilter = {
+  scope: 'all',
+  competition: 'all',
+  includeFriendlies: false,
+  maxAge: null,
+};
+
+const PRESET_TYPES: Record<Exclude<CompetitionPreset, 'all'>, CompetitionType[]> = {
+  league: ['league'],
+  continental: ['continental'],
+  cups: ['domestic_cup', 'league_cup', 'super_cup', 'club_world'],
+  intl_tournament: ['intl_tournament'],
+};
+
+const FRIENDLY: CompetitionType[] = ['club_friendly', 'intl_friendly'];
+
+export function filterRows(p: Player, f: StatsFilter): SeasonRow[] {
+  return p.seasons.filter((r) => {
+    if (f.scope !== 'all' && r.teamType !== f.scope) return false;
+    if (!f.includeFriendlies && FRIENDLY.includes(r.competitionType)) return false;
+    if (f.competition !== 'all' && !PRESET_TYPES[f.competition].includes(r.competitionType)) return false;
+    if (f.maxAge !== null && ageAt(p.birthDate, seasonStart(r.season)) >= f.maxAge + 1) return false;
+    return true;
+  });
+}
+
+/**
+ * Giới hạn tuổi để so sánh công bằng: tuổi hiện tại của cầu thủ trẻ hơn.
+ * Ví dụ cầu thủ 19 tuổi vs 32 tuổi → chỉ so các mùa khi cả hai ≤ 19 tuổi.
+ */
+export function sameAgeLimit(a: Player, b: Player, now: Date = new Date()): number {
+  return Math.min(currentAge(a, now), currentAge(b, now));
+}
+
+// ---------- Tổng hợp ----------
+
+export interface Totals {
+  apps: number;
+  starts: number;
+  minutes: number;
+  goals: number;
+  assists: number;
+  penaltyGoals: number;
+  freeKickGoals: number;
+  hatTricks: number;
+  /** null nếu có dòng thiếu xG — tránh so sánh số liệu không đầy đủ. */
+  xg: number | null;
+  xa: number | null;
+  seasons: number;
+}
+
+export function aggregate(rows: SeasonRow[]): Totals {
+  const t: Totals = {
+    apps: 0, starts: 0, minutes: 0, goals: 0, assists: 0,
+    penaltyGoals: 0, freeKickGoals: 0, hatTricks: 0,
+    xg: 0, xa: 0, seasons: new Set(rows.map((r) => r.season)).size,
+  };
+  for (const r of rows) {
+    t.apps += r.apps;
+    t.starts += r.starts;
+    t.minutes += r.minutes;
+    t.goals += r.goals;
+    t.assists += r.assists;
+    t.penaltyGoals += r.penaltyGoals;
+    t.freeKickGoals += r.freeKickGoals;
+    t.hatTricks += r.hatTricks;
+    t.xg = t.xg === null || r.xg === undefined ? null : t.xg + r.xg;
+    t.xa = t.xa === null || r.xa === undefined ? null : t.xa + r.xa;
+  }
+  if (rows.length === 0) t.xg = t.xa = null;
+  return t;
+}
+
+// ---------- Chỉ số so sánh ----------
+
+export type MetricFormat = 'int' | 'dec2' | 'dec1' | 'signed1';
+
+export interface Metric {
+  key: string;
+  /** Khóa i18n */
+  label: string;
+  group: 'volume' | 'efficiency' | 'advanced';
+  better: 'higher' | 'lower';
+  format: MetricFormat;
+  value: (t: Totals) => number | null;
+}
+
+const per = (num: number, den: number) => (den > 0 ? num / den : null);
+const per90 = (num: number, minutes: number) => (minutes > 0 ? (num * 90) / minutes : null);
+
+export const METRICS: Metric[] = [
+  { key: 'goals', label: 'metric.goals', group: 'volume', better: 'higher', format: 'int', value: (t) => t.goals },
+  { key: 'assists', label: 'metric.assists', group: 'volume', better: 'higher', format: 'int', value: (t) => t.assists },
+  { key: 'ga', label: 'metric.ga', group: 'volume', better: 'higher', format: 'int', value: (t) => t.goals + t.assists },
+  { key: 'apps', label: 'metric.apps', group: 'volume', better: 'higher', format: 'int', value: (t) => t.apps },
+  { key: 'hatTricks', label: 'metric.hatTricks', group: 'volume', better: 'higher', format: 'int', value: (t) => t.hatTricks },
+  { key: 'freeKickGoals', label: 'metric.freeKickGoals', group: 'volume', better: 'higher', format: 'int', value: (t) => t.freeKickGoals },
+  { key: 'penaltyGoals', label: 'metric.penaltyGoals', group: 'volume', better: 'higher', format: 'int', value: (t) => t.penaltyGoals },
+  { key: 'goalsPerGame', label: 'metric.goalsPerGame', group: 'efficiency', better: 'higher', format: 'dec2', value: (t) => per(t.goals, t.apps) },
+  { key: 'minutesPerGoal', label: 'metric.minutesPerGoal', group: 'efficiency', better: 'lower', format: 'int', value: (t) => per(t.minutes, t.goals) },
+  { key: 'gaPer90', label: 'metric.gaPer90', group: 'efficiency', better: 'higher', format: 'dec2', value: (t) => per90(t.goals + t.assists, t.minutes) },
+  { key: 'npgPer90', label: 'metric.npgPer90', group: 'efficiency', better: 'higher', format: 'dec2', value: (t) => per90(t.goals - t.penaltyGoals, t.minutes) },
+  { key: 'xg', label: 'metric.xg', group: 'advanced', better: 'higher', format: 'dec1', value: (t) => t.xg },
+  { key: 'goalsMinusXg', label: 'metric.goalsMinusXg', group: 'advanced', better: 'higher', format: 'signed1', value: (t) => (t.xg === null ? null : t.goals - t.xg) },
+  { key: 'xa', label: 'metric.xa', group: 'advanced', better: 'higher', format: 'dec1', value: (t) => t.xa },
+];
+
+export type Winner = 'a' | 'b' | 'tie' | null;
+
+export interface MetricComparison {
+  metric: Metric;
+  a: number | null;
+  b: number | null;
+  winner: Winner;
+}
+
+export function compareTotals(a: Totals, b: Totals): MetricComparison[] {
+  return METRICS.map((metric) => {
+    const va = metric.value(a);
+    const vb = metric.value(b);
+    let winner: Winner = null;
+    if (va !== null && vb !== null) {
+      // làm tròn theo định dạng hiển thị để "hòa" khớp với những gì người dùng thấy
+      const ra = Number(formatValue(va, metric.format).replace(/[^\d.-]/g, ''));
+      const rb = Number(formatValue(vb, metric.format).replace(/[^\d.-]/g, ''));
+      winner = ra === rb ? 'tie' : (ra > rb) === (metric.better === 'higher') ? 'a' : 'b';
+    }
+    return { metric, a: va, b: vb, winner };
+  });
+}
+
+export function formatValue(v: number | null, format: MetricFormat): string {
+  if (v === null || !Number.isFinite(v)) return '—';
+  switch (format) {
+    case 'int': return Math.round(v).toLocaleString('en-US');
+    case 'dec2': return v.toFixed(2);
+    case 'dec1': return v.toFixed(1);
+    case 'signed1': return (v > 0 ? '+' : '') + v.toFixed(1);
+  }
+}
+
+// ---------- Theo mùa & theo tuổi ----------
+
+export interface SeasonSummary extends Totals {
+  season: string;
+  teams: string[];
+  ageAtStart: number;
+}
+
+/** Gộp các dòng theo mùa, sắp xếp theo thời gian. */
+export function bySeason(p: Player, rows: SeasonRow[]): SeasonSummary[] {
+  const groups = new Map<string, SeasonRow[]>();
+  for (const r of rows) groups.set(r.season, [...(groups.get(r.season) ?? []), r]);
+  return [...groups.entries()]
+    .map(([season, rs]) => ({
+      ...aggregate(rs),
+      season,
+      teams: [...new Set(rs.map((r) => r.team))],
+      ageAtStart: ageAt(p.birthDate, seasonStart(season)),
+    }))
+    .sort((x, y) => seasonStart(x.season).getTime() - seasonStart(y.season).getTime() || x.season.localeCompare(y.season));
+}
+
+export interface CumulativePoint {
+  /** Tuổi (số thực) tại thời điểm kết thúc giai đoạn */
+  age: number;
+  goals: number;
+  /** Nhãn mùa đóng góp vào điểm này (để hiện tooltip) */
+  season: string;
+}
+
+/**
+ * Số bàn thắng cộng dồn theo tuổi. Mỗi dòng được tính vào thời điểm kết thúc mùa của nó.
+ * Mùa CLB (2019-2020) và năm đội tuyển (2019) đan xen nên sắp theo ngày kết thúc.
+ */
+export function cumulativeGoalsByAge(p: Player, rows: SeasonRow[], now: Date = new Date()): CumulativePoint[] {
+  const events = rows
+    .map((r) => {
+      const end = seasonEnd(r.season);
+      return { date: end > now ? now : end, goals: r.goals, season: r.season };
+    })
+    .sort((x, y) => x.date.getTime() - y.date.getTime());
+  const points: CumulativePoint[] = [];
+  let total = 0;
+  for (const e of events) {
+    total += e.goals;
+    const age = ageAt(p.birthDate, e.date);
+    const last = points[points.length - 1];
+    if (last && Math.abs(last.age - age) < 1e-6) {
+      last.goals = total;
+      if (!last.season.split(' · ').includes(e.season)) last.season += ' · ' + e.season;
+    } else {
+      points.push({ age, goals: total, season: e.season });
+    }
+  }
+  if (points.length) {
+    const firstStart = Math.min(...rows.map((r) => ageAt(p.birthDate, seasonStart(r.season))));
+    points.unshift({ age: firstStart, goals: 0, season: '' });
+  }
+  return points;
+}

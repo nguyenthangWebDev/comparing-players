@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import CompareView from '../../components/CompareView';
+import { getPlayers, BUILD_DATE } from '../../lib/data';
+import { allPairs, pairSlug } from '../../lib/pairs';
+import { DEFAULT_FILTER, aggregate, filterRows } from '../../lib/stats';
+import { formatDate, t } from '../../i18n';
+import type { Player } from '../../lib/schema';
+
+export async function getStaticPaths() {
+  const players = await getPlayers();
+  const bySlug = new Map(players.map((p) => [p.slug, p]));
+  // Giai đoạn đầu: sinh sẵn MỌI cặp. Khi số cầu thủ lớn, chỉ sinh cặp phổ biến
+  // và render theo yêu cầu cho phần còn lại (xem docs/DESIGN.md §6).
+  return allPairs(players.map((p) => p.slug)).map(([a, b]) => ({
+    params: { pair: pairSlug(a, b) },
+    props: { a: bySlug.get(a)!, b: bySlug.get(b)! },
+  }));
+}
+
+const { a, b } = Astro.props as { a: Player; b: Player };
+const ta = aggregate(filterRows(a, DEFAULT_FILTER));
+const tb = aggregate(filterRows(b, DEFAULT_FILTER));
+const title = `${a.name} vs ${b.name} — so sánh bàn thắng, kiến tạo & thống kê`;
+const description =
+  `${a.name}: ${ta.goals} bàn, ${ta.assists} kiến tạo trong ${ta.apps} trận. ` +
+  `${b.name}: ${tb.goals} bàn, ${tb.assists} kiến tạo trong ${tb.apps} trận. So sánh theo giải, theo mùa và ở cùng độ tuổi.`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: title,
+  description,
+  about: [a, b].map((p) => ({ '@type': 'Person', name: p.fullName, birthDate: p.birthDate, nationality: p.nationality })),
+};
+const demo = [a, b].some((p) => p.dataSource.type === 'demo');
+const updated = [a.dataSource.updatedAt, b.dataSource.updatedAt].sort()[0];
+---
+<Base title={title} description={description} jsonLd={jsonLd}>
+  <div class="stack">
+    <h1 class="sr-only">{a.name} vs {b.name}</h1>
+    {demo && <p class="banner">⚠ {t('data.demo')}</p>}
+    <CompareView client:load a={a} b={b} nowIso={BUILD_DATE} />
+    <p class="muted small">{t('data.updated', { date: formatDate(updated) })}</p>
+  </div>
+</Base>

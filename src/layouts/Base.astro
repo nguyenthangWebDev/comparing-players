@@ -1,0 +1,66 @@
+---
+import '../styles/global.css';
+import { t } from '../i18n';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Dữ liệu có cấu trúc schema.org (JSON-LD) */
+  jsonLd?: Record<string, unknown>;
+}
+const { title, description, jsonLd } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t('site.name')} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <script is:inline>
+      // Áp chủ đề đã lưu trước khi vẽ trang để tránh nháy màu
+      try { const th = localStorage.getItem('theme'); if (th) document.documentElement.dataset.theme = th; } catch {}
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="/">⚽ {t('site.name')}</a>
+        <nav aria-label="Chính">
+          <a href="/players/" aria-current={path.startsWith('/players') ? 'page' : undefined}>{t('nav.players')}</a>
+          <a href="/about/" aria-current={path.startsWith('/about') ? 'page' : undefined}>{t('nav.about')}</a>
+        </nav>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Đổi giao diện sáng/tối">◐</button>
+      </div>
+    </header>
+    <main class="container">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>{t('data.disclaimer')}</p>
+      </div>
+    </footer>
+    <script>
+      const root = document.documentElement;
+      document.getElementById('theme-toggle')?.addEventListener('click', () => {
+        const dark = root.dataset.theme
+          ? root.dataset.theme === 'dark'
+          : matchMedia('(prefers-color-scheme: dark)').matches;
+        root.dataset.theme = dark ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+      });
+    </script>
+  </body>
+</html>

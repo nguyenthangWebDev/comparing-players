@@ -1,0 +1,24 @@
+{
+  "name": "comparing-players",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro sync && tsc --noEmit",
+    "test": "vitest run",
+    "data:demo": "node scripts/generate-demo-data.mjs"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^6.1.6",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^6.4.8",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

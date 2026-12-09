@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import PlayerPicker from '../components/PlayerPicker';
+import { getPlayers } from '../lib/data';
+import { allPairs, pairSlug } from '../lib/pairs';
+import { t } from '../i18n';
+
+const players = await getPlayers();
+const bySlug = new Map(players.map((p) => [p.slug, p]));
+const pairs = allPairs(players.map((p) => p.slug));
+const options = players.map(({ slug, name, currentTeam }) => ({ slug, name, currentTeam }));
+const hasDemo = players.some((p) => p.dataSource.type === 'demo');
+---
+<Base title={`${t('site.name')} — so sánh thống kê 2 cầu thủ bất kỳ`} description={t('site.tagline')}>
+  <section class="hero stack">
+    <h1>{t('site.tagline')}</h1>
+    {hasDemo && <p class="banner">⚠ {t('data.demo')}</p>}
+    <PlayerPicker client:load players={options} left={players[0].slug} right={players[1].slug} />
+  </section>
+
+  <section class="stack" style="margin-top:32px">
+    <h2>{t('home.popular')}</h2>
+    <div class="grid">
+      {pairs.map(([x, y]) => (
+        <a class="card pair-link" href={`/compare/${pairSlug(x, y)}/`}>
+          <span class="dot dot-a" />{bySlug.get(x)!.name}
+          <span class="muted">vs</span>
+          <span class="dot dot-b" />{bySlug.get(y)!.name}
+        </a>
+      ))}
+    </div>
+  </section>
+</Base>
