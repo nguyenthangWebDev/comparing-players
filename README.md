@@ -34,7 +34,8 @@ Các trang so sánh với mọi cầu thủ khác sẽ tự sinh.
 - Workflow `.github/workflows/daily-update.yml` chạy lúc 04:23 UTC mỗi ngày (cần nằm trên nhánh mặc định), hoặc bấm chạy tay trong tab Actions.
 - Trận bất thường bị giữ trong `pipeline/review/pending.json`; duyệt bằng `npm run data:update -- --approve <mã trận>`.
 - Sửa số liệu sai của nguồn: thêm vào `src/data/overrides.json`.
-- Dùng nguồn thật: đặt biến `DATA_PROVIDER=api-football` và secret `API_FOOTBALL_KEY` trong Settings → Secrets and variables → Actions (bộ chuyển đổi hiện là khung, cần kiểm tra với API thật).
+- Dùng nguồn thật API-Football: hướng dẫn đăng ký và cấu hình ở [`docs/API-FOOTBALL.md`](docs/API-FOOTBALL.md).
+  Công cụ tra mã / thêm cầu thủ: `npm run api-football -- help`.
 
 ## Thêm ngôn ngữ
 Tạo `src/i18n/<mã>.ts` theo kiểu `Dict` (thiếu khóa là báo lỗi), thêm mã vào `LOCALES` trong `src/i18n/index.ts`.

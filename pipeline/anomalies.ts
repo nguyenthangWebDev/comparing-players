@@ -25,5 +25,8 @@ export function findAnomalies(player: Player, m: Match, today: string): string[]
   } else if (m.team !== player.nationality) {
     reasons.push(`đội tuyển "${m.team}" khác quốc tịch "${player.nationality}"`);
   }
+  // Giải chưa từng có với cầu thủ này: loại giải có thể bị đoán sai → để người xem trước.
+  const knownComp = player.seasons.some((r) => r.teamType === m.teamType && r.competition === m.competition);
+  if (!knownComp) reasons.push(`giải mới "${m.competition}" (xếp loại ${m.competitionType}) — kiểm tra loại giải`);
   return reasons;
 }

@@ -5,6 +5,8 @@ export interface FetchRequest {
   /** Khoảng ngày (UTC, gồm cả hai đầu) cần lấy các trận ĐÃ KẾT THÚC. */
   since: string;
   until: string;
+  /** Báo điều cần người xem (không phải lỗi): giải chưa ánh xạ, thiếu mã... */
+  warn?: (msg: string) => void;
 }
 
 /**

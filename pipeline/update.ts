@@ -57,7 +57,10 @@ async function main() {
   const approveIds = new Set((args.approve ?? '').split(',').map((s) => s.trim()).filter(Boolean));
 
   // 1. Lấy trận từ nhà cung cấp
-  const fetched = since <= until ? await provider.fetchMatches({ players, since, until }) : new Map<string, unknown[]>();
+  const warnings: string[] = [];
+  const fetched = since <= until
+    ? await provider.fetchMatches({ players, since, until, warn: (w) => warnings.push(w) })
+    : new Map<string, unknown[]>();
   console.log(`Nguồn: ${provider.name} · khoảng: ${since} → ${until}${since > until ? ' (không có ngày mới)' : ''}`);
 
   const incoming = new Map<string, Match[]>();
@@ -125,12 +128,14 @@ async function main() {
   console.log(`Đang chờ duyệt: ${held.length} (mới: ${newlyHeld.length})`);
   const gh = !!process.env.GITHUB_ACTIONS;
   for (const h of newlyHeld) console.log(`${gh ? '::warning::' : '  ⚠ '}Giữ lại ${h.match.id}: ${h.reasons.join('; ')}`);
+  for (const w of warnings) console.log(`${gh ? '::warning::' : '  ⚠ '}${w}`);
   for (const e of errors) console.log(`${gh ? '::error::' : '  ✗ '}${e}`);
   if (process.env.GITHUB_STEP_SUMMARY) {
     appendFileSync(process.env.GITHUB_STEP_SUMMARY, [
       `### Cập nhật dữ liệu ${today}`,
       `Nguồn **${provider.name}**, ${since} → ${until}. Cầu thủ thay đổi: **${changedPlayers}**.`,
       ...summary.map((s) => `- ${s}`),
+      warnings.length ? `\n**Lưu ý:**\n${warnings.map((w) => `- ${w}`).join('\n')}` : '',
       held.length ? `\n**${held.length} trận đang chờ duyệt** — xem \`${PENDING_FILE}\`, duyệt bằng \`npm run data:update -- --approve <id>\`.` : '',
       errors.length ? `\n**Lỗi:**\n${errors.map((e) => `- ${e}`).join('\n')}` : '',
     ].join('\n') + '\n');

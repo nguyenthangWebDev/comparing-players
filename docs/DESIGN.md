@@ -42,7 +42,7 @@ src/
 pipeline/
   update.ts               Chạy cập nhật: lấy → kiểm tra → giữ bất thường → cộng dồn → ghi
   merge.ts, anomalies.ts  Logic thuần, có test
-  providers/              demo (giả lập), api-football (khung), thêm nguồn mới ở đây
+  providers/              demo (giả lập), api-football/ (client, ánh xạ, provider), thêm nguồn mới ở đây
   review/pending.json     Trận bị giữ chờ duyệt
 .github/workflows/        ci.yml (test + build), daily-update.yml (cron hằng ngày)
 ```
@@ -101,8 +101,9 @@ GitHub Actions cron 04:23 UTC
 ```
 
 - Đổi nguồn: đặt biến `DATA_PROVIDER` (Settings → Secrets and variables → Actions), thêm secret API key.
-- `providers/api-football.ts` là **khung chưa chạy thử với API thật**: cần kiểm tra endpoint, ánh xạ mã giải,
-  giới hạn request và điều khoản hiển thị lại dữ liệu trước khi dùng.
+- `providers/api-football/` đã hoàn thiện và có test với phản hồi mẫu; **chưa chạy với key thật**.
+  Đăng ký, cấu hình và giới hạn của gói Free: xem `docs/API-FOOTBALL.md`.
+- Giải chưa từng có với cầu thủ (có thể bị xếp loại sai) luôn bị giữ chờ duyệt.
 - Lịch chạy chỉ hoạt động khi workflow nằm trên nhánh mặc định.
 
 ## 4. Quy ước tính toán

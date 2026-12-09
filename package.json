@@ -11,7 +11,8 @@
     "test": "vitest run",
     "data:demo": "node scripts/generate-demo-data.mjs",
     "build:preview": "node scripts/build-preview.mjs",
-    "data:update": "tsx pipeline/update.ts"
+    "data:update": "tsx pipeline/update.ts",
+    "api-football": "tsx pipeline/api-football.ts"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.6",

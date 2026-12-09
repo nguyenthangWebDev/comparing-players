@@ -33,6 +33,10 @@ jobs:
       #   biến DATA_PROVIDER = demo | api-football,  secret API_FOOTBALL_KEY
       DATA_PROVIDER: ${{ vars.DATA_PROVIDER || 'demo' }}
       API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+      # Gói Free: đặt biến API_FOOTBALL_SEASONS = 2022-2024 (gói Free không có mùa hiện tại,
+      # nên lịch chạy hằng ngày chỉ có ý nghĩa với gói trả phí — xem docs/API-FOOTBALL.md).
+      API_FOOTBALL_SEASONS: ${{ vars.API_FOOTBALL_SEASONS }}
+      API_FOOTBALL_MAX_REQUESTS: ${{ vars.API_FOOTBALL_MAX_REQUESTS || '90' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

@@ -64,6 +64,7 @@ describe('findAnomalies', () => {
     expect(findAnomalies(base, m({ date: '2026-12-20' }), '2026-12-09')).toHaveLength(1);
     expect(findAnomalies(base, m({ team: 'Club Z' }), '2026-12-09')[0]).toMatch(/đội mới/);
     expect(findAnomalies(base, m({ season: '2026' }), '2026-12-09')[0]).toMatch(/định dạng mùa/);
+    expect(findAnomalies(base, m({ competition: 'Copa Nueva', competitionType: 'domestic_cup' }), '2026-12-09')[0]).toMatch(/giải mới/);
     expect(findAnomalies(base, m({ teamType: 'national', team: 'BR', competitionType: 'intl_qualifier' }), '2026-12-09')[0]).toMatch(/quốc tịch/);
   });
 });
