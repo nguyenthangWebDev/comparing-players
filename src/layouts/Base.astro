@@ -2,6 +2,8 @@
 import '../styles/global.css';
 import { LOCALES, LOCALE_TAG, useTranslations, type Lang } from '../i18n';
 import { href, localeHref, stripLocale, RELATIVE_LINKS } from '../lib/paths';
+import { getPlayers, getFeatured, META } from '../lib/data';
+import { compareHref } from '../lib/pairs';
 
 interface Props {
   lang: Lang;
@@ -11,15 +13,19 @@ interface Props {
   jsonLd?: Record<string, unknown>;
 }
 const { lang, title, description, jsonLd } = Astro.props;
-const { t } = useTranslations(lang);
+const tr = useTranslations(lang);
+const { t } = tr;
 const site = Astro.site ?? Astro.url;
 /** Đường dẫn không có tiền tố ngôn ngữ, ví dụ "/compare/a-vs-b/" */
 const logical = stripLocale(Astro.url.pathname, LOCALES);
 const canonical = new URL(`/${lang}${logical}`, site).href;
 const depth = Astro.url.pathname.split('/').filter(Boolean).length;
+const [[fa, fb]] = getFeatured(await getPlayers());
 const navItems = [
-  { path: '/players/', label: t('nav.players') },
-  { path: '/about/', label: t('nav.about') },
+  { path: '/', label: t('nav.home'), current: logical === '/' },
+  { path: '/players/', label: t('nav.players'), current: logical.startsWith('/players/') },
+  { path: compareHref(fa.slug, fb.slug), label: t('nav.compare'), current: logical.startsWith('/compare/') },
+  { path: '/about/', label: t('nav.about'), current: logical.startsWith('/about/') },
 ];
 ---
 <!doctype html>
@@ -53,51 +59,53 @@ const navItems = [
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <script is:inline>
       // Áp chủ đề đã lưu trước khi vẽ trang để tránh nháy màu
-      try { const th = localStorage.getItem('theme'); if (th) document.documentElement.dataset.theme = th; } catch {}
+      try { const th = localStorage.getItem('theme'); if (th === 'light') document.documentElement.dataset.theme = th; } catch {}
     </script>
   </head>
   <body>
     <header class="site-header">
-      <div class="container">
+      <div class="wrap">
         <a class="brand" href={localeHref(lang, '/')}>
-          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--series-a)"/><path d="M16 1a15 15 0 0 1 0 30z" fill="var(--series-b)"/></svg>
-          {t('site.name')}
+          <span class="brand-mark" aria-hidden="true"><i /><i /></span>
+          <span class="brand-name">{t('site.name')}</span>
+          <span class="brand-tag">{t('site.tagline')}</span>
         </a>
-        <nav aria-label={t('nav.main')}>
+        <nav class="main-nav" aria-label={t('nav.main')}>
           {navItems.map((n) => (
-            <a href={localeHref(lang, n.path)} aria-current={logical.startsWith(n.path) ? 'page' : undefined}>{n.label}</a>
+            <a href={localeHref(lang, n.path)} aria-current={n.current ? 'page' : undefined}>{n.label}</a>
           ))}
         </nav>
-        <div class="lang-switch" role="group" aria-label={t('nav.language')}>
-          {LOCALES.map((l) => (
-            <a href={localeHref(l, logical)} hreflang={l} lang={l} data-lang={l}
-               aria-current={l === lang ? 'true' : undefined} title={useTranslations(l).t('lang.name')}>{l.toUpperCase()}</a>
-          ))}
+        <div class="header-tools">
+          <span class="pill updated-pill num" title={t('data.updated', { date: tr.dateTime(META.lastUpdated) })}>
+            <span class="dot dot-live" aria-hidden="true" /> {tr.numericDate(META.lastUpdated)}
+          </span>
+          <div class="lang-switch" role="group" aria-label={t('nav.language')}>
+            {LOCALES.map((l) => (
+              <a href={localeHref(l, logical)} hreflang={l} lang={l} data-lang={l}
+                 aria-current={l === lang ? 'true' : undefined} title={useTranslations(l).t('lang.name')}>{l.toUpperCase()}</a>
+            ))}
+          </div>
+          <button class="theme-toggle" type="button" id="theme-toggle" aria-label={t('theme.toggle')} title={t('theme.toggle')}>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+          </button>
         </div>
-        <button class="theme-toggle" type="button" id="theme-toggle" aria-label={t('theme.toggle')} title={t('theme.toggle')}>
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
-        </button>
       </div>
     </header>
-    <main>
-      <slot name="band" />
-      <div class="container">
-        <slot />
-      </div>
+    <main class="wrap page-main">
+      <slot />
     </main>
     <footer class="site-footer">
-      <div class="container">
-        <p>{t('data.disclaimer')}</p>
+      <div class="wrap">
+        <span>{t('site.name')} · {t('footer.about')}</span>
+        <span>{t('data.disclaimer')}</span>
       </div>
     </footer>
     <script>
       const root = document.documentElement;
       document.getElementById('theme-toggle')?.addEventListener('click', () => {
-        const dark = root.dataset.theme
-          ? root.dataset.theme === 'dark'
-          : matchMedia('(prefers-color-scheme: dark)').matches;
-        root.dataset.theme = dark ? 'light' : 'dark';
-        try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+        const light = root.dataset.theme === 'light';
+        if (light) delete root.dataset.theme; else root.dataset.theme = 'light';
+        try { localStorage.setItem('theme', light ? 'dark' : 'light'); } catch {}
       });
       // Nhớ ngôn ngữ người dùng chọn để trang gốc "/" chuyển đúng lần sau
       document.querySelectorAll<HTMLAnchorElement>('.lang-switch a').forEach((a) =>

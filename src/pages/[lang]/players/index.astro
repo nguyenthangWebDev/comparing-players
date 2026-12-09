@@ -1,9 +1,8 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { getPlayers, BUILD_DATE } from '../../../lib/data';
-import { DEFAULT_FILTER, aggregate, currentAge, filterRows } from '../../../lib/stats';
-import { localeHref } from '../../../lib/paths';
-import { initials } from '../../../lib/search';
+import PlayerGrid, { type PlayerCard, type PosGroup } from '../../../components/PlayerGrid';
+import { getPlayers, getFeatured } from '../../../lib/data';
+import { DEFAULT_FILTER, aggregate, filterRows } from '../../../lib/stats';
 import { useTranslations, type Lang } from '../../../i18n';
 import { langPaths } from '../../../lib/i18n-paths';
 
@@ -12,26 +11,28 @@ const lang = Astro.params.lang as Lang;
 const tr = useTranslations(lang);
 const { t } = tr;
 const players = await getPlayers();
-const now = new Date(BUILD_DATE);
+const [[fa, fb]] = getFeatured(players);
+const GROUP: Record<string, PosGroup> = { GK: 'gk', CB: 'df', FB: 'df', DM: 'mf', CM: 'mf', AM: 'mf', W: 'fw', FW: 'fw', ST: 'fw' };
+const cards: PlayerCard[] = players
+  .map((p) => {
+    const tot = aggregate(filterRows(p, DEFAULT_FILTER));
+    return {
+      slug: p.slug, name: p.name, team: p.currentTeam, country: tr.country(p.nationality), position: tr.position(p.position),
+      group: GROUP[p.position], goals: tot.goals, assists: tot.assists, apps: tot.apps,
+    };
+  })
+  .sort((x, y) => Number(y.slug === fa.slug) - Number(x.slug === fa.slug) || Number(y.slug === fb.slug) - Number(x.slug === fb.slug) || y.goals - x.goals);
 ---
 <Base lang={lang} title={t('seo.players.title')} description={t('seo.players.desc')}>
-  <div class="page stack">
-    <h1>{t('nav.players')}</h1>
-    <div class="grid">
-      {players.map((p) => {
-        const tot = aggregate(filterRows(p, DEFAULT_FILTER));
-        return (
-          <a class="card player-card" href={localeHref(lang, `/players/${p.slug}/`)}>
-            <span class="avatar avatar-lg" aria-hidden="true">{initials(p.name)}</span>
-            <span>
-              <strong>{p.name}</strong>
-              <span class="muted small block">{t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {tr.country(p.nationality)}</span>
-              <span class="muted small block">{p.currentTeam}</span>
-              <span class="num small block player-card-stats">{tr.tn('unit.goals', tot.goals)} · {tr.tn('unit.assists', tot.assists)} · {tr.tn('unit.apps', tot.apps)}</span>
-            </span>
-          </a>
-        );
-      })}
+  {players.some((p) => p.dataSource.type === 'demo') && <p class="banner">⚠ {t('data.demo')}</p>}
+  <PlayerGrid client:load cards={cards} lang={lang} preselect={[fa.slug, fb.slug]}>
+    <div class="row wrap-row between gap-md" style="align-items:flex-end">
+      <div class="col gap-xs">
+        <span class="t-label-sm upper c-live">{t('players.kicker')}</span>
+        <h1 id="players-heading" class="t-display">{t('nav.players')}</h1>
+        <p class="t-body-md muted">{t('players.intro')}</p>
+      </div>
+      <span class="pill num" style="cursor:default">{tr.tn('players.count', players.length)}</span>
     </div>
-  </div>
+  </PlayerGrid>
 </Base>

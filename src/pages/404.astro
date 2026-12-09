@@ -5,13 +5,13 @@ import { localeHref } from '../lib/paths';
 const { t } = useTranslations(DEFAULT_LANG);
 ---
 <Base lang={DEFAULT_LANG} title={t('notFound.title')} description={t('notFound.title')}>
-  <section class="stack" style="padding:48px 0">
+  <section class="tile col gap-xl">
     {LOCALES.map((l) => {
       const tr = useTranslations(l);
       return (
         <div lang={l}>
-          <h1 style="font-size:1.5rem">404 — {tr.t('notFound.title')}</h1>
-          <p><a href={localeHref(l, '/')}>{tr.t('notFound.back')}</a></p>
+          <h1 class="t-hl-lg">404 — {tr.t('notFound.title')}</h1>
+          <p class="t-body-md"><a class="c-a" href={localeHref(l, '/')}>{tr.t('notFound.back')}</a></p>
         </div>
       );
     })}

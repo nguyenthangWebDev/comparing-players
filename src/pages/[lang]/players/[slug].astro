@@ -5,7 +5,9 @@ import { getPlayers, BUILD_DATE } from '../../../lib/data';
 import { compareHref } from '../../../lib/pairs';
 import { localeHref } from '../../../lib/paths';
 import { initials } from '../../../lib/search';
-import { DEFAULT_FILTER, aggregate, currentAge, filterRows } from '../../../lib/stats';
+import { DEFAULT_FILTER, aggregate, currentAge, filterRows, formatValue } from '../../../lib/stats';
+import { getFeatured } from '../../../lib/data';
+import { clubNationalSplit, clubSpells, bestRateSeason } from '../../../lib/insights';
 import { LOCALES, useTranslations, type Lang } from '../../../i18n';
 import type { Player } from '../../../lib/schema';
 
@@ -21,54 +23,144 @@ const tr = useTranslations(lang);
 const { t } = tr;
 const { player: p, others } = Astro.props as { player: Player; others: Player[] };
 const now = new Date(BUILD_DATE);
-const clubRows = filterRows(p, { ...DEFAULT_FILTER, scope: 'club' });
+const allRows = filterRows(p, DEFAULT_FILTER);
 const natRows = filterRows(p, { ...DEFAULT_FILTER, scope: 'national' });
-const tot = aggregate(filterRows(p, DEFAULT_FILTER));
+const tot = aggregate(allRows);
 const title = t('seo.player.title', { name: p.name });
 const description = t('seo.player.desc', {
   name: p.fullName, position: tr.position(p.position), team: p.currentTeam,
   goals: tr.num(tot.goals), assists: tr.num(tot.assists), apps: tr.num(tot.apps),
 });
 const jsonLd = { '@context': 'https://schema.org', '@type': 'Person', name: p.fullName, birthDate: p.birthDate, nationality: p.nationality };
-const tiles: [string, number][] = [
-  [t('metric.goals'), tot.goals],
-  [t('metric.assists'), tot.assists],
-  [t('metric.apps'), tot.apps],
-  [t('metric.hatTricks'), tot.hatTricks],
-];
+
+// Đối thủ gợi ý: người cùng cặp nổi bật, nếu không thì người ghi nhiều bàn nhất còn lại
+const all = [p, ...others];
+const pairMate = getFeatured(all).map(([x, y]) => (x.slug === p.slug ? y : y.slug === p.slug ? x : null)).find(Boolean);
+const rival = pairMate ?? [...others].sort((x, y) => aggregate(filterRows(y, DEFAULT_FILTER)).goals - aggregate(filterRows(x, DEFAULT_FILTER)).goals)[0];
+
+const pctFmt = (x: number) => tr.num(x, { style: 'percent', maximumFractionDigits: 0 });
+const tiles = (['goals', 'assists', 'apps'] as const).map((k) => ({ k, ...clubNationalSplit(p, k) }));
+const rate = tot.minutes ? ((tot.goals + tot.assists) * 90) / tot.minutes : 0;
+const bestRate = bestRateSeason(p);
+const spells = clubSpells(p);
+const clubTot = spells.reduce((s, x) => ({ apps: s.apps + x.apps, goals: s.goals + x.goals, assists: s.assists + x.assists }), { apps: 0, goals: 0, assists: 0 });
+const maxSpellGoals = Math.max(...spells.map((x) => x.goals), 1);
+const natComps = [...natRows.reduce((m, r) => {
+  const cur = m.get(r.competition) ?? { competition: r.competition, type: r.competitionType, apps: 0, goals: 0, assists: 0, from: r.season, to: r.season };
+  cur.apps += r.apps; cur.goals += r.goals; cur.assists += r.assists;
+  if (r.season < cur.from) cur.from = r.season;
+  if (r.season > cur.to) cur.to = r.season;
+  return m.set(r.competition, cur);
+}, new Map<string, { competition: string; type: string; apps: number; goals: number; assists: number; from: string; to: string }>()).values()].sort((x, y) => y.goals - x.goals);
+const natTot = aggregate(natRows);
 ---
 <Base lang={lang} title={title} description={description} jsonLd={jsonLd}>
-  <div class="stack page">
-    {p.dataSource.type === 'demo' && <p class="banner">⚠ {t('data.demo')}</p>}
-    <header class="player-head">
-      <span class="avatar avatar-xl" aria-hidden="true">{initials(p.name)}</span>
-      <div>
-        <h1>{p.name}</h1>
-        <p class="muted">{p.fullName} · {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam} · {tr.country(p.nationality)}</p>
-      </div>
-    </header>
+  {p.dataSource.type === 'demo' && <p class="banner">⚠ {t('data.demo')}</p>}
 
-    <div class="grid tiles">
-      {tiles.map(([label, v]) => (
-        <div class="card"><div class="muted small">{label}</div><div class="num tile-value">{tr.num(v)}</div></div>
-      ))}
+  <section aria-label={t('player.profile')} class="tile row wrap-row between gap-lg">
+    <div class="row gap-lg" style="min-width:0">
+      <span class="av av-xl av-primary" aria-hidden="true">{initials(p.name)}</span>
+      <div class="col gap-xs" style="min-width:0">
+        <div class="row wrap-row gap-sm">
+          <span class="t-label-sm upper muted">{t('player.kicker', { position: tr.position(p.position) })}</span>
+          <span class="pill pill-sm" style="cursor:default"><span class="dot dot-live" aria-hidden="true" /> {tr.tn('player.seasons', tot.seasons)}</span>
+        </div>
+        <h1 class="t-display">{p.name}</h1>
+        <p class="t-body-md muted num">{p.fullName} · {t('unit.age', { n: currentAge(p, now) })} · {p.currentTeam} · {tr.country(p.nationality)}</p>
+      </div>
     </div>
+    {rival && <a class="btn btn-primary btn-round" href={localeHref(lang, compareHref(p.slug, rival.slug))}>{t('player.compareVs', { name: rival.name })} →</a>}
+  </section>
 
-    <section class="card">
-      <h2>{t('player.compareWith')}</h2>
-      <div class="chips">
-        {others.map((o) => <a class="btn" href={localeHref(lang, compareHref(p.slug, o.slug))}>{o.name}</a>)}
+  <section aria-label={t('player.career')} class="bento num" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px">
+    {tiles.map((x) => (
+      <article class="tile tile-md col gap-xs">
+        <span class="t-label-md muted">{t(`metric.${x.k}`)}</span>
+        <span class={`t-display ${x.k === 'goals' ? 'c-a' : ''}`}>{tr.num(x.total)}</span>
+        <div class="split" style="margin:4px 0" aria-hidden="true">
+          <i class="fill-a" style={`width:${x.clubShare * 100}%`} /><i class="fill-a soft" style={`width:${(1 - x.clubShare) * 100}%`} />
+        </div>
+        <span class="t-body-sm muted">{t('player.split', { club: tr.num(x.club), pct: pctFmt(x.clubShare), nat: tr.num(x.national) })}</span>
+      </article>
+    ))}
+    <article class="tile tile-md col gap-xs">
+      <span class="t-label-md muted">{t('metric.gaPer90')}</span>
+      <span class="t-display">{formatValue(rate, 'dec2', tr.tag)}</span>
+      <div class="hbar" style="margin:4px 0" aria-hidden="true"><i class="fill-live" style={`width:${Math.min(rate / 1.5, 1) * 100}%`} /></div>
+      <span class="t-body-sm muted">{bestRate ? t('player.bestRate', { v: formatValue(bestRate.value, 'dec2', tr.tag), season: bestRate.season }) : '—'}</span>
+    </article>
+  </section>
+
+  <section aria-labelledby="club-heading" class="tile tile-flush">
+    <header class="tile-head">
+      <h2 id="club-heading" class="t-hl-md">{t('player.byClub')}</h2>
+      <span class="t-label-md muted num">{tr.tn('unit.goals', clubTot.goals)} · {tr.tn('unit.assists', clubTot.assists)}</span>
+    </header>
+    <div class="table-scroll">
+      <table class="tbl">
+        <thead><tr>
+          <th scope="col">{t('table.club')}</th><th scope="col">{t('player.period')}</th>
+          <th scope="col" class="r">{t('table.apps')}</th><th scope="col" class="r">{t('table.goals')}</th>
+          <th scope="col">{t('player.share')}</th><th scope="col" class="r">{t('table.assists')}</th>
+        </tr></thead>
+        <tbody>
+          {spells.map((x) => (
+            <tr>
+              <td class="fw-500">{x.team}</td>
+              <td class="muted">{x.from} – {x.current ? t('player.present') : x.to}</td>
+              <td class="r fw-600">{tr.num(x.apps)}</td>
+              <td class="r t-hl-sm c-a">{tr.num(x.goals)}</td>
+              <td class="bar-cell"><div class="hbar hbar-8" aria-hidden="true"><i class="fill-a" style={`width:${(x.goals / maxSpellGoals) * 100}%`} /></div></td>
+              <td class="r fw-600">{tr.num(x.assists)}</td>
+            </tr>
+          ))}
+        </tbody>
+        <tfoot><tr>
+          <td colspan="2">{t('player.clubTotal')}</td><td class="r">{tr.num(clubTot.apps)}</td><td class="r">{tr.num(clubTot.goals)}</td>
+          <td class="muted">100%</td><td class="r">{tr.num(clubTot.assists)}</td>
+        </tr></tfoot>
+      </table>
+    </div>
+  </section>
+
+  {natRows.length > 0 && (
+    <section aria-labelledby="nat-heading" class="tile tile-flush">
+      <header class="tile-head">
+        <h2 id="nat-heading" class="t-hl-md">{t('player.national')} · {tr.country(p.nationality)}</h2>
+        <span class="t-label-md muted num">{tr.tn('unit.goals', natTot.goals)} · {tr.tn('unit.apps', natTot.apps)}</span>
+      </header>
+      <div class="table-scroll">
+        <table class="tbl">
+          <thead><tr>
+            <th scope="col">{t('table.competition')}</th><th scope="col">{t('player.period')}</th>
+            <th scope="col" class="r">{t('table.apps')}</th><th scope="col" class="r">{t('table.goals')}</th><th scope="col" class="r">{t('table.assists')}</th>
+          </tr></thead>
+          <tbody>
+            {natComps.map((x) => (
+              <tr>
+                <td class="fw-500">{x.competition}</td>
+                <td class="muted">{x.from === x.to ? x.from : `${x.from} – ${x.to}`}</td>
+                <td class="r fw-600">{tr.num(x.apps)}</td>
+                <td class="r t-hl-sm c-a">{tr.num(x.goals)}</td>
+                <td class="r fw-600">{tr.num(x.assists)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
     </section>
+  )}
 
-    <section class="card">
-      <h2>{t('player.club')}</h2>
-      <SeasonTable player={p} rows={clubRows} lang={lang} />
-    </section>
-    <section class="card">
-      <h2>{t('player.national')} · {tr.country(p.nationality)}</h2>
-      <SeasonTable player={p} rows={natRows} lang={lang} />
-    </section>
-    <p class="muted small">{t('data.updated', { date: tr.date(p.dataSource.updatedAt) })}</p>
-  </div>
+  <section aria-labelledby="seasons-heading" class="tile tile-flush">
+    <header class="tile-head"><h2 id="seasons-heading" class="t-hl-md">{t('compare.seasons')}</h2></header>
+    <SeasonTable player={p} rows={allRows} lang={lang} />
+  </section>
+
+  <section class="tile tile-md col gap-md" aria-labelledby="cmp-heading">
+    <h2 id="cmp-heading" class="t-hl-sm">{t('player.compareWith')}</h2>
+    <div class="row wrap-row gap-xs">
+      {others.map((o) => <a class="pill" href={localeHref(lang, compareHref(p.slug, o.slug))}>{o.name}</a>)}
+    </div>
+  </section>
+  <p class="t-body-sm muted">{t('data.updated', { date: tr.date(p.dataSource.updatedAt) })}</p>
 </Base>

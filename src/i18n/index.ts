@@ -51,6 +51,9 @@ export function useTranslations(lang: Lang) {
     /** Ngày ngắn không có năm: "5 thg 12", "5 Dec", "5 dic" */
     shortDate: (iso: string) => new Date(iso + 'T00:00:00Z')
       .toLocaleDateString(tag, { timeZone: 'UTC', day: 'numeric', month: 'short' }),
+    /** Ngày dạng số: 09/12/2026 */
+    numericDate: (iso: string) => new Date(iso.length === 10 ? iso + 'T00:00:00Z' : iso)
+      .toLocaleDateString(tag, { timeZone: 'UTC', day: '2-digit', month: '2-digit', year: 'numeric' }),
     dateTime: (iso: string) => new Date(iso)
       .toLocaleString(tag, { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) + ' UTC',
     /** Tên quốc gia/đội tuyển theo ngôn ngữ, từ mã ISO ("PT" → "Bồ Đào Nha"). */

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { Player } from '../lib/schema';
 import {
-  DEFAULT_FILTER, aggregate, compareTotals, cumulativeGoalsByAge, currentAge, filterRows,
+  DEFAULT_FILTER, aggregate, compareTotals, cumulativeGoalsByAge, currentAge, filterRows, formatValue,
   sameAgeLimit, type CompetitionPreset, type Scope, type StatsFilter,
 } from '../lib/stats';
 import { filterFromParams, filterToParams } from '../lib/url-state';
@@ -10,6 +10,8 @@ import { localeHref } from '../lib/paths';
 import MetricRow from './MetricRow';
 import CumulativeChart from './CumulativeChart';
 import SeasonTable from './SeasonTable';
+import { initials } from '../lib/search';
+import { bestRateSeason, bestSeason, clubNationalSplit } from '../lib/insights';
 
 interface Props {
   /** a, b theo thứ tự URL chuẩn; bên hiển thị có thể bị đảo bởi ?swap=1 */
@@ -35,8 +37,16 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
   // Đọc trạng thái từ URL sau khi hydrate (HTML tĩnh luôn là góc nhìn mặc định → tốt cho SEO).
   useEffect(() => {
     const params = new URLSearchParams(location.search);
-    setFilter(filterFromParams(params));
+    const f = filterFromParams(params);
+    // ?age=same (từ trang chủ): giới hạn theo tuổi của cầu thủ trẻ hơn
+    if (params.get('age') === 'same') {
+      f.maxAge = sameAgeLimit(a, b, now);
+      params.set('age', String(f.maxAge));
+      history.replaceState(null, '', location.pathname + '?' + params.toString() + location.hash);
+    }
+    setFilter(f);
     setSwapped(params.get('swap') === '1');
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }, []);
 
   const update = (patch: Partial<StatsFilter>) => {
@@ -44,7 +54,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
     setFilter(next);
     const params = filterToParams(next, new URLSearchParams(location.search));
     const qs = params.toString();
-    history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : ''));
+    history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
   };
 
   const [left, right] = swapped ? [b, a] : [a, b];
@@ -57,123 +67,240 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
   const winsA = decided.filter((c) => c.winner === 'a').length;
   const winsB = decided.filter((c) => c.winner === 'b').length;
 
+  const short: [string, string] = [initials(left.name), initials(right.name)];
+  const leader = winsA === winsB ? null : winsA > winsB ? { p: left, side: 'a', n: winsA } : { p: right, side: 'b', n: winsB };
+  const rate = comparison.find((c) => c.metric.key === 'gaPer90')!;
+  const ratePct = rate.a && rate.b && leader
+    ? tr.num(leader.side === 'a' ? rate.a / rate.b - 1 : rate.b / rate.a - 1, { style: 'percent', maximumFractionDigits: 0, signDisplay: 'always' })
+    : null;
+  const goalsSplit = (rows: typeof leftRows) => {
+    const club = rows.filter((r) => r.teamType === 'club').reduce((s, r) => s + r.goals, 0);
+    const nat = rows.filter((r) => r.teamType === 'national').reduce((s, r) => s + r.goals, 0);
+    return { club, nat, total: club + nat };
+  };
+  const pct = (x: number, total: number) => tr.num(total ? x / total : 0, { style: 'percent', maximumFractionDigits: 1 });
+  const swap = () => {
+    const params = new URLSearchParams(location.search);
+    if (swapped) params.delete('swap'); else params.set('swap', '1');
+    const qs = params.toString();
+    history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
+    setSwapped(!swapped);
+  };
+
   return (
-    <div class="compare stack">
-      <section class="heads" aria-label={t('compare.players')}>
-        {[left, right].map((p, i) => (
-          <a class={`card head head-${i ? 'b' : 'a'}`} href={localeHref(lang, `/players/${p.slug}/`)} key={p.slug}>
-            <span class="head-name"><span class={`dot dot-${i ? 'b' : 'a'}`} aria-hidden="true" /> {p.name}</span>
-            <span class="muted small">
-              {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam} · {tr.country(p.nationality)}
-            </span>
-            <span class="head-wins small">{t('compare.wins', { n: i ? winsB : winsA, total: decided.length })}</span>
-          </a>
-        ))}
-        <button
-          type="button" class="btn swap" title={t('search.swap')} aria-label={t('search.swap')}
-          onClick={() => {
-            const params = new URLSearchParams(location.search);
-            if (swapped) params.delete('swap'); else params.set('swap', '1');
-            const qs = params.toString();
-            history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : ''));
-            setSwapped(!swapped);
-          }}
-        >⇄</button>
-      </section>
-
-      <section class="filters card" aria-label={t('filter.group')}>
-        <div class="seg" role="group" aria-label={t('filter.scope')}>
-          {SCOPES.map((s) => (
-            <button type="button" key={s} class="btn" aria-pressed={filter.scope === s} onClick={() => update({ scope: s, competition: 'all' })}>
-              {t(`filter.scope.${s}`)}
-            </button>
-          ))}
+    <div class="col gap-xl">
+      {/* 1) Hai thẻ cầu thủ */}
+      <section aria-label={t('compare.players')} class="col gap-md">
+        <div class="heads">
+          {[left, right].map((p, i) => {
+            const side = i ? 'b' : 'a';
+            const tot = aggregate(i ? rightRows : leftRows);
+            return (
+              <article class={`tile tile-md head-card head-${side}`} key={p.slug}>
+                <div class="who">
+                  <span class={`av av-${side}`} aria-hidden="true">{initials(p.name)}</span>
+                  <div class="col gap-xs" style={{ minWidth: 0 }}>
+                    <div class="row gap-sm name-row">
+                      <span class={`dot dot-lg dot-${side}`} aria-hidden="true" />
+                      <a href={localeHref(lang, `/players/${p.slug}/`)}><h2 class="t-hl-md">{p.name}</h2></a>
+                    </div>
+                    <p class="t-body-sm muted num">
+                      {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam} · {tr.country(p.nationality)}
+                    </p>
+                  </div>
+                </div>
+                <div class="row between gap-sm divider-top foot" style={{ paddingTop: '8px' }}>
+                  <span class="row gap-xs name-row">
+                    <span class={`dot dot-${side}`} aria-hidden="true" />
+                    <span class="t-label-md num">{t('compare.wins', { n: i ? winsB : winsA, total: decided.length })}</span>
+                  </span>
+                  <span class="t-label-sm muted num">{tr.tn('unit.goals', tot.goals)} · {tr.tn('unit.apps', tot.apps)}</span>
+                </div>
+              </article>
+            );
+          })}
+          <button type="button" class="btn btn-icon swap" title={t('search.swap')} aria-label={t('search.swap')} onClick={swap}>⇄</button>
         </div>
-        <label class="small">
-          <span class="sr-only">{t('filter.competition')}</span>
-          <select value={filter.competition} onChange={(e) => update({ competition: (e.target as HTMLSelectElement).value as CompetitionPreset })}>
-            {PRESETS.map((c) => <option key={c} value={c}>{t(`filter.comp.${c}`)}</option>)}
-          </select>
-        </label>
-        <label class="small check">
-          <input type="checkbox" checked={filter.includeFriendlies} onChange={(e) => update({ includeFriendlies: (e.target as HTMLInputElement).checked })} />
-          {t('filter.friendlies')}
-        </label>
-        <button
-          type="button" class="btn" aria-pressed={filter.maxAge !== null}
-          title={t('filter.sameAge.hint', { age: ageLimit })}
-          onClick={() => update({ maxAge: filter.maxAge === null ? ageLimit : null })}
-        >
-          {t('filter.sameAge')} (≤ {ageLimit})
-        </button>
-        <span class="spacer" />
-        <button type="button" class="btn" onClick={() => update(DEFAULT_FILTER)}>{t('filter.reset')}</button>
-        <button
-          type="button" class="btn"
-          onClick={async () => {
-            try { await navigator.clipboard.writeText(location.href); setCopied(true); setTimeout(() => setCopied(false), 1500); } catch {}
-          }}
-        >{copied ? t('share.copied') : t('share.copy')}</button>
-        {filter.maxAge !== null && <p class="muted small hint">{t('filter.sameAge.hint', { age: filter.maxAge })}</p>}
+
+        <div class="row wrap-row between gap-md">
+          <span class="pill pill-wrap" style={{ cursor: 'default', background: 'var(--surface)' }}>
+            <span class={`dot ${leader ? `dot-${leader.side}` : 'dot-live'}`} aria-hidden="true" />
+            <span class="num">
+              {leader
+                ? t('compare.verdict', { name: leader.p.name, n: leader.n, total: decided.length })
+                : t('compare.level', { n: winsA, total: decided.length })}
+              {ratePct && ` · ${t('compare.verdict.rate', { pct: ratePct })}`}
+            </span>
+          </span>
+          <nav aria-label={t('compare.jump')} class="row wrap-row gap-xs">
+            {(['overview', 'split', 'chart', 'milestones', 'seasons'] as const).map((k) => (
+              <a key={k} class="pill pill-sm" href={`#${k}`}>{t(`compare.jump.${k}`)}</a>
+            ))}
+          </nav>
+        </div>
       </section>
 
-      <section class="card" aria-labelledby="h-summary">
-        <h2 id="h-summary">{t('compare.summary')}</h2>
-        {leftRows.length + rightRows.length === 0 ? (
-          <p class="muted">{t('compare.empty')}</p>
-        ) : (
-          GROUPS.map((g) => (
-            <div class="metric-group" key={g}>
-              <h3 class="muted small group-title">{t(`group.${g}`)}</h3>
-              {comparison.filter((c) => c.metric.group === g).map((c) => <MetricRow c={c} tr={tr} key={c.metric.key} />)}
-            </div>
-          ))
-        )}
+      {/* 2) Bộ lọc */}
+      <section class="tile filters" aria-label={t('filter.group')}>
+        <div class="row wrap-row gap-md">
+          <div class="seg" role="group" aria-label={t('filter.scope')}>
+            {SCOPES.map((s) => (
+              <button type="button" key={s} aria-pressed={filter.scope === s} onClick={() => update({ scope: s, competition: 'all' })}>
+                {t(`filter.scope.${s}`)}
+              </button>
+            ))}
+          </div>
+          <label>
+            <span class="sr-only">{t('filter.competition')}</span>
+            <select class="select" value={filter.competition} onChange={(e) => update({ competition: (e.target as HTMLSelectElement).value as CompetitionPreset })}>
+              {PRESETS.map((c) => <option key={c} value={c}>{t(`filter.comp.${c}`)}</option>)}
+            </select>
+          </label>
+          <button
+            type="button" class="pill pill-muted" aria-pressed={filter.maxAge !== null}
+            title={t('filter.sameAge.hint', { age: ageLimit })}
+            onClick={() => update({ maxAge: filter.maxAge === null ? ageLimit : null })}
+          >{t('filter.sameAge')} (≤ {ageLimit})</button>
+          <label class="check">
+            <input type="checkbox" checked={filter.includeFriendlies} onChange={(e) => update({ includeFriendlies: (e.target as HTMLInputElement).checked })} />
+            {t('filter.friendlies')}
+          </label>
+        </div>
+        <div class="row gap-xs">
+          <button type="button" class="pill pill-muted" onClick={() => update(DEFAULT_FILTER)}>{t('filter.reset')}</button>
+          <button
+            type="button" class="pill"
+            onClick={async () => {
+              try { await navigator.clipboard.writeText(location.href); setCopied(true); setTimeout(() => setCopied(false), 1500); } catch {}
+            }}
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+            {copied ? t('share.copied') : t('share.copy')}
+          </button>
+        </div>
+        {filter.maxAge !== null && <p class="t-body-sm muted hint">{t('filter.sameAge.hint', { age: filter.maxAge })}</p>}
       </section>
 
-      <section class="card" aria-labelledby="h-chart">
-        <h2 id="h-chart">{t('compare.chart')}</h2>
-        <p class="muted small">{t('compare.chart.desc')}</p>
-        <CumulativeChart
-          series={[
-            { name: left.name, side: 'a', points: cumulativeGoalsByAge(left, leftRows, now) },
-            { name: right.name, side: 'b', points: cumulativeGoalsByAge(right, rightRows, now) },
-          ]}
-          lang={lang}
-        />
+      {/* 3) Tổng quan */}
+      <section id="overview" aria-labelledby="h-summary" class="tile tile-flush">
+        <header class="tile-head">
+          <h2 id="h-summary" class="t-hl-md">{t('compare.summary')}</h2>
+          <div class="row gap-md t-label-sm muted">
+            <span class="row gap-xs"><span class="dot dot-a" aria-hidden="true" /> {left.name}</span>
+            <span class="row gap-xs"><span class="dot dot-b" aria-hidden="true" /> {right.name}</span>
+          </div>
+        </header>
+        <div class="tile-body">
+          {leftRows.length + rightRows.length === 0 ? (
+            <p class="muted">{t('compare.empty')}</p>
+          ) : (
+            GROUPS.map((g) => {
+              const rows = comparison.filter((c) => c.metric.group === g && (g !== 'advanced' || c.a !== null || c.b !== null));
+              if (!rows.length) return null;
+              return (
+                <div class="mgroup" key={g} id={g === 'efficiency' ? 'efficiency' : undefined}>
+                  <h3 class="t-label-sm upper muted">{t(`group.${g}`)}</h3>
+                  {rows.map((c) => <MetricRow c={c} tr={tr} short={short} big key={c.metric.key} />)}
+                </div>
+              );
+            })
+          )}
+        </div>
       </section>
 
-      <section class="card" aria-labelledby="h-seasons">
-        <h2 id="h-seasons">{t('compare.seasons')}</h2>
-        <div class="season-tables">
+      {/* 4) Phân bổ bàn thắng */}
+      <section id="split" aria-labelledby="h-split" class="tile col gap-lg num">
+        <div class="row wrap-row between gap-sm">
+          <h2 id="h-split" class="t-hl-sm">{t('compare.split')}</h2>
+          <span class="t-label-sm muted">{t('compare.split.note')}</span>
+        </div>
+        <div class="bento bento-md-2" style={{ gap: '24px' }}>
+          {[left, right].map((p, i) => {
+            const side = i ? 'b' : 'a';
+            const g = goalsSplit(i ? rightRows : leftRows);
+            return (
+              <div class="col gap-sm" key={p.slug}>
+                <div class="row between gap-sm t-body-sm">
+                  <span class="fw-500">{p.name} ({tr.tn('unit.goals', g.total)})</span>
+                  <span class="muted">{pct(g.club, g.total)} {t('filter.scope.club')} · {pct(g.nat, g.total)} {t('compare.split.nt')}</span>
+                </div>
+                <div class="split split-lg" aria-hidden="true">
+                  <i class={`fill-${side}`} style={{ width: `${g.total ? (g.club / g.total) * 100 : 0}%` }} />
+                  <i class={`fill-${side} soft`} style={{ width: `${g.total ? (g.nat / g.total) * 100 : 0}%` }} />
+                </div>
+                <div class="row between t-label-sm muted">
+                  <span>{t('filter.scope.club')}: {tr.tn('unit.goals', g.club)}</span>
+                  <span>{tr.country(p.nationality)}: {tr.tn('unit.goals', g.nat)}</span>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* 5) Biểu đồ */}
+      <section id="chart" class="tile" aria-labelledby="h-chart">
+        <div class="row wrap-row between gap-sm">
+          <h2 id="h-chart" class="t-hl-sm">{t('compare.chart')}</h2>
+          <span class="t-label-sm muted">{t('compare.chart.desc')}</span>
+        </div>
+        <div class="chart-wrap">
+          <CumulativeChart
+            series={[
+              { name: left.name, side: 'a', points: cumulativeGoalsByAge(left, leftRows, now) },
+              { name: right.name, side: 'b', points: cumulativeGoalsByAge(right, rightRows, now) },
+            ]}
+            lang={lang}
+          />
+        </div>
+      </section>
+
+      {/* 6) Cột mốc */}
+      <section id="milestones" aria-label={t('compare.jump.milestones')} class="bento bento-md-2 num">
+        {[left, right].map((p, i) => {
+          const side = i ? 'b' : 'a';
+          const other = i ? left : right;
+          const best = bestSeason(p);
+          const bestO = bestSeason(other);
+          const rateS = bestRateSeason(p);
+          const rateO = bestRateSeason(other);
+          const tot = aggregate(filterRows(p, DEFAULT_FILTER));
+          const totO = aggregate(filterRows(other, DEFAULT_FILTER));
+          const nat = clubNationalSplit(p, 'goals').national;
+          const natO = clubNationalSplit(other, 'goals').national;
+          const items: [string, string, boolean][] = [
+            [t('milestone.bestSeason'), best ? `${tr.tn('unit.goals', best.goals)} (${best.season})` : '—', (best?.goals ?? 0) > (bestO?.goals ?? 0)],
+            [t('milestone.bestRate'), rateS ? `${formatValue(rateS.value, 'dec2', tr.tag)} (${rateS.season})` : '—', (rateS?.value ?? 0) > (rateO?.value ?? 0)],
+            [t('metric.hatTricks'), tr.num(tot.hatTricks), tot.hatTricks > totO.hatTricks],
+            [t('milestone.national', { country: tr.country(p.nationality) }), tr.tn('unit.goals', nat), nat > natO],
+          ];
+          return (
+            <article class="tile tile-md col gap-md" key={p.slug}>
+              <div class="row gap-sm">
+                <span class={`dot dot-lg dot-${side}`} aria-hidden="true" />
+                <h2 class="t-hl-sm">{t('compare.milestones', { name: p.name })}</h2>
+              </div>
+              <ul class="list list-div t-body-sm">
+                {items.map(([label, value, win]) => (
+                  <li class="row between gap-sm" style={{ padding: '8px 0' }} key={label}>
+                    <span class="muted">{label}</span>
+                    <span class={`fw-600 ${win ? `c-${side}` : ''}`} style={{ fontWeight: 700 }}>{value}</span>
+                  </li>
+                ))}
+              </ul>
+            </article>
+          );
+        })}
+      </section>
+
+      {/* 7) Theo mùa */}
+      <section id="seasons" class="tile tile-flush" aria-labelledby="h-seasons">
+        <header class="tile-head"><h2 id="h-seasons" class="t-hl-md">{t('compare.seasons')}</h2></header>
+        <div class="bento bento-md-2" style={{ gap: 0 }}>
           <SeasonTable player={left} rows={leftRows} side="a" lang={lang} />
           <SeasonTable player={right} rows={rightRows} side="b" lang={lang} />
         </div>
       </section>
-
-      <style>{`
-        .heads { display:grid; grid-template-columns: 1fr 1fr; gap:12px; position:relative; }
-        .head { display:flex; flex-direction:column; gap:4px; text-decoration:none; }
-        .head-b { text-align:right; align-items:flex-end; }
-        .head-name { font-size: clamp(1.1rem, 3vw, 1.6rem); font-weight: 800; display:flex; align-items:center; gap:8px; }
-        .head-wins { color: var(--text-secondary); }
-        .heads .swap { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); border-radius:50%; width:40px; height:40px; justify-content:center; background: var(--surface-1); }
-        .filters { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-        .filters .seg { display:flex; }
-        .filters .seg .btn { border-radius:0; margin-left:-1px; }
-        .filters .seg .btn:first-child { border-radius:8px 0 0 8px; margin-left:0; }
-        .filters .seg .btn:last-child { border-radius:0 8px 8px 0; }
-        .filters .btn[aria-pressed='true'] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
-        .filters .check { display:flex; gap:6px; align-items:center; }
-        .filters .spacer { flex:1; }
-        .filters .hint { flex-basis:100%; margin:0; }
-        .group-title { text-transform: uppercase; letter-spacing:.06em; margin: 16px 0 4px; }
-        .season-tables { display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap:16px; }
-        @media (max-width: 720px) {
-          .season-tables { grid-template-columns: 1fr; }
-          .heads .swap { top: auto; bottom: -20px; }
-        }
-      `}</style>
     </div>
   );
 }

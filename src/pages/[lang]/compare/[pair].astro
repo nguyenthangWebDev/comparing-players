@@ -43,10 +43,8 @@ const demo = [a, b].some((p) => p.dataSource.type === 'demo');
 const updated = [a.dataSource.updatedAt, b.dataSource.updatedAt].sort()[0];
 ---
 <Base lang={lang} title={title} description={description} jsonLd={jsonLd}>
-  <div class="stack page">
-    <h1 class="sr-only">{a.name} vs {b.name}</h1>
-    {demo && <p class="banner">⚠ {t('data.demo')}</p>}
-    <CompareView client:load a={a} b={b} nowIso={BUILD_DATE} lang={lang} />
-    <p class="muted small">{t('data.updated', { date: tr.date(updated) })}</p>
-  </div>
+  <h1 class="sr-only">{a.name} vs {b.name}</h1>
+  {demo && <p class="banner">⚠ {t('data.demo')}</p>}
+  <CompareView client:load a={a} b={b} nowIso={BUILD_DATE} lang={lang} />
+  <p class="t-body-sm muted">{t('data.updated', { date: tr.date(updated) })}</p>
 </Base>

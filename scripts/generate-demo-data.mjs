@@ -125,10 +125,32 @@ const players = [
       { team: 'Valdora CF', from: 2023, to: 2027, format: 'split', league: 'Liga Valdora', cup: 'Copa Valdora', continental: UCL, level: 1.1 },
     ],
   },
+  {
+    seed: 50, slug: 'mateo-sandoval', name: 'Mateo Sandoval', fullName: 'Mateo Andrés Sandoval',
+    birthDate: '1997-03-28', nationality: 'CO', position: 'AM', foot: 'right',
+    currentTeam: 'Real Serrano', peakRate: 0.5, assistRatio: 1.1, intlFrom: 2017,
+    stints: [
+      { team: 'Atlético Cordillera', from: 2015, to: 2018, format: 'calendar', league: 'Liga Cordillera', cup: 'Copa Cordillera', level: 0.85 },
+      { team: 'AC Torrevento', from: 2018, to: 2022, format: 'split', league: 'Serie Torrevento', cup: 'Coppa Torrevento', continental: UCL, level: 1 },
+      { team: 'Real Serrano', from: 2022, to: 2027, format: 'split', league: 'Liga Serrano', cup: 'Copa Serrano', continental: UCL, level: 1.05 },
+    ],
+  },
+  {
+    seed: 60, slug: 'jonas-becker', name: 'Jonas Becker', fullName: 'Jonas Matthias Becker',
+    birthDate: '1995-11-02', nationality: 'DE', position: 'CM', foot: 'right',
+    currentTeam: 'FC Ostmark', peakRate: 0.3, assistRatio: 1.4, intlFrom: 2016,
+    stints: [
+      { team: 'FC Ostmark', from: 2013, to: 2019, format: 'split', league: 'Ostmark Liga', cup: 'Ostmark Pokal', continental: UCL, level: 1 },
+      { team: 'Northbridge United', from: 2019, to: 2024, format: 'split', league: 'Northbridge Premier', cup: 'Northbridge Cup', continental: UCL, level: 1 },
+      { team: 'FC Ostmark', from: 2024, to: 2027, format: 'split', league: 'Ostmark Liga', cup: 'Ostmark Pokal', continental: UCL, level: 1 },
+    ],
+  },
 ];
 
+// ONLY=slug1,slug2 → chỉ sinh các cầu thủ này (không ghi đè cầu thủ đã được pipeline cập nhật)
+const only = process.env.ONLY?.split(',').filter(Boolean);
 mkdirSync(OUT, { recursive: true });
-for (const p of players) {
+for (const p of players.filter((x) => !only || only.includes(x.slug))) {
   const data = buildPlayer(p);
   writeFileSync(join(OUT, `${p.slug}.json`), JSON.stringify(data, null, 2) + '\n');
   const g = data.seasons.reduce((s, x) => s + x.goals, 0);

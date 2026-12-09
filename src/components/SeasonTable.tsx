@@ -12,47 +12,57 @@ export default function SeasonTable({ player, rows, side, lang }: { player: Play
   const teamName = (s: (typeof seasons)[number]) =>
     s.teams.map((team) => (rows.some((r) => r.team === team && r.teamType === 'national') ? tr.country(team) : team)).join(', ');
   return (
-    <div class="table-scroll">
-      <table class="data num">
-        <caption class="sr-only">{player.name} — {t('compare.seasons')}</caption>
-        <thead>
-          <tr>
-            <th scope="col">{side && <span class={`dot dot-${side}`} aria-hidden="true" />} {t('table.season')}</th>
-            <th scope="col" class="left">{t('table.team')}</th>
-            <th scope="col">{t('table.age')}</th>
-            <th scope="col">{t('table.apps')}</th>
-            <th scope="col">{t('table.minutes')}</th>
-            <th scope="col">{t('table.goals')}</th>
-            <th scope="col">{t('table.assists')}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {seasons.map((s) => (
-            <tr key={s.season}>
-              <td>{s.season}</td>
-              <td class="left team" title={teamName(s)}>{teamName(s)}</td>
-              <td>{Math.floor(s.ageAtStart)}</td>
-              <td>{f(s.apps)}</td>
-              <td>{f(s.minutes)}</td>
-              <td>{f(s.goals)}</td>
-              <td>{f(s.assists)}</td>
-            </tr>
-          ))}
-        </tbody>
-        {seasons.length > 0 && (
-          <tfoot>
+    <div class="col" style={{ minWidth: 0 }}>
+      {side && (
+        <div class="row gap-sm t-label-md" style={{ padding: '12px 24px 4px' }}>
+          <span class={`dot dot-${side}`} aria-hidden="true" /> {player.name}
+        </div>
+      )}
+      <div class="table-scroll">
+        <table class="tbl">
+          <caption class="sr-only">{player.name} — {t('compare.seasons')}</caption>
+          <thead>
             <tr>
-              <td>{t('table.total')}</td>
-              <td class="left muted">{t('table.seasonsCount', { n: total.seasons })}</td>
-              <td />
-              <td>{f(total.apps)}</td>
-              <td>{f(total.minutes)}</td>
-              <td>{f(total.goals)}</td>
-              <td>{f(total.assists)}</td>
+              <th scope="col">{t('table.season')}</th>
+              <th scope="col">{t('table.team')}</th>
+              <th scope="col" class="r">{t('table.age')}</th>
+              <th scope="col" class="r">{t('table.apps')}</th>
+              <th scope="col" class="r">{t('table.minutes')}</th>
+              <th scope="col" class="r">{t('table.goals')}</th>
+              <th scope="col" class="r">{t('table.assists')}</th>
             </tr>
-          </tfoot>
-        )}
-      </table>
+          </thead>
+          <tbody>
+            {seasons.length === 0 && (
+              <tr><td colSpan={7} class="muted">{t('compare.empty')}</td></tr>
+            )}
+            {seasons.map((s) => (
+              <tr key={s.season}>
+                <td class="muted">{s.season}</td>
+                <td class="team fw-500" title={teamName(s)}>{teamName(s)}</td>
+                <td class="r muted">{Math.floor(s.ageAtStart)}</td>
+                <td class="r">{f(s.apps)}</td>
+                <td class="r muted">{f(s.minutes)}</td>
+                <td class={`r fw-600 ${side ? `c-${side}` : ''}`}>{f(s.goals)}</td>
+                <td class="r">{f(s.assists)}</td>
+              </tr>
+            ))}
+          </tbody>
+          {seasons.length > 0 && (
+            <tfoot>
+              <tr>
+                <td>{t('table.total')}</td>
+                <td class="muted">{t('table.seasonsCount', { n: total.seasons })}</td>
+                <td />
+                <td class="r">{f(total.apps)}</td>
+                <td class="r">{f(total.minutes)}</td>
+                <td class="r">{f(total.goals)}</td>
+                <td class="r">{f(total.assists)}</td>
+              </tr>
+            </tfoot>
+          )}
+        </table>
+      </div>
     </div>
   );
 }

@@ -1,6 +1,4 @@
 import { useMemo, useRef, useState } from 'preact/hooks';
-import { compareHref } from '../lib/pairs';
-import { localeHref } from '../lib/paths';
 import { initials, searchPlayers, type SearchItem } from '../lib/search';
 import { useTranslations, type Lang } from '../i18n';
 
@@ -9,39 +7,21 @@ export interface PlayerOption extends SearchItem {
   meta: string;
 }
 
-interface Props {
-  players: PlayerOption[];
-  lang: Lang;
-  left?: string;
-  right?: string;
-}
-
-/** Hai ô tìm cầu thủ (mẫu ARIA combobox) + nút đổi bên + nút So sánh. */
-export default function PlayerSearch({ players, lang, left = '', right = '' }: Props) {
+/** Hai ô chọn cầu thủ (mẫu ARIA combobox) + nút đổi bên. Trạng thái do component cha giữ. */
+export function PlayerPickers({ players, lang, a, b, setA, setB }: {
+  players: PlayerOption[]; lang: Lang; a: string; b: string; setA: (s: string) => void; setB: (s: string) => void;
+}) {
   const { t } = useTranslations(lang);
-  const [a, setA] = useState(left);
-  const [b, setB] = useState(right);
-  const ready = a && b && a !== b;
-
   return (
-    <form
-      class="psearch"
-      onSubmit={(e) => {
-        e.preventDefault();
-        if (ready) location.href = localeHref(lang, compareHref(a, b));
-      }}
-    >
+    <div class="psearch">
       <Combo id="ps-a" side="a" label={t('search.left')} players={players} value={a} onChange={setA} lang={lang} />
-      <button type="button" class="btn psearch-swap" title={t('search.swap')} aria-label={t('search.swap')} onClick={() => { setA(b); setB(a); }}>⇄</button>
+      <button type="button" class="btn btn-icon" title={t('search.swap')} aria-label={t('search.swap')} onClick={() => { setA(b); setB(a); }}>⇄</button>
       <Combo id="ps-b" side="b" label={t('search.right')} players={players} value={b} onChange={setB} lang={lang} />
-      <button type="submit" class="btn btn-primary psearch-go" disabled={!ready}>
-        {ready ? t('search.go') : a && a === b ? t('search.same') : t('search.pickTwo')}
-      </button>
-    </form>
+    </div>
   );
 }
 
-function Combo({ id, side, label, players, value, onChange, lang }: {
+export function Combo({ id, side, label, players, value, onChange, lang }: {
   id: string; side: 'a' | 'b'; label: string; players: PlayerOption[]; value: string;
   onChange: (slug: string) => void; lang: Lang;
 }) {
@@ -70,8 +50,7 @@ function Combo({ id, side, label, players, value, onChange, lang }: {
   return (
     <div class={`combo combo-${side}`}>
       <label for={id} class="combo-label"><span class={`dot dot-${side}`} aria-hidden="true" /> {label}</label>
-      <div class="combo-field">
-        <span class="avatar" aria-hidden="true">{selected ? initials(selected.name) : '?'}</span>
+      <div class="field">
         <input
           ref={inputRef}
           id={id}
@@ -103,7 +82,7 @@ function Combo({ id, side, label, players, value, onChange, lang }: {
       </div>
       {open && (
         <ul id={listId} role="listbox" class="combo-list" aria-label={label}>
-          {results.length === 0 && <li class="combo-empty muted">{t('search.noResults')}</li>}
+          {results.length === 0 && <li class="combo-empty">{t('search.noResults')}</li>}
           {results.map((p, i) => (
             <li
               key={p.slug}
@@ -114,10 +93,10 @@ function Combo({ id, side, label, players, value, onChange, lang }: {
               onMouseDown={(e) => { e.preventDefault(); choose(p); }}
               onMouseEnter={() => setActive(i)}
             >
-              <span class="avatar" aria-hidden="true">{initials(p.name)}</span>
+              <span class="av av-sm" aria-hidden="true">{initials(p.name)}</span>
               <span class="combo-text">
-                <strong>{p.name}</strong>
-                <span class="muted small">{p.team} · {p.meta}</span>
+                <strong class="fw-600">{p.name}</strong>
+                <span class="meta">{p.team} · {p.meta}</span>
               </span>
             </li>
           ))}
