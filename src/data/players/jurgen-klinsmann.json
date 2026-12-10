@@ -1,0 +1,479 @@
+{
+  "slug": "jurgen-klinsmann",
+  "name": "Jürgen Klinsmann",
+  "fullName": "Jürgen Klinsmann",
+  "birthDate": "1964-07-30",
+  "nationality": "DE",
+  "position": "FW",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Jürgen_Klinsmann"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klinsmann",
+    "updatedAt": "2026-12-10"
+  },
+  "seasons": [
+    {
+      "season": "1981-1982",
+      "team": "Stuttgarter Kickers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1982-1983",
+      "team": "Stuttgarter Kickers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 20,
+      "goals": 2
+    },
+    {
+      "season": "1982-1983",
+      "team": "Stuttgarter Kickers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1983-1984",
+      "team": "Stuttgarter Kickers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 35,
+      "goals": 19
+    },
+    {
+      "season": "1983-1984",
+      "team": "Stuttgarter Kickers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "1984-1985",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 15
+    },
+    {
+      "season": "1984-1985",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1984-1985",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1985-1986",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 33,
+      "goals": 16
+    },
+    {
+      "season": "1985-1986",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "1986-1987",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 16
+    },
+    {
+      "season": "1986-1987",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "1986-1987",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1987-1988",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 34,
+      "goals": 19
+    },
+    {
+      "season": "1987-1988",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1988-1989",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 25,
+      "goals": 13
+    },
+    {
+      "season": "1988-1989",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1988-1989",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "1989-1990",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 31,
+      "goals": 13
+    },
+    {
+      "season": "1989-1990",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1989-1990",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1990-1991",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 14
+    },
+    {
+      "season": "1990-1991",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1990-1991",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "1991-1992",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 31,
+      "goals": 7
+    },
+    {
+      "season": "1991-1992",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1991-1992",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1992-1993",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1",
+      "apps": 35,
+      "goals": 20
+    },
+    {
+      "season": "1992-1993",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1992-1993",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1993-1994",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1",
+      "apps": 30,
+      "goals": 10
+    },
+    {
+      "season": "1993-1994",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "1993-1994",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "1994-1995",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 41,
+      "goals": 20
+    },
+    {
+      "season": "1994-1995",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "1994-1995",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "1995-1996",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 16
+    },
+    {
+      "season": "1995-1996",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1995-1996",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 15
+    },
+    {
+      "season": "1996-1997",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 33,
+      "goals": 15
+    },
+    {
+      "season": "1996-1997",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1996-1997",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Sampdoria",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "1997-1998",
+      "team": "Sampdoria",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Sampdoria",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 15,
+      "goals": 9
+    },
+    {
+      "season": "1997-1998",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1987",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1988",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "1989",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1990",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 4
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "slug": "jarrod-bowen",
+  "name": "Jarrod Bowen",
+  "fullName": "Jarrod Bowen",
+  "birthDate": "1996-12-20",
+  "nationality": "GB-ENG",
+  "position": "W",
+  "currentTeam": "West Ham United",
+  "externalIds": {
+    "wikipedia": "Jarrod_Bowen"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Jarrod_Bowen",
+    "updatedAt": "2026-11-28"
+  },
+  "seasons": [
+    {
+      "season": "2013-2014",
+      "team": "Hereford United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Conference Premier",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Hull City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Hull City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Hull City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 42,
+      "goals": 14
+    },
+    {
+      "season": "2017-2018",
+      "team": "Hull City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Hull City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 46,
+      "goals": 22
+    },
+    {
+      "season": "2019-2020",
+      "team": "Hull City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 29,
+      "goals": 16
+    },
+    {
+      "season": "2019-2020",
+      "team": "Hull City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Hull City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 13,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 8
+    },
+    {
+      "season": "2020-2021",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 36,
+      "goals": 12
+    },
+    {
+      "season": "2021-2022",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 6
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 6
+    },
+    {
+      "season": "2023-2024",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 16
+    },
+    {
+      "season": "2023-2024",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 13
+    },
+    {
+      "season": "2024-2025",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 9
+    },
+    {
+      "season": "2025-2026",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 18,
+      "goals": 7
+    },
+    {
+      "season": "2026-2027",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2022",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2025",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    }
+  ]
+}

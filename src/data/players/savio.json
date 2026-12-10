@@ -1,0 +1,255 @@
+{
+  "slug": "savio",
+  "name": "Sávio",
+  "fullName": "Sávio Moreira de Oliveira",
+  "birthDate": "2004-04-10",
+  "nationality": "BR",
+  "position": "W",
+  "currentTeam": "Tottenham Hotspur",
+  "externalIds": {
+    "wikipedia": "Savinho"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Savinho",
+    "updatedAt": "2026-09-19"
+  },
+  "seasons": [
+    {
+      "season": "2020",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2022",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "Atlético Mineiro",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Jong PSV",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eerste Divisie",
+      "apps": 9,
+      "goals": 2,
+      "reserve": true
+    },
+    {
+      "season": "2022-2023",
+      "team": "PSV",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "PSV",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Girona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 37,
+      "goals": 9
+    },
+    {
+      "season": "2023-2024",
+      "team": "Girona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 29,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 24,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2025",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    }
+  ]
+}

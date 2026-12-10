@@ -1,0 +1,632 @@
+{
+  "slug": "fabio-cannavaro",
+  "name": "Fabio Cannavaro",
+  "fullName": "Fabio Cannavaro",
+  "birthDate": "1973-09-13",
+  "nationality": "IT",
+  "position": "CB",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Fabio_Cannavaro"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Fabio_Cannavaro",
+    "updatedAt": "2026-12-10"
+  },
+  "seasons": [
+    {
+      "season": "1992-1993",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1992-1993",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1993-1994",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 27,
+      "goals": 0
+    },
+    {
+      "season": "1993-1994",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1994-1995",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 1
+    },
+    {
+      "season": "1994-1995",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1994-1995",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1995-1996",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 1
+    },
+    {
+      "season": "1995-1996",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "1995-1996",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1996-1997",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 27,
+      "goals": 0
+    },
+    {
+      "season": "1996-1997",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1996-1997",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 31,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 30,
+      "goals": 1
+    },
+    {
+      "season": "1998-1999",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 31,
+      "goals": 2
+    },
+    {
+      "season": "1999-2000",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "1999-2000",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 31,
+      "goals": 1
+    },
+    {
+      "season": "2001-2002",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 28,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2003-2004",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 22,
+      "goals": 2
+    },
+    {
+      "season": "2003-2004",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 38,
+      "goals": 2
+    },
+    {
+      "season": "2004-2005",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2005-2006",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 4
+    },
+    {
+      "season": "2005-2006",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 27,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Al-Ahli Dubai",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "UAE Pro League",
+      "apps": 16,
+      "goals": 2
+    },
+    {
+      "season": "1997",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 0
+    },
+    {
+      "season": "1998",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "1999",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2000",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 0
+    },
+    {
+      "season": "2001",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2002",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 0
+    },
+    {
+      "season": "2003",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2004",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2005",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 15,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2008",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2009",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    }
+  ]
+}

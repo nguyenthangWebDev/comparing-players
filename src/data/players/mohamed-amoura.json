@@ -1,0 +1,245 @@
+{
+  "slug": "mohamed-amoura",
+  "name": "Mohamed Amoura",
+  "fullName": "Mohamed El Amine Amoura",
+  "birthDate": "2000-05-09",
+  "nationality": "DZ",
+  "position": "ST",
+  "currentTeam": "Nice",
+  "externalIds": {
+    "wikipedia": "Mohamed_Amoura"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Mohamed_Amoura",
+    "updatedAt": "2026-11-10"
+  },
+  "seasons": [
+    {
+      "season": "2019-2020",
+      "team": "ES Sétif",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Algerian Ligue 1",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "ES Sétif",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Algerian Ligue 1",
+      "apps": 35,
+      "goals": 15
+    },
+    {
+      "season": "2020-2021",
+      "team": "ES Sétif",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "ES Sétif",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Lugano",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Swiss Super League",
+      "apps": 23,
+      "goals": 5
+    },
+    {
+      "season": "2021-2022",
+      "team": "Lugano",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Lugano",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Swiss Super League",
+      "apps": 31,
+      "goals": 8
+    },
+    {
+      "season": "2022-2023",
+      "team": "Lugano",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Lugano",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Lugano",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Swiss Super League",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Union SG",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Belgian Pro League",
+      "apps": 32,
+      "goals": 18
+    },
+    {
+      "season": "2023-2024",
+      "team": "Union SG",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Union SG",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 31,
+      "goals": 10
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 30,
+      "goals": 8
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Nice",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "DZ",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "DZ",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2023",
+      "team": "DZ",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2024",
+      "team": "DZ",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "2025",
+      "team": "DZ",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 11
+    },
+    {
+      "season": "2026",
+      "team": "DZ",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 0
+    }
+  ]
+}

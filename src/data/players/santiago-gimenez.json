@@ -1,0 +1,344 @@
+{
+  "slug": "santiago-gimenez",
+  "name": "Santiago Giménez",
+  "fullName": "Santiago Tomás Giménez Zolotarchuk",
+  "birthDate": "2001-04-18",
+  "nationality": "MX",
+  "position": "ST",
+  "currentTeam": "Porto",
+  "externalIds": {
+    "wikipedia": "Santiago_Giménez"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Santiago_Gim%C3%A9nez",
+    "updatedAt": "2026-12-05"
+  },
+  "seasons": [
+    {
+      "season": "2017-2018",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Liga MX",
+      "apps": 12,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Liga MX",
+      "apps": 36,
+      "goals": 6
+    },
+    {
+      "season": "2020-2021",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Liga MX",
+      "apps": 35,
+      "goals": 7
+    },
+    {
+      "season": "2021-2022",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Liga MX",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "2022-2023",
+      "team": "Cruz Azul",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 32,
+      "goals": 15
+    },
+    {
+      "season": "2022-2023",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2022-2023",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "2023-2024",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 30,
+      "goals": 23
+    },
+    {
+      "season": "2023-2024",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 11,
+      "goals": 7
+    },
+    {
+      "season": "2024-2025",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "2024-2025",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 14,
+      "goals": 5
+    },
+    {
+      "season": "2024-2025",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 16,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "MX",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2022",
+      "team": "MX",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "MX",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 15,
+      "goals": 2
+    },
+    {
+      "season": "2024",
+      "team": "MX",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "MX",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 2
+    },
+    {
+      "season": "2026",
+      "team": "MX",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 0
+    }
+  ]
+}

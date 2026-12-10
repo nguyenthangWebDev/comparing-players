@@ -1,0 +1,372 @@
+{
+  "slug": "gabriel-martinelli",
+  "name": "Gabriel Martinelli",
+  "fullName": "Gabriel Teodoro Martinelli Silva",
+  "birthDate": "2001-06-18",
+  "nationality": "BR",
+  "position": "FW",
+  "currentTeam": "Al-Hilal",
+  "externalIds": {
+    "wikipedia": "Gabriel_Martinelli"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Gabriel_Martinelli",
+    "updatedAt": "2026-12-03"
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "team": "Ituano",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "Ituano",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 17,
+      "goals": 4
+    },
+    {
+      "season": "2019",
+      "team": "Ituano",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 14,
+      "goals": 6
+    },
+    {
+      "season": "2019-2020",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2019-2020",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 4
+    },
+    {
+      "season": "2019-2020",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2020-2021",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 14,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 29,
+      "goals": 6
+    },
+    {
+      "season": "2021-2022",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 36,
+      "goals": 15
+    },
+    {
+      "season": "2022-2023",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 35,
+      "goals": 6
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 33,
+      "goals": 8
+    },
+    {
+      "season": "2024-2025",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 30,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 6
+    },
+    {
+      "season": "2020-2021",
+      "team": "Arsenal U21",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2026-2027",
+      "team": "Al-Hilal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Saudi Pro League",
+      "apps": 8,
+      "goals": 8
+    },
+    {
+      "season": "2026-2027",
+      "team": "Al-Hilal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2022",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2025",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 2
+    }
+  ]
+}

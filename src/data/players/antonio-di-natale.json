@@ -1,0 +1,497 @@
+{
+  "slug": "antonio-di-natale",
+  "name": "Antonio Di Natale",
+  "fullName": "Antonio Di Natale",
+  "birthDate": "1977-10-13",
+  "nationality": "IT",
+  "position": "ST",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Antonio_Di_Natale"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Antonio_Di_Natale",
+    "updatedAt": "2026-11-21"
+  },
+  "seasons": [
+    {
+      "season": "1996-1997",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie B",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie B",
+      "apps": 25,
+      "goals": 6
+    },
+    {
+      "season": "1999-2000",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2000-2001",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie B",
+      "apps": 35,
+      "goals": 9
+    },
+    {
+      "season": "2000-2001",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2001-2002",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie B",
+      "apps": 38,
+      "goals": 16
+    },
+    {
+      "season": "2001-2002",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2002-2003",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 27,
+      "goals": 13
+    },
+    {
+      "season": "2002-2003",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2003-2004",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 5
+    },
+    {
+      "season": "2003-2004",
+      "team": "Empoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1997-1998",
+      "team": "Iperzola",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie C2",
+      "apps": 33,
+      "goals": 6
+    },
+    {
+      "season": "1998-1999",
+      "team": "Varese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie C1",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Viareggio",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie C2",
+      "apps": 25,
+      "goals": 12
+    },
+    {
+      "season": "2004-2005",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 7
+    },
+    {
+      "season": "2004-2005",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2004-2005",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 35,
+      "goals": 8
+    },
+    {
+      "season": "2005-2006",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2005-2006",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2006-2007",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 31,
+      "goals": 11
+    },
+    {
+      "season": "2006-2007",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2007-2008",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 17
+    },
+    {
+      "season": "2007-2008",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 22,
+      "goals": 12
+    },
+    {
+      "season": "2008-2009",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2009-2010",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 35,
+      "goals": 29
+    },
+    {
+      "season": "2009-2010",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 28
+    },
+    {
+      "season": "2010-2011",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 23
+    },
+    {
+      "season": "2011-2012",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2011-2012",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "2012-2013",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 23
+    },
+    {
+      "season": "2012-2013",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2013-2014",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 32,
+      "goals": 17
+    },
+    {
+      "season": "2013-2014",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2014-2015",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 14
+    },
+    {
+      "season": "2014-2015",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 4
+    },
+    {
+      "season": "2015-2016",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 23,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2002",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2004",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2006",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2007",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2008",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2009",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2012",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    }
+  ]
+}

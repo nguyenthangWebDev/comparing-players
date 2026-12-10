@@ -1,0 +1,308 @@
+{
+  "slug": "dejan-kulusevski",
+  "name": "Dejan Kulusevski",
+  "fullName": "Dejan Kulusevski",
+  "birthDate": "2000-04-25",
+  "nationality": "SE",
+  "position": "AM",
+  "currentTeam": "Tottenham Hotspur",
+  "externalIds": {
+    "wikipedia": "Dejan_Kulusevski"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Dejan_Kulusevski",
+    "updatedAt": "2026-11-07"
+  },
+  "seasons": [
+    {
+      "season": "2018-2019",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 10
+    },
+    {
+      "season": "2019-2020",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 35,
+      "goals": 4
+    },
+    {
+      "season": "2020-2021",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2020-2021",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 20,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 18,
+      "goals": 5
+    },
+    {
+      "season": "2021-2022",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 30,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 36,
+      "goals": 8
+    },
+    {
+      "season": "2023-2024",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 32,
+      "goals": 7
+    },
+    {
+      "season": "2024-2025",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2026",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    }
+  ]
+}

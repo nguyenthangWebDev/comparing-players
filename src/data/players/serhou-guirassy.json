@@ -1,0 +1,485 @@
+{
+  "slug": "serhou-guirassy",
+  "name": "Serhou Guirassy",
+  "fullName": "Serhou Yadaly Guirassy",
+  "birthDate": "1996-03-12",
+  "nationality": "GN",
+  "position": "ST",
+  "currentTeam": "Borussia Dortmund",
+  "externalIds": {
+    "wikipedia": "Serhou_Guirassy"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Serhou_Guirassy",
+    "updatedAt": "2026-12-06"
+  },
+  "seasons": [
+    {
+      "season": "2012-2013",
+      "team": "Laval B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Régional 1",
+      "apps": 1,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2013-2014",
+      "team": "Laval B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "CFA 2",
+      "apps": 10,
+      "goals": 6,
+      "reserve": true
+    },
+    {
+      "season": "2014-2015",
+      "team": "Laval B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "CFA 2",
+      "apps": 6,
+      "goals": 8,
+      "reserve": true
+    },
+    {
+      "season": "2013-2014",
+      "team": "Laval",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 2",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Laval",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 2",
+      "apps": 29,
+      "goals": 6
+    },
+    {
+      "season": "2014-2015",
+      "team": "Laval",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Laval",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Lille B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "CFA 2",
+      "apps": 4,
+      "goals": 4,
+      "reserve": true
+    },
+    {
+      "season": "2015-2016",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Auxerre",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 2",
+      "apps": 16,
+      "goals": 8
+    },
+    {
+      "season": "2016-2017",
+      "team": "1. FC Köln II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga West",
+      "apps": 4,
+      "goals": 2,
+      "reserve": true
+    },
+    {
+      "season": "2017-2018",
+      "team": "1. FC Köln II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga West",
+      "apps": 1,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2016-2017",
+      "team": "1. FC Köln",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "1. FC Köln",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 15,
+      "goals": 4
+    },
+    {
+      "season": "2017-2018",
+      "team": "1. FC Köln",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "1. FC Köln",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "1. FC Köln",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 16,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "1. FC Köln",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Amiens",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2019-2020",
+      "team": "Amiens",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 23,
+      "goals": 9
+    },
+    {
+      "season": "2019-2020",
+      "team": "Amiens",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Amiens",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 2",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 27,
+      "goals": 10
+    },
+    {
+      "season": "2020-2021",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 37,
+      "goals": 9
+    },
+    {
+      "season": "2021-2022",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2022-2023",
+      "team": "Rennes",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 22,
+      "goals": 11
+    },
+    {
+      "season": "2022-2023",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 28,
+      "goals": 28
+    },
+    {
+      "season": "2023-2024",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 30,
+      "goals": 21
+    },
+    {
+      "season": "2024-2025",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 13
+    },
+    {
+      "season": "2024-2025",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2025-2026",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 33,
+      "goals": 17
+    },
+    {
+      "season": "2025-2026",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2026-2027",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2026-2027",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2026-2027",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "GN",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "GN",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2024",
+      "team": "GN",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 6
+    },
+    {
+      "season": "2025",
+      "team": "GN",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "GN",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 2
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "slug": "jonathan-david",
+  "name": "Jonathan David",
+  "fullName": "Jonathan Christian David",
+  "birthDate": "2000-01-14",
+  "nationality": "CA",
+  "position": "FW",
+  "currentTeam": "Atlético Madrid",
+  "externalIds": {
+    "wikipedia": "Jonathan_David"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Jonathan_David",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2018-2019",
+      "team": "Gent",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Belgian Pro League",
+      "apps": 33,
+      "goals": 12
+    },
+    {
+      "season": "2018-2019",
+      "team": "Gent",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Gent",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Gent",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Belgian Pro League",
+      "apps": 27,
+      "goals": 18
+    },
+    {
+      "season": "2019-2020",
+      "team": "Gent",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 5
+    },
+    {
+      "season": "2020-2021",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 37,
+      "goals": 13
+    },
+    {
+      "season": "2020-2021",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 38,
+      "goals": 15
+    },
+    {
+      "season": "2021-2022",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 37,
+      "goals": 24
+    },
+    {
+      "season": "2022-2023",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 34,
+      "goals": 19
+    },
+    {
+      "season": "2023-2024",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2024-2025",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 31,
+      "goals": 16
+    },
+    {
+      "season": "2024-2025",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 9
+    },
+    {
+      "season": "2025-2026",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 35,
+      "goals": 6
+    },
+    {
+      "season": "2025-2026",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2026-2027",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 10,
+      "goals": 5
+    },
+    {
+      "season": "2026-2027",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "CA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2019",
+      "team": "CA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 8
+    },
+    {
+      "season": "2021",
+      "team": "CA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 7
+    },
+    {
+      "season": "2022",
+      "team": "CA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 4
+    },
+    {
+      "season": "2023",
+      "team": "CA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2024",
+      "team": "CA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 5
+    },
+    {
+      "season": "2025",
+      "team": "CA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 6
+    },
+    {
+      "season": "2026",
+      "team": "CA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 8
+    }
+  ]
+}

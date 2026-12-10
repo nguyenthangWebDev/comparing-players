@@ -1,0 +1,384 @@
+{
+  "slug": "omar-marmoush",
+  "name": "Omar Marmoush",
+  "fullName": "Omar Khaled Mohamed Abdelsalam Marmoush",
+  "birthDate": "1999-02-07",
+  "nationality": "EG",
+  "position": "FW",
+  "currentTeam": "Tottenham Hotspur",
+  "externalIds": {
+    "wikipedia": "Omar_Marmoush"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Omar_Marmoush",
+    "updatedAt": "2026-11-07"
+  },
+  "seasons": [
+    {
+      "season": "2015-2016",
+      "team": "Wadi Degla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Wadi Degla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 15,
+      "goals": 2
+    },
+    {
+      "season": "2016-2017",
+      "team": "Wadi Degla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "VfL Wolfsburg II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 14,
+      "goals": 1,
+      "reserve": true
+    },
+    {
+      "season": "2018-2019",
+      "team": "VfL Wolfsburg II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 5,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2019-2020",
+      "team": "VfL Wolfsburg II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 15,
+      "goals": 9,
+      "reserve": true
+    },
+    {
+      "season": "2020-2021",
+      "team": "VfL Wolfsburg II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 2,
+      "goals": 1,
+      "reserve": true
+    },
+    {
+      "season": "2019-2020",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 33,
+      "goals": 5
+    },
+    {
+      "season": "2022-2023",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "FC St. Pauli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 21,
+      "goals": 7
+    },
+    {
+      "season": "2021-2022",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 21,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 29,
+      "goals": 12
+    },
+    {
+      "season": "2023-2024",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2024-2025",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 17,
+      "goals": 15
+    },
+    {
+      "season": "2024-2025",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2024-2025",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 16,
+      "goals": 7
+    },
+    {
+      "season": "2024-2025",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 21,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2022",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2024",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2025",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2026",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 17,
+      "goals": 5
+    }
+  ]
+}

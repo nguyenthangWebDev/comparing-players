@@ -1,0 +1,470 @@
+{
+  "slug": "alfredo-di-stefano",
+  "name": "Alfredo Di Stéfano",
+  "fullName": "Alfredo Stéfano Di Stéfano Laulhé",
+  "birthDate": "1926-07-04",
+  "nationality": "AR",
+  "position": "FW",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Alfredo_Di_Stéfano"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+    "updatedAt": "2026-12-10"
+  },
+  "seasons": [
+    {
+      "season": "1945",
+      "team": "River Plate",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1946",
+      "team": "Huracán",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 25,
+      "goals": 10
+    },
+    {
+      "season": "1946",
+      "team": "Huracán",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1947",
+      "team": "River Plate",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 30,
+      "goals": 27
+    },
+    {
+      "season": "1947",
+      "team": "River Plate",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1948",
+      "team": "River Plate",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 23,
+      "goals": 13
+    },
+    {
+      "season": "1948",
+      "team": "River Plate",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1948",
+      "team": "River Plate",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "1949",
+      "team": "River Plate",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 12,
+      "goals": 9
+    },
+    {
+      "season": "1949",
+      "team": "Millonarios",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Campeonato Profesional",
+      "apps": 15,
+      "goals": 15
+    },
+    {
+      "season": "1950",
+      "team": "Millonarios",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Campeonato Profesional",
+      "apps": 29,
+      "goals": 23
+    },
+    {
+      "season": "1950",
+      "team": "Millonarios",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1951",
+      "team": "Millonarios",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Campeonato Profesional",
+      "apps": 34,
+      "goals": 31
+    },
+    {
+      "season": "1952",
+      "team": "Millonarios",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Campeonato Profesional",
+      "apps": 24,
+      "goals": 19
+    },
+    {
+      "season": "1952",
+      "team": "Millonarios",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "1953-1954",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 28,
+      "goals": 27
+    },
+    {
+      "season": "1954-1955",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 25
+    },
+    {
+      "season": "1954-1955",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1955-1956",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 24
+    },
+    {
+      "season": "1955-1956",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "1956-1957",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 31
+    },
+    {
+      "season": "1956-1957",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "1956-1957",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 9
+    },
+    {
+      "season": "1957-1958",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 19
+    },
+    {
+      "season": "1957-1958",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 7
+    },
+    {
+      "season": "1957-1958",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 10
+    },
+    {
+      "season": "1958-1959",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 28,
+      "goals": 23
+    },
+    {
+      "season": "1958-1959",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "1958-1959",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 6
+    },
+    {
+      "season": "1959-1960",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 23,
+      "goals": 12
+    },
+    {
+      "season": "1959-1960",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "1959-1960",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 8
+    },
+    {
+      "season": "1960-1961",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 23,
+      "goals": 21
+    },
+    {
+      "season": "1960-1961",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 9,
+      "goals": 8
+    },
+    {
+      "season": "1960-1961",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1961-1962",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 23,
+      "goals": 11
+    },
+    {
+      "season": "1961-1962",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "1961-1962",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 7
+    },
+    {
+      "season": "1962-1963",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 13,
+      "goals": 12
+    },
+    {
+      "season": "1962-1963",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 9,
+      "goals": 9
+    },
+    {
+      "season": "1962-1963",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1963-1964",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 24,
+      "goals": 11
+    },
+    {
+      "season": "1963-1964",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1963-1964",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "1964-1965",
+      "team": "Espanyol",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 24,
+      "goals": 7
+    },
+    {
+      "season": "1964-1965",
+      "team": "Espanyol",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "1965-1966",
+      "team": "Espanyol",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 23,
+      "goals": 4
+    },
+    {
+      "season": "1965-1966",
+      "team": "Espanyol",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1965-1966",
+      "team": "Espanyol",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "1947",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 6
+    }
+  ]
+}

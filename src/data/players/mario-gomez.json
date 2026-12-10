@@ -1,0 +1,571 @@
+{
+  "slug": "mario-gomez",
+  "name": "Mario Gómez",
+  "fullName": "Mario Gómez García",
+  "birthDate": "1985-07-10",
+  "nationality": "DE",
+  "position": "FW",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Mario_Gómez"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Mario_G%C3%B3mez",
+    "updatedAt": "2026-11-26"
+  },
+  "seasons": [
+    {
+      "season": "2003-2004",
+      "team": "VfB Stuttgart II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Süd",
+      "apps": 19,
+      "goals": 6,
+      "reserve": true
+    },
+    {
+      "season": "2004-2005",
+      "team": "VfB Stuttgart II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Süd",
+      "apps": 24,
+      "goals": 15,
+      "reserve": true
+    },
+    {
+      "season": "2003-2004",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 30,
+      "goals": 6
+    },
+    {
+      "season": "2005-2006",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2005-2006",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 25,
+      "goals": 14
+    },
+    {
+      "season": "2006-2007",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2007-2008",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 25,
+      "goals": 19
+    },
+    {
+      "season": "2007-2008",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 6
+    },
+    {
+      "season": "2007-2008",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2008-2009",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 24
+    },
+    {
+      "season": "2008-2009",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 3
+    },
+    {
+      "season": "2008-2009",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 8
+    },
+    {
+      "season": "2009-2010",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 29,
+      "goals": 10
+    },
+    {
+      "season": "2009-2010",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2009-2010",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 28
+    },
+    {
+      "season": "2010-2011",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2010-2011",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 8
+    },
+    {
+      "season": "2011-2012",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 33,
+      "goals": 26
+    },
+    {
+      "season": "2011-2012",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2011-2012",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 13
+    },
+    {
+      "season": "2012-2013",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 21,
+      "goals": 11
+    },
+    {
+      "season": "2012-2013",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 6
+    },
+    {
+      "season": "2012-2013",
+      "team": "Bayern Munich",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2013-2014",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2013-2014",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 20,
+      "goals": 4
+    },
+    {
+      "season": "2014-2015",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "2014-2015",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 33,
+      "goals": 26
+    },
+    {
+      "season": "2015-2016",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2016-2017",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 33,
+      "goals": 16
+    },
+    {
+      "season": "2016-2017",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 16,
+      "goals": 8
+    },
+    {
+      "season": "2018-2019",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 31,
+      "goals": 7
+    },
+    {
+      "season": "2018-2019",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 23,
+      "goals": 7
+    },
+    {
+      "season": "2019-2020",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2008",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2009",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 5
+    },
+    {
+      "season": "2010",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2011",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 7
+    },
+    {
+      "season": "2012",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2013",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2017",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2018",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 0
+    }
+  ]
+}

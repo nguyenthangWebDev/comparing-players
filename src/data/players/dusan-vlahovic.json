@@ -3,7 +3,7 @@
   "name": "Dušan Vlahović",
   "fullName": "Dušan Vlahović",
   "birthDate": "2000-01-28",
-  "nationality": "YU",
+  "nationality": "RS",
   "position": "ST",
   "currentTeam": "Beşiktaş",
   "externalIds": {
@@ -270,7 +270,7 @@
     },
     {
       "season": "2020",
-      "team": "YU",
+      "team": "RS",
       "teamType": "national",
       "competitionType": "intl_mixed",
       "competition": "Internationals (incl. friendlies)",
@@ -279,7 +279,7 @@
     },
     {
       "season": "2021",
-      "team": "YU",
+      "team": "RS",
       "teamType": "national",
       "competitionType": "intl_mixed",
       "competition": "Internationals (incl. friendlies)",
@@ -288,7 +288,7 @@
     },
     {
       "season": "2022",
-      "team": "YU",
+      "team": "RS",
       "teamType": "national",
       "competitionType": "intl_mixed",
       "competition": "Internationals (incl. friendlies)",
@@ -297,7 +297,7 @@
     },
     {
       "season": "2023",
-      "team": "YU",
+      "team": "RS",
       "teamType": "national",
       "competitionType": "intl_mixed",
       "competition": "Internationals (incl. friendlies)",
@@ -306,7 +306,7 @@
     },
     {
       "season": "2024",
-      "team": "YU",
+      "team": "RS",
       "teamType": "national",
       "competitionType": "intl_mixed",
       "competition": "Internationals (incl. friendlies)",
@@ -315,7 +315,7 @@
     },
     {
       "season": "2025",
-      "team": "YU",
+      "team": "RS",
       "teamType": "national",
       "competitionType": "intl_mixed",
       "competition": "Internationals (incl. friendlies)",

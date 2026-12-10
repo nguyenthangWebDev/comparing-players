@@ -1,0 +1,650 @@
+{
+  "slug": "bobby-charlton",
+  "name": "Bobby Charlton",
+  "fullName": "Robert Charlton",
+  "birthDate": "1937-10-11",
+  "nationality": "GB-ENG",
+  "position": "CM",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Bobby_Charlton"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Bobby_Charlton",
+    "updatedAt": "2026-11-23"
+  },
+  "seasons": [
+    {
+      "season": "1956-1957",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 14,
+      "goals": 10
+    },
+    {
+      "season": "1956-1957",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1956-1957",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1957-1958",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 21,
+      "goals": 8
+    },
+    {
+      "season": "1957-1958",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "1957-1958",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 3
+    },
+    {
+      "season": "1958-1959",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 38,
+      "goals": 29
+    },
+    {
+      "season": "1958-1959",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1959-1960",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 37,
+      "goals": 18
+    },
+    {
+      "season": "1959-1960",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "1960-1961",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 39,
+      "goals": 21
+    },
+    {
+      "season": "1960-1961",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1961-1962",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 37,
+      "goals": 8
+    },
+    {
+      "season": "1961-1962",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "1962-1963",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 28,
+      "goals": 7
+    },
+    {
+      "season": "1962-1963",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "1963-1964",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 40,
+      "goals": 9
+    },
+    {
+      "season": "1963-1964",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "1963-1964",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "1963-1964",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1964-1965",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 41,
+      "goals": 10
+    },
+    {
+      "season": "1964-1965",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "1964-1965",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 8
+    },
+    {
+      "season": "1965-1966",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 38,
+      "goals": 16
+    },
+    {
+      "season": "1965-1966",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "1965-1966",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "1965-1966",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1966-1967",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 42,
+      "goals": 12
+    },
+    {
+      "season": "1966-1967",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1967-1968",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 41,
+      "goals": 15
+    },
+    {
+      "season": "1967-1968",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1967-1968",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "1967-1968",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "1968-1969",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 32,
+      "goals": 5
+    },
+    {
+      "season": "1968-1969",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "1968-1969",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "1968-1969",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1969-1970",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 40,
+      "goals": 12
+    },
+    {
+      "season": "1969-1970",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "1969-1970",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "1970-1971",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 42,
+      "goals": 5
+    },
+    {
+      "season": "1970-1971",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1970-1971",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "1971-1972",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 40,
+      "goals": 8
+    },
+    {
+      "season": "1971-1972",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "1971-1972",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "1972-1973",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 36,
+      "goals": 6
+    },
+    {
+      "season": "1972-1973",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1972-1973",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1974-1975",
+      "team": "Preston North End",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Third Division",
+      "apps": 38,
+      "goals": 8
+    },
+    {
+      "season": "1974-1975",
+      "team": "Preston North End",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1974-1975",
+      "team": "Preston North End",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "1975-1976",
+      "team": "Waterford United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "League of Ireland",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "1975-1976",
+      "team": "Waterford United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1978",
+      "team": "Newcastle KB United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "National Soccer League",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1979",
+      "team": "Perth Azzurri",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "National Premier Leagues Western Australia",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "1980",
+      "team": "Blacktown City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "National Soccer League",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1958",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 7
+    },
+    {
+      "season": "1959",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "1960",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 6
+    },
+    {
+      "season": "1961",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 6
+    },
+    {
+      "season": "1962",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "1963",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 6
+    },
+    {
+      "season": "1964",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "1965",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "1966",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 15,
+      "goals": 6
+    },
+    {
+      "season": "1967",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1968",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "1969",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "1970",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "slug": "aritz-aduriz",
+  "name": "Aritz Aduriz",
+  "fullName": "Aritz Aduriz Zubeldia",
+  "birthDate": "1981-02-11",
+  "nationality": "ES",
+  "position": "ST",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Aritz_Aduriz"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Aritz_Aduriz",
+    "updatedAt": "2026-11-26"
+  },
+  "seasons": [
+    {
+      "season": "1999-2000",
+      "team": "Aurrerá",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 25,
+      "goals": 8
+    },
+    {
+      "season": "2000-2001",
+      "team": "Bilbao Athletic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 33,
+      "goals": 7
+    },
+    {
+      "season": "2001-2002",
+      "team": "Bilbao Athletic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 35,
+      "goals": 8
+    },
+    {
+      "season": "2002-2003",
+      "team": "Bilbao Athletic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 22,
+      "goals": 4
+    },
+    {
+      "season": "2002-2003",
+      "team": "Bilbao Athletic",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2002-2003",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Burgos",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 36,
+      "goals": 16
+    },
+    {
+      "season": "2003-2004",
+      "team": "Burgos",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Valladolid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División",
+      "apps": 32,
+      "goals": 14
+    },
+    {
+      "season": "2004-2005",
+      "team": "Valladolid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2005-2006",
+      "team": "Valladolid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División",
+      "apps": 14,
+      "goals": 6
+    },
+    {
+      "season": "2005-2006",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 15,
+      "goals": 6
+    },
+    {
+      "season": "2005-2006",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 9
+    },
+    {
+      "season": "2006-2007",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 7
+    },
+    {
+      "season": "2007-2008",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Mallorca",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 35,
+      "goals": 11
+    },
+    {
+      "season": "2008-2009",
+      "team": "Mallorca",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Mallorca",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 12
+    },
+    {
+      "season": "2009-2010",
+      "team": "Mallorca",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 10
+    },
+    {
+      "season": "2010-2011",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2010-2011",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2011-2012",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 7
+    },
+    {
+      "season": "2011-2012",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2011-2012",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 36,
+      "goals": 14
+    },
+    {
+      "season": "2012-2013",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2013-2014",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 31,
+      "goals": 16
+    },
+    {
+      "season": "2013-2014",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2014-2015",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 31,
+      "goals": 18
+    },
+    {
+      "season": "2014-2015",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "2014-2015",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2015-2016",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 20
+    },
+    {
+      "season": "2015-2016",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 10
+    },
+    {
+      "season": "2015-2016",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 4
+    },
+    {
+      "season": "2016-2017",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 16
+    },
+    {
+      "season": "2016-2017",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 7
+    },
+    {
+      "season": "2017-2018",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 9
+    },
+    {
+      "season": "2017-2018",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 11
+    },
+    {
+      "season": "2018-2019",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 20,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "2019-2020",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 14,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Athletic Bilbao",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2017",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    }
+  ]
+}

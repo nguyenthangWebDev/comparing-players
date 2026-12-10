@@ -1,0 +1,472 @@
+{
+  "slug": "dani-olmo",
+  "name": "Dani Olmo",
+  "fullName": "Daniel Olmo Carvajal",
+  "birthDate": "1998-05-07",
+  "nationality": "ES",
+  "position": "AM",
+  "currentTeam": "Barcelona",
+  "externalIds": {
+    "wikipedia": "Dani_Olmo"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Dani_Olmo",
+    "updatedAt": "2026-12-08"
+  },
+  "seasons": [
+    {
+      "season": "2014-2015",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Prva HNL",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Prva HNL",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Prva HNL",
+      "apps": 14,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2017-2018",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Prva HNL",
+      "apps": 26,
+      "goals": 8
+    },
+    {
+      "season": "2017-2018",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Prva HNL",
+      "apps": 25,
+      "goals": 8
+    },
+    {
+      "season": "2018-2019",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 16,
+      "goals": 3
+    },
+    {
+      "season": "2019-2020",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Prva HNL",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2019-2020",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 5
+    },
+    {
+      "season": "2015-2016",
+      "team": "Dinamo Zagreb II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Druga HNL",
+      "apps": 15,
+      "goals": 1,
+      "reserve": true
+    },
+    {
+      "season": "2016-2017",
+      "team": "Dinamo Zagreb II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Druga HNL",
+      "apps": 10,
+      "goals": 2,
+      "reserve": true
+    },
+    {
+      "season": "2019-2020",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "2019-2020",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 5
+    },
+    {
+      "season": "2020-2021",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 19,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 23,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 21,
+      "goals": 4
+    },
+    {
+      "season": "2023-2024",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 25,
+      "goals": 10
+    },
+    {
+      "season": "2024-2025",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 7
+    },
+    {
+      "season": "2025-2026",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 13,
+      "goals": 2
+    },
+    {
+      "season": "2026-2027",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2020",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2022",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2023",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2024",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2025",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 16,
+      "goals": 0
+    }
+  ]
+}

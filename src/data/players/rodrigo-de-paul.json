@@ -1,0 +1,479 @@
+{
+  "slug": "rodrigo-de-paul",
+  "name": "Rodrigo De Paul",
+  "fullName": "Rodrigo Javier De Paul",
+  "birthDate": "1994-05-24",
+  "nationality": "AR",
+  "position": "CM",
+  "currentTeam": "Inter Miami",
+  "externalIds": {
+    "wikipedia": "Rodrigo_De_Paul"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Rodrigo_De_Paul",
+    "updatedAt": "2026-11-27"
+  },
+  "seasons": [
+    {
+      "season": "2012-2013",
+      "team": "Racing",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 19,
+      "goals": 2
+    },
+    {
+      "season": "2012-2013",
+      "team": "Racing",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Racing",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 35,
+      "goals": 4
+    },
+    {
+      "season": "2013-2014",
+      "team": "Racing",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 25,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "Racing",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "Racing",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "Racing",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 34,
+      "goals": 4
+    },
+    {
+      "season": "2016-2017",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 37,
+      "goals": 4
+    },
+    {
+      "season": "2017-2018",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 9
+    },
+    {
+      "season": "2018-2019",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 34,
+      "goals": 7
+    },
+    {
+      "season": "2019-2020",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 9
+    },
+    {
+      "season": "2020-2021",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 36,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Inter Miami",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Major League Soccer",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Inter Miami",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 12,
+      "goals": 2
+    },
+    {
+      "season": "2026",
+      "team": "Inter Miami",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Major League Soccer",
+      "apps": 29,
+      "goals": 6
+    },
+    {
+      "season": "2026",
+      "team": "Inter Miami",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "Inter Miami",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2018",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 15,
+      "goals": 2
+    },
+    {
+      "season": "2022",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 15,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 15,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 0
+    }
+  ]
+}

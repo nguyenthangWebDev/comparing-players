@@ -1,0 +1,479 @@
+{
+  "slug": "juan-roman-riquelme",
+  "name": "Juan Román Riquelme",
+  "fullName": "Juan Román Riquelme",
+  "birthDate": "1978-06-24",
+  "nationality": "AR",
+  "position": "AM",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Juan_Román_Riquelme"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+    "updatedAt": "2026-12-08"
+  },
+  "seasons": [
+    {
+      "season": "1996-1997",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 22,
+      "goals": 4
+    },
+    {
+      "season": "1997-1998",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 19,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 37,
+      "goals": 10
+    },
+    {
+      "season": "1998-1999",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 24,
+      "goals": 4
+    },
+    {
+      "season": "1999-2000",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 16,
+      "goals": 3
+    },
+    {
+      "season": "2000-2001",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 27,
+      "goals": 10
+    },
+    {
+      "season": "2000-2001",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2001-2002",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 22,
+      "goals": 10
+    },
+    {
+      "season": "2001-2002",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 3
+    },
+    {
+      "season": "2002-2003",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2002-2003",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2003-2004",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 8
+    },
+    {
+      "season": "2003-2004",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2003-2004",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 4
+    },
+    {
+      "season": "2004-2005",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 35,
+      "goals": 15
+    },
+    {
+      "season": "2004-2005",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2005-2006",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 25,
+      "goals": 12
+    },
+    {
+      "season": "2005-2006",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 2
+    },
+    {
+      "season": "2006-2007",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 13,
+      "goals": 1
+    },
+    {
+      "season": "2007",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 15,
+      "goals": 2
+    },
+    {
+      "season": "2007",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 8
+    },
+    {
+      "season": "2007-2008",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2008-2009",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 28,
+      "goals": 5
+    },
+    {
+      "season": "2008-2009",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2009-2010",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 24,
+      "goals": 3
+    },
+    {
+      "season": "2009-2010",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 13,
+      "goals": 4
+    },
+    {
+      "season": "2011-2012",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 23,
+      "goals": 4
+    },
+    {
+      "season": "2011-2012",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2011-2012",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2012-2013",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2013-2014",
+      "team": "Boca Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 23,
+      "goals": 7
+    },
+    {
+      "season": "2013-2014",
+      "team": "Argentinos Juniors",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2014-2015",
+      "team": "Argentinos Juniors",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primera B Nacional",
+      "apps": 15,
+      "goals": 3
+    },
+    {
+      "season": "2014-2015",
+      "team": "Argentinos Juniors",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "1997",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1999",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2002",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2004",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2005",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 6
+    },
+    {
+      "season": "2006",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 9
+    },
+    {
+      "season": "2008",
+      "team": "AR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    }
+  ]
+}

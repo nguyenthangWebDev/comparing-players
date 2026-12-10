@@ -29,6 +29,8 @@ import { getRevisions, inferStatus, loadPlayer, playerIndex, savePlayer, setRevi
 
 const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
+/** Tổng lệch tối đa (trận + bàn) giữa các cột giải và cột Total trong một hàng CLB. */
+const ROW_TOLERANCE = 4;
 const CACHE = arg('--cache') ?? '.cache/wikipedia';
 const OFFLINE = args.includes('--offline');
 const CHECK = args.includes('--check');
@@ -198,8 +200,9 @@ function columns(rs) {
 }
 
 const num = (s) => {
-  const t = link(s).text.replace(/[,\s]/g, '').replace(/^\((\d+)\)$/, '$1');
-  if (/^(—|–|-|−|n\/a|)$/i.test(t)) return null;
+  // "3*": dấu chú thích sau con số ("16+" = "ít nhất 16" thì không đoán)
+  const t = link(s).text.replace(/[,\s]/g, '').replace(/^\((\d+)\)$/, '$1').replace(/^(\d+)[*†‡]$/, '$1');
+  if (/^(—|–|―|-|−|n\/a|)$/i.test(t)) return null;
   if (!/^\d+$/.test(t)) throw new Error(`ô không phải số: "${s}"`);
   return Number(t);
 };
@@ -283,6 +286,7 @@ function parseClub(table) {
   const totApps = cols.findIndex((c) => c.group === tg && /^apps?$/i.test(c.sub));
   const totGoals = cols.findIndex((c) => c.group === tg && /^goals?$/i.test(c.sub));
   let rowTotals = [0, 0];
+  const rowNotes = [];
   const out = [];
   let club = null, total = null;
   for (const r of fillRows(rs.slice(headerRows), width)) {
@@ -301,8 +305,13 @@ function parseClub(table) {
       const [ta, tgoals] = [num(row[totApps]) ?? 0, num(row[totGoals]) ?? 0];
       const sa = plan.reduce((a, p) => a + (num(row[p.apps]) ?? 0), 0);
       const sg = plan.reduce((a, p) => a + (num(row[p.goals]) ?? 0), 0);
-      if (sa !== ta || sg !== tgoals) throw new Error(`${club} ${season}: các cột cộng lại ${sa}/${sg} ≠ cột Total ${ta}/${tgoals}`);
-      rowTotals = [rowTotals[0] + ta, rowTotals[1] + tgoals];
+      if (sa !== ta || sg !== tgoals) {
+        // Lệch nhỏ trong một hàng (nguồn quên cập nhật cột Total hoặc một cột giải): tin các cột theo giải,
+        // vì đó là số được lưu từng dòng, và ghi chú lại. Lệch lớn thì bảng không đáng tin → bỏ qua cầu thủ.
+        if (Math.abs(sa - ta) + Math.abs(sg - tgoals) > ROW_TOLERANCE) throw new Error(`${club} ${season}: các cột cộng lại ${sa}/${sg} ≠ cột Total ${ta}/${tgoals}`);
+        rowNotes.push(`${club} ${season}: cột Total ghi ${ta}/${tgoals}, cộng các giải ra ${sa}/${sg}`);
+      }
+      rowTotals = [rowTotals[0] + sa, rowTotals[1] + sg];
     }
     for (const p of plan) {
       const apps = num(row[p.apps]), goals = num(row[p.goals]);
@@ -313,7 +322,7 @@ function parseClub(table) {
       out.push(out1);
     }
   }
-  return { rows: out, total, rowTotals: totApps >= 0 ? rowTotals : null };
+  return { rows: out, total, rowTotals: totApps >= 0 ? rowTotals : null, notes: rowNotes };
 }
 
 /** Đội tuyển chính: "Argentina national football team" (không phải under-21, Olympic…). */
@@ -432,6 +441,10 @@ const COUNTRY_ALIASES = {
   'Republic of Ireland': 'IE', 'Ivory Coast': 'CI', 'United States': 'US', 'Czech Republic': 'CZ',
   Turkey: 'TR', 'South Korea': 'KR', 'North Korea': 'KP', 'DR Congo': 'CD', 'Congo DR': 'CD',
   'Cape Verde': 'CV', 'North Macedonia': 'MK', Russia: 'RU', Iran: 'IR', Syria: 'SY', 'Bosnia and Herzegovina': 'BA',
+  // Liên đoàn kế thừa (FIFA coi là cùng một đội tuyển)
+  'West Germany': 'DE',
+  // Intl trả cùng tên "Serbia" cho mã cũ YU (Nam Tư) — phải chỉ rõ
+  Serbia: 'RS',
 };
 const NAME_TO_CODE = (() => {
   const dn = new Intl.DisplayNames(['en'], { type: 'region' });
@@ -468,9 +481,11 @@ function currentClub(raw, clubRows, now = new Date()) {
   if (!rows.length) return '';
   const start = (s) => Number(s.slice(0, 4));
   const end = (s) => (s.includes('-') ? new Date(Date.UTC(start(s) + 1, 5, 30)) : new Date(Date.UTC(start(s), 11, 31)));
-  const last = rows.at(-1);
+  // Mùa muộn nhất (bảng có thể xếp đội cho mượn sau đội chủ quản, nên không lấy hàng cuối)
+  const last = rows.reduce((a, r) => (start(r.season) > start(a.season) ? r : a));
   const recent = rows.filter((r) => start(r.season) >= start(last.season) - 1);
-  const fresh = end(last.season) >= new Date(now.getTime() - 365 * 864e5);
+  // Infobox ghi CLB hiện tại khớp một CLB gần đây → tin infobox kể cả khi bảng thống kê chậm cập nhật (tới 3 năm).
+  const fresh = end(last.season) >= new Date(now.getTime() - 3 * 365 * 864e5);
   const norm = (x) => x.toLowerCase().replace(/\b(fc|cf|sc|ac|f\.c\.)\b|[^a-z0-9à-ÿ ]/g, '').replace(/\s+/g, ' ').trim();
   const role = /\((?:[^)]*\b(?:coach|manager|director|collaborator|ambassador|president|assistant|staff|owner|scout)\b[^)]*)\)/i;
   const cur = raw && !role.test(raw) ? link(raw.replace(/\(on loan[^)]*\)/i, '')).text.trim() : '';
@@ -513,7 +528,7 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
     const [ca, cg] = sum(c.rows);
     const [ia, ig] = sum(n.rows);
     if (!c.rows.length) throw new Error('bảng CLB trống');
-    const notes = [];
+    const notes = [...c.notes];
     if (c.total && (ca !== c.total[0] || cg !== c.total[1])) {
       // Từng hàng đã khớp cột Total của nó; nếu dòng "Career total" lệch so với chính các hàng
       // thì dòng tổng đó mới là chỗ sai (chưa ai cập nhật) → dùng tổng các hàng và ghi chú.
@@ -521,7 +536,11 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
         notes.push(`dòng "Career total" của nguồn ghi ${c.total.join('/')}, cộng từng mùa ra ${ca}/${cg}`);
       } else throw new Error(`tổng CLB ${ca}/${cg} ≠ bảng ${c.total.join('/')}`);
     }
-    if (n.total && (ia !== n.total[0] || ig !== n.total[1])) throw new Error(`tổng ĐTQG ${ia}/${ig} ≠ bảng ${n.total.join('/')}`);
+    if (n.total && (ia !== n.total[0] || ig !== n.total[1])) {
+      // Dòng tổng ĐTQG lệch 1–2 so với cộng từng năm: thường là dòng tổng chưa cập nhật → dùng tổng các năm.
+      if (Math.abs(ia - n.total[0]) + Math.abs(ig - n.total[1]) > 2) throw new Error(`tổng ĐTQG ${ia}/${ig} ≠ bảng ${n.total.join('/')}`);
+      notes.push(`dòng tổng ĐTQG của nguồn ghi ${n.total.join('/')}, cộng từng năm ra ${ia}/${ig}`);
+    }
     // Đối chiếu thêm với số trận/bàn ĐTQG trong infobox (do người khác cập nhật riêng)
     const caps = Object.keys(info).filter((k) => /^national_team\d+$/.test(k) && seniorCountry(link(info[k]).target) === n.country);
     for (const k of caps) {
@@ -543,7 +562,7 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
       slug: entry.slug ?? slugify(name),
       name,
       fullName: entry.fullName ?? (link(clean(info.full_name ?? info.fullname ?? '')).text || name),
-      birthDate: entry.birthDate ?? birthDate(info.birth_date ?? ''),
+      birthDate: entry.birthDate ?? birthDate(info.birth_date ?? wikitext.match(/\|\s*birth_date\s*=([^\n]*)/)?.[1] ?? ''),
       nationality: country,
       position: pos,
       ...(entry.foot ? { foot: entry.foot } : {}),

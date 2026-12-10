@@ -1,0 +1,668 @@
+{
+  "slug": "diego-forlan",
+  "name": "Diego Forlán",
+  "fullName": "Diego Martín Forlán Corazo",
+  "birthDate": "1979-05-19",
+  "nationality": "UY",
+  "position": "FW",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Diego_Forlán"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Diego_Forl%C3%A1n",
+    "updatedAt": "2026-12-08"
+  },
+  "seasons": [
+    {
+      "season": "1998-1999",
+      "team": "Independiente",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Independiente",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 24,
+      "goals": 7
+    },
+    {
+      "season": "2000-2001",
+      "team": "Independiente",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 36,
+      "goals": 18
+    },
+    {
+      "season": "2000-2001",
+      "team": "Independiente",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2001-2002",
+      "team": "Independiente",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Argentine Primera División",
+      "apps": 18,
+      "goals": 12
+    },
+    {
+      "season": "2001-2002",
+      "team": "Independiente",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2001-2002",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 13,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 25,
+      "goals": 6
+    },
+    {
+      "season": "2002-2003",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 1
+    },
+    {
+      "season": "2002-2003",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2003-2004",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 24,
+      "goals": 4
+    },
+    {
+      "season": "2003-2004",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2003-2004",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2003-2004",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2004-2005",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 38,
+      "goals": 25
+    },
+    {
+      "season": "2004-2005",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 10
+    },
+    {
+      "season": "2005-2006",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2006-2007",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 36,
+      "goals": 19
+    },
+    {
+      "season": "2006-2007",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 36,
+      "goals": 16
+    },
+    {
+      "season": "2007-2008",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 6
+    },
+    {
+      "season": "2008-2009",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 32
+    },
+    {
+      "season": "2008-2009",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2009-2010",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 18
+    },
+    {
+      "season": "2009-2010",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2009-2010",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 17,
+      "goals": 7
+    },
+    {
+      "season": "2010-2011",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 8
+    },
+    {
+      "season": "2010-2011",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 18,
+      "goals": 2
+    },
+    {
+      "season": "2011-2012",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2012",
+      "team": "Internacional",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 19,
+      "goals": 5
+    },
+    {
+      "season": "2013",
+      "team": "Internacional",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 15,
+      "goals": 5
+    },
+    {
+      "season": "2013",
+      "team": "Internacional",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2013",
+      "team": "Internacional",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 13,
+      "goals": 9
+    },
+    {
+      "season": "2014",
+      "team": "Cerezo Osaka",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 26,
+      "goals": 7
+    },
+    {
+      "season": "2014",
+      "team": "Cerezo Osaka",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "Cerezo Osaka",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2015",
+      "team": "Cerezo Osaka",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J2 League",
+      "apps": 16,
+      "goals": 10
+    },
+    {
+      "season": "2015-2016",
+      "team": "Peñarol",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Uruguayan Primera División",
+      "apps": 30,
+      "goals": 8
+    },
+    {
+      "season": "2015-2016",
+      "team": "Peñarol",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Peñarol",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "Mumbai City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Indian Super League",
+      "apps": 11,
+      "goals": 5
+    },
+    {
+      "season": "2016",
+      "team": "Mumbai City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Kitchee",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Hong Kong Premier League",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "2017-2018",
+      "team": "Kitchee",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Kitchee",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2002",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2003",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "2004",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2005",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2006",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "2008",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2009",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2010",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 7
+    },
+    {
+      "season": "2011",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2012",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2013",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2014",
+      "team": "UY",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "slug": "niclas-fullkrug",
+  "name": "Niclas Füllkrug",
+  "fullName": "Niclas Füllkrug",
+  "birthDate": "1993-02-09",
+  "nationality": "DE",
+  "position": "FW",
+  "currentTeam": "Werder Bremen",
+  "externalIds": {
+    "wikipedia": "Niclas_Füllkrug"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Niclas_F%C3%BCllkrug",
+    "updatedAt": "2026-11-27"
+  },
+  "seasons": [
+    {
+      "season": "2011-2012",
+      "team": "Werder Bremen II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "3. Liga",
+      "apps": 22,
+      "goals": 5,
+      "reserve": true
+    },
+    {
+      "season": "2012-2013",
+      "team": "Werder Bremen II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 4,
+      "goals": 5,
+      "reserve": true
+    },
+    {
+      "season": "2011-2012",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Greuther Fürth",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 21,
+      "goals": 6
+    },
+    {
+      "season": "2013-2014",
+      "team": "Greuther Fürth",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Greuther Fürth",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "1. FC Nürnberg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 24,
+      "goals": 3
+    },
+    {
+      "season": "2014-2015",
+      "team": "1. FC Nürnberg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "1. FC Nürnberg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 30,
+      "goals": 14
+    },
+    {
+      "season": "2015-2016",
+      "team": "1. FC Nürnberg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "1. FC Nürnberg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "1. FC Nürnberg II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Bayern",
+      "apps": 1,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2016-2017",
+      "team": "Hannover 96",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 27,
+      "goals": 5
+    },
+    {
+      "season": "2016-2017",
+      "team": "Hannover 96",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Hannover 96",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 34,
+      "goals": 14
+    },
+    {
+      "season": "2017-2018",
+      "team": "Hannover 96",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Hannover 96",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 14,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Hannover 96",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2019-2020",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 19,
+      "goals": 6
+    },
+    {
+      "season": "2020-2021",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 33,
+      "goals": 19
+    },
+    {
+      "season": "2021-2022",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 28,
+      "goals": 16
+    },
+    {
+      "season": "2022-2023",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 29,
+      "goals": 12
+    },
+    {
+      "season": "2023-2024",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 18,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 20,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 11,
+      "goals": 11
+    },
+    {
+      "season": "2026-2027",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 3
+    },
+    {
+      "season": "2022",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2023",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 7
+    },
+    {
+      "season": "2024",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2025",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    }
+  ]
+}
