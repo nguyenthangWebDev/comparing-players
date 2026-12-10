@@ -382,3 +382,39 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 /* Danh sách cầu thủ: CLB hiện tại nổi hơn quốc tịch; người đã giải nghệ ghi nhãn nghiêng */
 .club-name { color: var(--text); font-weight: 500; }
 .retired-tag { font-style: italic; }
+
+/* ---------- Danh sách cầu thủ ---------- */
+.players-summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-sm); margin: 0; }
+.players-summary > div { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--r); padding: var(--s-sm) var(--s-md); }
+.players-summary dd { margin: 0; }
+@media (max-width: 560px) { .players-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.players-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-sm); }
+.seg-n { opacity: .7; font-weight: 500; margin-left: 2px; }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--live); flex-shrink: 0; box-shadow: 0 0 0 3px color-mix(in srgb, var(--live) 22%, transparent); }
+.pcard { transition: border-color 120ms ease-out, transform 120ms ease-out; }
+.pcard:hover { border-color: var(--muted); }
+.pcard-a { border-color: var(--a); }
+.pcard-b { border-color: var(--b); }
+.pcard-name { display: flex; align-items: baseline; gap: var(--s-xs); color: var(--text); text-decoration: none; }
+.pcard-name:hover h2 { text-decoration: underline; }
+.rank { font-size: 11px; font-weight: 700; color: var(--muted); }
+.pcard-stats { display: grid; grid-template-columns: 1.4fr repeat(3, minmax(0, 1fr)); gap: var(--s-sm); align-items: end; }
+.pcard-big, .pcard-small { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pcard-small { border-left: 1px solid var(--border); padding-left: var(--s-sm); }
+.trend { display: flex; align-items: flex-end; gap: 2px; height: 36px; }
+.trend > i { flex: 1; min-width: 2px; background: color-mix(in srgb, var(--muted) 35%, transparent); border-radius: 2px 2px 0 0; }
+.trend > i.peak { background: var(--muted); }
+.trend > i.fill-a { background: color-mix(in srgb, var(--a) 45%, transparent); }
+.trend > i.fill-b { background: color-mix(in srgb, var(--b) 45%, transparent); }
+.trend > i.peak.fill-a { background: var(--a); }
+.trend > i.peak.fill-b { background: var(--b); }
+.th-sort { border: 0; background: none; padding: 0; font: inherit; color: inherit; letter-spacing: inherit; cursor: pointer; }
+.th-sort:hover, .th-sort.on { color: var(--text); }
+.players-tbl tr.row-a td:first-child { box-shadow: inset 3px 0 0 var(--a); }
+.players-tbl tr.row-b td:first-child { box-shadow: inset 3px 0 0 var(--b); }
+.players-toolbar .seg button { white-space: nowrap; }
+@media (max-width: 640px) {
+  .players-toolbar .seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .pcard-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s-md); }
+  .pcard-small:nth-child(3) { border-left: 0; padding-left: 0; }
+}

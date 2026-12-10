@@ -2,7 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import PlayerGrid, { type PlayerCard, type PosGroup } from '../../../components/PlayerGrid';
 import { getPlayers, getFeatured } from '../../../lib/data';
-import { DEFAULT_FILTER, aggregate, filterRows } from '../../../lib/stats';
+import { DEFAULT_FILTER, aggregate, currentAge, filterRows } from '../../../lib/stats';
 import { useTranslations, type Lang } from '../../../i18n';
 import { langPaths } from '../../../lib/i18n-paths';
 
@@ -13,15 +13,35 @@ const { t } = tr;
 const players = await getPlayers();
 const [[fa, fb]] = getFeatured(players);
 const GROUP: Record<string, PosGroup> = { GK: 'gk', CB: 'df', FB: 'df', DM: 'mf', CM: 'mf', AM: 'mf', W: 'fw', FW: 'fw', ST: 'fw' };
+const startYear = (season: string) => Number(season.slice(0, 4));
+const endYear = (season: string) => Number(season.slice(-4));
 const cards: PlayerCard[] = players
   .map((p) => {
-    const tot = aggregate(filterRows(p, DEFAULT_FILTER));
+    const rows = filterRows(p, DEFAULT_FILTER);
+    const tot = aggregate(rows);
+    const club = rows.filter((r) => r.teamType === 'club');
+    const years = (club.length ? club : rows);
+    const from = Math.min(...years.map((r) => startYear(r.season)));
+    const to = Math.max(...years.map((r) => endYear(r.season)));
+    // Bàn theo năm bắt đầu mùa (cả CLB lẫn ĐTQG), năm trống = 0.
+    const byYear = new Map<number, number>();
+    for (const r of rows) byYear.set(startYear(r.season), (byYear.get(startYear(r.season)) ?? 0) + r.goals);
+    const last = Math.max(from, ...byYear.keys());
+    const trend = Array.from({ length: last - from + 1 }, (_, i) => byYear.get(from + i) ?? 0);
     return {
       slug: p.slug, name: p.name, team: p.currentTeam, country: tr.country(p.nationality), position: tr.position(p.position),
       group: GROUP[p.position], goals: tot.goals, assists: tot.assists, apps: tot.apps,
+      national: aggregate(rows.filter((r) => r.teamType === 'national')).goals,
+      age: currentAge(p), from, to, trend,
     };
   })
   .sort((x, y) => Number(y.slug === fa.slug) - Number(x.slug === fa.slug) || Number(y.slug === fb.slug) - Number(x.slug === fb.slug) || y.goals - x.goals);
+const summary = [
+  [tr.num(players.length), t('players.summary.total')],
+  [tr.num(cards.filter((c) => c.team).length), t('players.status.active')],
+  [tr.num(cards.filter((c) => !c.team).length), t('players.status.retired')],
+  [tr.num(new Set(players.map((p) => p.nationality)).size), t('players.summary.countries')],
+];
 ---
 <Base lang={lang} title={t('seo.players.title')} description={t('seo.players.desc')}>
   {players.some((p) => p.dataSource.type === 'demo') && <p class="banner">⚠ {t('data.demo')}</p>}
@@ -32,7 +52,9 @@ const cards: PlayerCard[] = players
         <h1 id="players-heading" class="t-display">{t('nav.players')}</h1>
         <p class="t-body-md muted">{t('players.intro')}</p>
       </div>
-      <span class="pill num" style="cursor:default">{tr.tn('players.count', players.length)}</span>
     </div>
+    <dl class="players-summary">
+      {summary.map(([v, l]) => <div><dt class="t-label-sm muted">{l}</dt><dd class="t-hl-md num">{v}</dd></div>)}
+    </dl>
   </PlayerGrid>
 </Base>
