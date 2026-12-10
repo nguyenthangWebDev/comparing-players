@@ -16,8 +16,10 @@
   --muted: #94a3b8;
   --primary: #f1f5f9;
   --on-primary: #0b0e11;
-  --a: #38bdf8;
-  --b: #fb923c;
+  --a-c: #38bdf8;
+  --b-c: #fb923c;
+  --a: var(--a-c);
+  --b: var(--b-c);
   --live: #10b981;
   --lose: .55;
 
@@ -48,8 +50,10 @@
   --muted: #556274;
   --primary: #0f172a;
   --on-primary: #ffffff;
-  --a: #0284c7;
-  --b: #ea580c;
+  --a-c: #0284c7;
+  --b-c: #ea580c;
+  --a: var(--a-c);
+  --b: var(--b-c);
   --live: #059669;
   --lose: .45;
 }
@@ -367,3 +371,10 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .fr-inline { display: contents; }
 .fr-note { padding-top: 0; }
 .demo-tag { display: inline-block; vertical-align: middle; font-size: 10px; line-height: 14px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; padding: 0 6px; border-radius: 999px; border: 1px dashed var(--border); color: var(--muted); }
+
+/* Trang chủ: khi người xem đổi bên cặp nổi bật, các khối liệt kê nhiều cầu thủ (top ghi bàn, kỷ lục…)
+   đổi màu theo: cầu thủ bên trái luôn mang màu A, giống ô chọn "Cầu thủ 1". */
+.flip-sides { --a: var(--b-c); --b: var(--a-c); --series-a: var(--b-c); --series-b: var(--a-c); }
+
+/* Thuộc tính hidden luôn thắng các lớp đặt display (grid/flex) — dùng cho các bản dựng sẵn được bật/tắt. */
+[hidden] { display: none !important; }

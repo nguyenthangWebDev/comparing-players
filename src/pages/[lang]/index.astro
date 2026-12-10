@@ -3,6 +3,7 @@ import SourceNote from '../../components/SourceNote.astro';
 import Base from '../../layouts/Base.astro';
 import HomeHero from '../../components/HomeHero';
 import type { PlayerOption } from '../../components/PlayerSearch';
+import type { Player } from '../../lib/schema';
 import MetricRow, { metricLead } from '../../components/MetricRow';
 import { getPlayers, getMatches, getFeatured } from '../../lib/data';
 import { compareHref } from '../../lib/pairs';
@@ -26,7 +27,6 @@ const logs = await getMatches();
 const featured = getFeatured(players);
 const [fa, fb] = featured[0];
 const now = new Date(BUILD_DATE);
-const short: [string, string] = [initials(fa.name), initials(fb.name)];
 const sideOf = (slug: string) => (slug === fa.slug ? 'a' : slug === fb.slug ? 'b' : null);
 
 const options = playerOptions(players, tr);
@@ -38,17 +38,17 @@ const BR_LABEL = { league: 'filter.comp.league', continental: 'filter.comp.conti
 type StyleRow = { label: string; a: number | null; b: number | null; dec?: boolean };
 
 /**
- * Toàn bộ số liệu của cặp nổi bật cho một lựa chọn giao hữu. Trang tĩnh dựng sẵn cả hai bản
- * (không / có giao hữu); nút bật tắt chỉ đổi bản nào đang hiện.
+ * Toàn bộ số liệu của cặp nổi bật cho một lựa chọn giao hữu và một chiều trái/phải. Trang tĩnh dựng sẵn
+ * mọi bản (không / có giao hữu × A-B / B-A); nút giao hữu và nút đổi bên chỉ đổi bản nào đang hiện.
  */
-function buildView(includeFriendlies: boolean) {
+function buildView(includeFriendlies: boolean, pa: Player, pb: Player) {
   const filter = { ...DEFAULT_FILTER, includeFriendlies };
-  const ta = aggregate(filterRows(fa, filter));
-  const tb = aggregate(filterRows(fb, filter));
+  const ta = aggregate(filterRows(pa, filter));
+  const tb = aggregate(filterRows(pb, filter));
   const comparison = compareTotals(ta, tb);
   // Theo đấu trường — cũng là chỉ số dẫn xuất khi nguồn thiếu phút/kiến tạo
-  const brA = competitionBreakdown(fa, filter);
-  const brB = competitionBreakdown(fb, filter);
+  const brA = competitionBreakdown(pa, filter);
+  const brB = competitionBreakdown(pb, filter);
   const derived: MetricComparison[] = brA.map((ra, i) =>
     compareValues({ key: BR_METRIC[ra.key], label: `metric.${BR_METRIC[ra.key]}`, group: 'volume', better: 'higher', format: 'int', value: () => null }, ra.goals, brB[i].goals),
   );
@@ -66,19 +66,19 @@ function buildView(includeFriendlies: boolean) {
   const decided = decidedMetrics([...SCORE_KEYS, ...EXTRA_KEYS].map(pick));
   const winsA = decided.filter((c) => c.winner === 'a').length;
   const winsB = decided.length - winsA;
-  const leader = winsA === winsB ? null : winsA > winsB ? { p: fa, side: 'a', n: winsA } : { p: fb, side: 'b', n: winsB };
+  const leader = winsA === winsB ? null : winsA > winsB ? { p: pa, side: 'a', n: winsA } : { p: pb, side: 'b', n: winsB };
 
   // Cách ghi bàn — hoặc CLB/đội tuyển khi nguồn không tách kiểu bàn thắng cho cả hai
   const styleA = scoringStyle(ta);
   const styleB = scoringStyle(tb);
-  const styleMissing = ([[fa, styleA], [fb, styleB]] as const).filter(([, st]) => st.penalty === null).map(([p]) => p.name);
+  const styleMissing = ([[pa, styleA], [pb, styleB]] as const).filter(([, st]) => st.penalty === null).map(([p]) => p.name);
   const styleFallback = styleMissing.length === 2;
-  const split = (p: typeof fa) => {
+  const split = (p: typeof pa) => {
     const g = clubNationalSplit(p, 'goals', filter);
     const a = clubNationalSplit(p, 'apps', filter);
     return { club: g.club, national: g.national, clubRate: a.club ? g.club! / a.club : null, nationalRate: a.national ? g.national! / a.national : null };
   };
-  const [spA, spB] = [split(fa), split(fb)];
+  const [spA, spB] = [split(pa), split(pb)];
   const STYLE_ROWS: StyleRow[] = styleFallback
     ? [
         { label: t('home.split.club'), a: spA.club, b: spB.club },
@@ -87,17 +87,23 @@ function buildView(includeFriendlies: boolean) {
         { label: t('home.split.nationalRate'), a: spA.nationalRate, b: spB.nationalRate, dec: true },
       ]
     : (['nonPenalty', 'penalty', 'freeKick', 'openPlay'] as const).map((k) => ({ label: t(`style.${k}`), a: styleA[k], b: styleB[k] }));
-  return { comparison, pick, SCORE_KEYS, EXTRA_KEYS, decided, winsA, leader, brA, brB, styleMissing, styleFallback, STYLE_ROWS, national: [spA.national, spB.national] };
+  return { pa, pb, short: [initials(pa.name), initials(pb.name)] as [string, string], comparison, pick, SCORE_KEYS, EXTRA_KEYS, decided, winsA, leader, brA, brB, styleMissing, styleFallback, STYLE_ROWS, national: [spA.national, spB.national] };
 }
 
-const viewOff = buildView(false);
-const viewOn = buildView(true);
+const viewOff = buildView(false, fa, fb);
+const viewOn = buildView(true, fa, fb);
 /** Nút giao hữu chỉ hiện khi bật/tắt thực sự đổi số liệu của cặp này. */
 // Ẩn nút nếu nguồn của một bên không tách giao hữu ĐTQG — tắt đi sẽ xóa sạch số ĐTQG của bên đó, gây hiểu sai
 const hasMixed = [fa, fb].some((p) => p.seasons.some((r) => r.competitionType === 'intl_mixed'));
 const friendliesMatter = !hasMixed && viewOff.comparison.some((c, i) => c.a !== viewOn.comparison[i].a || c.b !== viewOn.comparison[i].b);
 // Mặc định: có giao hữu ĐTQG ("on"); "off" = chỉ trận chính thức
-const views = friendliesMatter ? ([['on', viewOn], ['off', viewOff]] as const) : ([['on', viewOn]] as const);
+const frKeys = friendliesMatter ? (['on', 'off'] as const) : (['on'] as const);
+/** or: "ab" = mặc định (cặp nổi bật như cấu hình), "ba" = đã đổi bên */
+const views = frKeys.flatMap((fr) => ([['ab', fa, fb], ['ba', fb, fa]] as const).map(([or, pa, pb]) => ({
+  fr, or, v: fr === 'on' && or === 'ab' ? viewOn : fr === 'off' && or === 'ab' ? viewOff : buildView(fr === 'on', pa, pb),
+  hidden: fr !== 'on' || or !== 'ab',
+})));
+const orients = [['ab', fa, fb], ['ba', fb, fa]] as const;
 
 const rel = (c: MetricComparison) => {
   if ((c.winner !== 'a' && c.winner !== 'b') || !c.a || !c.b) return null;
@@ -136,8 +142,8 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
     <div class="tile-head">
       <div class="row wrap-row gap-md">
         <h2 id="h-featured" class="t-label-md upper">{t('home.featured')} · {t('home.mode.career')}</h2>
-        {views.map(([key, { leader, decided, winsA }]) => (
-          <span data-fr={key} hidden={key === 'off'} class="fr-inline">
+        {views.map(({ fr, or, hidden, v: { leader, decided, winsA } }) => (
+          <span data-fr={fr} data-or={or} hidden={hidden} class="fr-inline">
             {leader
               ? <span class={`badge badge-${leader.side} num`}>{t('compare.leads', { name: leader.p.name.split(' ').at(-1)!, n: leader.n, total: decided.length })}</span>
               : <span class="badge badge-tie num">{t('compare.level', { n: winsA, total: decided.length })}</span>}
@@ -150,11 +156,14 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
           </div>
         )}
       </div>
-      <a class="link-more" data-fr-link href={localeHref(lang, compareHref(fa.slug, fb.slug))}>{t('home.featured.full', { n: viewOn.comparison.filter(comparable).length })} →</a>
+      {orients.map(([or, pa, pb]) => (
+        <a class="link-more" data-fr-link data-or={or} hidden={or !== 'ab'} href={localeHref(lang, compareHref(pa.slug, pb.slug))}>{t('home.featured.full', { n: viewOn.comparison.filter(comparable).length })} →</a>
+      ))}
     </div>
 
-    <div class="faceoff">
-      {[fa, fb].map((p, i) => (
+    {orients.map(([or, pa, pb]) => (
+    <div class="faceoff" data-or={or} hidden={or !== 'ab'}>
+      {[pa, pb].map((p, i) => (
         <>
           {i === 1 && <div class="vs-wrap row" style="justify-content:center"><span class="vs-chip">VS</span></div>}
           <a href={playerLink(p.slug)} class={`row gap-md side-${i ? 'b' : 'a'}`}>
@@ -167,9 +176,10 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
         </>
       ))}
     </div>
+    ))}
 
-    {views.map(([key, { pick, SCORE_KEYS, EXTRA_KEYS }]) => (
-      <div data-fr={key} hidden={key === 'off'}>
+    {views.map(({ fr, or, hidden, v: { pick, SCORE_KEYS, EXTRA_KEYS, pa, pb, short } }) => (
+      <div data-fr={fr} data-or={or} hidden={hidden}>
         <div class="score-grid num">
           {SCORE_KEYS.map((k) => {
             const c = pick(k);
@@ -177,7 +187,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
             const win = c.winner === 'a' || c.winner === 'b' ? c.winner : null;
             const lead = metricLead(c, tr);
             const pct = rel(c);
-            const winner = win === 'a' ? fa : win === 'b' ? fb : null;
+            const winner = win === 'a' ? pa : win === 'b' ? pb : null;
             return (
               <div>
                 <div class="row between gap-xs">
@@ -206,19 +216,22 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
         </div>
       </div>
     ))}
-    {friendliesMatter && (
-      <p class="tile-body t-body-sm muted num fr-note">
-        {t('home.fr.note', {
-          off: `${fmtGoals(viewOff.national[0])} vs ${fmtGoals(viewOff.national[1])}`,
-          on: `${fmtGoals(viewOn.national[0])} vs ${fmtGoals(viewOn.national[1])}`,
-        })}
-      </p>
-    )}
+    {friendliesMatter && orients.map(([or]) => {
+      const [i, j] = or === 'ab' ? [0, 1] : [1, 0];
+      return (
+        <p class="tile-body t-body-sm muted num fr-note" data-or={or} hidden={or !== 'ab'}>
+          {t('home.fr.note', {
+            off: `${fmtGoals(viewOff.national[i])} vs ${fmtGoals(viewOff.national[j])}`,
+            on: `${fmtGoals(viewOn.national[i])} vs ${fmtGoals(viewOn.national[j])}`,
+          })}
+        </p>
+      );
+    })}
   </section>
 
   <!-- Theo đấu trường + cách ghi bàn -->
-  {views.map(([key, { brA, brB, STYLE_ROWS, styleMissing, styleFallback }]) => (
-    <section class="bento bento-12" aria-label={t('home.byComp')} data-fr={key} hidden={key === 'off'}>
+  {views.map(({ fr: key, or, hidden, v: { brA, brB, STYLE_ROWS, styleMissing, styleFallback, pa, pb, short } }) => (
+    <section class="bento bento-12" aria-label={t('home.byComp')} data-fr={key} data-or={or} hidden={hidden}>
       <article class="tile tile-flush span-7 col">
         <header class="tile-head">
           <h3 class="t-hl-sm">{t('home.byComp')}</h3>
@@ -229,8 +242,8 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
             <thead>
               <tr>
                 <th scope="col">{t('table.competition')}</th>
-                <th scope="col" class="r"><span class="dot dot-a" aria-hidden="true" /> {fa.name}</th>
-                <th scope="col" class="r"><span class="dot dot-b" aria-hidden="true" /> {fb.name}</th>
+                <th scope="col" class="r"><span class="dot dot-a" aria-hidden="true" /> {pa.name}</th>
+                <th scope="col" class="r"><span class="dot dot-b" aria-hidden="true" /> {pb.name}</th>
                 <th scope="col" class="r">{t('table.ahead')}</th>
               </tr>
             </thead>
@@ -285,7 +298,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
   ))}
 
   <!-- Trận gần đây · Top ghi bàn · Cặp được quan tâm -->
-  <section class="bento bento-md-3">
+  <section class="bento bento-md-3" data-flip>
     <article class="tile tile-md col gap-md" aria-labelledby="h-recent">
       <div class="row between">
         <h3 id="h-recent" class="t-hl-sm">{t('home.recent')}</h3>
@@ -352,7 +365,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
   </section>
 
   <!-- Phong độ mùa gần nhất · Kỷ lục -->
-  <section class="bento bento-12">
+  <section class="bento bento-12" data-flip>
     <article class="tile span-6 col gap-md num" aria-labelledby="h-form">
       <div class="row between gap-sm">
         <h3 id="h-form" class="t-hl-sm">{t('home.form')}</h3>
@@ -398,20 +411,32 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
     </article>
   </section>
   <SourceNote players={[fa, fb]} lang={lang} />
-  <script is:inline>
-    // Đổi giữa bản "không giao hữu" và "có giao hữu" của cặp nổi bật (cả hai đã dựng sẵn).
-    document.querySelectorAll('[data-fr-toggle] [data-fr-set]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const v = btn.getAttribute('data-fr-set');
-        document.querySelectorAll('[data-fr]').forEach((el) => { el.hidden = el.getAttribute('data-fr') !== v; });
-        document.querySelectorAll('[data-fr-set]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-        // Báo cáo đầy đủ mở với cùng lựa chọn giao hữu
-        document.querySelectorAll('[data-fr-link]').forEach((a) => {
-          const u = new URL(a.href);
-          if (v === 'off') u.searchParams.set('friendlies', '0'); else u.searchParams.delete('friendlies');
-          a.href = u.toString();
-        });
+  <script is:inline define:vars={{ pairA: fa.slug, pairB: fb.slug }}>
+    // Cặp nổi bật đã dựng sẵn mọi bản (có/không giao hữu × hai chiều trái/phải); ở đây chỉ chọn bản hiện.
+    const state = { fr: 'on', or: 'ab' };
+    const apply = () => {
+      document.querySelectorAll('[data-fr], [data-or]').forEach((el) => {
+        const fr = el.getAttribute('data-fr');
+        const or = el.getAttribute('data-or');
+        el.hidden = (fr !== null && fr !== state.fr) || (or !== null && or !== state.or);
       });
+      document.querySelectorAll('[data-flip]').forEach((el) => el.classList.toggle('flip-sides', state.or === 'ba'));
+      document.querySelectorAll('[data-fr-set]').forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-fr-set') === state.fr)));
+      // Báo cáo đầy đủ mở với cùng lựa chọn giao hữu
+      document.querySelectorAll('[data-fr-link]').forEach((a) => {
+        const u = new URL(a.href);
+        if (state.fr === 'off') u.searchParams.set('friendlies', '0'); else u.searchParams.delete('friendlies');
+        a.href = u.toString();
+      });
+    };
+    document.querySelectorAll('[data-fr-toggle] [data-fr-set]').forEach((btn) => {
+      btn.addEventListener('click', () => { state.fr = btn.getAttribute('data-fr-set'); apply(); });
+    });
+    // Ô chọn nhanh ở đầu trang báo cặp đang chọn: nếu là cặp nổi bật theo chiều ngược lại → đổi bên theo
+    document.addEventListener('home:pair', (e) => {
+      const { a, b } = e.detail;
+      const or = a === pairA && b === pairB ? 'ab' : a === pairB && b === pairA ? 'ba' : null;
+      if (or && or !== state.or) { state.or = or; apply(); }
     });
   </script>
 </Base>

@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { compareHref } from '../lib/pairs';
 import { localeHref } from '../lib/paths';
 import { useTranslations, type Lang } from '../i18n';
@@ -27,6 +27,10 @@ export default function HomeHero({ players, lang, left, right, quick, title, kic
   const [a, setA] = useState(left);
   const [b, setB] = useState(right);
   const [mode, setMode] = useState<Mode>('career');
+  // Báo cho phần "Cặp nổi bật" (HTML tĩnh) biết cặp đang chọn, để đổi bên theo khi bấm ⇄
+  useEffect(() => {
+    document.dispatchEvent(new CustomEvent('home:pair', { detail: { a, b } }));
+  }, [a, b]);
   const ready = Boolean(a && b && a !== b);
   const nameOf = (slug: string) => players.find((p) => p.slug === slug)?.name ?? '';
   const pair = [a, b].map((slug) => players.find((p) => p.slug === slug)).filter((p) => p !== undefined);
