@@ -42,20 +42,24 @@
 }
 :root[data-theme='light'] {
   color-scheme: light;
-  --bg: #f4f6f8;
+  --bg: #eef2f7;
   --surface: #ffffff;
-  --surface-2: #eef1f5;
-  --border: #dde3ea;
+  --surface-2: #f5f7fb;
+  --border: #e1e7ef;
   --text: #0f172a;
-  --muted: #556274;
-  --primary: #0f172a;
+  --muted: #5b6b80;
+  --primary: #1e293b;
   --on-primary: #ffffff;
   --a-c: #0284c7;
   --b-c: #ea580c;
   --a: var(--a-c);
   --b: var(--b-c);
   --live: #059669;
-  --lose: .45;
+  --lose: .4;
+  /* Chỉ giao diện sáng: chiều sâu cho thẻ, màu thanh trung tính nhạt hơn chữ phụ */
+  --shadow: 0 1px 2px rgb(15 23 42 / .04), 0 6px 16px -6px rgb(15 23 42 / .08);
+  --bar-neutral: #b6c2d1;
+  --track: #edf1f6;
 }
 
 /* ---------- Nền ---------- */
@@ -443,3 +447,34 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .pager .pill:disabled { opacity: .4; cursor: default; }
 .pager-gap { padding-inline: 4px; align-self: center; }
 .list-top { scroll-margin-top: 90px; }
+
+/* ---------- Giao diện sáng: tinh chỉnh ----------
+   Nền tối dựa vào độ sáng của bề mặt để tách lớp; nền sáng thì cần bóng nhẹ, rãnh thanh nhạt hơn
+   và nút đang chọn dạng "nổi" (nền trắng + bóng) thay vì khối màu đậm. */
+:root[data-theme='light'] .tile,
+:root[data-theme='light'] .record,
+:root[data-theme='light'] .pair-row { box-shadow: var(--shadow); border-color: #e6ebf2; }
+:root[data-theme='light'] .record, :root[data-theme='light'] .pair-row { background: var(--surface); }
+:root[data-theme='light'] .tile .record, :root[data-theme='light'] .tile .pair-row { box-shadow: none; background: var(--surface-2); }
+:root[data-theme='light'] .pcard:hover, :root[data-theme='light'] .pair-row:hover { border-color: #c9d3df; box-shadow: 0 2px 4px rgb(15 23 42 / .05), 0 10px 24px -8px rgb(15 23 42 / .14); }
+:root[data-theme='light'] .pcard-a { border-color: var(--a); box-shadow: 0 0 0 1px var(--a), var(--shadow); }
+:root[data-theme='light'] .pcard-b { border-color: var(--b); box-shadow: 0 0 0 1px var(--b), var(--shadow); }
+:root[data-theme='light'] .seg { background: #e9eef4; border-color: transparent; }
+:root[data-theme='light'] .seg button[aria-pressed='true'] { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgb(15 23 42 / .12), 0 1px 1px rgb(15 23 42 / .04); }
+:root[data-theme='light'] .pill { background: var(--surface); }
+:root[data-theme='light'] .pill[aria-pressed='true'], :root[data-theme='light'] .pill-on { background: var(--primary); }
+:root[data-theme='light'] .pill-a { background: var(--a); }
+:root[data-theme='light'] .pill-b { background: var(--b); }
+:root[data-theme='light'] .field { background: var(--surface-2); }
+:root[data-theme='light'] .field:focus-within { background: var(--surface); border-color: var(--a); box-shadow: 0 0 0 3px rgb(2 132 199 / .12); }
+:root[data-theme='light'] .select { background-color: var(--surface); }
+:root[data-theme='light'] .hbar, :root[data-theme='light'] .dbar > span { background: var(--track); }
+:root[data-theme='light'] .hbar > i:not([class*='fill-']) { background: var(--bar-neutral); }
+:root[data-theme='light'] .trend > i { background: #dbe2ea; }
+:root[data-theme='light'] .trend > i.peak { background: #8696aa; }
+:root[data-theme='light'] .av:not(.av-a):not(.av-b):not(.av-primary) { background: #e9eef4; border-color: #e9eef4; color: #334155; }
+:root[data-theme='light'] .tile-head { background: var(--surface-2); }
+:root[data-theme='light'] .players-summary > div, :root[data-theme='light'] .tbl tfoot td { background: var(--surface-2); }
+:root[data-theme='light'] .tbl tbody tr:hover td { background: #f8fafc; }
+:root[data-theme='light'] .compare-bar .tile { box-shadow: 0 12px 32px -8px rgb(15 23 42 / .25); }
+:root[data-theme='light'] .site-header { background: color-mix(in srgb, var(--surface) 88%, transparent); }
