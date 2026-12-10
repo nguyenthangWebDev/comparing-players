@@ -438,3 +438,8 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
   .tbl th:first-child, .tbl td:first-child { padding-left: var(--s-md); }
   .tbl th:last-child, .tbl td:last-child { padding-right: var(--s-md); }
 }
+.pager { padding-block: var(--s-sm); }
+.pager .pill { min-width: 2.25rem; justify-content: center; }
+.pager .pill:disabled { opacity: .4; cursor: default; }
+.pager-gap { padding-inline: 4px; align-self: center; }
+.list-top { scroll-margin-top: 90px; }

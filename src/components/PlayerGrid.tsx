@@ -1,27 +1,13 @@
-import { useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { compareHref } from '../lib/pairs';
 import { localeHref } from '../lib/paths';
 import { initials, normalize } from '../lib/search';
 import { formatValue } from '../lib/stats';
 import { useTranslations, type Lang } from '../i18n';
+import { PAGE_SIZES, pageList, unpackCards, type PlayerCard, type PosGroup, type Size } from '../lib/player-cards';
 
-export type PosGroup = 'fw' | 'mf' | 'df' | 'gk';
-export interface PlayerCard {
-  slug: string; name: string;
-  /** '' khi đã giải nghệ */
-  team: string;
-  country: string; position: string; group: PosGroup;
-  /** null = nguồn không có kiến tạo (vd. Wikipedia) */
-  goals: number; assists: number | null; apps: number;
-  /** Bàn cho đội tuyển */
-  national: number;
-  age: number;
-  /** Năm bắt đầu / kết thúc sự nghiệp CLB (năm bắt đầu mùa) */
-  from: number; to: number;
-  /** Bàn thắng theo năm, từ `from` tới `to` (0 nếu năm đó không có bàn) */
-  trend: number[];
-}
+export type { PlayerCard, PosGroup } from '../lib/player-cards';
 
 type Status = 'all' | 'active' | 'retired';
 type SortKey = 'goals' | 'rate' | 'apps' | 'national' | 'young' | 'name';
@@ -49,10 +35,14 @@ function Trend({ values, side, label }: { values: number[]; side: 'a' | 'b' | nu
   );
 }
 
-/** Danh sách cầu thủ: tìm, lọc, sắp xếp, xem dạng thẻ hoặc bảng, chọn 2 người rồi so sánh. */
-export default function PlayerGrid({ cards, lang, preselect = [], children }: {
-  cards: PlayerCard[]; lang: Lang; preselect?: string[]; children?: ComponentChildren;
+/**
+ * Danh sách cầu thủ: tìm, lọc, sắp xếp, xem dạng thẻ hoặc bảng, chọn 2 người rồi so sánh.
+ * Chỉ dựng một trang (10/20/50 cầu thủ) mỗi lần; trang và cỡ trang ghi vào URL (?page=&size=).
+ */
+export default function PlayerGrid({ data, lang, preselect = [], children }: {
+  data: string; lang: Lang; preselect?: string[]; children?: ComponentChildren;
 }) {
+  const cards = useMemo(() => unpackCards(data), [data]);
   const tr = useTranslations(lang);
   const { t } = tr;
   const [query, setQuery] = useState('');
@@ -61,6 +51,9 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
   const [sort, setSort] = useState<SortKey>('goals');
   const [view, setView] = useState<'cards' | 'table'>('cards');
   const [picked, setPicked] = useState<string[]>(preselect.slice(0, 2));
+  const [size, setSize] = useState<Size>(20);
+  const [page, setPage] = useState(0);
+  const listTop = useRef<HTMLParagraphElement>(null);
   const groups = (['fw', 'mf', 'df', 'gk'] as const).filter((g) => cards.some((c) => c.group === g));
   const statusOf = (c: PlayerCard): Exclude<Status, 'all'> => (c.team ? 'active' : 'retired');
   const counts = { all: cards.length, active: cards.filter((c) => c.team).length, retired: cards.filter((c) => !c.team).length };
@@ -72,6 +65,34 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
         && (!q || normalize(`${c.name} ${c.team} ${c.country}`).includes(q)))
       .sort(SORT_FN[sort]);
   }, [cards, query, group, status, sort]);
+  const pages = Math.max(1, Math.ceil(shown.length / size));
+  const cur = Math.min(page, pages - 1);
+  const items = shown.slice(cur * size, cur * size + size);
+  const offset = cur * size;
+
+  // Đọc trang từ URL sau khi hydrate (HTML tĩnh luôn là trang 1)
+  useEffect(() => {
+    const q = new URLSearchParams(location.search);
+    const sz = Number(q.get('size'));
+    if ((PAGE_SIZES as readonly number[]).includes(sz)) setSize(sz as Size);
+    const pg = Number(q.get('page'));
+    if (pg > 1) setPage(pg - 1);
+  }, []);
+  // Ghi trang vào URL (để chia sẻ / quay lại đúng chỗ)
+  const first = useRef(true);
+  useEffect(() => {
+    if (first.current) { first.current = false; return; }
+    const u = new URL(location.href);
+    if (cur > 0) u.searchParams.set('page', String(cur + 1)); else u.searchParams.delete('page');
+    if (size !== 20) u.searchParams.set('size', String(size)); else u.searchParams.delete('size');
+    history.replaceState(null, '', u.pathname + u.search + u.hash);
+  }, [cur, size]);
+  /** Đổi bộ lọc/sắp xếp → về trang 1 */
+  const reset = <T,>(set: (v: T) => void) => (v: T) => { set(v); setPage(0); };
+  const goPage = (i: number) => {
+    setPage(i);
+    listTop.current?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  };
 
   const toggle = (slug: string) => setPicked((cur) => {
     if (cur.includes(slug)) return cur.filter((s) => s !== slug);
@@ -94,7 +115,7 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
   };
   const th = (key: SortKey | null, label: string, cls = '') => (
     <th scope="col" class={cls} aria-sort={key && sort === key ? (key === 'name' || key === 'young' ? 'ascending' : 'descending') : undefined}>
-      {key ? <button type="button" class={`th-sort ${sort === key ? 'on' : ''}`} onClick={() => setSort(key)}>{label}{sort === key ? ' ↓' : ''}</button> : label}
+      {key ? <button type="button" class={`th-sort ${sort === key ? 'on' : ''}`} onClick={() => reset(setSort)(key)}>{label}{sort === key ? ' ↓' : ''}</button> : label}
     </th>
   );
 
@@ -108,24 +129,24 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
         <label class="field grow" style={{ minWidth: '200px' }}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="muted" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" stroke-linecap="round" /></svg>
           <span class="sr-only">{t('players.search')}</span>
-          <input type="search" placeholder={t('players.search')} value={query} onInput={(e) => setQuery((e.target as HTMLInputElement).value)} />
+          <input type="search" placeholder={t('players.search')} value={query} onInput={(e) => reset(setQuery)((e.target as HTMLInputElement).value)} />
         </label>
         <div class="seg" role="group" aria-label={t('players.status')}>
           {(['all', 'active', 'retired'] as const).map((s) => (
-            <button key={s} type="button" aria-pressed={status === s} onClick={() => setStatus(s)}>
+            <button key={s} type="button" aria-pressed={status === s} onClick={() => reset(setStatus)(s)}>
               {s === 'all' ? t('filter.scope.all') : t(`players.status.${s}`)} <span class="seg-n num">{counts[s]}</span>
             </button>
           ))}
         </div>
         <div class="seg" role="group" aria-label={t('players.filter')}>
-          <button type="button" aria-pressed={group === 'all'} onClick={() => setGroup('all')}>{t('players.group.all')}</button>
+          <button type="button" aria-pressed={group === 'all'} onClick={() => reset(setGroup)('all')}>{t('players.group.all')}</button>
           {groups.map((g) => (
-            <button key={g} type="button" aria-pressed={group === g} onClick={() => setGroup(g)}>{t(`players.group.${g}`)}</button>
+            <button key={g} type="button" aria-pressed={group === g} onClick={() => reset(setGroup)(g)}>{t(`players.group.${g}`)}</button>
           ))}
         </div>
         <label class="row gap-xs t-label-sm muted">
           {t('players.sort')}
-          <select class="select" value={sort} onChange={(e) => setSort((e.target as HTMLSelectElement).value as SortKey)}>
+          <select class="select" value={sort} onChange={(e) => reset(setSort)((e.target as HTMLSelectElement).value as SortKey)}>
             {SORTS.map((s) => <option key={s} value={s}>{t(`players.sort.${s}`)}</option>)}
           </select>
         </label>
@@ -136,13 +157,18 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
         </div>
       </div>
 
-      <p class="t-body-sm muted" aria-live="polite">{t('players.showing', { n: shown.length, total: cards.length })}</p>
+      <p ref={listTop} class="t-body-sm muted list-top" aria-live="polite">
+        {shown.length === cards.length
+          ? t('players.range', { from: shown.length ? offset + 1 : 0, to: offset + items.length, n: shown.length })
+          : t('players.rangeOf', { from: shown.length ? offset + 1 : 0, to: offset + items.length, n: shown.length, total: cards.length })}
+      </p>
 
       {shown.length === 0 && <p class="muted">{t('search.noResults')}</p>}
 
       {view === 'cards' ? (
         <section aria-label={t('players.list')} class="bento bento-sm-2 bento-lg-3 player-grid">
-          {shown.map((c, rank) => {
+          {items.map((c, i) => {
+            const rank = offset + i;
             const side = sideOf(c.slug);
             return (
               <article key={c.slug} class={`tile tile-md col gap-md pcard ${side ? `pcard-${side}` : ''}`}>
@@ -202,7 +228,8 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
                 </tr>
               </thead>
               <tbody>
-                {shown.map((c, rank) => {
+                {items.map((c, i) => {
+            const rank = offset + i;
                   const side = sideOf(c.slug);
                   return (
                     <tr key={c.slug} class={side ? `row-${side}` : ''}>
@@ -226,6 +253,27 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
             </table>
           </div>
         </section>
+      )}
+
+      {shown.length > 0 && (
+        <nav class="pager row wrap-row between gap-md" aria-label={t('players.pagination')}>
+          <label class="row gap-xs t-label-sm muted">
+            {t('players.perPage')}
+            <select class="select" value={size} onChange={(e) => { setSize(Number((e.target as HTMLSelectElement).value) as Size); setPage(0); }}>
+              {PAGE_SIZES.map((n) => <option key={n} value={n}>{n}</option>)}
+            </select>
+          </label>
+          {pages > 1 && (
+            <div class="row wrap-row gap-xs num">
+              <button type="button" class="pill pill-sm" disabled={cur === 0} onClick={() => goPage(cur - 1)}>← {t('players.prev')}</button>
+              {pageList(cur, pages).map((i, k) => i === null
+                ? <span key={`gap${k}`} class="muted pager-gap" aria-hidden="true">…</span>
+                : <button key={i} type="button" class={`pill pill-sm ${i === cur ? 'pill-on' : ''}`} aria-current={i === cur ? 'page' : undefined}
+                    aria-label={t('players.page', { n: i + 1 })} onClick={() => goPage(i)}>{i + 1}</button>)}
+              <button type="button" class="pill pill-sm" disabled={cur === pages - 1} onClick={() => goPage(cur + 1)}>{t('players.next')} →</button>
+            </div>
+          )}
+        </nav>
       )}
 
       {picked.length > 0 && (

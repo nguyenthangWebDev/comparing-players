@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import PlayerGrid, { type PlayerCard, type PosGroup } from '../../../components/PlayerGrid';
+import PlayerGrid from '../../../components/PlayerGrid';
+import { packCards, type PlayerCard, type PosGroup } from '../../../lib/player-cards';
 import { getPlayers, getFeatured } from '../../../lib/data';
 import { DEFAULT_FILTER, aggregate, currentAge, filterRows } from '../../../lib/stats';
 import { useTranslations, type Lang } from '../../../i18n';
@@ -45,7 +46,7 @@ const summary = [
 ---
 <Base lang={lang} title={t('seo.players.title')} description={t('seo.players.desc')}>
   {players.some((p) => p.dataSource.type === 'demo') && <p class="banner">⚠ {t('data.demo')}</p>}
-  <PlayerGrid client:load cards={cards} lang={lang} preselect={[fa.slug, fb.slug]}>
+  <PlayerGrid client:load data={packCards(cards)} lang={lang} preselect={[fa.slug, fb.slug]}>
     <div class="row wrap-row between gap-md" style="align-items:flex-end">
       <div class="col gap-xs">
         <span class="t-label-sm upper c-live">{t('players.kicker')}</span>
