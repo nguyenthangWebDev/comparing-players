@@ -158,7 +158,17 @@ export function matchFromFixture(opts: {
  */
 export function seasonRowFromStats(
   s: any,
-  opts: { nationality: string; nationalTeamId?: number; existingFormat?: 'split' | 'calendar' },
+  opts: {
+    nationality: string;
+    nationalTeamId?: number;
+    existingFormat?: 'split' | 'calendar';
+    /**
+     * Đội tuyển: "mùa" của API là chu kỳ giải (vòng loại World Cup 2026 ở châu Âu mang nhãn 2024 nhưng
+     * đá năm 2025), còn site đếm theo năm dương lịch. Hàm này trả năm thật của (giải, mùa API) dựa trên
+     * lịch thi đấu, hoặc null nếu các trận trải qua nhiều năm (không tách được số tổng) → bỏ dòng.
+     */
+    nationalYear?: (leagueId: number, apiSeason: number) => number | null;
+  },
 ): SeasonRow | null {
   const apps = n0(s.games?.appearences ?? s.games?.appearances);
   if (apps <= 0) return null;
@@ -166,11 +176,18 @@ export function seasonRowFromStats(
   const teamType: 'club' | 'national' = national ? 'national' : 'club';
   const apiSeason = Number(s.league.season);
   const { type } = classifyLeague(s.league, teamType);
+  let nationalYear = apiSeason;
+  if (teamType === 'national') {
+    if (!opts.nationalYear) throw new Error('Thiếu lịch thi đấu đội tuyển để biết năm thật của các trận');
+    const y = opts.nationalYear(Number(s.league.id), apiSeason);
+    if (y === null) return null;
+    nationalYear = y;
+  }
   const goals = n0(s.goals?.total);
   const pens = Math.min(n0(s.penalty?.scored), goals);
   return {
     season: teamType === 'national'
-      ? String(apiSeason)
+      ? String(nationalYear)
       : seasonLabel({ teamType, date: `${apiSeason}-09-01`, apiSeason, leagueId: s.league.id, existingFormat: opts.existingFormat }),
     team: teamType === 'national' ? opts.nationality : s.team.name,
     teamType,
@@ -182,8 +199,7 @@ export function seasonRowFromStats(
     goals,
     assists: n0(s.goals?.assists),
     penaltyGoals: pens,
-    freeKickGoals: 0,
-    hatTricks: 0,
+    // API không có bàn đá phạt và hat-trick theo mùa → để trống (giao diện hiện "—"), KHÔNG ghi 0
   };
 }
 

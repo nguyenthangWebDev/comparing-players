@@ -98,7 +98,27 @@ Với gói Free, **giữ `DATA_PROVIDER=demo`** (hoặc không đặt). Nếu đ
 
 Khi đổi CLB (chuyển nhượng), cập nhật `apiFootballTeam` và `currentTeam` trong file cầu thủ.
 
-## Phần đã kiểm chứng và chưa kiểm chứng
+## Đã kiểm chứng với key thật (10/12/2026, gói Free)
 
-- Địa chỉ `https://v3.football.api-sports.io`, header `x-apisports-key`, việc `season` bắt buộc khi lọc theo đội và giới hạn mùa của gói Free: lấy theo tài liệu và thông báo lỗi công khai của API-Football.
-- Tên trường trong `/fixtures/players` và `/players` (games.minutes, goals.total, penalty.scored, games.appearences…): theo tài liệu và các client mã nguồn mở. Test dùng phản hồi mẫu cùng dạng, **chưa chạy với key thật**. Lần chạy thật đầu tiên nên dùng `--dry-run` và so số với một nguồn khác.
+Đối chiếu Haaland mùa 2024 (`add 1100 --seasons 2024 --national 1090 --dry-run`) với Wikipedia:
+
+| | API-Football | Wikipedia | |
+|---|---|---|---|
+| Premier League 2024-25 | 32 trận (31 đá chính + 1 vào sân), 22 bàn | 31 trận, 22 bàn | hai nguồn đếm lệch 1 trận |
+| FA Cup | 3 trận, 1 bàn | 3 trận, 1 bàn | khớp |
+| Champions League | 10 trận, 8 bàn | 9 trận, 8 bàn | lệch 1 trận |
+| Siêu cúp, Club World Cup | không có số liệu cầu thủ | 5 trận, 3 bàn | API thiếu |
+| Đội tuyển năm 2024 | 10 trận, 11 bàn | 10 trận, 11 bàn | khớp (sau khi sửa lỗi bên dưới) |
+
+- Địa chỉ, header `x-apisports-key`, tên trường (`games.appearences`, `games.lineups`, `games.minutes`,
+  `goals.total`, `goals.assists`, `penalty.scored`) đúng như code đọc.
+- **Đã sửa:** với đội tuyển, "mùa" của API là chu kỳ giải (vòng loại World Cup 2026 ở châu Âu mang nhãn
+  2024 nhưng đá năm 2025). Code giờ hỏi thêm lịch thi đấu đội tuyển (1 request mỗi mùa) để lấy năm thật;
+  giải có trận trải qua nhiều năm thì bỏ dòng đó và báo lại, vì số tổng mùa không tách theo năm được.
+- **Đã sửa:** API không có bàn đá phạt và hat-trick → để trống (hiện "—") thay vì ghi 0.
+- Kết luận: API-Football mạnh ở kiến tạo / số phút / đá chính, nhưng thiếu siêu cúp & Club World Cup
+  và đếm số trận hơi khác Wikipedia. Nên dùng Wikipedia làm nguồn số trận/bàn, API-Football để bổ sung
+  kiến tạo và số phút.
+
+Chạy trong môi trường có proxy (như máy chủ của Claude), Node cần `NODE_USE_ENV_PROXY=1` mới đi qua proxy.
+Trên máy bạn thì không cần.

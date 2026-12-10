@@ -124,9 +124,29 @@ describe('thống kê mùa', () => {
     const row = seasonRowFromStats({
       team: { id: 1090, name: 'Norway' }, league: { id: 5, name: 'UEFA Nations League', type: 'Cup', season: 2022 },
       games: { appearences: 4, lineups: 4, minutes: 360 }, goals: { total: 4, assists: null }, penalty: { scored: 1 },
-    }, { nationality: 'NO', nationalTeamId: 1090 })!;
+    }, { nationality: 'NO', nationalTeamId: 1090, nationalYear: () => 2022 })!;
     expect(row).toMatchObject({ season: '2022', team: 'NO', teamType: 'national', competitionType: 'intl_tournament' });
     expect(seasonRow.parse(row)).toBeTruthy();
+  });
+  // Dữ liệu thật (Haaland, /players?id=1100&season=2024): vòng loại World Cup 2026 mang nhãn mùa 2024
+  // nhưng đá năm 2025 — phải ra dòng năm 2025, không phải 2024.
+  const wcq = {
+    team: { id: 1090, name: 'Norway' }, league: { id: 32, name: 'World Cup - Qualification Europe', type: 'Cup', season: 2024 },
+    games: { appearences: 8, lineups: 8, minutes: 706 }, goals: { total: 16, assists: 2 }, penalty: { scored: 0 },
+  };
+  it('đội tuyển: năm lấy theo ngày đá thật, không theo nhãn mùa của API', () => {
+    const years = new Map([['32|2024', 2025], ['5|2024', 2024]]);
+    const row = seasonRowFromStats(wcq, { nationality: 'NO', nationalTeamId: 1090, nationalYear: (l, s) => years.get(`${l}|${s}`) ?? null })!;
+    expect(row.season).toBe('2025');
+  });
+  it('đội tuyển: giải trải qua nhiều năm (không tách được số tổng) → bỏ dòng; thiếu lịch → báo lỗi', () => {
+    expect(seasonRowFromStats(wcq, { nationality: 'NO', nationalTeamId: 1090, nationalYear: () => null })).toBeNull();
+    expect(() => seasonRowFromStats(wcq, { nationality: 'NO', nationalTeamId: 1090 })).toThrow();
+  });
+  it('API không có bàn đá phạt / hat-trick → để trống, không ghi 0', () => {
+    const row = seasonRowFromStats(wcq, { nationality: 'NO', nationalTeamId: 1090, nationalYear: () => 2025 })!;
+    expect('freeKickGoals' in row).toBe(false);
+    expect('hatTricks' in row).toBe(false);
   });
   it('0 trận → bỏ', () => {
     expect(seasonRowFromStats({ team: { id: 1 }, league: { id: 39, name: 'x', season: 2022 }, games: { appearences: 0 } }, { nationality: 'NO' })).toBeNull();

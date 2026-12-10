@@ -65,7 +65,36 @@ function rowKey(r: SeasonRow) {
   return `${r.season}|${r.team}|${r.competition}`;
 }
 
-function buildRows(stats: any[], nationality: string, nationalTeamId: number | undefined, prev: SeasonRow[]): SeasonRow[] {
+/**
+ * Năm thật của các trận đội tuyển, theo (giải, mùa API): 1 request /fixtures mỗi mùa.
+ * Giải có trận đã đá trải qua nhiều năm dương lịch → null (số tổng mùa không tách theo năm được).
+ */
+async function nationalYears(teamId: number, seasons: number[]) {
+  const years = new Map<string, Set<number>>();
+  for (const season of seasons) {
+    const done = season < new Date().getUTCFullYear() - 1;
+    const fixtures = await client.get('/fixtures', { team: teamId, season }, { cache: done });
+    for (const f of fixtures) {
+      if (!['FT', 'AET', 'PEN'].includes(f.fixture?.status?.short)) continue;
+      const key = `${f.league.id}|${season}`;
+      if (!years.has(key)) years.set(key, new Set());
+      years.get(key)!.add(new Date(f.fixture.date).getUTCFullYear());
+    }
+  }
+  const skipped: string[] = [];
+  const resolve = (leagueId: number, apiSeason: number) => {
+    const set = years.get(`${leagueId}|${apiSeason}`);
+    if (set?.size === 1) return [...set][0];
+    skipped.push(`giải ${leagueId} mùa ${apiSeason} (${set ? [...set].sort().join(', ') : 'không thấy trận'})`);
+    return null;
+  };
+  return { resolve, skipped };
+}
+
+function buildRows(
+  stats: any[], nationality: string, nationalTeamId: number | undefined, prev: SeasonRow[],
+  nationalYear?: (leagueId: number, apiSeason: number) => number | null,
+): SeasonRow[] {
   const rows: SeasonRow[] = [];
   for (const s of stats) {
     const existing = prev.filter((r) => r.team === s.team?.name);
@@ -73,6 +102,7 @@ function buildRows(stats: any[], nationality: string, nationalTeamId: number | u
       nationality,
       nationalTeamId,
       existingFormat: existing.length ? seasonFormat(existing.at(-1)!.season) : undefined,
+      nationalYear,
     });
     if (!row) continue;
     const same = rows.find((r) => rowKey(r) === rowKey(row));
@@ -141,7 +171,9 @@ async function main() {
       if (!nationality) throw new Error(`Chưa nhận ra quốc tịch "${profile.nationality}" — thêm vào SPECIAL_COUNTRIES trong mapping.ts`);
       const national = opt.national ? Number(opt.national) : undefined;
       const allStats = data.flatMap((d) => d.stats);
-      const seasons = buildRows(allStats, nationality, national, []).sort(bySeason);
+      const ny = national ? await nationalYears(national, needSeasons()) : undefined;
+      const seasons = buildRows(allStats, nationality, national, [], ny?.resolve).sort(bySeason);
+      if (ny?.skipped.length) console.log(`Bỏ qua (trận đội tuyển trải qua nhiều năm, không tách được): ${ny.skipped.join('; ')}`);
       // CLB hiện tại = CLB ra sân nhiều nhất ở mùa mới nhất
       const lastClub = data.at(-1)!.stats
         .filter((s) => s.team?.id !== national && (s.games?.appearences ?? 0) > 0)
@@ -175,7 +207,9 @@ async function main() {
       if (!playerId) throw new Error(`${arg}: thiếu externalIds.apiFootball`);
       const national = p.externalIds.apiFootballNational ? Number(p.externalIds.apiFootballNational) : undefined;
       const data = await seasonStats(playerId, needSeasons());
-      const fresh = buildRows(data.flatMap((d) => d.stats), p.nationality, national, p.seasons);
+      const ny = national ? await nationalYears(national, needSeasons()) : undefined;
+      const fresh = buildRows(data.flatMap((d) => d.stats), p.nationality, national, p.seasons, ny?.resolve);
+      if (ny?.skipped.length) console.log(`Bỏ qua (trận đội tuyển trải qua nhiều năm, không tách được): ${ny.skipped.join('; ')}`);
       const keys = new Set(fresh.map(rowKey));
       const kept = p.seasons.filter((r) => !keys.has(rowKey(r)));
       console.log(`Thay ${p.seasons.length - kept.length} dòng, thêm ${fresh.length - (p.seasons.length - kept.length)} dòng mới.`);
