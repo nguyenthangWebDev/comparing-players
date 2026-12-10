@@ -78,6 +78,22 @@ số liệu Wikipedia vẫn giữ để đối chiếu; `player_sources` quyết
 `team_external_ids` khi nhập từ API-Football; thay tên giải chung chung của Wikipedia ("National cup")
 bằng giải thật khi có nguồn chi tiết hơn.
 
+## Danh mục API-Football (migration `0004_catalog.sql`)
+
+Các bảng `af_*` là lớp "staging". Dữ liệu giữ đúng như API-Football trả về, khóa là mã của API, và không hiển thị trực tiếp trên web.
+
+| Bảng | Nội dung |
+|---|---|
+| `af_leagues`, `af_teams` | giải, đội (tên, quốc gia, năm thành lập, sân) |
+| `af_league_teams` | đội nào đá giải nào, mùa nào |
+| `af_players` | cầu thủ (tên, ngày sinh, quốc tịch, chiều cao) |
+| `af_player_stats` | cầu thủ × mùa × đội × giải: trận, đá chính, phút, bàn, kiến tạo, pen, điểm. Số thiếu để null |
+| `af_jobs` | việc thu thập đã xong, để chạy tiếp hôm sau |
+
+Số liệu bổ sung đã ghép vào cầu thủ của site nằm ở `player_season_stats` với `source_code = 'apiFootball'`
+(nguồn phụ). Khi ghi một cầu thủ, `savePlayer` ghép lại các trường bổ sung từ nguồn phụ, theo quy tắc trong
+`db/overlay.ts`. Đội của API được nối với đội trong CSDL qua `team_external_ids`.
+
 ## Chạy local — không cần tài khoản
 
 Mặc định (không đặt `DATABASE_URL`) dùng **PGlite**: Postgres chạy ngay trong Node, lưu ở `.data/pglite`.

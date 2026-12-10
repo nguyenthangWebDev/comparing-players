@@ -62,6 +62,19 @@ jobs:
         # Chỉ tải trang đã đổi; bỏ qua người đã giải nghệ; trang không khớp tổng thì giữ dữ liệu cũ.
         run: npm run data:wikipedia
 
+      - name: Khai thác API-Football vào CSDL
+        # Chỉ chạy khi có secret API_FOOTBALL_KEY. Việc đã xong được nhớ trong CSDL (bảng af_jobs),
+        # nên mỗi ngày làm tiếp phần còn lại trong quota. Lỗi ở đây không chặn phần còn lại.
+        #   enrich: kiến tạo, số phút… các mùa 2022–2024 cho cầu thủ đã có
+        #   harvest: danh mục đội + cầu thủ của các giải lớn
+        if: env.API_FOOTBALL_KEY != ''
+        continue-on-error: true
+        env:
+          API_FOOTBALL_RESERVE: ${{ vars.API_FOOTBALL_RESERVE || '5' }}
+        run: |
+          npm run api-football -- enrich
+          npm run api-football -- harvest
+
       - name: Xuất CSDL ra JSON cho web
         run: npm run db:export
 

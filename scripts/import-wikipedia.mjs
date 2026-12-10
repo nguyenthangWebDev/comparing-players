@@ -500,7 +500,8 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
       position: pos,
       ...(entry.foot ? { foot: entry.foot } : {}),
       currentTeam: current,
-      externalIds: { wikipedia: page },
+      // Giữ mã ở các nguồn khác đã ghép trước đó (vd. apiFootball), chỉ đặt lại mã Wikipedia
+      externalIds: { ...(existing?.externalIds ?? {}), wikipedia: page },
       dataSource: {
         type: 'import',
         note: 'Wikipedia "Career statistics" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); "Other" = super cups, Club World Cup and similar.' +

@@ -20,11 +20,15 @@ export class ApiFootballError extends Error {}
 export class PlanError extends ApiFootballError {}
 /** Hết ngân sách request của lần chạy hoặc hết quota ngày. */
 export class QuotaError extends ApiFootballError {}
+/** Key sai, hoặc tài khoản bị khóa: gọi tiếp cũng vô ích → dừng cả lần chạy. */
+export class AccountError extends ApiFootballError {}
 
 export interface ClientOptions {
   key: string;
   /** Số request tối đa cho một lần chạy. */
   maxRequests?: number;
+  /** Chừa lại bấy nhiêu request trong quota ngày (cho việc khác/chạy tay). Mặc định 0. */
+  reserve?: number;
   /** Khoảng cách tối thiểu giữa hai request (ms). Free: 10/phút → ~6,5 s. */
   minIntervalMs?: number;
   /** Thư mục lưu đĩa các phản hồi gọi với `{ cache: true }`. Bỏ trống = không lưu. */
@@ -49,12 +53,14 @@ export class ApiFootballClient {
     if (!opts.key) throw new ApiFootballError('Thiếu API key (biến môi trường API_FOOTBALL_KEY).');
     this.opts = {
       maxRequests: 90,
+      reserve: 0,
       minIntervalMs: 6500,
       fetch: globalThis.fetch.bind(globalThis),
-      sleep: (ms) => new Promise((r) => setTimeout(r, ms)),
+      sleep: (ms: number) => new Promise((r) => setTimeout(r, ms)),
       log: () => {},
-      ...opts,
-    };
+      // Bỏ khóa undefined (vd. biến môi trường không đặt) để không đè mất giá trị mặc định
+      ...Object.fromEntries(Object.entries(opts).filter(([, v]) => v !== undefined)),
+    } as unknown as typeof this.opts;
     this.maxRequests = this.opts.maxRequests;
   }
 
@@ -65,6 +71,7 @@ export class ApiFootballClient {
     return new ApiFootballClient({
       key: env.API_FOOTBALL_KEY ?? '',
       maxRequests: env.API_FOOTBALL_MAX_REQUESTS ? Number(env.API_FOOTBALL_MAX_REQUESTS) : undefined,
+      reserve: env.API_FOOTBALL_RESERVE ? Number(env.API_FOOTBALL_RESERVE) : undefined,
       minIntervalMs: env.API_FOOTBALL_MIN_INTERVAL_MS ? Number(env.API_FOOTBALL_MIN_INTERVAL_MS) : undefined,
       cacheDir: env.API_FOOTBALL_CACHE_DIR ?? 'pipeline/.cache/api-football',
       log: (m) => console.log(m),
@@ -82,11 +89,11 @@ export class ApiFootballClient {
   }
 
   /** GET, trả về mảng `response`. Tự lật trang nếu API báo nhiều trang. */
-  get(path: string, params: Params = {}, { cache = false } = {}): Promise<any[]> {
+  get(path: string, params: Params = {}, { cache = false, maxPages = Infinity } = {}): Promise<any[]> {
     const url = ApiFootballClient.url(path, params);
     let p = this.memo.get(url);
     if (!p) {
-      p = this.load(url, cache);
+      p = this.load(url, cache, maxPages);
       this.memo.set(url, p);
       p.catch(() => this.memo.delete(url));
     }
@@ -97,13 +104,14 @@ export class ApiFootballClient {
     return this.opts.cacheDir ? join(this.opts.cacheDir, createHash('sha1').update(url).digest('hex') + '.json') : null;
   }
 
-  private async load(url: string, cache: boolean): Promise<any[]> {
+  private async load(url: string, cache: boolean, maxPages: number): Promise<any[]> {
     const file = cache ? this.cacheFile(url) : null;
     if (file && existsSync(file)) return JSON.parse(readFileSync(file, 'utf8')).response;
 
     const first = await this.request(url);
     let all: any[] = first.response ?? [];
-    const total = Number(first.paging?.total ?? 1);
+    // maxPages: chặn các tìm kiếm quá rộng (vd. tên phổ biến ra hàng chục trang) tốn quota
+    const total = Math.min(Number(first.paging?.total ?? 1), maxPages);
     for (let page = 2; page <= total; page++) {
       const next = await this.request(`${url}${url.includes('?') ? '&' : '?'}page=${page}`);
       all = all.concat(next.response ?? []);
@@ -119,8 +127,10 @@ export class ApiFootballClient {
     if (this.requests >= this.maxRequests) {
       throw new QuotaError(`Đã dùng hết ngân sách ${this.maxRequests} request cho lần chạy này (API_FOOTBALL_MAX_REQUESTS).`);
     }
-    if (this.dailyRemaining !== null && this.dailyRemaining <= 0) {
-      throw new QuotaError('Đã hết quota request trong ngày của gói API-Football.');
+    if (this.dailyRemaining !== null && this.dailyRemaining <= this.opts.reserve) {
+      throw new QuotaError(this.opts.reserve
+        ? `Quota ngày chỉ còn ${this.dailyRemaining} (chừa lại ${this.opts.reserve} theo API_FOOTBALL_RESERVE).`
+        : 'Đã hết quota request trong ngày của gói API-Football.');
     }
     const wait = this.last + this.opts.minIntervalMs - Date.now();
     if (this.last && wait > 0) await this.opts.sleep(wait);
@@ -133,7 +143,7 @@ export class ApiFootballClient {
     this.opts.log(`  ↳ API ${url.replace(API_BASE, '')} (${this.requests}/${this.maxRequests}${this.dailyRemaining !== null ? `, còn ${this.dailyRemaining} hôm nay` : ''})`);
 
     if (res.status === 429) throw new QuotaError('API-Football trả 429 — vượt giới hạn request.');
-    if (res.status === 401 || res.status === 403) throw new ApiFootballError(`API-Football ${res.status}: key sai hoặc bị khóa.`);
+    if (res.status === 401 || res.status === 403) throw new AccountError(`API-Football ${res.status}: key sai hoặc bị khóa.`);
     if (!res.ok) throw new ApiFootballError(`API-Football ${res.status} ${url}`);
     const body = await res.json();
     throwOnApiErrors(body.errors);
@@ -147,7 +157,8 @@ export function throwOnApiErrors(errors: unknown): void {
   if (!list.length) return;
   const msg = list.join('; ');
   if (/plan|subscription|access to this season/i.test(msg)) throw new PlanError(msg);
-  if (/token|key/i.test(msg)) throw new ApiFootballError(`Key không hợp lệ — ${msg}`);
+  if (/suspended/i.test(msg)) throw new AccountError(`Tài khoản API-Football đang bị khóa — mở dashboard.api-football.com để xem lý do (${msg})`);
+  if (/token|key/i.test(msg)) throw new AccountError(`Key không hợp lệ — ${msg}`);
   if (/rate ?limit|requests? limit|too many/i.test(msg)) throw new QuotaError(msg);
   throw new ApiFootballError(msg);
 }

@@ -4,8 +4,9 @@
  * (đội, giải, quốc gia, nguồn, mã ngoài) khi ghi và ghép lại khi đọc.
  * Mọi thứ ghi vào đều qua schema zod (src/lib/schema.ts) trước.
  */
-import { player as playerSchema, type Player, type SeasonRow } from '../src/lib/schema';
+import { player as playerSchema, seasonRow as seasonRowSchema, type Player, type SeasonRow } from '../src/lib/schema';
 import type { Db } from './client';
+import { overlay, type OverlayResult } from './overlay';
 
 // ---------- chuyển đổi ----------
 
@@ -165,45 +166,20 @@ const J = (v: unknown) => JSON.stringify(v);
  * opts.source = tác vụ thực hiện (ghi vào nhật ký), không phải nguồn của số liệu.
  */
 export async function savePlayer(db: Db, input: Player, opts: { source: string; status?: PlayerStatus }): Promise<SaveResult> {
-  const p = playerSchema.parse(input);
+  const parsed = playerSchema.parse(input);
+  const provider = providerOf(parsed);
+  // Số liệu bổ sung của nguồn phụ (kiến tạo, số phút…) luôn được ghép lại khi ghi, nên nguồn chính
+  // nạp lại bản thiếu các trường đó cũng không làm mất chúng (và không thành "thay đổi" giả).
+  const p = { ...parsed, seasons: (await applySupplements(db, parsed.slug, provider, parsed.seasons)).rows };
   const before = await loadPlayer(db, p.slug);
   if (before && JSON.stringify(before) === JSON.stringify(roundTrip(p))) return { action: 'unchanged' };
 
-  const provider = providerOf(p);
   const after = totals(p);
-  const seasons = p.seasons.map((r, i) => {
-    const [a, b] = r.season.split('-');
-    return {
-      ord: i, ss: Number(a), se: Number(b ?? a), kind: r.teamType, team: r.team, reserve: r.reserve ?? false,
-      ctype: r.competitionType, comp: r.competition, apps: r.apps, goals: r.goals,
-      ...Object.fromEntries(OPTIONAL.map(([k, c]) => [c, r[k] ?? null])),
-    };
-  });
 
   await db.transaction(async (tx) => {
-    // Bảng tra cứu & thực thể dùng chung
-    const codes = [...new Set([p.nationality, ...p.seasons.filter((r) => r.teamType === 'national').map((r) => r.team)])];
-    await tx.query(`insert into countries (code) select x from jsonb_array_elements_text($1::text::jsonb) x on conflict do nothing`, [J(codes)]);
     await tx.query(`insert into sources (code, name) select x, x from jsonb_array_elements_text($1::text::jsonb) x on conflict do nothing`,
       [J([provider, ...Object.keys(p.externalIds)])]);
-
-    const teams = new Map<string, { kind: string; name: string; reserve: boolean }>();
-    for (const s of seasons) {
-      const k = `${s.kind}|${s.team}`;
-      teams.set(k, { kind: s.kind, name: s.team, reserve: (teams.get(k)?.reserve ?? false) || s.reserve });
-    }
-    if (p.currentTeam && !teams.has(`club|${p.currentTeam}`)) teams.set(`club|${p.currentTeam}`, { kind: 'club', name: p.currentTeam, reserve: false });
-    await tx.query(
-      `insert into teams (kind, name, country_code, is_reserve)
-       select x.kind, x.name, case when x.kind = 'national' then x.name end, x.reserve
-       from jsonb_to_recordset($1::text::jsonb) as x(kind text, name text, reserve boolean)
-       on conflict (kind, name) do nothing`,
-      [J([...teams.values()])]);
-    await tx.query(
-      `insert into competitions (type, name)
-       select distinct x.ctype, x.comp from jsonb_to_recordset($1::text::jsonb) as x(ctype text, comp text)
-       on conflict (type, name) do nothing`,
-      [J(seasons)]);
+    const seasons = await ensureEntities(tx, p.nationality, p.seasons, p.currentTeam);
 
     // Cầu thủ
     const [{ id }] = await tx.query<{ id: string | number }>(
@@ -228,34 +204,114 @@ export async function savePlayer(db: Db, input: Player, opts: { source: string; 
          note = excluded.note, url = excluded.url, as_of = excluded.as_of`,
       [id, provider, p.dataSource.type, p.dataSource.note ?? null, p.dataSource.url ?? null, p.dataSource.updatedAt]);
 
-    // Thống kê: thay bộ dòng của nguồn này bằng một câu lệnh, nối khóa đội/giải ngay trong SQL
-    await tx.query('delete from player_season_stats where player_id = $1 and source_code = $2', [id, provider]);
-    const inserted = await tx.query<{ id: string }>(
-      `insert into player_season_stats (player_id, source_code, sort_order, season_start, season_end, team_id, competition_id,
-         apps, goals, ${OPTIONAL.map(([, c]) => c).join(', ')})
-       select $1, $2, x.ord, x.ss, x.se, t.id, c.id, x.apps, x.goals, ${OPTIONAL.map(([, c]) => `x.${c}`).join(', ')}
-       from jsonb_to_recordset($3::text::jsonb) as x(ord int, ss smallint, se smallint, kind text, team text, ctype text, comp text,
-         apps int, goals int, starts int, minutes int, assists int, penalty_goals int, free_kick_goals int, hat_tricks int,
-         xg double precision, xa double precision)
-       join teams t on t.kind = x.kind and t.name = x.team
-       join competitions c on c.type = x.ctype and c.name = x.comp
-       returning id`,
-      [id, provider, J(seasons)]);
-    if (inserted.length !== seasons.length) throw new Error(`${p.slug}: chỉ ghi được ${inserted.length}/${seasons.length} dòng thống kê`);
-
-    // Đội B/đội trẻ là thuộc tính của ĐỘI: dữ liệu nói khác với CSDL thì dừng, không âm thầm sửa
-    const conflicts = await tx.query<{ name: string }>(
-      `select distinct t.name from jsonb_to_recordset($1::text::jsonb) as x(kind text, team text, reserve boolean)
-       join teams t on t.kind = x.kind and t.name = x.team where t.is_reserve <> x.reserve`, [J(seasons)]);
-    if (conflicts.length) {
-      throw new Error(`${p.slug}: đánh dấu đội B/đội trẻ khác với CSDL: ${conflicts.map((c) => c.name).join(', ')}`);
-    }
+    await replaceRows(tx, p.slug, id, provider, seasons);
 
     await tx.query(
       `insert into change_log (player_id, actor, source_code, action, summary) values ($1, $2, $3, $4, $5::text::jsonb)`,
       [id, opts.source, provider, before ? 'update' : 'insert', J(before ? { before: totals(before), after } : { after })]);
   });
   return before ? { action: 'update', before: totals(before), after } : { action: 'insert', after };
+}
+
+type RowParam = ReturnType<typeof toRowParams>[number];
+
+function toRowParams(rows: SeasonRow[]) {
+  return rows.map((r, i) => {
+    const [a, b] = r.season.split('-');
+    return {
+      ord: i, ss: Number(a), se: Number(b ?? a), kind: r.teamType, team: r.team, reserve: r.reserve ?? false,
+      ctype: r.competitionType, comp: r.competition, apps: r.apps, goals: r.goals,
+      ...Object.fromEntries(OPTIONAL.map(([k, c]) => [c, r[k] ?? null])),
+    };
+  });
+}
+
+/** Tạo quốc gia, đội, giải còn thiếu cho các dòng này. */
+async function ensureEntities(tx: Db, nationality: string | null, rows: SeasonRow[], currentTeam?: string): Promise<RowParam[]> {
+  const seasons = toRowParams(rows);
+  const codes = [...new Set([...(nationality ? [nationality] : []), ...rows.filter((r) => r.teamType === 'national').map((r) => r.team)])];
+  await tx.query(`insert into countries (code) select x from jsonb_array_elements_text($1::text::jsonb) x on conflict do nothing`, [J(codes)]);
+  const teams = new Map<string, { kind: string; name: string; reserve: boolean }>();
+  for (const s of seasons) {
+    const k = `${s.kind}|${s.team}`;
+    teams.set(k, { kind: s.kind, name: s.team, reserve: (teams.get(k)?.reserve ?? false) || s.reserve });
+  }
+  if (currentTeam && !teams.has(`club|${currentTeam}`)) teams.set(`club|${currentTeam}`, { kind: 'club', name: currentTeam, reserve: false });
+  await tx.query(
+    `insert into teams (kind, name, country_code, is_reserve)
+     select x.kind, x.name, case when x.kind = 'national' then x.name end, x.reserve
+     from jsonb_to_recordset($1::text::jsonb) as x(kind text, name text, reserve boolean)
+     on conflict (kind, name) do nothing`,
+    [J([...teams.values()])]);
+  await tx.query(
+    `insert into competitions (type, name)
+     select distinct x.ctype, x.comp from jsonb_to_recordset($1::text::jsonb) as x(ctype text, comp text)
+     on conflict (type, name) do nothing`,
+    [J(seasons)]);
+  return seasons;
+}
+
+/** Thay bộ dòng thống kê của một nguồn bằng một câu lệnh, nối khóa đội/giải ngay trong SQL. */
+async function replaceRows(tx: Db, slug: string, id: string | number, source: string, seasons: RowParam[]) {
+  await tx.query('delete from player_season_stats where player_id = $1 and source_code = $2', [id, source]);
+  const inserted = await tx.query<{ id: string }>(
+    `insert into player_season_stats (player_id, source_code, sort_order, season_start, season_end, team_id, competition_id,
+       apps, goals, ${OPTIONAL.map(([, c]) => c).join(', ')})
+     select $1, $2, x.ord, x.ss, x.se, t.id, c.id, x.apps, x.goals, ${OPTIONAL.map(([, c]) => `x.${c}`).join(', ')}
+     from jsonb_to_recordset($3::text::jsonb) as x(ord int, ss smallint, se smallint, kind text, team text, ctype text, comp text,
+       apps int, goals int, starts int, minutes int, assists int, penalty_goals int, free_kick_goals int, hat_tricks int,
+       xg double precision, xa double precision)
+     join teams t on t.kind = x.kind and t.name = x.team
+     join competitions c on c.type = x.ctype and c.name = x.comp
+     returning id`,
+    [id, source, J(seasons)]);
+  if (inserted.length !== seasons.length) throw new Error(`${slug}: chỉ ghi được ${inserted.length}/${seasons.length} dòng thống kê`);
+
+  // Đội B/đội trẻ là thuộc tính của ĐỘI: dữ liệu nói khác với CSDL thì dừng, không âm thầm sửa
+  const conflicts = await tx.query<{ name: string }>(
+    `select distinct t.name from jsonb_to_recordset($1::text::jsonb) as x(kind text, team text, reserve boolean)
+     join teams t on t.kind = x.kind and t.name = x.team where t.is_reserve <> x.reserve`, [J(seasons)]);
+  if (conflicts.length) {
+    throw new Error(`${slug}: đánh dấu đội B/đội trẻ khác với CSDL: ${conflicts.map((c) => c.name).join(', ')}`);
+  }
+}
+
+// ---------- nguồn bổ sung ----------
+
+/** Dòng của các nguồn PHỤ (khác nguồn chính) của một cầu thủ. */
+export async function supplementRows(db: Db, slug: string, primary: string): Promise<SeasonRow[]> {
+  const rows = await db.query(
+    `select r.* from player_season_rows r join players p on p.id = r.player_id
+     where p.slug = $1 and r.source_code <> $2 order by r.source_code, r.sort_order`, [slug, primary]);
+  return rows.map(rowToSeason);
+}
+
+async function applySupplements(db: Db, slug: string, primary: string, rows: SeasonRow[]): Promise<OverlayResult> {
+  return overlay(rows, await supplementRows(db, slug, primary));
+}
+
+/**
+ * Lưu bộ dòng của một nguồn PHỤ cho cầu thủ đã có (vd. API-Football cho mùa 2022–2024), gắn mã cầu thủ
+ * ở nguồn đó, rồi ghi lại cầu thủ để ghép các trường bổ sung vào dòng của nguồn chính.
+ * Trả kết quả ghép (khớp / bỏ qua kèm lý do) để người chạy kiểm tra.
+ */
+export async function saveSupplement(
+  db: Db, slug: string, source: string, rows: SeasonRow[], opts: { externalId?: string | number; actor: string },
+): Promise<OverlayResult & { save: SaveResult }> {
+  const cur = await loadPlayer(db, slug);
+  if (!cur) throw new Error(`${slug}: chưa có trong CSDL`);
+  const primary = providerOf(cur);
+  if (primary === source) throw new Error(`${slug}: ${source} đang là nguồn chính, không thể là nguồn bổ sung`);
+  for (const r of rows) seasonRowSchema.parse(r);
+  const [{ id }] = await db.query<{ id: string | number }>('select id from players where slug = $1', [slug]);
+  await db.transaction(async (tx) => {
+    await tx.query(`insert into sources (code, name) values ($1, $1) on conflict do nothing`, [source]);
+    await replaceRows(tx, slug, id, source, await ensureEntities(tx, null, rows));
+  });
+  const result = overlay(cur.seasons, rows);
+  const externalIds = opts.externalId === undefined ? cur.externalIds : { ...cur.externalIds, [source]: opts.externalId };
+  const save = await savePlayer(db, { ...cur, externalIds }, { source: opts.actor });
+  return { ...result, save };
 }
 
 /** Đưa về đúng dạng loadPlayer trả ra, để so sánh "có gì đổi không". */

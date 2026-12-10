@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { player as playerSchema, match as matchSchema, seasonRow } from '../../../src/lib/schema';
-import { ApiFootballClient, PlanError, QuotaError, throwOnApiErrors } from './client';
+import { AccountError, ApiFootballClient, PlanError, QuotaError, throwOnApiErrors } from './client';
 import { candidateSeasons, createApiFootballProvider, parseSeasonList } from './provider';
 import { classifyLeague, countryCode, matchFromFixture, seasonLabel, seasonRowFromStats } from './mapping';
 
@@ -216,5 +216,15 @@ describe('nhà cung cấp', () => {
     const provider = createApiFootballProvider(() => client(api.fetch));
     await expect(provider.fetchMatches({ players: [P('haaland', 1100)], since: '2026-12-01', until: '2026-12-07' }))
       .rejects.toThrow(/API_FOOTBALL_SEASONS=2022-2024/);
+  });
+});
+
+describe('cấu hình client', () => {
+  it('biến môi trường không đặt không đè mất ngân sách mặc định', () => {
+    const c = new ApiFootballClient({ key: 'k', maxRequests: undefined, reserve: undefined });
+    expect(c.maxRequests).toBe(90);
+  });
+  it('lỗi tài khoản bị khóa → AccountError (dừng cả lần chạy)', () => {
+    expect(() => throwOnApiErrors({ access: 'Your account is suspended, check on https://dashboard.api-football.com.' })).toThrow(AccountError);
   });
 });

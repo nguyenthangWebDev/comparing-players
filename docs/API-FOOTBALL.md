@@ -55,19 +55,67 @@ npm run db:seed -- --force
 ```
 
 > **Đừng `add` đè lên 48 cầu thủ đã nhập từ Wikipedia** (Haaland, Kane…): file mới sẽ thay file cũ và
-> trang web chỉ còn các mùa 2022–2024. Dùng `add` cho cầu thủ **mới**. Ghép số liệu API-Football vào
-> cầu thủ đã có (lấy thêm kiến tạo, số phút) là việc cần làm riêng. File có sẵn `externalIds` (`apiFootball`, `apiFootballTeam`, `apiFootballNational`) và số liệu từng mùa, giải.
+> trang web chỉ còn các mùa 2022–2024. Dùng `add` cho cầu thủ **mới**. Với cầu thủ đã có, dùng
+> `enrich` (mục 3b) để lấy thêm kiến tạo, số phút.
 
 Sau đó mở file và **kiểm tra tay** những mục sau:
 - `name`: tên hiển thị.
 - `position`: API chỉ cho Attacker/Midfielder…, nên tool chỉ đoán.
 - `foot`.
 - Các mùa trước 2022: gói Free không có, cần nhập tay từ nguồn khác.
-- Hat-trick và bàn đá phạt theo mùa: API không có, tool để 0.
+- Hat-trick và bàn đá phạt theo mùa: API không có, tool để trống (web hiện "—").
 
 Để nạp lại các mùa cho một cầu thủ đã có, dùng `npm run api-football -- backfill <slug> --seasons 2022-2024`. Lệnh này thay các dòng cùng mùa, đội và giải.
 
 Muốn tra mã một giải, dùng `npm run api-football -- leagues "Copa del Rey"`.
+
+## 3b. Khai thác vào CSDL: bổ sung cầu thủ đã có, danh mục đội và cầu thủ
+
+Hai lệnh này ghi vào CSDL và **chạy tiếp được**. Việc đã xong được ghi ở bảng `af_jobs`, nên lần sau không
+gọi lại. Hết quota thì lệnh dừng êm; hôm sau chạy lại là làm tiếp.
+
+```bash
+npm run api-football -- enrich                       # mọi cầu thủ còn đá từ 2022, cặp nổi bật trước
+npm run api-football -- enrich --only erling-haaland # một vài cầu thủ
+npm run api-football -- harvest                      # danh mục đội + cầu thủ, mùa 2024
+npm run api-football -- harvest --leagues 39,140 --seasons 2022-2024
+npm run api-football -- catalog Bellingham           # tra danh mục đã lưu (không tốn quota)
+npm run db:export                                    # xuất ra JSON cho web
+```
+
+**`enrich`** ghép số liệu API-Football vào cầu thủ đã nhập từ Wikipedia:
+1. Tìm mã cầu thủ theo thứ tự: mã đã lưu, rồi danh mục trong CSDL (miễn phí), rồi `/players/profiles` theo
+   tên. Chỉ nhận khi **trùng ngày sinh** và có đúng một người. Không chắc thì báo "không tìm được mã", không đoán.
+2. Lấy từng mùa 2022, 2023, 2024: 1 request mỗi mùa.
+3. Ghép vào dòng Wikipedia cùng mùa, cùng đội, cùng loại giải. Điều kiện: **số bàn bằng nhau** và số trận
+   lệch tối đa 1. Wikipedia giữ nguyên số trận và số bàn; chỉ nhận thêm kiến tạo, số phút, đá chính, bàn
+   phạt đền. Dòng không ghép được thì để trống, và lệnh in ra lý do.
+4. Số liệu API được lưu như **nguồn bổ sung** (cột `source_code = 'apiFootball'`). Khi Wikipedia nạp lại
+   một cầu thủ, phần bổ sung được ghép lại tự động, không bị mất.
+
+Mỗi cầu thủ tốn khoảng 4 request (1 lần tìm mã + 3 mùa). 37 cầu thủ còn thi đấu cần khoảng 150 request,
+tức 2 ngày với gói Free.
+
+Giới hạn hiện tại:
+- **Đội tuyển chưa được ghép.** Wikipedia ghi đội tuyển theo năm và lẫn giao hữu, còn API ghi theo chu kỳ giải.
+- **Tổng sự nghiệp vẫn hiện "—".** Các mùa trước 2022 không có kiến tạo. Số mới hiện ở bảng theo mùa và
+  khi lọc theo giải (vd. "Giải VĐQG"), với các mùa có đủ số liệu.
+- Mùa có siêu cúp hoặc Club World Cup: API thiếu các giải này, nên tổng kiến tạo **của cả mùa** vẫn trống.
+  Số theo từng giải vẫn có.
+
+**`harvest`** lưu danh mục vào CSDL (bảng `af_leagues`, `af_teams`, `af_players`, `af_player_stats`). Dữ liệu
+giữ đúng như API trả về, chưa hiển thị trên web. Danh mục dùng để:
+- tra mã khi thêm cầu thủ mới;
+- cho `enrich` tìm mã mà không tốn request;
+- làm danh sách ứng viên khi mở rộng số cầu thủ trên site.
+
+Thứ tự làm: danh sách đội của từng giải (1 request mỗi giải), rồi cầu thủ của từng đội (2–4 request mỗi đội,
+vì 20 cầu thủ một trang). Giải mặc định là Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Saudi Pro
+League và MLS, khoảng 135 đội. Một mùa tốn khoảng 400 request, tức 4–5 ngày với gói Free.
+
+Biến môi trường:
+- `API_FOOTBALL_MAX_REQUESTS`: trần cho một lần chạy, mặc định 90.
+- `API_FOOTBALL_RESERVE`: dừng khi quota ngày chỉ còn bấy nhiêu, mặc định 0. Workflow đặt 5.
 
 ## 4. Chạy thử cập nhật theo trận (gói Free)
 
@@ -94,6 +142,11 @@ Vào Settings → Secrets and variables → Actions của repo:
 - **Variable** `DATA_PROVIDER` = `api-football`.
 - (tuỳ chọn) **Variable** `API_FOOTBALL_MAX_REQUESTS`.
 
+Chỉ cần secret `API_FOOTBALL_KEY` (gói Free cũng được) là workflow hằng ngày tự chạy `enrich` rồi `harvest`
+trong quota, trước bước xuất JSON. Để danh mục và tiến độ được giữ giữa các lần chạy, nên đặt thêm secret
+`DATABASE_URL` (Supabase/Postgres). Nếu không đặt, workflow dùng PGlite lưu trong cache của GitHub Actions;
+cache này có thể bị xóa sau 7 ngày không dùng.
+
 Với gói Free, **giữ `DATA_PROVIDER=demo`** (hoặc không đặt). Nếu đặt `api-football`, lần chạy hằng ngày sẽ hỏi mùa hiện tại và báo lỗi mỗi ngày. Để nạp dữ liệu 2022–2024 qua GitHub, chạy tay workflow (Run workflow) với `since`/`until` trong khoảng đó. Khi chạy kiểu này, đặt thêm variable `API_FOOTBALL_SEASONS=2022-2024`.
 
 Khi đổi CLB (chuyển nhượng), cập nhật `apiFootballTeam` và `currentTeam` trong file cầu thủ.
@@ -119,6 +172,11 @@ Khi đổi CLB (chuyển nhượng), cập nhật `apiFootballTeam` và `current
 - Kết luận: API-Football mạnh ở kiến tạo / số phút / đá chính, nhưng thiếu siêu cúp & Club World Cup
   và đếm số trận hơi khác Wikipedia. Nên dùng Wikipedia làm nguồn số trận/bàn, API-Football để bổ sung
   kiến tạo và số phút.
+
+**Cuối ngày 10/12/2026:** API trả `"Your account is suspended"` cho mọi request, kể cả `/status`. Code nhận ra lỗi
+này (`AccountError`) và dừng ngay cả lần chạy, không thử lần lượt từng cầu thủ. Cách xử lý: đăng nhập
+dashboard.api-football.com xem lý do, hoặc liên hệ hỗ trợ của họ. Có thể tài khoản bị khóa vì gọi từ địa chỉ
+máy chủ đám mây; nếu vậy, chạy các lệnh trên từ máy của bạn hoặc từ GitHub Actions.
 
 Chạy trong môi trường có proxy (như máy chủ của Claude), Node cần `NODE_USE_ENV_PROXY=1` mới đi qua proxy.
 Trên máy bạn thì không cần.

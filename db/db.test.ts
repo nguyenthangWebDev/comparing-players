@@ -178,7 +178,7 @@ describe('chuyển từ cấu trúc cũ (0001/0002) sang cấu trúc chuẩn hó
                      values ('wikipedia', 'Pedri', 'pedri', '2026-12-07T12:06:08Z', 'Pedri')`);
     await old.query(`insert into update_log (player_slug, source, action, summary) values ('pedri', 'seed-json', 'insert', '{"after":{}}'::jsonb)`);
 
-    expect(await migrate(old)).toEqual(['0003_normalize.sql']);
+    expect(await migrate(old)).toEqual(['0003_normalize.sql', '0004_catalog.sql']);
     for (const p of players) expect(await loadPlayer(old, p.slug)).toEqual(p);
     expect((await playerIndex(old)).find((p) => p.slug === 'thierry-henry')!.status).toBe('retired');
     expect((await getRevisions(old, 'wikipedia')).get('Pedri')!.revisionAt).toBe('2026-12-07T12:06:08.000Z');

@@ -10,15 +10,28 @@
  *   npm run api-football -- backfill erling-haaland --seasons 2022-2024
  *                                                                   # nạp lại các mùa cho cầu thủ đã có
  *
+ * Khai thác vào CSDL (chạy tiếp được: việc đã xong không gọi lại):
+ *   npm run api-football -- enrich [--only lionel-messi,erling-haaland] [--seasons 2022-2024]
+ *        ghép kiến tạo / số phút / đá chính / bàn phạt đền vào cầu thủ đã có (giữ trận + bàn của Wikipedia)
+ *   npm run api-football -- harvest [--leagues 39,140] [--seasons 2024]
+ *        danh mục: đội của từng giải, rồi cầu thủ của từng đội (kèm số liệu mùa)
+ *   npm run api-football -- catalog Bellingham                      # tra danh mục trong CSDL (không tốn quota)
+ *
  * Mỗi mùa của add/backfill tốn 1 request. Gói Free: 100 request/ngày, chỉ mùa 2022–2024.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { player as playerSchema, POSITIONS, type Player, type SeasonRow } from '../src/lib/schema';
-import { seasonFormat, toISODate } from './dates';
+import { toISODate } from './dates';
 import { ApiFootballClient } from './providers/api-football/client';
-import { countryCode, seasonRowFromStats } from './providers/api-football/mapping';
+import { countryCode } from './providers/api-football/mapping';
+import { buildRows, DEFAULT_LEAGUES, enrichPlayer, harvest, rowKey } from './providers/api-football/catalog';
+import { openDb } from '../db/client';
+import { migrate } from '../db/migrate';
+import { loadPlayers } from '../db/repo';
+import { catalogCounts, searchCatalog } from '../db/catalog';
+import { AccountError, QuotaError } from './providers/api-football/client';
 import { parseSeasonList } from './providers/api-football/provider';
 
 const PLAYERS_DIR = 'src/data/players';
@@ -34,6 +47,8 @@ const { values: opt, positionals } = parseArgs({
     national: { type: 'string' },
     slug: { type: 'string' },
     position: { type: 'string' },
+    leagues: { type: 'string' },
+    only: { type: 'string' },
     'dry-run': { type: 'boolean', default: false },
   },
 });
@@ -59,10 +74,6 @@ async function seasonStats(playerId: number, seasons: number[]) {
     else console.log(`  (mùa ${season}: không có dữ liệu)`);
   }
   return out;
-}
-
-function rowKey(r: SeasonRow) {
-  return `${r.season}|${r.team}|${r.competition}`;
 }
 
 /**
@@ -91,29 +102,6 @@ async function nationalYears(teamId: number, seasons: number[]) {
   return { resolve, skipped };
 }
 
-function buildRows(
-  stats: any[], nationality: string, nationalTeamId: number | undefined, prev: SeasonRow[],
-  nationalYear?: (leagueId: number, apiSeason: number) => number | null,
-): SeasonRow[] {
-  const rows: SeasonRow[] = [];
-  for (const s of stats) {
-    const existing = prev.filter((r) => r.team === s.team?.name);
-    const row = seasonRowFromStats(s, {
-      nationality,
-      nationalTeamId,
-      existingFormat: existing.length ? seasonFormat(existing.at(-1)!.season) : undefined,
-      nationalYear,
-    });
-    if (!row) continue;
-    const same = rows.find((r) => rowKey(r) === rowKey(row));
-    if (same) {
-      // API đôi khi tách một giải thành nhiều dòng (vd. đổi số áo) → gộp lại.
-      for (const k of ['apps', 'starts', 'minutes', 'goals', 'assists', 'penaltyGoals'] as const) same[k] = (same[k] ?? 0) + (row[k] ?? 0);
-    } else rows.push(row);
-  }
-  return rows;
-}
-
 const bySeason = (a: SeasonRow, b: SeasonRow) => a.season.slice(0, 4).localeCompare(b.season.slice(0, 4)) || a.teamType.localeCompare(b.teamType);
 
 function save(p: Player) {
@@ -133,8 +121,61 @@ function needSeasons(): number[] {
 
 async function main() {
   if (!cmd || cmd === 'help') return console.log(readFileSync(new URL(import.meta.url), 'utf8').split('*/')[0]);
+  if (cmd === 'catalog') {
+    const db = await openDb();
+    try {
+      await migrate(db);
+      console.log(await catalogCounts(db));
+      if (arg) table(await searchCatalog(db, arg));
+    } finally { await db.close(); }
+    return;
+  }
   client = ApiFootballClient.fromEnv();
   switch (cmd) {
+    case 'harvest': {
+      const db = await openDb();
+      try {
+        await migrate(db);
+        const leagues = opt.leagues ? opt.leagues.split(',').map(Number).filter(Boolean) : DEFAULT_LEAGUES;
+        const seasons = opt.seasons || opt.season ? needSeasons() : [2024];
+        const rep = await harvest(db, client, { leagues, seasons, log: (m) => console.log(m) });
+        console.log(`Việc: ${rep.done} làm mới, ${rep.skipped} đã xong trước đó, tổng đã biết ${rep.total} (danh sách đội của giải chưa lấy thì chưa tính).`);
+        if (rep.stoppedBy) console.log(`⏸ Dừng: ${rep.stoppedBy} — chạy lại hôm sau để làm tiếp.`);
+        console.log(await catalogCounts(db));
+      } finally { await db.close(); }
+      return;
+    }
+    case 'enrich': {
+      const db = await openDb();
+      try {
+        await migrate(db);
+        const seasons = opt.seasons || opt.season ? needSeasons() : [2022, 2023, 2024];
+        const only = opt.only?.split(',').map((x) => x.trim()).filter(Boolean);
+        // Cặp nổi bật trước, rồi theo slug
+        const featured: string[] = JSON.parse(readFileSync('src/data/featured.json', 'utf8')).pairs.flat();
+        const rank = (s: string) => (featured.includes(s) ? featured.indexOf(s) : 1e6);
+        const players = (await loadPlayers(db)).filter((p) => !only || only.includes(p.slug)).sort((a, b) => rank(a.slug) - rank(b.slug) || a.slug.localeCompare(b.slug));
+        const sum = { ok: 0, notFound: [] as string[], noData: [] as string[], skipped: 0 };
+        for (const p of players) {
+          try {
+            const r = await enrichPlayer(db, client, p, seasons);
+            if (r.status === 'skipped') { sum.skipped++; continue; }
+            if (r.status === 'not-found') { sum.notFound.push(p.slug); console.log(`  ? ${p.slug}: không tìm được mã API (thêm tay externalIds.apiFootball)`); continue; }
+            if (r.status === 'no-data') { sum.noData.push(p.slug); console.log(`  - ${p.slug} (#${r.apiId}): API không có số liệu CLB các mùa này`); continue; }
+            sum.ok++;
+            console.log(`  ✓ ${p.slug} (#${r.apiId}, ${r.via}): ghép ${r.matched!.length} dòng → ${r.action}`);
+            for (const u of r.unmatched!) console.log(`      · ${u.key}: ${u.reason}`);
+          } catch (e) {
+            if (e instanceof QuotaError) { console.log(`⏸ Dừng ở ${p.slug}: ${e.message} — chạy lại hôm sau để làm tiếp.`); break; }
+            if (e instanceof AccountError) throw e;
+            console.log(`  ✗ ${p.slug}: ${(e as Error).message}`);
+          }
+        }
+        console.log(`Xong ${sum.ok} cầu thủ, ${sum.skipped} bỏ qua (giải nghệ trước các mùa này), không tìm thấy ${sum.notFound.length}, không có số liệu ${sum.noData.length}.`);
+        console.log('Tiếp theo: npm run db:export');
+      } finally { await db.close(); }
+      return;
+    }
     case 'status': {
       // /status không tính vào quota.
       const res: any = await client.get('/status');
