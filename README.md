@@ -16,8 +16,16 @@ Chọn 2 cầu thủ bóng đá bất kỳ và so sánh thống kê đối đầ
 
 ## Chạy
 
+Cần Node.js 22 trở lên. Không cần cài CSDL hay tạo tài khoản nào:
+
 ```bash
 npm install
+npm run local      # chuẩn bị CSDL local (.data/pglite) rồi mở web ở http://localhost:4321
+```
+
+Các lệnh khác:
+
+```bash
 npm run dev        # http://localhost:4321
 npm test           # unit test bộ tính toán
 npm run check      # kiểm tra kiểu TypeScript
