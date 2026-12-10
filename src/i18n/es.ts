@@ -48,6 +48,7 @@ export const es: Dict = {
   'search.right': 'Jugador 2',
   'search.placeholder': 'Escribe el nombre de un jugador…',
   'search.noResults': 'No se encontraron jugadores',
+  'compare.pick.title': 'Elige jugadores para comparar',
   'search.featured': 'Destacados · máximos goleadores',
   'search.typeHint': 'Escribe para buscar entre {n} jugadores',
   'search.count': '{n} resultado|{n} resultados',

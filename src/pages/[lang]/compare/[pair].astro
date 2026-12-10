@@ -2,6 +2,8 @@
 import SourceNote from '../../../components/SourceNote.astro';
 import Base from '../../../layouts/Base.astro';
 import CompareView from '../../../components/CompareView';
+import ComparePicker from '../../../components/ComparePicker';
+import { playerOptions } from '../../../lib/options';
 import { getPlayers, BUILD_DATE } from '../../../lib/data';
 import { PRERENDERED_PAIRS, allPairs, pairSlug } from '../../../lib/pairs';
 import { DEFAULT_FILTER, aggregate, filterRows } from '../../../lib/stats';
@@ -25,6 +27,7 @@ const lang = Astro.params.lang as Lang;
 const tr = useTranslations(lang);
 const { t } = tr;
 const { a, b } = Astro.props as { a: Player; b: Player };
+const options = playerOptions(await getPlayers(), tr);
 const ta = aggregate(filterRows(a, DEFAULT_FILTER));
 const tb = aggregate(filterRows(b, DEFAULT_FILTER));
 const title = t('seo.compare.title', { a: a.name, b: b.name });
@@ -47,6 +50,7 @@ const updated = [a.dataSource.updatedAt, b.dataSource.updatedAt].sort()[0];
 <Base lang={lang} title={title} description={description} jsonLd={jsonLd}>
   <h1 class="sr-only">{a.name} vs {b.name}</h1>
   {demo && <p class="banner">⚠ {[a, b].every((p) => p.dataSource.type === 'demo') ? t('data.demo') : t('data.mixed', { names: [a, b].filter((p) => p.dataSource.type !== 'demo').map((p) => p.name).join(' & ') })}</p>}
+  <ComparePicker client:load players={options} lang={lang} a={a.slug} b={b.slug} />
   <CompareView client:load a={a} b={b} nowIso={BUILD_DATE} lang={lang} />
   <p class="t-body-sm muted">{t('data.updated', { date: tr.date(updated) })}</p>
   <SourceNote players={[a, b]} lang={lang} />

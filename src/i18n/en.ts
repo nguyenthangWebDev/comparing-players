@@ -48,6 +48,7 @@ export const en: Dict = {
   'search.right': 'Player 2',
   'search.placeholder': 'Type a player’s name…',
   'search.noResults': 'No players found',
+  'compare.pick.title': 'Pick players to compare',
   'search.featured': 'Featured · top scorers',
   'search.typeHint': 'Type to search {n} players',
   'search.count': '{n} result|{n} results',

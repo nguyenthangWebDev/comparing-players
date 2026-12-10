@@ -4,7 +4,8 @@ import { compareHref } from '../lib/pairs';
 import { RELATIVE_LINKS, localeHref } from '../lib/paths';
 import { useTranslations, type Lang } from '../i18n';
 import CompareView from './CompareView';
-import { PlayerPickers, type PlayerOption } from './PlayerSearch';
+import ComparePicker from './ComparePicker';
+import type { PlayerOption } from './PlayerSearch';
 
 interface Props {
   players: PlayerOption[];
@@ -38,9 +39,11 @@ export default function CompareLoader({ players, lang, nowIso, defaultA, default
     const q = new URLSearchParams(location.search);
     const qa = known(q.get('a'));
     const qb = known(q.get('b'));
-    setA(qa || defaultA);
-    setB(qb || defaultB);
-    if (qa && qb && qa !== qb) load(qa, qb);
+    // Chưa chọn cặp (hoặc cặp không hợp lệ): hiện luôn cặp gợi ý thay vì trang trống
+    const [x, y] = qa && qb && qa !== qb ? [qa, qb] : [defaultA, defaultB];
+    setA(x);
+    setB(y);
+    load(x, y);
   }, []);
 
   async function load(x: string, y: string) {
@@ -57,30 +60,18 @@ export default function CompareLoader({ players, lang, nowIso, defaultA, default
     }
   }
 
-  const ready = Boolean(a && b && a !== b);
-  const go = (e: Event) => {
-    e.preventDefault();
-    if (!ready) return;
-    const target = localeHref(lang, compareHref(a, b));
+  const go = (x: string, y: string) => {
+    setA(x); setB(y);
+    const target = localeHref(lang, compareHref(x, y));
     // Cặp dựng sẵn có trang riêng → chuyển hẳn sang đó; còn lại ở yên trang này và nạp dữ liệu.
     if (!target.includes('?a=')) { location.href = target; return; }
-    const params = new URLSearchParams({ a, b });
-    history.replaceState(null, '', location.pathname + '?' + params.toString());
-    load(a, b);
+    history.replaceState(null, '', location.pathname + '?' + new URLSearchParams({ a: x, b: y }).toString());
+    load(x, y);
   };
 
   return (
     <div class="col gap-lg">
-      <form class="tile col gap-md" onSubmit={go}>
-        <span class="t-label-md upper muted">{t('home.quick')}</span>
-        <PlayerPickers players={players} lang={lang} a={a} b={b} setA={setA} setB={setB} />
-        <div class="row between gap-md wrap-row">
-          <span class="t-body-sm muted">{t('compare.any.hint', { n: players.length })}</span>
-          <button type="submit" class="btn btn-primary" disabled={!ready}>
-            {ready ? `${t('home.compareNow')} →` : a && a === b ? t('search.same') : t('search.pickTwo')}
-          </button>
-        </div>
-      </form>
+      {a && b && <ComparePicker players={players} lang={lang} a={a} b={b} onGo={go} />}
 
       {state.status === 'loading' && <p class="tile muted" aria-live="polite">{t('compare.any.loading')}</p>}
       {state.status === 'error' && <p class="banner" role="alert">⚠ {t('compare.any.error')}</p>}

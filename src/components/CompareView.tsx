@@ -93,6 +93,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
     const qs = params.toString();
     history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
     setSwapped(!swapped);
+    dispatchEvent(new Event('compare:swap'));
   };
 
   return (

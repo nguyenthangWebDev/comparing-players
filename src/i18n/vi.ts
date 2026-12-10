@@ -46,6 +46,7 @@ export const vi = {
   'search.right': 'Cầu thủ 2',
   'search.placeholder': 'Gõ tên cầu thủ…',
   'search.noResults': 'Không tìm thấy cầu thủ',
+  'compare.pick.title': 'Chọn cầu thủ để so sánh',
   'search.featured': 'Nổi bật · ghi nhiều bàn nhất',
   'search.typeHint': 'Gõ để tìm trong {n} cầu thủ',
   'search.count': '{n} kết quả',
