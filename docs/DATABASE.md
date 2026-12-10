@@ -100,7 +100,7 @@ Mặc định (không đặt `DATABASE_URL`) dùng **PGlite**: Postgres chạy n
 
 ```bash
 npm install
-npm run db:seed          # nạp các cầu thủ từ src/data/players/*.json (chỉ khi CSDL còn trống)
+npm run db:seed          # nạp các cầu thủ từ src/data/players/*.json (đồng bộ: thêm người mới, cập nhật người có bản JSON không cũ hơn CSDL)
 npm run data:wikipedia   # cập nhật từ Wikipedia
 npm run db:export        # xuất ra JSON cho web
 npm run dev

@@ -30,7 +30,7 @@ npm run dev        # http://localhost:4321
 npm test           # unit test bộ tính toán
 npm run check      # kiểm tra kiểu TypeScript
 npm run build      # xuất trang tĩnh ra dist/
-npm run db:seed      # lần đầu: nạp src/data/players/*.json vào CSDL local (.data/pglite)
+npm run db:seed      # nạp/đồng bộ src/data/players/*.json vào CSDL local (.data/pglite) — chạy lại sau mỗi lần git pull
 npm run data:wikipedia  # cập nhật từ Wikipedia vào CSDL (chỉ trang đã đổi)
 npm run db:export    # CSDL → src/data/players/*.json cho web
 npm run db:log       # xem nhật ký cập nhật
