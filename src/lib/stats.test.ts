@@ -3,7 +3,7 @@ import type { Player, SeasonRow } from './schema';
 import {
   dropsMixedIntl,
   DEFAULT_FILTER, aggregate, ageAt, bySeason, compareTotals, cumulativeGoalsByAge,
-  decidedMetrics, filterRows, formatValue, sameAgeLimit, seasonStart,
+  currentAge, decidedMetrics, filterRows, formatValue, lifeSpan, sameAgeLimit, seasonStart,
 } from './stats';
 import { allPairs, compareHref, pairSlug, parsePair } from './pairs';
 import { filterFromParams, filterToParams } from './url-state';
@@ -199,5 +199,14 @@ describe('tỷ số "dẫn x/y"', () => {
     const c = compareTotals(aggregate([row({ apps: 50, goals: 5 })]), aggregate([row({ apps: 10, goals: 5 })]));
     expect(c.find((x) => x.metric.key === 'apps')!.winner).toBe('a');
     expect(decidedMetrics(c).some((x) => x.metric.key === 'apps')).toBe(false);
+  });
+});
+
+describe('người đã mất', () => {
+  it('tuổi = tuổi lúc mất, lifeSpan thay cho tuổi', () => {
+    const p = { birthDate: '1927-04-01', deathDate: '2006-11-17' };
+    expect(currentAge(p, new Date('2026-12-10'))).toBe(79);
+    expect(lifeSpan(p)).toBe('1927\u2060–\u20602006\u00a0†');
+    expect(lifeSpan({ birthDate: '2000-01-01' })).toBeNull();
   });
 });

@@ -73,6 +73,8 @@ export const player = z.object({
   name: z.string(),
   fullName: z.string(),
   birthDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  /** Ngày mất (nếu có) — để không hiển thị "tuổi" cho người đã qua đời. */
+  deathDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   nationality: countryCode,
   position: z.enum(POSITIONS),
   foot: z.enum(['left', 'right', 'both']).optional(),

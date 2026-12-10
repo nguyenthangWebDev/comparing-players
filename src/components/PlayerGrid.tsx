@@ -104,6 +104,11 @@ export default function PlayerGrid({ data, lang, preselect = [], children }: {
   const sub = (c: PlayerCard) => (c.team
     ? <><span class="live-dot" aria-hidden="true" /><span class="club-name">{c.team}</span></>
     : <span class="retired-tag">{t('player.retired')} · {career(c)}</span>);
+  /** Tên đầy đủ trên màn rộng, chỉ họ trên điện thoại (thanh so sánh một dòng). */
+  const Nm = ({ slug }: { slug: string }) => {
+    const full = nameOf(slug);
+    return <><span class="nm-full">{full}</span><span class="nm-short">{full.split(' ').slice(-1)[0]}</span></>;
+  };
   const SelectBtn = ({ c }: { c: PlayerCard }) => {
     const side = sideOf(c.slug);
     return (
@@ -168,7 +173,7 @@ export default function PlayerGrid({ data, lang, preselect = [], children }: {
       {view === 'cards' ? (
         <section aria-label={t('players.list')} class="bento bento-sm-2 bento-lg-3 player-grid">
           {items.map((c, i) => {
-            const rank = offset + i;
+                  const rank = offset + i;
             const side = sideOf(c.slug);
             return (
               <article key={c.slug} class={`tile tile-md col gap-md pcard ${side ? `pcard-${side}` : ''}`}>
@@ -181,7 +186,7 @@ export default function PlayerGrid({ data, lang, preselect = [], children }: {
                         <h2 class="t-hl-sm" style={{ display: 'inline' }}>{c.name}</h2>
                       </a>
                       <span class="t-body-sm ellipsis row gap-xs">{sub(c)}</span>
-                      <span class="t-label-sm muted">{c.position} · {c.country} · {t('unit.age', { n: c.age })}</span>
+                      <span class="t-label-sm muted">{c.position} · {c.country} · {c.life || t('unit.age', { n: c.age })}</span>
                     </div>
                   </div>
                   <SelectBtn c={c} />
@@ -211,40 +216,39 @@ export default function PlayerGrid({ data, lang, preselect = [], children }: {
       ) : (
         <section aria-label={t('players.list')} class="tile tile-flush">
           <div class="table-scroll">
-            <table class="tbl players-tbl">
+            <table class="tbl tbl-sticky players-tbl">
               <caption class="sr-only">{t('players.list')}</caption>
               <thead>
                 <tr>
-                  {th(null, '#', 'r')}
                   {th('name', t('players.col.player'))}
-                  {th(null, t('players.col.pos'))}
-                  {th('young', t('table.age'), 'r')}
-                  {th(null, t('players.col.career'))}
-                  {th('apps', t('table.apps'), 'r')}
                   {th('goals', t('table.goals'), 'r')}
+                  {th('apps', t('table.apps'), 'r')}
                   {th('rate', t('metric.goalsPerGame'), 'r')}
                   {th('national', t('players.stat.national'), 'r')}
+                  {th('young', t('table.age'), 'r')}
+                  {th(null, t('players.col.pos'))}
+                  {th(null, t('players.col.career'))}
                   {th(null, '')}
                 </tr>
               </thead>
               <tbody>
                 {items.map((c, i) => {
-            const rank = offset + i;
+                  const rank = offset + i;
                   const side = sideOf(c.slug);
                   return (
                     <tr key={c.slug} class={side ? `row-${side}` : ''}>
-                      <td class="r muted num">{rank + 1}</td>
-                      <td>
+                      <td class="name-cell">
+                        <span class="rank-n num" aria-hidden="true">{rank + 1}</span>
                         <a href={localeHref(lang, `/players/${c.slug}/`)} class="fw-600">{c.name}</a>
-                        <div class="t-label-sm row gap-xs">{sub(c)}<span class="muted">· {c.country}</span></div>
+                        <div class="t-label-sm row gap-xs sub-line">{sub(c)}<span class="muted">· {c.country}</span></div>
                       </td>
-                      <td class="muted">{c.position}</td>
-                      <td class="r num">{c.age}</td>
-                      <td class="muted num">{career(c)}</td>
-                      <td class="r num">{tr.num(c.apps)}</td>
                       <td class={`r num fw-600 ${side ? `c-${side}` : ''}`}>{tr.num(c.goals)}</td>
+                      <td class="r num">{tr.num(c.apps)}</td>
                       <td class="r num">{formatValue(rateOf(c), 'dec2', tr.tag)}</td>
                       <td class="r num">{tr.num(c.national)}</td>
+                      <td class="r num">{c.life || c.age}</td>
+                      <td class="muted">{c.position}</td>
+                      <td class="muted num">{career(c)}</td>
                       <td class="r"><SelectBtn c={c} /></td>
                     </tr>
                   );
@@ -278,20 +282,20 @@ export default function PlayerGrid({ data, lang, preselect = [], children }: {
 
       {picked.length > 0 && (
         <div class="compare-bar" role="region" aria-label={t('players.compareBar')}>
-          <div class="tile tile-md row wrap-row between gap-md">
-            <span class="row wrap-row gap-sm t-label-lg">
-              <span class="dot dot-a" aria-hidden="true" /> {nameOf(picked[0])}
-              <span class="muted">vs</span>
+          <div class="tile cb-in">
+            <span class="cb-names t-label-lg">
+              <span class="cb-side"><span class="dot dot-a" aria-hidden="true" /> <Nm slug={picked[0]} /></span>
+              <span class="muted cb-vs"> vs </span>
               {picked[1]
-                ? <><span class="dot dot-b" aria-hidden="true" /> {nameOf(picked[1])}</>
-                : <span class="muted">{t('players.pickOne')}</span>}
+                ? <span class="cb-side"><span class="dot dot-b" aria-hidden="true" /> <Nm slug={picked[1]} /></span>
+                : <span class="muted cb-side">{t('players.pickOne')}</span>}
             </span>
-            <span class="row gap-sm">
-              <button type="button" class="pill pill-muted" onClick={() => setPicked([])}>{t('players.clear')}</button>
-              {picked[1]
-                ? <a class="btn btn-primary" href={localeHref(lang, compareHref(picked[0], picked[1]))}>{t('home.compareNow')} →</a>
-                : <button type="button" class="btn btn-primary" disabled>{t('home.compareNow')} →</button>}
-            </span>
+            <button type="button" class="pill pill-muted cb-clear" onClick={() => setPicked([])} aria-label={t('players.clear')} title={t('players.clear')}>
+              <span aria-hidden="true">×</span><span class="cb-clear-txt">{t('players.clear')}</span>
+            </button>
+            {picked[1]
+              ? <a class="btn btn-primary cb-go" href={localeHref(lang, compareHref(picked[0], picked[1]))}>{t('home.compareNow')} →</a>
+              : <button type="button" class="btn btn-primary cb-go" disabled>{t('home.compareNow')} →</button>}
           </div>
         </div>
       )}

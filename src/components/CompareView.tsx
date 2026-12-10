@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { Player } from '../lib/schema';
 import {
-  DEFAULT_FILTER, aggregate, compareTotals, cumulativeGoalsByAge, currentAge, filterRows, formatValue,
+  DEFAULT_FILTER, aggregate, compareTotals, cumulativeGoalsByAge, currentAge, filterRows, formatValue, lifeSpan,
   sameAgeLimit, type CompetitionPreset, type Scope, type StatsFilter,
   decidedMetrics, dropsMixedIntl,
 } from '../lib/stats';
@@ -110,7 +110,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
                       <a href={localeHref(lang, `/players/${p.slug}/`)}><h2 class="t-hl-md">{p.name}</h2></a>
                     </div>
                     <p class="t-body-sm muted num">
-                      {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam || t('player.retired')} · {tr.country(p.nationality)}
+                      {lifeSpan(p) ?? t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam || t('player.retired')} · {tr.country(p.nationality)}
                     </p>
                   </div>
                 </div>
@@ -133,8 +133,9 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
             <span class="num">
               {leader
                 ? t('compare.verdict', { name: leader.p.name, n: leader.n, total: decided.length })
-                : t('compare.level', { n: winsA, total: decided.length })}
+                : t('compare.level', { a: winsA, b: winsB })}
               {ratePct && ` · ${t('compare.verdict.rate', { pct: ratePct })}`}
+              {decided.length > 0 && <span class="muted"> · {t('compare.counted', { list: decided.map((c) => t(c.metric.label as never)).join(', ') })}</span>}
             </span>
           </span>
           <nav aria-label={t('compare.jump')} class="row wrap-row gap-xs">
@@ -275,12 +276,14 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
           const totO = aggregate(filterRows(other, DEFAULT_FILTER));
           const nat = clubNationalSplit(p, 'goals').national;
           const natO = clubNationalSplit(other, 'goals').national;
-          const items: [string, string, boolean][] = [
-            [t('milestone.bestSeason'), best ? `${tr.tn('unit.goals', best.goals)} (${best.season})` : '—', (best?.goals ?? 0) > (bestO?.goals ?? 0)],
-            [t('milestone.bestRate'), rateS ? `${formatValue(rateS.value, 'dec2', tr.tag)} (${rateS.season})` : '—', (rateS?.value ?? 0) > (rateO?.value ?? 0)],
-            [t('metric.hatTricks'), tot.hatTricks === null ? '—' : tr.num(tot.hatTricks), (tot.hatTricks ?? -1) > (totO.hatTricks ?? -1)],
-            [t('milestone.national', { country: tr.country(p.nationality) }), tr.tn('unit.goals', nat ?? 0), (nat ?? 0) > (natO ?? 0)],
+          /** Dòng mà nguồn của CẢ HAI không có thì ẩn (thiếu ≠ 0). */
+          const all: [string, string, boolean, boolean][] = [
+            [t('milestone.bestSeason'), best ? `${tr.tn('unit.goals', best.goals)} (${best.season})` : '—', (best?.goals ?? 0) > (bestO?.goals ?? 0), true],
+            [t('milestone.bestRate'), rateS ? `${formatValue(rateS.value, 'dec2', tr.tag)} (${rateS.season})` : '—', (rateS?.value ?? 0) > (rateO?.value ?? 0), !!(rateS || rateO)],
+            [t('metric.hatTricks'), tot.hatTricks === null ? '—' : tr.num(tot.hatTricks), (tot.hatTricks ?? -1) > (totO.hatTricks ?? -1), tot.hatTricks !== null || totO.hatTricks !== null],
+            [t('milestone.national', { country: tr.country(p.nationality) }), tr.tn('unit.goals', nat ?? 0), (nat ?? 0) > (natO ?? 0), true],
           ];
+          const items = all.filter((x) => x[3]);
           return (
             <article class="tile tile-md col gap-md" key={p.slug}>
               <div class="row gap-sm">

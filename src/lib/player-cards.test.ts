@@ -4,8 +4,8 @@ import { packCards, pageList, unpackCards, type PlayerCard } from './player-card
 describe('thẻ cầu thủ', () => {
   it('gói rồi mở ra y nguyên (kể cả kiến tạo thiếu, CLB trống, ký tự | trong tên)', () => {
     const cards: PlayerCard[] = [
-      { slug: 'a', name: 'A | B', team: '', country: 'Bồ Đào Nha', position: 'Tiền đạo', group: 'fw', goals: 10, assists: null, apps: 20, national: 0, age: 30, from: 2010, to: 2020, trend: [1, 0, 9] },
-      { slug: 'b', name: 'Bé', team: 'Barça', country: 'X', position: 'Y', group: 'mf', goals: 0, assists: 3, apps: 1, national: 2, age: 19, from: 2024, to: 2026, trend: [] },
+      { slug: 'a', name: 'A | B', team: '', country: 'Bồ Đào Nha', position: 'Tiền đạo', group: 'fw', goals: 10, assists: null, apps: 20, national: 0, age: 30, from: 2010, to: 2020, trend: [1, 0, 9], life: '1927–2006 †' },
+      { slug: 'b', name: 'Bé', team: 'Barça', country: 'X', position: 'Y', group: 'mf', goals: 0, assists: 3, apps: 1, national: 2, age: 19, from: 2024, to: 2026, trend: [], life: '' },
     ];
     const back = unpackCards(packCards(cards));
     expect(back[0]).toEqual({ ...cards[0], name: 'A   B' });

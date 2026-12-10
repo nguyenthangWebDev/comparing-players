@@ -91,7 +91,7 @@ export default function HomeFeatured({ views, frToggle, lang }: { views: Feature
             <h2 id="h-featured" class="t-label-md upper">{t('home.featured')} · {mode}</h2>
             {v.leader
               ? <span class={`badge badge-${v.leader.side} num`}>{t('compare.leads', { name: v[v.leader.side].last, n: v.leader.n, total: v.decided })}</span>
-              : <span class="badge badge-tie num">{t('compare.level', { n: v.wins[0], total: v.decided })}</span>}
+              : <span class="badge badge-tie num">{t('compare.level', { a: v.wins[0], b: v.wins[1] })}</span>}
             <div class="seg" role="group" aria-label={t('home.mode.label')}>
               {(['career', 'sameAge'] as const).map((m) => (
                 <button key={m} type="button" aria-pressed={age === m} onClick={() => setAge(m)}>{t(`home.mode.${m}`)}</button>
@@ -118,7 +118,7 @@ export default function HomeFeatured({ views, frToggle, lang }: { views: Feature
                   <span class={`av av-${s}`} aria-hidden="true">{p.short}</span>
                   <div class="col">
                     <h3 class="t-hl-md">{p.name}</h3>
-                    <p class="t-body-sm muted num">{t('unit.age', { n: p.age })} · {p.team || t('player.retired')} · {p.country}</p>
+                    <p class="t-body-sm muted num">{p.life ?? t('unit.age', { n: p.age })} · {p.team || t('player.retired')} · {p.country}</p>
                   </div>
                 </a>
               </>

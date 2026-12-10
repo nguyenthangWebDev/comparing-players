@@ -24,9 +24,15 @@ export function ageAt(birthDate: string, date: Date): number {
   return (date.getTime() - new Date(birthDate + 'T00:00:00Z').getTime()) / YEAR_MS;
 }
 
-/** Tuổi tròn hiện tại. */
-export function currentAge(p: Pick<Player, 'birthDate'>, now: Date = new Date()): number {
-  return Math.floor(ageAt(p.birthDate, now));
+/** Tuổi tròn hiện tại — với người đã mất là tuổi lúc mất. */
+export function currentAge(p: Pick<Player, 'birthDate' | 'deathDate'>, now: Date = new Date()): number {
+  return Math.floor(ageAt(p.birthDate, p.deathDate ? new Date(p.deathDate + 'T00:00:00Z') : now));
+}
+
+/** "1927–2006 †" cho người đã mất (hiển thị thay cho tuổi); null nếu còn sống. */
+export function lifeSpan(p: Pick<Player, 'birthDate' | 'deathDate'>): string | null {
+  // Nối không ngắt dòng (U+2060 quanh gạch nối, khoảng trắng cứng trước †)
+  return p.deathDate ? `${p.birthDate.slice(0, 4)}\u2060–\u2060${p.deathDate.slice(0, 4)}\u00a0†` : null;
 }
 
 // ---------- Bộ lọc ----------

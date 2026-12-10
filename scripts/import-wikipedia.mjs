@@ -434,6 +434,12 @@ function birthDate(s) {
   return `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
 }
 
+/** Ngày mất trong infobox ({{death date and age|YYYY|MM|DD|…}}); không có → undefined. */
+function deathDate(s) {
+  const m = (s ?? '').match(/\{\{\s*(?:death date(?: and age)?|dda)\s*\|(?:[a-z]+=[^|]*\|)*\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i);
+  return m ? `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}` : undefined;
+}
+
 // ---------- quốc gia → mã ----------
 
 const COUNTRY_ALIASES = {
@@ -556,13 +562,16 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
     const name = entry.name ?? (clean((info.name ?? '').replace(/<small>[\s\S]*?<\/small>/gi, '').replace(/^(\s*<br\s*\/?>)+/i, '').split(/<br\s*\/?>/i)[0]).replace(/\{\{[\s\S]*?\}\}/g, '').trim() || page.replace(/_\(.*\)$/, '').replace(/_/g, ' '));
     const pos = entry.position ?? position(clean(info.position ?? ''));
     if (!pos) throw new Error(`không rõ vị trí: "${info.position}"`);
-    const current = currentClub(clean(info.currentclub ?? info.current_club ?? '').trim(), c.rows);
+    const died = entry.deathDate ?? deathDate(info.death_date ?? wikitext.match(/\|\s*death_date\s*=([^\n]*)/)?.[1]);
+    // Người đã mất thì không còn "đội hiện tại" dù bảng/infobox còn ghi.
+    const current = died ? '' : currentClub(clean(info.currentclub ?? info.current_club ?? '').trim(), c.rows);
 
     const data = {
       slug: entry.slug ?? slugify(name),
       name,
       fullName: entry.fullName ?? (link(clean(info.full_name ?? info.fullname ?? '')).text || name),
       birthDate: entry.birthDate ?? birthDate(info.birth_date ?? wikitext.match(/\|\s*birth_date\s*=([^\n]*)/)?.[1] ?? ''),
+      ...(died ? { deathDate: died } : {}),
       nationality: country,
       position: pos,
       ...(entry.foot ? { foot: entry.foot } : {}),

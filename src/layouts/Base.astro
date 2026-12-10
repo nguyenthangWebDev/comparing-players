@@ -111,6 +111,16 @@ const navItems = [
       document.querySelectorAll<HTMLAnchorElement>('.lang-switch a').forEach((a) =>
         a.addEventListener('click', () => { try { localStorage.setItem('lang', a.dataset.lang!); } catch {} }),
       );
+      // Menu cuộn ngang trên điện thoại: đưa mục đang mở vào tầm nhìn, đánh dấu khi còn mục khuất bên phải
+      const nav = document.querySelector<HTMLElement>('.main-nav');
+      if (nav) {
+        const cur = nav.querySelector<HTMLElement>('[aria-current="page"]');
+        if (cur && cur.offsetLeft + cur.offsetWidth > nav.clientWidth) nav.scrollLeft = cur.offsetLeft - 16;
+        const mark = () => nav.toggleAttribute('data-more', nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 4);
+        mark();
+        nav.addEventListener('scroll', mark, { passive: true });
+        addEventListener('resize', mark);
+      }
     </script>
   </body>
 </html>

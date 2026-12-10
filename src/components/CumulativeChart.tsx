@@ -1,4 +1,4 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { CumulativePoint } from '../lib/stats';
 import { useTranslations, type Lang } from '../i18n';
 
@@ -9,11 +9,14 @@ export interface ChartSeries {
   points: CumulativePoint[];
 }
 
-const W = 800;
-const H = 320;
-const M = { top: 16, right: 130, bottom: 36, left: 48 };
-const IW = W - M.left - M.right;
-const IH = H - M.top - M.bottom;
+/** Kích thước vẽ theo đúng bề rộng khung (1 đơn vị = 1px), để chữ không bị thu nhỏ trên điện thoại. */
+function layout(width: number) {
+  const W = Math.max(280, Math.round(width));
+  const narrow = W < 520;
+  const H = narrow ? 260 : 320;
+  const M = { top: 16, right: narrow ? 64 : 130, bottom: 36, left: narrow ? 40 : 48 };
+  return { W, H, M, IW: W - M.left - M.right, IH: H - M.top - M.bottom, narrow };
+}
 
 /** Bước chia trục "đẹp" (1, 2, 5 × 10^n) để có khoảng 4–5 vạch chia số nguyên. */
 function niceStep(max: number, ticks = 4): number {
@@ -36,7 +39,18 @@ export default function CumulativeChart({ series, lang }: { series: ChartSeries[
   const tr = useTranslations(lang);
   const { t } = tr;
   const svgRef = useRef<SVGSVGElement>(null);
+  const wrapRef = useRef<HTMLDivElement>(null);
   const [hoverAge, setHoverAge] = useState<number | null>(null);
+  // HTML tĩnh vẽ ở 800px; sau khi chạy trên trình duyệt thì vẽ lại theo bề rộng thật
+  const [width, setWidth] = useState(800);
+  useEffect(() => {
+    const el = wrapRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([e]) => setWidth(e.contentRect.width));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  const { W, H, M, IW, IH, narrow } = layout(width);
 
   const all = series.flatMap((s) => s.points);
   if (all.length === 0) return <p class="muted">{t('compare.empty')}</p>;
@@ -49,7 +63,7 @@ export default function CumulativeChart({ series, lang }: { series: ChartSeries[
   const sx = (age: number) => M.left + ((age - x0) / (x1 - x0 || 1)) * IW;
   const sy = (g: number) => M.top + IH - (g / y1) * IH;
 
-  const xStep = x1 - x0 > 12 ? 2 : 1;
+  const xStep = x1 - x0 > (narrow ? 6 : 12) ? (narrow && x1 - x0 > 12 ? 4 : 2) : 1;
   const xTicks: number[] = [];
   for (let a = Math.ceil(x0 / xStep) * xStep; a <= x1; a += xStep) xTicks.push(a);
   const yTicks: number[] = [];
@@ -83,7 +97,7 @@ export default function CumulativeChart({ series, lang }: { series: ChartSeries[
           <span key={s.side}><span class={`dot dot-${s.side}`} /> {s.name}</span>
         ))}
       </div>
-      <div class="chart-wrap">
+      <div class="chart-wrap" ref={wrapRef}>
         <svg
           ref={svgRef}
           viewBox={`0 0 ${W} ${H}`}
@@ -115,7 +129,7 @@ export default function CumulativeChart({ series, lang }: { series: ChartSeries[
             <g key={s.side}>
               <circle cx={sx(p.age)} cy={sy(p.goals)} r={4} class={`end end-${s.side}`} />
               <text x={labelX} y={y} class="end-label" dominant-baseline="middle">
-                <tspan>{s.name}</tspan>
+                <tspan>{narrow ? s.name.split(' ').at(-1) : s.name}</tspan>
                 <tspan x={labelX} dy="1.2em" class="end-value">{tr.num(p.goals)}</tspan>
               </text>
             </g>
@@ -146,8 +160,7 @@ export default function CumulativeChart({ series, lang }: { series: ChartSeries[
       <style>{`
         .chart { margin: 0; }
         .chart .legend { display:flex; gap:16px; margin-bottom:8px; color: var(--text-secondary); }
-        .chart-wrap { position: relative; overflow-x: auto; }
-        .chart-wrap svg { min-width: 560px; }
+        .chart-wrap { position: relative; }
         .chart svg { width: 100%; height: auto; display:block; touch-action: pan-y; }
         .chart .grid { stroke: var(--grid); stroke-width: 1; }
         .chart .tick { fill: var(--text-secondary); font-size: 12px; }

@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import PlayerGrid from '../../../components/PlayerGrid';
 import { packCards, type PlayerCard, type PosGroup } from '../../../lib/player-cards';
 import { getPlayers, getFeatured } from '../../../lib/data';
-import { DEFAULT_FILTER, aggregate, currentAge, filterRows } from '../../../lib/stats';
+import { DEFAULT_FILTER, aggregate, currentAge, filterRows, lifeSpan } from '../../../lib/stats';
 import { useTranslations, type Lang } from '../../../i18n';
 import { langPaths } from '../../../lib/i18n-paths';
 
@@ -33,7 +33,7 @@ const cards: PlayerCard[] = players
       slug: p.slug, name: p.name, team: p.currentTeam, country: tr.country(p.nationality), position: tr.position(p.position),
       group: GROUP[p.position], goals: tot.goals, assists: tot.assists, apps: tot.apps,
       national: aggregate(rows.filter((r) => r.teamType === 'national')).goals,
-      age: currentAge(p), from, to, trend,
+      age: currentAge(p), life: lifeSpan(p) ?? '', from, to, trend,
     };
   })
   .sort((x, y) => Number(y.slug === fa.slug) - Number(x.slug === fa.slug) || Number(y.slug === fb.slug) - Number(x.slug === fb.slug) || y.goals - x.goals);

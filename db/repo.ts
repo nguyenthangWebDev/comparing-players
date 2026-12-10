@@ -29,7 +29,7 @@ function rowToSeason(r: DbRow): SeasonRow {
 }
 
 interface PlayerHead {
-  id: string | number; slug: string; name: string; full_name: string; birth_date: string; nationality: string;
+  id: string | number; slug: string; name: string; full_name: string; birth_date: string; death_date?: string | null; nationality: string;
   position: string; foot: string | null; current_team: string | null; status: PlayerStatus;
   source_code: string; kind: Player['dataSource']['type']; note: string | null; url: string | null; as_of: string;
 }
@@ -40,6 +40,7 @@ function toPlayer(h: PlayerHead, ext: Record<string, string | number>, seasons: 
     name: h.name,
     fullName: h.full_name,
     birthDate: h.birth_date,
+    ...(h.death_date ? { deathDate: h.death_date } : {}),
     nationality: h.nationality,
     position: h.position as Player['position'],
     ...(h.foot ? { foot: h.foot as Player['foot'] } : {}),
@@ -69,7 +70,7 @@ export function providerOf(p: Player): string {
 // ---------- đọc ----------
 
 const HEAD_SQL = `
-  select p.id, p.slug, p.name, p.full_name, p.birth_date::text as birth_date, p.nationality, p.position, p.foot,
+  select p.id, p.slug, p.name, p.full_name, p.birth_date::text as birth_date, p.death_date::text as death_date, p.nationality, p.position, p.foot,
          t.name as current_team, p.status, ps.source_code, ps.kind, ps.note, ps.url, ps.as_of::text as as_of
   from players p
   join player_sources ps on ps.player_id = p.id
@@ -147,6 +148,7 @@ export function totals(p: Player): Totals {
  * Chỉ dùng khi thêm cầu thủ mới; sau đó trạng thái chỉ đổi khi gọi setStatus.
  */
 export function inferStatus(p: Player, now = new Date()): PlayerStatus {
+  if (p.deathDate) return 'retired';
   if (p.currentTeam) return 'active';
   const last = Math.max(...p.seasons.filter((r) => r.teamType === 'club').map((r) => Number(r.season.slice(0, 4))));
   return last < now.getUTCFullYear() - 1 ? 'retired' : 'active';
@@ -183,14 +185,14 @@ export async function savePlayer(db: Db, input: Player, opts: { source: string; 
 
     // Cầu thủ
     const [{ id }] = await tx.query<{ id: string | number }>(
-      `insert into players (slug, name, full_name, birth_date, nationality, position, foot, current_team_id, status)
-       values ($1, $2, $3, $4, $5, $6, $7, (select id from teams where kind = 'club' and name = $8), $9)
+      `insert into players (slug, name, full_name, birth_date, nationality, position, foot, current_team_id, status, death_date)
+       values ($1, $2, $3, $4, $5, $6, $7, (select id from teams where kind = 'club' and name = $8), $9, $10)
        on conflict (slug) do update set
-         name = excluded.name, full_name = excluded.full_name, birth_date = excluded.birth_date,
+         name = excluded.name, full_name = excluded.full_name, birth_date = excluded.birth_date, death_date = excluded.death_date,
          nationality = excluded.nationality, position = excluded.position, foot = excluded.foot,
          current_team_id = excluded.current_team_id, updated_at = now()
        returning id`,
-      [p.slug, p.name, p.fullName, p.birthDate, p.nationality, p.position, p.foot ?? null, p.currentTeam, opts.status ?? inferStatus(p)]);
+      [p.slug, p.name, p.fullName, p.birthDate, p.nationality, p.position, p.foot ?? null, p.currentTeam, opts.status ?? inferStatus(p), p.deathDate ?? null]);
 
     await tx.query('delete from player_external_ids where player_id = $1', [id]);
     await tx.query(
@@ -317,7 +319,7 @@ export async function saveSupplement(
 /** Đưa về đúng dạng loadPlayer trả ra, để so sánh "có gì đổi không". */
 function roundTrip(p: Player): Player {
   return toPlayer(
-    { id: 0, slug: p.slug, name: p.name, full_name: p.fullName, birth_date: p.birthDate, nationality: p.nationality,
+    { id: 0, slug: p.slug, name: p.name, full_name: p.fullName, birth_date: p.birthDate, death_date: p.deathDate ?? null, nationality: p.nationality,
       position: p.position, foot: p.foot ?? null, current_team: p.currentTeam || null, status: 'active',
       source_code: providerOf(p), kind: p.dataSource.type, note: p.dataSource.note ?? null, url: p.dataSource.url ?? null,
       as_of: p.dataSource.updatedAt },

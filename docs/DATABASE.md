@@ -61,8 +61,9 @@ erDiagram
 | view `player_season_rows` | Ghép lại thành dạng phẳng như file JSON |
 
 Cấu trúc nằm ở `db/migrations/*.sql` — SQL Postgres chuẩn, chạy giống nhau trên PGlite, Postgres cài máy,
-Supabase và Neon. Muốn đổi cấu trúc: thêm file mới `0004_….sql`, không sửa file cũ (CSDL đang chạy
-đã áp file cũ rồi). `0003` tự chuyển dữ liệu từ cấu trúc cũ sang.
+Supabase và Neon. Muốn đổi cấu trúc: thêm file mới (số tiếp theo, vd. `0006_….sql`), không sửa file cũ (CSDL đang chạy
+đã áp file cũ rồi). `0003` tự chuyển dữ liệu từ cấu trúc cũ sang. `0005` thêm `players.death_date`
+(trình nhập Wikipedia đọc từ infobox; web hiện "1927–2006 †" thay cho tuổi).
 
 **Ràng buộc CSDL tự giữ** (dữ liệu sai bị từ chối ngay khi ghi, không chờ tới lúc build):
 - Khóa ngoài: không có dòng thống kê trỏ tới đội / giải / cầu thủ không tồn tại.

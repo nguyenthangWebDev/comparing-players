@@ -8,7 +8,7 @@ import type { Player } from './schema';
 import { initials } from './search';
 import { clubNationalSplit, competitionBreakdown, scoringStyle, type BreakdownKey } from './insights';
 import {
-  DEFAULT_FILTER, aggregate, comparable, compareTotals, compareValues, currentAge, decidedMetrics, filterRows,
+  DEFAULT_FILTER, aggregate, comparable, compareTotals, compareValues, currentAge, decidedMetrics, filterRows, lifeSpan,
   sameAgeLimit, type MetricComparison, type MetricFormat, type Winner,
 } from './stats';
 
@@ -19,7 +19,7 @@ export type Orient = 'ab' | 'ba';
 /** Một chỉ số đã so sánh, dạng dữ liệu thuần. */
 export interface Cmp { key: string; label: string; format: MetricFormat; better: 'higher' | 'lower'; a: number | null; b: number | null; winner: Winner }
 export interface StyleRow { label: string; a: number | null; b: number | null; dec?: boolean }
-export interface SideInfo { slug: string; name: string; short: string; last: string; age: number; team: string; country: string }
+export interface SideInfo { slug: string; name: string; short: string; last: string; age: number; life: string | null; team: string; country: string }
 
 export interface FeaturedView {
   a: SideInfo; b: SideInfo;
@@ -94,7 +94,7 @@ export function featuredView(pa: Player, pb: Player, opts: { fr: Fr; age: AgeMod
 
   const side = (p: Player): SideInfo => ({
     slug: p.slug, name: p.name, short: initials(p.name), last: p.name.split(' ').at(-1)!,
-    age: currentAge(p, opts.now), team: p.currentTeam, country: opts.country(p.nationality),
+    age: currentAge(p, opts.now), life: lifeSpan(p), team: p.currentTeam, country: opts.country(p.nationality),
   });
   return {
     a: side(pa), b: side(pb),
