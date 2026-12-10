@@ -1,0 +1,551 @@
+{
+  "slug": "mohamed-aboutrika",
+  "name": "Mohamed Aboutrika",
+  "fullName": "Mohamed Aboutrika",
+  "birthDate": "1978-11-07",
+  "nationality": "EG",
+  "position": "AM",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Mohamed_Aboutrika"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Mohamed_Aboutrika",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "1997-1998",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Second Division",
+      "apps": 23,
+      "goals": 11
+    },
+    {
+      "season": "1997-1998",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Second Division",
+      "apps": 27,
+      "goals": 19
+    },
+    {
+      "season": "1998-1999",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Second Division",
+      "apps": 29,
+      "goals": 34
+    },
+    {
+      "season": "1999-2000",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 24,
+      "goals": 6
+    },
+    {
+      "season": "2000-2001",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 21,
+      "goals": 7
+    },
+    {
+      "season": "2001-2002",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2002-2003",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 19,
+      "goals": 11
+    },
+    {
+      "season": "2002-2003",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Tersana",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2003-2004",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 15,
+      "goals": 10
+    },
+    {
+      "season": "2003-2004",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "2004-2005",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 26,
+      "goals": 9
+    },
+    {
+      "season": "2004-2005",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2005-2006",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 21,
+      "goals": 18
+    },
+    {
+      "season": "2005-2006",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 8
+    },
+    {
+      "season": "2005-2006",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 15,
+      "goals": 7
+    },
+    {
+      "season": "2006-2007",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "2006-2007",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 4
+    },
+    {
+      "season": "2006-2007",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "2007-2008",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 19,
+      "goals": 5
+    },
+    {
+      "season": "2007-2008",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2007-2008",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 22,
+      "goals": 10
+    },
+    {
+      "season": "2008-2009",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 15,
+      "goals": 6
+    },
+    {
+      "season": "2009-2010",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2009-2010",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2009-2010",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 17,
+      "goals": 8
+    },
+    {
+      "season": "2010-2011",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2011-2012",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Egyptian Premier League",
+      "apps": 13,
+      "goals": 4
+    },
+    {
+      "season": "2011-2012",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 6
+    },
+    {
+      "season": "2012-2013",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 5
+    },
+    {
+      "season": "2012-2013",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Al Ahly",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Baniyas",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "UAE Pro League",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2012-2013",
+      "team": "Baniyas",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "Baniyas",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2001",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "2005",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 2
+    },
+    {
+      "season": "2006",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "2007",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2008",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 8
+    },
+    {
+      "season": "2009",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 6
+    },
+    {
+      "season": "2010",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2011",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2012",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 7
+    },
+    {
+      "season": "2013",
+      "team": "EG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 5
+    }
+  ]
+}

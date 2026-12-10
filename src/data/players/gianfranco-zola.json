@@ -1,0 +1,632 @@
+{
+  "slug": "gianfranco-zola",
+  "name": "Gianfranco Zola",
+  "fullName": "Gianfranco Zola",
+  "birthDate": "1966-07-05",
+  "nationality": "IT",
+  "position": "FW",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Gianfranco_Zola"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Gianfranco_Zola",
+    "updatedAt": "2026-12-04"
+  },
+  "seasons": [
+    {
+      "season": "1984-1985",
+      "team": "Nuorese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie C2",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1985-1986",
+      "team": "Nuorese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie D",
+      "apps": 27,
+      "goals": 10
+    },
+    {
+      "season": "1986-1987",
+      "team": "Sassari Torres",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie C2",
+      "apps": 30,
+      "goals": 8
+    },
+    {
+      "season": "1987-1988",
+      "team": "Sassari Torres",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie C1",
+      "apps": 24,
+      "goals": 2
+    },
+    {
+      "season": "1988-1989",
+      "team": "Sassari Torres",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie C1",
+      "apps": 34,
+      "goals": 11
+    },
+    {
+      "season": "1989-1990",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 18,
+      "goals": 2
+    },
+    {
+      "season": "1989-1990",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1989-1990",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1990-1991",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 20,
+      "goals": 6
+    },
+    {
+      "season": "1990-1991",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "1990-1991",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1991-1992",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 34,
+      "goals": 12
+    },
+    {
+      "season": "1991-1992",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1992-1993",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 12
+    },
+    {
+      "season": "1992-1993",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "1992-1993",
+      "team": "Napoli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1993-1994",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 18
+    },
+    {
+      "season": "1993-1994",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "1993-1994",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "1993-1994",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1994-1995",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 32,
+      "goals": 19
+    },
+    {
+      "season": "1994-1995",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "1994-1995",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 5
+    },
+    {
+      "season": "1995-1996",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 10
+    },
+    {
+      "season": "1995-1996",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1995-1996",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "1995-1996",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1996-1997",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "1996-1997",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1996-1997",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1996-1997",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 23,
+      "goals": 8
+    },
+    {
+      "season": "1996-1997",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "1997-1998",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 27,
+      "goals": 8
+    },
+    {
+      "season": "1997-1998",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "1997-1998",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 37,
+      "goals": 13
+    },
+    {
+      "season": "1998-1999",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1998-1999",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1998-1999",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 33,
+      "goals": 4
+    },
+    {
+      "season": "1999-2000",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1999-2000",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 15,
+      "goals": 3
+    },
+    {
+      "season": "2000-2001",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 36,
+      "goals": 9
+    },
+    {
+      "season": "2000-2001",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2000-2001",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2000-2001",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 35,
+      "goals": 3
+    },
+    {
+      "season": "2001-2002",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2001-2002",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2002-2003",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 14
+    },
+    {
+      "season": "2002-2003",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2002-2003",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Cagliari",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie B",
+      "apps": 43,
+      "goals": 13
+    },
+    {
+      "season": "2003-2004",
+      "team": "Cagliari",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2004-2005",
+      "team": "Cagliari",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 31,
+      "goals": 9
+    },
+    {
+      "season": "2004-2005",
+      "team": "Cagliari",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "1991",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1992",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1993",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1994",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "1995",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 7
+    },
+    {
+      "season": "1996",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "1997",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 3
+    }
+  ]
+}

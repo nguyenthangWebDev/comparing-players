@@ -1,0 +1,380 @@
+{
+  "slug": "lorenzo-pellegrini",
+  "name": "Lorenzo Pellegrini",
+  "fullName": "Lorenzo Pellegrini",
+  "birthDate": "1996-06-19",
+  "nationality": "IT",
+  "position": "AM",
+  "currentTeam": "Roma",
+  "externalIds": {
+    "wikipedia": "Lorenzo_Pellegrini"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Lorenzo_Pellegrini",
+    "updatedAt": "2026-04-10"
+  },
+  "seasons": [
+    {
+      "season": "2014-2015",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Sassuolo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 19,
+      "goals": 3
+    },
+    {
+      "season": "2015-2016",
+      "team": "Sassuolo",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Sassuolo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 28,
+      "goals": 6
+    },
+    {
+      "season": "2016-2017",
+      "team": "Sassuolo",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Sassuolo",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 28,
+      "goals": 3
+    },
+    {
+      "season": "2017-2018",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 25,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 27,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 34,
+      "goals": 7
+    },
+    {
+      "season": "2020-2021",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 28,
+      "goals": 9
+    },
+    {
+      "season": "2021-2022",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 5
+    },
+    {
+      "season": "2022-2023",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 32,
+      "goals": 4
+    },
+    {
+      "season": "2022-2023",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 4
+    },
+    {
+      "season": "2023-2024",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 8
+    },
+    {
+      "season": "2023-2024",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 25,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 24,
+      "goals": 4
+    },
+    {
+      "season": "2025-2026",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2017",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2020",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2022",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2023",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 1
+    }
+  ]
+}

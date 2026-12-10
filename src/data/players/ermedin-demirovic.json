@@ -1,0 +1,309 @@
+{
+  "slug": "ermedin-demirovic",
+  "name": "Ermedin Demirović",
+  "fullName": "Ermedin Demirović",
+  "birthDate": "1998-03-25",
+  "nationality": "BA",
+  "position": "FW",
+  "currentTeam": "VfB Stuttgart",
+  "externalIds": {
+    "wikipedia": "Ermedin_Demirović"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Ermedin_Demirovi%C4%87",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2016-2017",
+      "team": "RB Leipzig II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nordost",
+      "apps": 1,
+      "goals": 1,
+      "reserve": true
+    },
+    {
+      "season": "2017-2018",
+      "team": "Alavés",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Alavés",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sochaux",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 2",
+      "apps": 16,
+      "goals": 4
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sochaux",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Almería",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División",
+      "apps": 13,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "St. Gallen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Swiss Super League",
+      "apps": 28,
+      "goals": 14
+    },
+    {
+      "season": "2020-2021",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 30,
+      "goals": 5
+    },
+    {
+      "season": "2020-2021",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 31,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "FC Augsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 30,
+      "goals": 8
+    },
+    {
+      "season": "2022-2023",
+      "team": "FC Augsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "FC Augsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 33,
+      "goals": 15
+    },
+    {
+      "season": "2023-2024",
+      "team": "FC Augsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 34,
+      "goals": 15
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 25,
+      "goals": 12
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 12,
+      "goals": 5
+    },
+    {
+      "season": "2026-2027",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2021",
+      "team": "BA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "BA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "BA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "BA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2025",
+      "team": "BA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "BA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 0
+    }
+  ]
+}

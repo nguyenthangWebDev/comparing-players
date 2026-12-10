@@ -1,0 +1,705 @@
+{
+  "slug": "peter-crouch",
+  "name": "Peter Crouch",
+  "fullName": "Peter James Crouch",
+  "birthDate": "1981-01-30",
+  "nationality": "GB-ENG",
+  "position": "FW",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Peter_Crouch"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Peter_Crouch",
+    "updatedAt": "2026-10-26"
+  },
+  "seasons": [
+    {
+      "season": "1999-2000",
+      "team": "Dulwich Hamlet",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Isthmian League",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2000",
+      "team": "IFK Hässleholm",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Swedish Division 2",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2000-2001",
+      "team": "Queens Park Rangers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 42,
+      "goals": 10
+    },
+    {
+      "season": "2000-2001",
+      "team": "Queens Park Rangers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2000-2001",
+      "team": "Queens Park Rangers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Portsmouth",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 37,
+      "goals": 18
+    },
+    {
+      "season": "2001-2002",
+      "team": "Portsmouth",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Portsmouth",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2001-2002",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2002-2003",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 14,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 16,
+      "goals": 4
+    },
+    {
+      "season": "2003-2004",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Norwich City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "First Division",
+      "apps": 15,
+      "goals": 4
+    },
+    {
+      "season": "2004-2005",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 27,
+      "goals": 12
+    },
+    {
+      "season": "2004-2005",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2004-2005",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 32,
+      "goals": 8
+    },
+    {
+      "season": "2005-2006",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2005-2006",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2006-2007",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 32,
+      "goals": 9
+    },
+    {
+      "season": "2006-2007",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 7
+    },
+    {
+      "season": "2006-2007",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 21,
+      "goals": 5
+    },
+    {
+      "season": "2007-2008",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2007-2008",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2008-2009",
+      "team": "Portsmouth",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 11
+    },
+    {
+      "season": "2008-2009",
+      "team": "Portsmouth",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Portsmouth",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Portsmouth",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2008-2009",
+      "team": "Portsmouth",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 8
+    },
+    {
+      "season": "2009-2010",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2009-2010",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "2010-2011",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 4
+    },
+    {
+      "season": "2010-2011",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 7
+    },
+    {
+      "season": "2011-2012",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 32,
+      "goals": 10
+    },
+    {
+      "season": "2011-2012",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2011-2012",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2012-2013",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 7
+    },
+    {
+      "season": "2012-2013",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 8
+    },
+    {
+      "season": "2013-2014",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2014-2015",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 33,
+      "goals": 8
+    },
+    {
+      "season": "2014-2015",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 27,
+      "goals": 7
+    },
+    {
+      "season": "2016-2017",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 3
+    },
+    {
+      "season": "2017-2018",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 31,
+      "goals": 5
+    },
+    {
+      "season": "2017-2018",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 23,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Stoke City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Stoke City U23",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2018-2019",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2005",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 11
+    },
+    {
+      "season": "2007",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2008",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2010",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 4
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "slug": "bruno-guimaraes",
+  "name": "Bruno Guimarães",
+  "fullName": "Bruno Guimarães Rodriguez Moura",
+  "birthDate": "1997-11-16",
+  "nationality": "BR",
+  "position": "CM",
+  "currentTeam": "Arsenal",
+  "externalIds": {
+    "wikipedia": "Bruno_Guimarães"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Bruno_Guimar%C3%A3es",
+    "updatedAt": "2026-11-07"
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "team": "Audax",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "Audax",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "Audax",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 32,
+      "goals": 1
+    },
+    {
+      "season": "2018",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 12,
+      "goals": 2
+    },
+    {
+      "season": "2018",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2019",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 25,
+      "goals": 2
+    },
+    {
+      "season": "2019",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2019",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2019",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 33,
+      "goals": 3
+    },
+    {
+      "season": "2020-2021",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 20,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 17,
+      "goals": 5
+    },
+    {
+      "season": "2022-2023",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 32,
+      "goals": 4
+    },
+    {
+      "season": "2022-2023",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 37,
+      "goals": 7
+    },
+    {
+      "season": "2023-2024",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 5
+    },
+    {
+      "season": "2024-2025",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 29,
+      "goals": 9
+    },
+    {
+      "season": "2025-2026",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 2
+    }
+  ]
+}

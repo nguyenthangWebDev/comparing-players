@@ -1,0 +1,394 @@
+{
+  "slug": "max-kruse",
+  "name": "Max Kruse",
+  "fullName": "Max Bennet Kruse",
+  "birthDate": "1988-03-19",
+  "nationality": "DE",
+  "position": "FW",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Max_Kruse"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Max_Kruse",
+    "updatedAt": "2026-12-01"
+  },
+  "seasons": [
+    {
+      "season": "2006-2007",
+      "team": "Werder Bremen II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 12,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2007-2008",
+      "team": "Werder Bremen II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 33,
+      "goals": 2,
+      "reserve": true
+    },
+    {
+      "season": "2007-2008",
+      "team": "Werder Bremen II",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2008-2009",
+      "team": "Werder Bremen II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "3. Liga",
+      "apps": 24,
+      "goals": 5,
+      "reserve": true
+    },
+    {
+      "season": "2007-2008",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "FC St. Pauli II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 1,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2009-2010",
+      "team": "FC St. Pauli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 29,
+      "goals": 7
+    },
+    {
+      "season": "2009-2010",
+      "team": "FC St. Pauli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "FC St. Pauli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 33,
+      "goals": 2
+    },
+    {
+      "season": "2010-2011",
+      "team": "FC St. Pauli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "FC St. Pauli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 34,
+      "goals": 13
+    },
+    {
+      "season": "2011-2012",
+      "team": "FC St. Pauli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 34,
+      "goals": 11
+    },
+    {
+      "season": "2012-2013",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Borussia Mönchengladbach",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 34,
+      "goals": 12
+    },
+    {
+      "season": "2013-2014",
+      "team": "Borussia Mönchengladbach",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Borussia Mönchengladbach",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 11
+    },
+    {
+      "season": "2014-2015",
+      "team": "Borussia Mönchengladbach",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2014-2015",
+      "team": "Borussia Mönchengladbach",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 6
+    },
+    {
+      "season": "2015-2016",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 23,
+      "goals": 15
+    },
+    {
+      "season": "2016-2017",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 29,
+      "goals": 6
+    },
+    {
+      "season": "2017-2018",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 11
+    },
+    {
+      "season": "2018-2019",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Fenerbahçe",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 20,
+      "goals": 7
+    },
+    {
+      "season": "2019-2020",
+      "team": "Fenerbahçe",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Union Berlin",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 22,
+      "goals": 11
+    },
+    {
+      "season": "2021-2022",
+      "team": "Union Berlin",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 16,
+      "goals": 5
+    },
+    {
+      "season": "2021-2022",
+      "team": "Union Berlin",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Union Berlin",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 14,
+      "goals": 7
+    },
+    {
+      "season": "2022-2023",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "SC Paderborn",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2013",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2014",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 3
+    }
+  ]
+}

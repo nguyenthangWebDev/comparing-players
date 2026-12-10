@@ -1,0 +1,497 @@
+{
+  "slug": "danny-ings",
+  "name": "Danny Ings",
+  "fullName": "Daniel William John Ings",
+  "birthDate": "1992-07-23",
+  "nationality": "GB-ENG",
+  "position": "ST",
+  "currentTeam": "Wycombe Wanderers",
+  "externalIds": {
+    "wikipedia": "Danny_Ings"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Danny_Ings",
+    "updatedAt": "2026-11-07"
+  },
+  "seasons": [
+    {
+      "season": "2009-2010",
+      "team": "AFC Bournemouth",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "AFC Bournemouth",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "League One",
+      "apps": 26,
+      "goals": 7
+    },
+    {
+      "season": "2010-2011",
+      "team": "AFC Bournemouth",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2011-2012",
+      "team": "AFC Bournemouth",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "League One",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Dorchester Town",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Conference South",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2010-2011",
+      "team": "Dorchester Town",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2010-2011",
+      "team": "Dorchester Town",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2011-2012",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 15,
+      "goals": 3
+    },
+    {
+      "season": "2012-2013",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 32,
+      "goals": 3
+    },
+    {
+      "season": "2012-2013",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 40,
+      "goals": 21
+    },
+    {
+      "season": "2013-2014",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "2014-2015",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 35,
+      "goals": 11
+    },
+    {
+      "season": "2014-2015",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Burnley",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 24,
+      "goals": 7
+    },
+    {
+      "season": "2018-2019",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 22
+    },
+    {
+      "season": "2019-2020",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 29,
+      "goals": 12
+    },
+    {
+      "season": "2020-2021",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Southampton",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 30,
+      "goals": 7
+    },
+    {
+      "season": "2021-2022",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 18,
+      "goals": 6
+    },
+    {
+      "season": "2022-2023",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 17,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 20,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 15,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Sheffield United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 23,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Sheffield United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Wycombe Wanderers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "League One",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Wycombe Wanderers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Wycombe Wanderers",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    }
+  ]
+}

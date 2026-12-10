@@ -1,0 +1,408 @@
+{
+  "slug": "donyell-malen",
+  "name": "Donyell Malen",
+  "fullName": "Donyell Malen",
+  "birthDate": "1999-01-19",
+  "nationality": "NL",
+  "position": "ST",
+  "currentTeam": "Roma",
+  "externalIds": {
+    "wikipedia": "Donyell_Malen"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Donyell_Malen",
+    "updatedAt": "2026-12-08"
+  },
+  "seasons": [
+    {
+      "season": "2017-2018",
+      "team": "Jong PSV",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eerste Divisie",
+      "apps": 22,
+      "goals": 13,
+      "reserve": true
+    },
+    {
+      "season": "2017-2018",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 31,
+      "goals": 10
+    },
+    {
+      "season": "2018-2019",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 14,
+      "goals": 11
+    },
+    {
+      "season": "2019-2020",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 6
+    },
+    {
+      "season": "2019-2020",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 32,
+      "goals": 19
+    },
+    {
+      "season": "2020-2021",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 7
+    },
+    {
+      "season": "2021-2022",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 27,
+      "goals": 5
+    },
+    {
+      "season": "2021-2022",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2021-2022",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 26,
+      "goals": 9
+    },
+    {
+      "season": "2022-2023",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 27,
+      "goals": 13
+    },
+    {
+      "season": "2023-2024",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Borussia Dortmund",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 21,
+      "goals": 4
+    },
+    {
+      "season": "2025-2026",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 18,
+      "goals": 14
+    },
+    {
+      "season": "2025-2026",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 13,
+      "goals": 13
+    },
+    {
+      "season": "2026-2027",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "2019",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2020",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "2022",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 4
+    },
+    {
+      "season": "2025",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2026",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 1
+    }
+  ]
+}

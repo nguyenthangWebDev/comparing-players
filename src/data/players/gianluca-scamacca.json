@@ -1,0 +1,301 @@
+{
+  "slug": "gianluca-scamacca",
+  "name": "Gianluca Scamacca",
+  "fullName": "Gianluca Scamacca",
+  "birthDate": "1999-01-01",
+  "nationality": "IT",
+  "position": "ST",
+  "currentTeam": "Atalanta",
+  "externalIds": {
+    "wikipedia": "Gianluca_Scamacca"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Gianluca_Scamacca",
+    "updatedAt": "2026-10-15"
+  },
+  "seasons": [
+    {
+      "season": "2015-2016",
+      "team": "Jong PSV",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eerste Divisie",
+      "apps": 2,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2016-2017",
+      "team": "Jong PSV",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eerste Divisie",
+      "apps": 1,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2017-2018",
+      "team": "Sassuolo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Sassuolo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 16
+    },
+    {
+      "season": "2021-2022",
+      "team": "Sassuolo",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Cremonese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie B",
+      "apps": 14,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "PEC Zwolle",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "PEC Zwolle",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Ascoli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie B",
+      "apps": 33,
+      "goals": 9
+    },
+    {
+      "season": "2019-2020",
+      "team": "Ascoli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 4
+    },
+    {
+      "season": "2020-2021",
+      "team": "Genoa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 26,
+      "goals": 8
+    },
+    {
+      "season": "2020-2021",
+      "team": "Genoa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 16,
+      "goals": 3
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 12
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 6
+    },
+    {
+      "season": "2024-2025",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 24,
+      "goals": 10
+    },
+    {
+      "season": "2025-2026",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2021",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "IT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    }
+  ]
+}

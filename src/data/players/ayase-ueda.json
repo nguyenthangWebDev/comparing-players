@@ -1,0 +1,308 @@
+{
+  "slug": "ayase-ueda",
+  "name": "Ayase Ueda",
+  "fullName": "Ayase Ueda",
+  "birthDate": "1998-08-28",
+  "nationality": "JP",
+  "position": "ST",
+  "currentTeam": "Lille",
+  "externalIds": {
+    "wikipedia": "Ayase_Ueda"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Ayase_Ueda",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 13,
+      "goals": 4
+    },
+    {
+      "season": "2019",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 26,
+      "goals": 10
+    },
+    {
+      "season": "2020",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 29,
+      "goals": 14
+    },
+    {
+      "season": "2021",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2021",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2022",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 18,
+      "goals": 10
+    },
+    {
+      "season": "2022",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2022",
+      "team": "Kashima Antlers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2022-2023",
+      "team": "Cercle Brugge KSV",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Belgian Pro League",
+      "apps": 40,
+      "goals": 22
+    },
+    {
+      "season": "2022-2023",
+      "team": "Cercle Brugge KSV",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 26,
+      "goals": 5
+    },
+    {
+      "season": "2023-2024",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 21,
+      "goals": 7
+    },
+    {
+      "season": "2024-2025",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 31,
+      "goals": 25
+    },
+    {
+      "season": "2025-2026",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Lille",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2019",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 7
+    },
+    {
+      "season": "2024",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 7
+    },
+    {
+      "season": "2025",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2026",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 6
+    }
+  ]
+}

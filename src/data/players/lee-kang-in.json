@@ -1,0 +1,337 @@
+{
+  "slug": "lee-kang-in",
+  "name": "Lee Kang-in",
+  "fullName": "Lee Kang-in",
+  "birthDate": "2001-02-19",
+  "nationality": "KR",
+  "position": "AM",
+  "currentTeam": "Atlético Madrid",
+  "externalIds": {
+    "wikipedia": "Lee_Kang-in"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Lee_Kang-in",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2017-2018",
+      "team": "Valencia B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 11,
+      "goals": 1,
+      "reserve": true
+    },
+    {
+      "season": "2018-2019",
+      "team": "Valencia B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 15,
+      "goals": 3,
+      "reserve": true
+    },
+    {
+      "season": "2018-2019",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 17,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 24,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Valencia",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Mallorca",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 30,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Mallorca",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Mallorca",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 36,
+      "goals": 6
+    },
+    {
+      "season": "2022-2023",
+      "team": "Mallorca",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 23,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 30,
+      "goals": 6
+    },
+    {
+      "season": "2024-2025",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 27,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 16,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Atlético Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "KR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "KR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "KR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "KR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "KR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2024",
+      "team": "KR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 17,
+      "goals": 6
+    },
+    {
+      "season": "2025",
+      "team": "KR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "KR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 0
+    }
+  ]
+}

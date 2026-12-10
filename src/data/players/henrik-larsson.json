@@ -1,0 +1,794 @@
+{
+  "slug": "henrik-larsson",
+  "name": "Henrik Larsson",
+  "fullName": "Edward Henrik Larsson",
+  "birthDate": "1971-09-20",
+  "nationality": "SE",
+  "position": "ST",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Henrik_Larsson"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Henrik_Larsson",
+    "updatedAt": "2026-12-10"
+  },
+  "seasons": [
+    {
+      "season": "1989",
+      "team": "Högaborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 3 Södra Götaland",
+      "apps": 21,
+      "goals": 1
+    },
+    {
+      "season": "1990",
+      "team": "Högaborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 3 Södra Götaland",
+      "apps": 21,
+      "goals": 7
+    },
+    {
+      "season": "1991",
+      "team": "Högaborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 3 Södra Götaland",
+      "apps": 22,
+      "goals": 15
+    },
+    {
+      "season": "1992",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1 Södra",
+      "apps": 31,
+      "goals": 34
+    },
+    {
+      "season": "1993",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Allsvenskan",
+      "apps": 25,
+      "goals": 16
+    },
+    {
+      "season": "1993",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1993-1994",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 15,
+      "goals": 1
+    },
+    {
+      "season": "1993-1994",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 12,
+      "goals": 5
+    },
+    {
+      "season": "1994-1995",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 23,
+      "goals": 8
+    },
+    {
+      "season": "1994-1995",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "1994-1995",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 7
+    },
+    {
+      "season": "1994-1995",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1995-1996",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 32,
+      "goals": 10
+    },
+    {
+      "season": "1995-1996",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1995-1996",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "1995-1996",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1996-1997",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 31,
+      "goals": 7
+    },
+    {
+      "season": "1996-1997",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1996-1997",
+      "team": "Feyenoord",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1997-1998",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Scottish Premier Division",
+      "apps": 35,
+      "goals": 16
+    },
+    {
+      "season": "1997-1998",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "1997-1998",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Scottish Premier League",
+      "apps": 35,
+      "goals": 29
+    },
+    {
+      "season": "1998-1999",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "1998-1999",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "1999-2000",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Scottish Premier League",
+      "apps": 9,
+      "goals": 7
+    },
+    {
+      "season": "1999-2000",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 5
+    },
+    {
+      "season": "2000-2001",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Scottish Premier League",
+      "apps": 37,
+      "goals": 35
+    },
+    {
+      "season": "2000-2001",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 9
+    },
+    {
+      "season": "2000-2001",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 5
+    },
+    {
+      "season": "2000-2001",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2001-2002",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Scottish Premier League",
+      "apps": 33,
+      "goals": 29
+    },
+    {
+      "season": "2001-2002",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2001-2002",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2002-2003",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Scottish Premier League",
+      "apps": 35,
+      "goals": 28
+    },
+    {
+      "season": "2002-2003",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2002-2003",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2002-2003",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 12
+    },
+    {
+      "season": "2003-2004",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Scottish Premier League",
+      "apps": 37,
+      "goals": 30
+    },
+    {
+      "season": "2003-2004",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "2003-2004",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Celtic",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 15,
+      "goals": 6
+    },
+    {
+      "season": "2004-2005",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "2004-2005",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2004-2005",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 28,
+      "goals": 10
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2005-2006",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2006",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Allsvenskan",
+      "apps": 15,
+      "goals": 8
+    },
+    {
+      "season": "2006",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2006",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2007",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Allsvenskan",
+      "apps": 22,
+      "goals": 9
+    },
+    {
+      "season": "2007",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 9
+    },
+    {
+      "season": "2007",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Allsvenskan",
+      "apps": 27,
+      "goals": 14
+    },
+    {
+      "season": "2008",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Allsvenskan",
+      "apps": 20,
+      "goals": 7
+    },
+    {
+      "season": "2009",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "Helsingborg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2006-2007",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2012",
+      "team": "Råå",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 3 Östra Götaland",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013",
+      "team": "Högaborg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 2 Västra Götaland",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1993",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1994",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 5
+    },
+    {
+      "season": "1995",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "1996",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1997",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1998",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "1999",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2000",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2001",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 9
+    },
+    {
+      "season": "2002",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2003",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 8
+    },
+    {
+      "season": "2005",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2006",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2008",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2009",
+      "team": "SE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    }
+  ]
+}

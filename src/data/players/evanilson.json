@@ -1,0 +1,327 @@
+{
+  "slug": "evanilson",
+  "name": "Evanilson",
+  "fullName": "Francisco Evanilson de Lima Barbosa",
+  "birthDate": "1999-10-06",
+  "nationality": "BR",
+  "position": "ST",
+  "currentTeam": "Bournemouth",
+  "externalIds": {
+    "wikipedia": "Evanilson_(footballer,_born_1999)"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Evanilson_(footballer%2C_born_1999)",
+    "updatedAt": "2026-11-21"
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2017-2018",
+      "team": "Šamorín",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Liga",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2020",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2020",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 10,
+      "goals": 5
+    },
+    {
+      "season": "2020",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Porto B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda Liga",
+      "apps": 5,
+      "goals": 6,
+      "reserve": true
+    },
+    {
+      "season": "2020-2021",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 15,
+      "goals": 3
+    },
+    {
+      "season": "2020-2021",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 30,
+      "goals": 14
+    },
+    {
+      "season": "2021-2022",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 7
+    },
+    {
+      "season": "2021-2022",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 23,
+      "goals": 7
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 27,
+      "goals": 13
+    },
+    {
+      "season": "2023-2024",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 8
+    },
+    {
+      "season": "2023-2024",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2024-2025",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Bournemouth",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 31,
+      "goals": 10
+    },
+    {
+      "season": "2024-2025",
+      "team": "Bournemouth",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Bournemouth",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Bournemouth",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 36,
+      "goals": 6
+    },
+    {
+      "season": "2025-2026",
+      "team": "Bournemouth",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Bournemouth",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Bournemouth",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 11,
+      "goals": 6
+    },
+    {
+      "season": "2026-2027",
+      "team": "Bournemouth",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2024",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    }
+  ]
+}

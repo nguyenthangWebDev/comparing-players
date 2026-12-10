@@ -1,0 +1,596 @@
+{
+  "slug": "mehdi-taremi",
+  "name": "Mehdi Taremi",
+  "fullName": "Mehdi Taremi",
+  "birthDate": "1992-07-18",
+  "nationality": "IR",
+  "position": "FW",
+  "currentTeam": "Al Wasl",
+  "externalIds": {
+    "wikipedia": "Mehdi_Taremi"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Mehdi_Taremi",
+    "updatedAt": "2026-05-17"
+  },
+  "seasons": [
+    {
+      "season": "2010-2011",
+      "team": "Shahin",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Persian Gulf Pro League",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2011-2012",
+      "team": "Shahin",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Persian Gulf Pro League",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Iranjavan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Azadegan League",
+      "apps": 22,
+      "goals": 12
+    },
+    {
+      "season": "2014-2015",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Persian Gulf Pro League",
+      "apps": 26,
+      "goals": 7
+    },
+    {
+      "season": "2014-2015",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Persian Gulf Pro League",
+      "apps": 25,
+      "goals": 16
+    },
+    {
+      "season": "2015-2016",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2016-2017",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Persian Gulf Pro League",
+      "apps": 29,
+      "goals": 18
+    },
+    {
+      "season": "2016-2017",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 6
+    },
+    {
+      "season": "2017-2018",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Persian Gulf Pro League",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2017-2018",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Persepolis",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Qatar Stars League",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "2017-2018",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "2017-2018",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Qatar Stars League",
+      "apps": 22,
+      "goals": 8
+    },
+    {
+      "season": "2018-2019",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Rio Ave",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 30,
+      "goals": 18
+    },
+    {
+      "season": "2019-2020",
+      "team": "Rio Ave",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Rio Ave",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 34,
+      "goals": 16
+    },
+    {
+      "season": "2020-2021",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "2020-2021",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 32,
+      "goals": 20
+    },
+    {
+      "season": "2021-2022",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 33,
+      "goals": 22
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "2022-2023",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 23,
+      "goals": 6
+    },
+    {
+      "season": "2023-2024",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 26,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Olympiacos",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Super League Greece",
+      "apps": 24,
+      "goals": 10
+    },
+    {
+      "season": "2025-2026",
+      "team": "Olympiacos",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Olympiacos",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Olympiacos",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Al Wasl",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "UAE Pro League",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2026-2027",
+      "team": "Al Wasl",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2015",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "2016",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2017",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2018",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "2019",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 8
+    },
+    {
+      "season": "2020",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2022",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "2023",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 12
+    },
+    {
+      "season": "2024",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 17,
+      "goals": 9
+    },
+    {
+      "season": "2025",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2026",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 4
+    }
+  ]
+}

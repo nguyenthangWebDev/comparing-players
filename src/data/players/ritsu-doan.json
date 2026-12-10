@@ -1,0 +1,416 @@
+{
+  "slug": "ritsu-doan",
+  "name": "Ritsu Dōan",
+  "fullName": "Ritsu Dōan",
+  "birthDate": "1998-06-16",
+  "nationality": "JP",
+  "position": "W",
+  "currentTeam": "Eintracht Frankfurt",
+  "externalIds": {
+    "wikipedia": "Ritsu_Dōan"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Ritsu_D%C5%8Dan",
+    "updatedAt": "2026-11-30"
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "team": "Gamba Osaka",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "Gamba Osaka",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "Gamba Osaka",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "Gamba Osaka",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "Gamba Osaka",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "Gamba Osaka",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "Gamba Osaka",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2017",
+      "team": "Gamba Osaka",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 29,
+      "goals": 9
+    },
+    {
+      "season": "2017-2018",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 30,
+      "goals": 5
+    },
+    {
+      "season": "2018-2019",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 19,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 24,
+      "goals": 8
+    },
+    {
+      "season": "2021-2022",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Arminia Bielefeld",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 34,
+      "goals": 5
+    },
+    {
+      "season": "2020-2021",
+      "team": "Arminia Bielefeld",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 33,
+      "goals": 5
+    },
+    {
+      "season": "2022-2023",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 30,
+      "goals": 7
+    },
+    {
+      "season": "2023-2024",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 34,
+      "goals": 10
+    },
+    {
+      "season": "2024-2025",
+      "team": "SC Freiburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 31,
+      "goals": 5
+    },
+    {
+      "season": "2025-2026",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Eintracht Frankfurt",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2019",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 2
+    },
+    {
+      "season": "2020",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 2
+    },
+    {
+      "season": "2023",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2024",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2025",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 1
+    }
+  ]
+}

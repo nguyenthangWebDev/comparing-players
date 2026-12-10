@@ -1,0 +1,587 @@
+{
+  "slug": "keisuke-honda",
+  "name": "Keisuke Honda",
+  "fullName": "Keisuke Honda",
+  "birthDate": "1986-06-13",
+  "nationality": "JP",
+  "position": "CM",
+  "currentTeam": "Jurong",
+  "externalIds": {
+    "wikipedia": "Keisuke_Honda"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Keisuke_Honda",
+    "updatedAt": "2026-09-18"
+  },
+  "seasons": [
+    {
+      "season": "2004",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 31,
+      "goals": 2
+    },
+    {
+      "season": "2005",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2005",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 29,
+      "goals": 6
+    },
+    {
+      "season": "2006",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2007",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "J1 League",
+      "apps": 30,
+      "goals": 3
+    },
+    {
+      "season": "2007",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "Nagoya Grampus",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "VVV-Venlo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 14,
+      "goals": 2
+    },
+    {
+      "season": "2007-2008",
+      "team": "VVV-Venlo",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "VVV-Venlo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eerste Divisie",
+      "apps": 36,
+      "goals": 16
+    },
+    {
+      "season": "2008-2009",
+      "team": "VVV-Venlo",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "VVV-Venlo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 18,
+      "goals": 6
+    },
+    {
+      "season": "2009-2010",
+      "team": "VVV-Venlo",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2010",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 28,
+      "goals": 4
+    },
+    {
+      "season": "2010",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2010",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 25,
+      "goals": 8
+    },
+    {
+      "season": "2011-2012",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 23,
+      "goals": 7
+    },
+    {
+      "season": "2012-2013",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 18,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2013-2014",
+      "team": "CSKA Moscow",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "2013-2014",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 14,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 6
+    },
+    {
+      "season": "2014-2015",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 30,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Pachuca",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Liga MX",
+      "apps": 29,
+      "goals": 10
+    },
+    {
+      "season": "2017-2018",
+      "team": "Pachuca",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2017-2018",
+      "team": "Pachuca",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Melbourne Victory",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "A-League",
+      "apps": 18,
+      "goals": 7
+    },
+    {
+      "season": "2018-2019",
+      "team": "Melbourne Victory",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Vitesse",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "Botafogo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 18,
+      "goals": 2
+    },
+    {
+      "season": "2020",
+      "team": "Botafogo",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "Botafogo",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Neftçi",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Azerbaijan Premier League",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2021",
+      "team": "Sūduva",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "A Lyga",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "Paro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bhutan Premier League",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "Paro",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Jurong",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Singapore Premier League",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2010",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "2011",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2012",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2013",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 8
+    },
+    {
+      "season": "2014",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 4
+    },
+    {
+      "season": "2015",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 10
+    },
+    {
+      "season": "2016",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2017",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "JP",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    }
+  ]
+}

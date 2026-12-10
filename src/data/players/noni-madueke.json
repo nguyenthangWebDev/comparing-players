@@ -1,0 +1,309 @@
+{
+  "slug": "noni-madueke",
+  "name": "Noni Madueke",
+  "fullName": "Chukwunonso Azuka Tristan Madueke",
+  "birthDate": "2002-03-10",
+  "nationality": "GB-ENG",
+  "position": "W",
+  "currentTeam": "Arsenal",
+  "externalIds": {
+    "wikipedia": "Noni_Madueke"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Noni_Madueke",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2019-2020",
+      "team": "Jong PSV",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eerste Divisie",
+      "apps": 6,
+      "goals": 4,
+      "reserve": true
+    },
+    {
+      "season": "2019-2020",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 24,
+      "goals": 7
+    },
+    {
+      "season": "2020-2021",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 18,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "PSV Eindhoven",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 23,
+      "goals": 5
+    },
+    {
+      "season": "2023-2024",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 32,
+      "goals": 7
+    },
+    {
+      "season": "2024-2025",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "2024-2025",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 26,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 0
+    }
+  ]
+}

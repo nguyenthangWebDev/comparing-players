@@ -1,0 +1,560 @@
+{
+  "slug": "luis-muriel",
+  "name": "Luis Muriel",
+  "fullName": "Luis Fernando Muriel Fruto",
+  "birthDate": "1991-04-16",
+  "nationality": "CO",
+  "position": "FW",
+  "currentTeam": "Junior",
+  "externalIds": {
+    "wikipedia": "Luis_Muriel"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Luis_Muriel",
+    "updatedAt": "2026-11-12"
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "team": "Deportivo Cali",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Categoría Primera A",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "Deportivo Cali",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Categoría Primera A",
+      "apps": 10,
+      "goals": 9
+    },
+    {
+      "season": "2012-2013",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 22,
+      "goals": 11
+    },
+    {
+      "season": "2012-2013",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 24,
+      "goals": 4
+    },
+    {
+      "season": "2013-2014",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2013-2014",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2014-2015",
+      "team": "Udinese",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Granada",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Granada",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Lecce",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 7
+    },
+    {
+      "season": "2014-2015",
+      "team": "Sampdoria",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 16,
+      "goals": 4
+    },
+    {
+      "season": "2015-2016",
+      "team": "Sampdoria",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 32,
+      "goals": 6
+    },
+    {
+      "season": "2015-2016",
+      "team": "Sampdoria",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Sampdoria",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Sampdoria",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 31,
+      "goals": 11
+    },
+    {
+      "season": "2016-2017",
+      "team": "Sampdoria",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2017-2018",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 7
+    },
+    {
+      "season": "2017-2018",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2017-2018",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 19,
+      "goals": 6
+    },
+    {
+      "season": "2018-2019",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2019-2020",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 34,
+      "goals": 18
+    },
+    {
+      "season": "2019-2020",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 36,
+      "goals": 22
+    },
+    {
+      "season": "2020-2021",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 27,
+      "goals": 9
+    },
+    {
+      "season": "2021-2022",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2022-2023",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 3
+    },
+    {
+      "season": "2022-2023",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 18,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Atalanta",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2024",
+      "team": "Orlando City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Major League Soccer",
+      "apps": 33,
+      "goals": 5
+    },
+    {
+      "season": "2024",
+      "team": "Orlando City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "Orlando City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Orlando City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Major League Soccer",
+      "apps": 33,
+      "goals": 9
+    },
+    {
+      "season": "2025",
+      "team": "Orlando City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Orlando City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2026",
+      "team": "Junior",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Categoría Primera A",
+      "apps": 38,
+      "goals": 16
+    },
+    {
+      "season": "2026",
+      "team": "Junior",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2026",
+      "team": "Junior",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2026",
+      "team": "Junior",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2012",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2015",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2019",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2020",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2021",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2022",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    }
+  ]
+}

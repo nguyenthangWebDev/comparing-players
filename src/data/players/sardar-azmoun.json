@@ -1,0 +1,515 @@
+{
+  "slug": "sardar-azmoun",
+  "name": "Sardar Azmoun",
+  "fullName": "Sardar Azmoun",
+  "birthDate": "1995-01-01",
+  "nationality": "IR",
+  "position": "ST",
+  "currentTeam": "Shabab Al Ahli",
+  "externalIds": {
+    "wikipedia": "Sardar_Azmoun"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Sardar_Azmoun",
+    "updatedAt": "2025-09-30"
+  },
+  "seasons": [
+    {
+      "season": "2013-2014",
+      "team": "Rubin Kazan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 14,
+      "goals": 4
+    },
+    {
+      "season": "2013-2014",
+      "team": "Rubin Kazan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Rubin Kazan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Rubin Kazan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 13,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Rubin Kazan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Rostov",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "2014-2015",
+      "team": "Rostov",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Rostov",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 24,
+      "goals": 9
+    },
+    {
+      "season": "2016-2017",
+      "team": "Rostov",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 27,
+      "goals": 7
+    },
+    {
+      "season": "2016-2017",
+      "team": "Rostov",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 5
+    },
+    {
+      "season": "2017-2018",
+      "team": "Rubin Kazan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 26,
+      "goals": 5
+    },
+    {
+      "season": "2017-2018",
+      "team": "Rubin Kazan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Rubin Kazan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 14,
+      "goals": 4
+    },
+    {
+      "season": "2018-2019",
+      "team": "Rubin Kazan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 12,
+      "goals": 9
+    },
+    {
+      "season": "2018-2019",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2019-2020",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 28,
+      "goals": 17
+    },
+    {
+      "season": "2019-2020",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 24,
+      "goals": 19
+    },
+    {
+      "season": "2020-2021",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Russian Premier League",
+      "apps": 15,
+      "goals": 7
+    },
+    {
+      "season": "2021-2022",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "Zenit Saint Petersburg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Bayer Leverkusen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Bayer Leverkusen",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Bayer Leverkusen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 23,
+      "goals": 4
+    },
+    {
+      "season": "2022-2023",
+      "team": "Bayer Leverkusen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Bayer Leverkusen",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 23,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Roma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Shabab Al Ahli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "UAE Pro League",
+      "apps": 21,
+      "goals": 11
+    },
+    {
+      "season": "2024-2025",
+      "team": "Shabab Al Ahli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Shabab Al Ahli",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "2024-2025",
+      "team": "Shabab Al Ahli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 10
+    },
+    {
+      "season": "2024-2025",
+      "team": "Shabab Al Ahli",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Shabab Al Ahli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "UAE Pro League",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Shabab Al Ahli",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Shabab Al Ahli",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2015",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 7
+    },
+    {
+      "season": "2016",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 8
+    },
+    {
+      "season": "2017",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 6
+    },
+    {
+      "season": "2018",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2019",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 8
+    },
+    {
+      "season": "2020",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 6
+    },
+    {
+      "season": "2022",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2023",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 8
+    },
+    {
+      "season": "2024",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 7
+    },
+    {
+      "season": "2025",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "IR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    }
+  ]
+}

@@ -35,7 +35,8 @@ const CACHE = arg('--cache') ?? '.cache/wikipedia';
 const OFFLINE = args.includes('--offline');
 const CHECK = args.includes('--check');
 const FORCE = args.includes('--force');
-const ONLY = arg('--only')?.split(',');
+// Dấu phẩy tách trang, trừ dấu phẩy nằm trong tên trang như "Chris_Wood_(footballer,_born_1991)"
+const ONLY = arg('--only')?.split(/,(?!_)/);
 const UA = 'comparing-players-data-import/0.1';
 
 const CONFIG = JSON.parse(readFileSync('scripts/wikipedia-players.json', 'utf8'));
@@ -421,7 +422,7 @@ function infobox(wikitext) {
 
 const POSITIONS = [
   [/goalkeeper/i, 'GK'], [/centre[- ]back|center[- ]back|sweeper/i, 'CB'], [/full[- ]back|wing[- ]back|left[- ]back|right[- ]back/i, 'FB'],
-  [/defender/i, 'CB'], [/defensive midfielder/i, 'DM'], [/attacking midfielder/i, 'AM'], [/winger/i, 'W'],
+  [/defender/i, 'CB'], [/defensive[- ]midfielder/i, 'DM'], [/attacking[- ]midfielder/i, 'AM'], [/winger/i, 'W'],
   [/midfielder/i, 'CM'], [/striker|centre[- ]forward|center[- ]forward/i, 'ST'], [/forward/i, 'FW'],
 ];
 /** Vị trí được nhắc ĐẦU TIÊN trong infobox (vị trí chính), không phải mẫu khớp đầu tiên trong danh sách. */
@@ -449,6 +450,7 @@ const COUNTRY_ALIASES = {
   'Cape Verde': 'CV', 'North Macedonia': 'MK', Russia: 'RU', Iran: 'IR', Syria: 'SY', 'Bosnia and Herzegovina': 'BA',
   // Liên đoàn kế thừa (FIFA coi là cùng một đội tuyển)
   'West Germany': 'DE',
+  'Trinidad and Tobago': 'TT',
   // Intl trả cùng tên "Serbia" cho mã cũ YU (Nam Tư) — phải chỉ rõ
   Serbia: 'RS',
 };
@@ -560,7 +562,8 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
     for (const r of n.rows) r.team = NAME_TO_CODE[n.country] ?? country;
     // Bỏ tước hiệu in nhỏ ("<small>Sir</small><br>David Beckham") trước khi lấy dòng tên đầu tiên
     const name = entry.name ?? (clean((info.name ?? '').replace(/<small>[\s\S]*?<\/small>/gi, '').replace(/^(\s*<br\s*\/?>)+/i, '').split(/<br\s*\/?>/i)[0]).replace(/\{\{[\s\S]*?\}\}/g, '').trim() || page.replace(/_\(.*\)$/, '').replace(/_/g, ' '));
-    const pos = entry.position ?? position(clean(info.position ?? ''));
+    // Lấy chữ hiển thị của liên kết: "[[Midfielder|Winger]]" là tiền vệ cánh, không phải tiền vệ trung tâm
+    const pos = entry.position ?? position(clean(info.position ?? '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1'));
     if (!pos) throw new Error(`không rõ vị trí: "${info.position}"`);
     const died = entry.deathDate ?? deathDate(info.death_date ?? wikitext.match(/\|\s*death_date\s*=([^\n]*)/)?.[1]);
     // Người đã mất thì không còn "đội hiện tại" dù bảng/infobox còn ghi.

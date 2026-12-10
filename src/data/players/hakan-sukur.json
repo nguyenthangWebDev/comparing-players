@@ -1,0 +1,623 @@
+{
+  "slug": "hakan-sukur",
+  "name": "Hakan Şükür",
+  "fullName": "Hakan Şükür",
+  "birthDate": "1971-09-01",
+  "nationality": "TR",
+  "position": "ST",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Hakan_Şükür"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Hakan_%C5%9E%C3%BCk%C3%BCr",
+    "updatedAt": "2026-10-31"
+  },
+  "seasons": [
+    {
+      "season": "1987-1988",
+      "team": "Sakaryaspor",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1987-1988",
+      "team": "Sakaryaspor",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1988-1989",
+      "team": "Sakaryaspor",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 11,
+      "goals": 5
+    },
+    {
+      "season": "1989-1990",
+      "team": "Sakaryaspor",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 27,
+      "goals": 5
+    },
+    {
+      "season": "1990-1991",
+      "team": "Bursaspor",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 27,
+      "goals": 4
+    },
+    {
+      "season": "1991-1992",
+      "team": "Bursaspor",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 27,
+      "goals": 7
+    },
+    {
+      "season": "1991-1992",
+      "team": "Bursaspor",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "1992-1993",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 30,
+      "goals": 19
+    },
+    {
+      "season": "1992-1993",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "1992-1993",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "1993-1994",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 27,
+      "goals": 16
+    },
+    {
+      "season": "1993-1994",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "1993-1994",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "1994-1995",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 33,
+      "goals": 19
+    },
+    {
+      "season": "1994-1995",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "1994-1995",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "1995-1996",
+      "team": "Torino",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1995-1996",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 25,
+      "goals": 16
+    },
+    {
+      "season": "1995-1996",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "1996-1997",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 32,
+      "goals": 38
+    },
+    {
+      "season": "1996-1997",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "1996-1997",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "1997-1998",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 34,
+      "goals": 32
+    },
+    {
+      "season": "1997-1998",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "1997-1998",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 33,
+      "goals": 19
+    },
+    {
+      "season": "1998-1999",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "1998-1999",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 6
+    },
+    {
+      "season": "1999-2000",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "1.Lig",
+      "apps": 32,
+      "goals": 14
+    },
+    {
+      "season": "1999-2000",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1999-2000",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 17,
+      "goals": 10
+    },
+    {
+      "season": "2000-2001",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 24,
+      "goals": 5
+    },
+    {
+      "season": "2000-2001",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2001-2002",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 15,
+      "goals": 3
+    },
+    {
+      "season": "2001-2002",
+      "team": "Parma",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Blackburn Rovers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2003-2004",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 28,
+      "goals": 12
+    },
+    {
+      "season": "2003-2004",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 6
+    },
+    {
+      "season": "2004-2005",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 33,
+      "goals": 18
+    },
+    {
+      "season": "2004-2005",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "2005-2006",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 31,
+      "goals": 10
+    },
+    {
+      "season": "2005-2006",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2005-2006",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 26,
+      "goals": 4
+    },
+    {
+      "season": "2006-2007",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 28,
+      "goals": 11
+    },
+    {
+      "season": "2007-2008",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "1992",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "1993",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "1994",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "1995",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "1996",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "1997",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 6
+    },
+    {
+      "season": "1998",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1999",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2000",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2001",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 6
+    },
+    {
+      "season": "2002",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2003",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2004",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 5
+    },
+    {
+      "season": "2005",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2007",
+      "team": "TR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    }
+  ]
+}
