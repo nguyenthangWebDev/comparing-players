@@ -9,3 +9,4 @@ pipeline/.cache/
 !.env.example
 .cache/
 .data/
+.shots/
