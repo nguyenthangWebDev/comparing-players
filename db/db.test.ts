@@ -6,16 +6,24 @@ import { migrate } from './migrate';
 import { getRevisions, inferStatus, loadPlayer, loadPlayers, playerIndex, recentLog, savePlayer, setRevision, setStatus } from './repo';
 
 const read = (slug: string): Player => JSON.parse(readFileSync(`src/data/players/${slug}.json`, 'utf8'));
+const allSlugs = () => readdirSync('src/data/players').filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
 
-let db: Db;
 /** Mặc định PGlite trong bộ nhớ. Đặt TEST_DATABASE_URL để chạy cùng bộ test trên Postgres thật (CSDL sẽ bị xóa sạch!). */
 const TEST_URL = process.env.TEST_DATABASE_URL;
+async function freshDb(): Promise<Db> {
+  const d = TEST_URL ? await openDb({ url: TEST_URL }) : await openDb({ dir: 'memory://' });
+  if (TEST_URL) await d.exec('drop schema public cascade; create schema public;');
+  return d;
+}
+
+let db: Db;
 beforeEach(async () => {
-  db = TEST_URL ? await openDb({ url: TEST_URL }) : await openDb({ dir: 'memory://' });
-  if (TEST_URL) await db.exec('drop schema public cascade; create schema public;');
+  db = await freshDb();
   await migrate(db);
 });
 afterEach(async () => { await db.close(); });
+
+const count = async (sql: string) => Number(Object.values((await db.query(sql))[0])[0]);
 
 describe('CSDL', () => {
   it('migration chạy lại không lỗi và không áp lại', async () => {
@@ -23,10 +31,10 @@ describe('CSDL', () => {
   });
 
   it('khứ hồi JSON → CSDL → JSON giữ nguyên từng byte cho mọi cầu thủ', async () => {
-    const files = readdirSync('src/data/players').filter((f) => f.endsWith('.json'));
-    for (const f of files) await savePlayer(db, read(f.slice(0, -5)), { source: 'test' });
+    const slugs = allSlugs();
+    for (const s of slugs) await savePlayer(db, read(s), { source: 'test' });
     const out = await loadPlayers(db);
-    expect(out).toHaveLength(files.length);
+    expect(out).toHaveLength(slugs.length);
     for (const p of out) {
       expect(JSON.stringify(p, null, 2) + '\n').toBe(readFileSync(`src/data/players/${p.slug}.json`, 'utf8'));
     }
@@ -82,10 +90,7 @@ describe('CSDL', () => {
 
   it('cột jsonb lưu đúng đối tượng (không bị mã hóa JSON hai lần)', async () => {
     await savePlayer(db, read('pedri'), { source: 'test' });
-    const [r] = await db.query<{ t: string; w: string }>(
-      "select jsonb_typeof(external_ids) t, external_ids->>'wikipedia' w from players where slug = 'pedri'");
-    expect(r).toEqual({ t: 'object', w: 'Pedri' });
-    const [l] = await db.query<{ t: string }>('select jsonb_typeof(summary) t from update_log limit 1');
+    const [l] = await db.query<{ t: string }>('select jsonb_typeof(summary) t from change_log limit 1');
     expect(l.t).toBe('object');
   });
 
@@ -96,4 +101,89 @@ describe('CSDL', () => {
     const revs = await getRevisions(db, 'wikipedia');
     expect(revs.get('Pedri')).toEqual({ page: 'Pedri', slug: 'pedri', revisionId: 456, revisionAt: '2026-12-08T00:00:00.000Z', resolvedTitle: null });
   });
+});
+
+describe('chuẩn hóa', () => {
+  it('mỗi đội / giải chỉ một dòng; dòng thống kê chỉ giữ khóa; tra theo đội bằng SQL', async () => {
+    for (const s of allSlugs()) await savePlayer(db, read(s), { source: 'test' });
+    expect(await count("select count(*) from teams where kind = 'club' and name = 'Barcelona'")).toBe(1);
+    expect(await count("select count(*) from player_season_stats s join teams t on t.id = s.team_id where t.name = 'Barcelona'")).toBe(354);
+    expect(await count('select count(*) from teams')).toBeLessThan(200);
+    expect(await count('select count(*) from competitions')).toBe(68);
+    expect(await count('select count(*) from player_season_stats')).toBe(3311);
+    const [top] = await db.query<{ slug: string }>(
+      `select p.slug from player_season_stats s join teams t on t.id = s.team_id join players p on p.id = s.player_id
+       where t.name = 'Barcelona' group by p.slug order by sum(s.goals) desc limit 1`);
+    expect(top.slug).toBe('lionel-messi');
+  }, 60_000);
+
+  it('mã ngoài là duy nhất theo nguồn: hai cầu thủ không thể cùng một mã', async () => {
+    await savePlayer(db, read('pedri'), { source: 'test' });
+    const clash = { ...read('rodri'), externalIds: { wikipedia: 'Pedri' } };
+    await expect(savePlayer(db, clash, { source: 'test' })).rejects.toThrow();
+    expect((await playerIndex(db)).map((p) => p.slug)).toEqual(['pedri']);
+  });
+
+  it('cờ đội B thuộc về đội: dữ liệu mâu thuẫn bị từ chối, không sửa ngầm dữ liệu người khác', async () => {
+    await savePlayer(db, read('lionel-messi'), { source: 'test' });
+    const reserveTeam = read('lionel-messi').seasons.find((r) => r.reserve)!.team;
+    const other = read('pedri');
+    other.seasons[0] = { ...other.seasons[0], team: reserveTeam };
+    delete other.seasons[0].reserve;
+    await expect(savePlayer(db, other, { source: 'test' })).rejects.toThrow(/đội B/);
+    expect(await loadPlayer(db, 'pedri')).toBeNull();
+    expect((await loadPlayer(db, 'lionel-messi'))!.seasons.some((r) => r.team === reserveTeam && r.reserve)).toBe(true);
+  });
+
+  it('CSDL tự chặn dòng có loại giải không khớp loại đội', async () => {
+    await savePlayer(db, read('pedri'), { source: 'test' });
+    await expect(db.query(
+      `update player_season_stats set competition_id = (select id from competitions where type like 'intl%' limit 1)
+       where id = (select min(id) from player_season_stats)`)).rejects.toThrow(/không khớp/);
+  });
+
+  it('nhiều nguồn cùng tồn tại; web chỉ thấy nguồn chính', async () => {
+    const wiki = read('pedri');
+    await savePlayer(db, wiki, { source: 'test' });
+    const manual = structuredClone(wiki);
+    manual.dataSource = { type: 'manual', updatedAt: '2026-12-10' };
+    manual.seasons = manual.seasons.slice(0, 2);
+    await savePlayer(db, manual, { source: 'test' });
+    expect((await loadPlayer(db, 'pedri'))!.seasons).toHaveLength(2);
+    expect(await count("select count(distinct source_code) from player_season_stats")).toBe(2);
+    await savePlayer(db, wiki, { source: 'test' });
+    expect((await loadPlayer(db, 'pedri'))!.seasons).toEqual(wiki.seasons);
+  });
+});
+
+describe('chuyển từ cấu trúc cũ (0001/0002) sang cấu trúc chuẩn hóa (0003)', () => {
+  it('giữ nguyên dữ liệu, trạng thái, phiên bản trang và nhật ký', async () => {
+    const old = await freshDb();
+    await migrate(old, { upTo: '0002_source_title.sql' });
+    const players = ['lionel-messi', 'thierry-henry', 'pedri'].map(read);
+    for (const p of players) {
+      await old.query(
+        `insert into players (slug, name, full_name, birth_date, nationality, position, foot, current_team, external_ids, data_source, status)
+         values ($1,$2,$3,$4,$5,$6,$7,$8,$9::text::jsonb,$10::text::jsonb,$11)`,
+        [p.slug, p.name, p.fullName, p.birthDate, p.nationality, p.position, p.foot ?? null, p.currentTeam,
+          JSON.stringify(p.externalIds), JSON.stringify(p.dataSource), p.slug === 'thierry-henry' ? 'retired' : 'active']);
+      for (const [i, r] of p.seasons.entries()) {
+        await old.query(
+          `insert into season_rows (player_slug, ord, season, team, team_type, competition_type, competition, apps, goals, reserve)
+           values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)`,
+          [p.slug, i, r.season, r.team, r.teamType, r.competitionType, r.competition, r.apps, r.goals, r.reserve ?? false]);
+      }
+    }
+    await old.query(`insert into source_revisions (source, page, player_slug, revision_at, resolved_title)
+                     values ('wikipedia', 'Pedri', 'pedri', '2026-12-07T12:06:08Z', 'Pedri')`);
+    await old.query(`insert into update_log (player_slug, source, action, summary) values ('pedri', 'seed-json', 'insert', '{"after":{}}'::jsonb)`);
+
+    expect(await migrate(old)).toEqual(['0003_normalize.sql']);
+    for (const p of players) expect(await loadPlayer(old, p.slug)).toEqual(p);
+    expect((await playerIndex(old)).find((p) => p.slug === 'thierry-henry')!.status).toBe('retired');
+    expect((await getRevisions(old, 'wikipedia')).get('Pedri')!.revisionAt).toBe('2026-12-07T12:06:08.000Z');
+    expect((await recentLog(old)).map((e) => `${e.slug}:${e.source}`)).toEqual(['pedri:seed-json']);
+    expect((await savePlayer(old, players[0], { source: 'test' })).action).toBe('unchanged');
+    await old.close();
+  }, 60_000);
 });

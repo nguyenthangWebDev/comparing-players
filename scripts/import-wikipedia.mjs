@@ -25,7 +25,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { openDb } from '../db/client.ts';
 import { migrate } from '../db/migrate.ts';
-import { getRevisions, playerIndex, savePlayer, setRevision, touchRevision } from '../db/repo.ts';
+import { getRevisions, loadPlayer, playerIndex, savePlayer, setRevision, touchRevision } from '../db/repo.ts';
 
 const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
@@ -426,7 +426,7 @@ const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ø/g,
 function updatedDate(heading) {
   const m = heading.match(/\{\{\s*updated\s*\|(?:\s*match played\s*)?([^}]+)\}\}/i);
   const d = m && new Date(`${m[1].replace(/\[\[|\]\]/g, '').trim()} UTC`);
-  return d && !isNaN(d) ? d.toISOString().slice(0, 10) : new Date().toISOString().slice(0, 10);
+  return d && !isNaN(d) ? d.toISOString().slice(0, 10) : null;
 }
 
 const sum = (rs) => [rs.reduce((a, r) => a + r.apps, 0), rs.reduce((a, r) => a + r.goals, 0)];
@@ -506,7 +506,11 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
         note: 'Wikipedia "Career statistics" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); "Other" = super cups, Club World Cup and similar.' +
           (n.rows.some((r) => r.competitionType === 'intl_mixed') ? ' International friendlies are not split out by the source.' : ' Competitive internationals include qualifiers.'),
         url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page)}`,
-        updatedAt: updatedDate(club.heading),
+        // Ngày ghi trên bảng; không có thì ngày trang được sửa; không có nữa thì giữ ngày cũ trong CSDL.
+        // KHÔNG lấy "hôm nay" — nếu không mỗi lần chạy đều thành một lần "cập nhật" giả.
+        updatedAt: updatedDate(club.heading) ?? loaded.lastModified?.slice(0, 10)
+          ?? (existing && db ? (await loadPlayer(db, existing.slug))?.dataSource.updatedAt : null)
+          ?? new Date().toISOString().slice(0, 10),
       },
       seasons: [...c.rows, ...n.rows],
     };

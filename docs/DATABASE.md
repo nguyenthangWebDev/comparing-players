@@ -17,18 +17,66 @@ Wikipedia / API-Football ──(nhập ban đầu + hằng ngày, chỉ trang đ
                                                        src/data/players/*.json ──▶ web tĩnh
 ```
 
-## Bảng
+## Bảng (đã chuẩn hóa — migration `0003_normalize.sql`)
+
+Mỗi thực thể chỉ lưu **một lần**; dòng thống kê chỉ giữ khóa tham chiếu và con số. Ví dụ "Barcelona"
+là một dòng trong `teams`, 354 dòng thống kê trỏ tới nó — đổi tên hay gộp đội chỉ sửa một chỗ.
+
+```mermaid
+erDiagram
+  countries ||--o{ players : "quốc tịch"
+  countries ||--o{ teams : "đội tuyển / quốc gia của CLB"
+  positions ||--o{ players : ""
+  teams ||--o{ players : "CLB hiện tại"
+  teams ||--o{ teams : "đội B → đội chính"
+  competition_types ||--o{ competitions : ""
+  sources ||--o{ player_external_ids : ""
+  sources ||--o{ player_sources : ""
+  sources ||--o{ player_season_stats : ""
+  sources ||--o{ team_external_ids : ""
+  players ||--o{ player_external_ids : "mã ở từng nguồn"
+  players ||--|| player_sources : "nguồn chính"
+  players ||--o{ player_season_stats : ""
+  teams ||--o{ player_season_stats : ""
+  competitions ||--o{ player_season_stats : ""
+  teams ||--o{ team_external_ids : ""
+  players ||--o{ source_pages : ""
+  players ||--o{ change_log : ""
+```
 
 | Bảng | Nội dung |
 |---|---|
-| `players` | Thông tin cầu thủ, `status` (active/retired), `external_ids`, `data_source` |
-| `season_rows` | Thống kê theo mùa / đội / giải. Số liệu nguồn không có = `NULL`, không phải 0 |
-| `source_revisions` | Phiên bản trang nguồn đã nhập (thời điểm sửa cuối, trang đích sau chuyển hướng) |
-| `update_log` | Nhật ký thay đổi |
-| `schema_migrations` | Các file migration đã áp |
+| `positions`, `competition_types` | Bảng tra cứu. Thêm vị trí / loại giải = thêm một dòng, không cần đổi cấu trúc |
+| `countries` | Mã quốc gia (ISO, hoặc GB-ENG…) |
+| `sources` | Nhà cung cấp dữ liệu: `wikipedia`, `apiFootball`, `demo`, `manual` |
+| `teams` | CLB và đội tuyển, mỗi đội một dòng. `is_reserve` (đội B/đội trẻ) là thuộc tính của đội |
+| `team_external_ids` | Mã đội ở từng nguồn (để khớp đội khi nhập từ API) |
+| `competitions` | Giải đấu, mỗi giải một dòng, gắn loại giải |
+| `players` | Cầu thủ; `status` active/retired; khóa ngoài tới quốc gia, vị trí, CLB hiện tại |
+| `player_external_ids` | Mã cầu thủ ở từng nguồn; **duy nhất theo nguồn** — tra "mã API-Football 154 là ai" bằng index |
+| `player_sources` | Nguồn chính của cầu thủ (bộ số liệu nào được hiển thị), ghi chú, ngày số liệu |
+| `player_season_stats` | Thống kê: khóa cầu thủ / nguồn / đội / giải + mùa (`season_start`, `season_end`) + con số. Thiếu = `NULL` |
+| `source_pages` | Phiên bản trang nguồn đã nhập (để không tải lại trang chưa đổi) |
+| `change_log` | Nhật ký: ai ghi (`actor`), bộ số liệu nào, số cũ → số mới |
+| view `player_season_rows` | Ghép lại thành dạng phẳng như file JSON |
 
-Cấu trúc nằm ở `db/migrations/*.sql` — SQL Postgres chuẩn, chạy giống nhau trên PGlite, Postgres
-cài máy, Supabase và Neon. Muốn đổi cấu trúc: thêm file mới `0003_….sql`, không sửa file cũ.
+Cấu trúc nằm ở `db/migrations/*.sql` — SQL Postgres chuẩn, chạy giống nhau trên PGlite, Postgres cài máy,
+Supabase và Neon. Muốn đổi cấu trúc: thêm file mới `0004_….sql`, không sửa file cũ (CSDL đang chạy
+đã áp file cũ rồi). `0003` tự chuyển dữ liệu từ cấu trúc cũ sang.
+
+**Ràng buộc CSDL tự giữ** (dữ liệu sai bị từ chối ngay khi ghi, không chờ tới lúc build):
+- Khóa ngoài: không có dòng thống kê trỏ tới đội / giải / cầu thủ không tồn tại.
+- Một mã ngoài chỉ thuộc một cầu thủ trong mỗi nguồn.
+- Giải `intl_*` chỉ đi với đội tuyển (trigger), số không âm, `starts ≤ apps`, bàn pen + đá phạt ≤ tổng bàn.
+- Cờ đội B mâu thuẫn với CSDL → từ chối cả lần lưu, không âm thầm sửa dữ liệu của cầu thủ khác.
+
+**Nhiều nguồn cùng tồn tại:** mỗi nguồn có bộ dòng thống kê riêng (`source_code`). Khi thêm API-Football,
+số liệu Wikipedia vẫn giữ để đối chiếu; `player_sources` quyết định bộ nào lên web.
+
+**Việc tiếp theo khi mở rộng** (cấu trúc đã sẵn chỗ): gộp các tên khác nhau của cùng một đội
+("Vancouver Whitecaps" / "Vancouver Whitecaps FC"); nối đội B với đội chính (`parent_team_id`); điền
+`team_external_ids` khi nhập từ API-Football; thay tên giải chung chung của Wikipedia ("National cup")
+bằng giải thật khi có nguồn chi tiết hơn.
 
 ## Chạy local — không cần tài khoản
 

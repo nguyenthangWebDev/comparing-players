@@ -6,11 +6,13 @@ import { openDb, type Db } from './client';
 
 const DIR = join(dirname(fileURLToPath(import.meta.url)), 'migrations');
 
-export async function migrate(db: Db): Promise<string[]> {
+/** upTo: chỉ áp tới file này (dùng trong test chuyển đổi cấu trúc). */
+export async function migrate(db: Db, opts: { upTo?: string } = {}): Promise<string[]> {
   await db.exec('create table if not exists schema_migrations (version text primary key, applied_at timestamptz not null default now())');
   const done = new Set((await db.query<{ version: string }>('select version from schema_migrations')).map((r) => r.version));
   const applied: string[] = [];
   for (const file of readdirSync(DIR).filter((f) => f.endsWith('.sql')).sort()) {
+    if (opts.upTo && file > opts.upTo) break;
     if (done.has(file)) continue;
     await db.transaction(async (tx) => {
       await tx.exec(readFileSync(join(DIR, file), 'utf8'));
