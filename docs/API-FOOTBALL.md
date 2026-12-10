@@ -2,7 +2,7 @@
 
 ## Gói Free được gì, không được gì
 
-| | Gói Free | Gói Pro (~19 USD/tháng) |
+| | Gói Free | Gói Pro (~19 USD/tháng, theo bảng giá lúc viết — kiểm tra lại trên trang giá) |
 |---|---|---|
 | Request | 100/ngày, khoảng 10/phút | 7.500/ngày |
 | Mùa giải | **chỉ 2022, 2023, 2024** | tất cả, gồm mùa hiện tại |
@@ -47,7 +47,16 @@ npm run api-football -- player Haaland --team 50 --season 2024   # → mã cầu
 npm run api-football -- add <mã cầu thủ> --seasons 2022-2024 --national <mã đội tuyển>
 ```
 
-`add` tốn 1 request mỗi mùa, rồi tạo `src/data/players/<slug>.json`. File có sẵn `externalIds` (`apiFootball`, `apiFootballTeam`, `apiFootballNational`) và số liệu từng mùa, giải.
+`add` tốn 1 request mỗi mùa, rồi tạo `src/data/players/<slug>.json`. Sau đó nạp file vào CSDL
+(CSDL là nơi lưu chính — xem `docs/DATABASE.md`):
+
+```bash
+npm run db:seed -- --force
+```
+
+> **Đừng `add` đè lên 48 cầu thủ đã nhập từ Wikipedia** (Haaland, Kane…): file mới sẽ thay file cũ và
+> trang web chỉ còn các mùa 2022–2024. Dùng `add` cho cầu thủ **mới**. Ghép số liệu API-Football vào
+> cầu thủ đã có (lấy thêm kiến tạo, số phút) là việc cần làm riêng. File có sẵn `externalIds` (`apiFootball`, `apiFootballTeam`, `apiFootballNational`) và số liệu từng mùa, giải.
 
 Sau đó mở file và **kiểm tra tay** những mục sau:
 - `name`: tên hiển thị.
