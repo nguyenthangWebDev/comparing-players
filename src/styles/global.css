@@ -339,13 +339,11 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .psearch { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-md); align-items: end; }
 @media (min-width: 640px) { .psearch { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); } }
 .psearch .btn-icon { justify-self: center; }
-/* Thanh chọn cầu thủ trên trang so sánh: 1 hàng trên màn rộng, xếp dọc trên điện thoại */
-.picker-bar { display: grid; gap: var(--s-md); align-items: end; }
-.picker-go { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-sm) var(--s-md); }
-@media (min-width: 960px) {
-  .picker-bar { grid-template-columns: minmax(0, 1fr) auto; }
-  .picker-go { flex-direction: column-reverse; align-items: stretch; text-align: center; }
-}
+/* Đổi cầu thủ ngay trên thẻ của trang so sánh */
+.change-btn { flex: none; cursor: pointer; font-size: 12px; line-height: 16px; padding: 2px var(--s-sm); color: var(--muted); }
+.change-btn:hover { color: var(--text); border-color: var(--muted); }
+.head-edit { flex: 1; min-width: 0; text-align: left; }
+
 .combo { position: relative; display: flex; flex-direction: column; gap: var(--s-xs); }
 .combo-label { display: flex; align-items: center; gap: var(--s-xs); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .2px; }
 .combo-a .field:focus-within { border-color: var(--a); }

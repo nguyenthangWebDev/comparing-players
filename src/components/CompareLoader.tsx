@@ -4,7 +4,6 @@ import { compareHref } from '../lib/pairs';
 import { RELATIVE_LINKS, localeHref } from '../lib/paths';
 import { useTranslations, type Lang } from '../i18n';
 import CompareView from './CompareView';
-import ComparePicker from './ComparePicker';
 import type { PlayerOption } from './PlayerSearch';
 
 interface Props {
@@ -29,9 +28,8 @@ type State = { status: 'idle' } | { status: 'loading' } | { status: 'error' } | 
 export default function CompareLoader({ players, lang, nowIso, defaultA, defaultB }: Props) {
   const tr = useTranslations(lang);
   const { t } = tr;
-  const [a, setA] = useState('');
-  const [b, setB] = useState('');
   const [state, setState] = useState<State>({ status: 'idle' });
+  const [failed, setFailed] = useState(false);
   const known = (s: string | null) => (s && players.some((p) => p.slug === s) ? s : '');
 
   // Đọc cặp từ URL lúc mở trang
@@ -41,13 +39,13 @@ export default function CompareLoader({ players, lang, nowIso, defaultA, default
     const qb = known(q.get('b'));
     // Chưa chọn cặp (hoặc cặp không hợp lệ): hiện luôn cặp gợi ý thay vì trang trống
     const [x, y] = qa && qb && qa !== qb ? [qa, qb] : [defaultA, defaultB];
-    setA(x);
-    setB(y);
     load(x, y);
   }, []);
 
   async function load(x: string, y: string) {
-    setState({ status: 'loading' });
+    // Đang xem một cặp thì giữ nguyên trên màn hình cho tới khi cặp mới nạp xong
+    setFailed(false);
+    setState((s) => (s.status === 'ready' ? s : { status: 'loading' }));
     try {
       const [pa, pb] = await Promise.all([x, y].map((s) => fetch(dataUrl(s)).then((r) => {
         if (!r.ok) throw new Error(String(r.status));
@@ -56,12 +54,12 @@ export default function CompareLoader({ players, lang, nowIso, defaultA, default
       document.title = t('seo.compare.title', { a: pa.name, b: pb.name });
       setState({ status: 'ready', a: pa, b: pb });
     } catch {
-      setState({ status: 'error' });
+      setFailed(true);
+      setState((s) => (s.status === 'ready' ? s : { status: 'error' }));
     }
   }
 
   const go = (x: string, y: string) => {
-    setA(x); setB(y);
     const target = localeHref(lang, compareHref(x, y));
     // Cặp dựng sẵn có trang riêng → chuyển hẳn sang đó; còn lại ở yên trang này và nạp dữ liệu.
     if (!target.includes('?a=')) { location.href = target; return; }
@@ -71,12 +69,10 @@ export default function CompareLoader({ players, lang, nowIso, defaultA, default
 
   return (
     <div class="col gap-lg">
-      {a && b && <ComparePicker players={players} lang={lang} a={a} b={b} onGo={go} />}
-
       {state.status === 'loading' && <p class="tile muted" aria-live="polite">{t('compare.any.loading')}</p>}
-      {state.status === 'error' && <p class="banner" role="alert">⚠ {t('compare.any.error')}</p>}
+      {failed && <p class="banner" role="alert">⚠ {t('compare.any.error')}</p>}
       {state.status === 'ready' && (
-        <CompareView key={`${state.a.slug}|${state.b.slug}`} a={state.a} b={state.b} nowIso={nowIso} lang={lang} />
+        <CompareView key={`${state.a.slug}|${state.b.slug}`} players={players} onPick={go} a={state.a} b={state.b} nowIso={nowIso} lang={lang} />
       )}
     </div>
   );

@@ -2,7 +2,6 @@
 import SourceNote from '../../../components/SourceNote.astro';
 import Base from '../../../layouts/Base.astro';
 import CompareView from '../../../components/CompareView';
-import ComparePicker from '../../../components/ComparePicker';
 import { playerOptions } from '../../../lib/options';
 import { getPlayers, BUILD_DATE } from '../../../lib/data';
 import { PRERENDERED_PAIRS, allPairs, pairSlug } from '../../../lib/pairs';
@@ -50,8 +49,7 @@ const updated = [a.dataSource.updatedAt, b.dataSource.updatedAt].sort()[0];
 <Base lang={lang} title={title} description={description} jsonLd={jsonLd}>
   <h1 class="sr-only">{a.name} vs {b.name}</h1>
   {demo && <p class="banner">⚠ {[a, b].every((p) => p.dataSource.type === 'demo') ? t('data.demo') : t('data.mixed', { names: [a, b].filter((p) => p.dataSource.type !== 'demo').map((p) => p.name).join(' & ') })}</p>}
-  <ComparePicker client:load players={options} lang={lang} a={a.slug} b={b.slug} />
-  <CompareView client:load a={a} b={b} nowIso={BUILD_DATE} lang={lang} />
+  <CompareView client:load players={options} a={a} b={b} nowIso={BUILD_DATE} lang={lang} />
   <p class="t-body-sm muted">{t('data.updated', { date: tr.date(updated) })}</p>
   <SourceNote players={[a, b]} lang={lang} />
 </Base>

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Player } from '../lib/schema';
 import {
   DEFAULT_FILTER, aggregate, compareTotals, cumulativeGoalsByAge, currentAge, filterRows, formatValue, lifeSpan,
@@ -8,6 +8,8 @@ import {
 import { filterFromParams, filterToParams } from '../lib/url-state';
 import { useTranslations, type Lang } from '../i18n';
 import { localeHref } from '../lib/paths';
+import { compareHref } from '../lib/pairs';
+import { Combo, type PlayerOption } from './PlayerSearch';
 import MetricRow from './MetricRow';
 import { honourComparisons } from '../lib/honours';
 import CumulativeChart from './CumulativeChart';
@@ -22,19 +24,44 @@ interface Props {
   /** Ngày build, để server và trình duyệt tính tuổi giống nhau khi hydrate */
   nowIso: string;
   lang: Lang;
+  /** Danh sách để đổi cầu thủ ngay trên thẻ (không có thì ẩn nút "Đổi"). */
+  players?: PlayerOption[];
+  /** Trang tự nạp cặp mới (CompareLoader); không truyền thì chuyển trang. */
+  onPick?: (left: string, right: string) => void;
+}
+
+/** Ô tìm cầu thủ hiện tại chỗ trên thẻ; rời ô hoặc Esc thì đóng. */
+function ChangePlayer({ side, label, players, current, lang, onPick, onClose }: {
+  side: 'a' | 'b'; label: string; players: PlayerOption[]; current: string; lang: Lang;
+  onPick: (slug: string) => void; onClose: () => void;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => { ref.current?.querySelector('input')?.focus(); }, []);
+  return (
+    <div
+      ref={ref}
+      class="head-edit"
+      onFocusOut={(e) => { if (!ref.current?.contains(e.relatedTarget as Node)) onClose(); }}
+      onKeyDown={(e) => { if (e.key === 'Escape') { onClose(); requestAnimationFrame(() => document.getElementById(`cv-change-${side}`)?.focus()); } }}
+    >
+      <Combo id={`cv-${side}`} side={side} label={label} players={players} value={current} lang={lang}
+        onChange={(slug) => { if (slug && slug !== current) onPick(slug); }} />
+    </div>
+  );
 }
 
 const SCOPES: Scope[] = ['all', 'club', 'national'];
 const PRESETS: CompetitionPreset[] = ['all', 'league', 'continental', 'cups', 'intl_tournament'];
 const GROUPS = ['volume', 'efficiency', 'advanced'] as const;
 
-export default function CompareView({ a, b, nowIso, lang }: Props) {
+export default function CompareView({ a, b, nowIso, lang, players, onPick }: Props) {
   const tr = useTranslations(lang);
   const { t } = tr;
   const now = useMemo(() => new Date(nowIso), [nowIso]);
   const [filter, setFilter] = useState<StatsFilter>(DEFAULT_FILTER);
   const [swapped, setSwapped] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [editing, setEditing] = useState<'a' | 'b' | null>(null);
 
   // Đọc trạng thái từ URL sau khi hydrate (HTML tĩnh luôn là góc nhìn mặc định → tốt cho SEO).
   useEffect(() => {
@@ -93,7 +120,14 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
     const qs = params.toString();
     history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
     setSwapped(!swapped);
-    dispatchEvent(new Event('compare:swap'));
+  };
+  /** Đổi một bên; chọn trùng người bên kia thì coi như đổi bên. */
+  const pick = (side: 'a' | 'b', slug: string) => {
+    setEditing(null);
+    let [l, r] = side === 'a' ? [slug, right.slug] : [left.slug, slug];
+    if (l === r) [l, r] = [right.slug, left.slug];
+    if (onPick) onPick(l, r);
+    else location.href = localeHref(lang, compareHref(l, r));
   };
 
   return (
@@ -106,18 +140,29 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
             const tot = aggregate(i ? rightRows : leftRows);
             return (
               <article class={`tile tile-md head-card head-${side}`} key={p.slug}>
-                <div class="who">
-                  <span class={`av av-${side}`} aria-hidden="true">{initials(p.name)}</span>
-                  <div class="col gap-xs" style={{ minWidth: 0 }}>
-                    <div class="row gap-sm name-row">
-                      <span class={`dot dot-lg dot-${side}`} aria-hidden="true" />
-                      <a href={localeHref(lang, `/players/${p.slug}/`)}><h2 class="t-hl-md">{p.name}</h2></a>
-                    </div>
-                    <p class="t-body-sm muted num">
-                      {lifeSpan(p) ?? t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam || t('player.retired')} · {tr.country(p.nationality)}
-                    </p>
+                {editing === side && players ? (
+                  <div class="who">
+                    <ChangePlayer side={side} label={t(i ? 'search.right' : 'search.left')} players={players} current={p.slug}
+                      lang={lang} onPick={(slug) => pick(side, slug)} onClose={() => setEditing(null)} />
                   </div>
-                </div>
+                ) : (
+                  <div class="who">
+                    <span class={`av av-${side}`} aria-hidden="true">{initials(p.name)}</span>
+                    <div class="col gap-xs" style={{ minWidth: 0 }}>
+                      <div class="row gap-sm name-row">
+                        <span class={`dot dot-lg dot-${side}`} aria-hidden="true" />
+                        <a href={localeHref(lang, `/players/${p.slug}/`)}><h2 class="t-hl-md">{p.name}</h2></a>
+                        {players && (
+                          <button type="button" id={`cv-change-${side}`} class="pill pill-sm change-btn" aria-label={t('compare.change.aria', { name: p.name })}
+                            onClick={() => setEditing(side)}>✎ {t('compare.change')}</button>
+                        )}
+                      </div>
+                      <p class="t-body-sm muted num">
+                        {lifeSpan(p) ?? t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam || t('player.retired')} · {tr.country(p.nationality)}
+                      </p>
+                    </div>
+                  </div>
+                )}
                 <div class="row between gap-sm divider-top foot" style={{ paddingTop: '8px' }}>
                   <span class="row gap-xs name-row">
                     <span class={`dot dot-${side}`} aria-hidden="true" />
