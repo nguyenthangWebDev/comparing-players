@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "local": "npm run db:prepare && astro dev",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
@@ -17,7 +18,8 @@
     "db:migrate": "tsx db/migrate.ts",
     "db:seed": "tsx db/seed-from-json.ts",
     "db:export": "tsx db/export-json.ts",
-    "db:log": "tsx db/log.ts"
+    "db:log": "tsx db/log.ts",
+    "db:prepare": "npm run db:seed && npm run db:export"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.6",
@@ -36,5 +38,8 @@
   },
   "overrides": {
     "vite": "^7"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
