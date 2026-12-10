@@ -13,7 +13,7 @@ import { Combo, type PlayerOption } from './PlayerSearch';
 import MetricRow from './MetricRow';
 import { honourComparisons } from '../lib/honours';
 import CumulativeChart from './CumulativeChart';
-import SeasonTable from './SeasonTable';
+import SeasonTabs from './SeasonTable';
 import { initials } from '../lib/search';
 import { bestRateSeason, bestSeason, clubNationalSplit } from '../lib/insights';
 
@@ -365,10 +365,7 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
       {/* 7) Theo mùa */}
       <section id="seasons" class="tile tile-flush" aria-labelledby="h-seasons">
         <header class="tile-head"><h2 id="h-seasons" class="t-hl-md">{t('compare.seasons')}</h2></header>
-        <div class="bento bento-md-2" style={{ gap: 0 }}>
-          <SeasonTable player={left} rows={leftRows} side="a" lang={lang} />
-          <SeasonTable player={right} rows={rightRows} side="b" lang={lang} />
-        </div>
+        <SeasonTabs lang={lang} items={[{ player: left, rows: leftRows, side: 'a' }, { player: right, rows: rightRows, side: 'b' }]} />
       </section>
     </div>
   );

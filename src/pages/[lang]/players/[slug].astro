@@ -1,7 +1,7 @@
 ---
 import SourceNote from '../../../components/SourceNote.astro';
 import Base from '../../../layouts/Base.astro';
-import SeasonTable from '../../../components/SeasonTable';
+import SeasonTabs from '../../../components/SeasonTable';
 import { INDIVIDUAL_HONOURS, TEAM_HONOURS } from '../../../lib/honours';
 import { getPlayers, BUILD_DATE } from '../../../lib/data';
 import { compareHref } from '../../../lib/pairs';
@@ -186,7 +186,7 @@ const natAst = natComps.some((x) => x.assists !== null);
 
   <section aria-labelledby="seasons-heading" class="tile tile-flush">
     <header class="tile-head"><h2 id="seasons-heading" class="t-hl-md">{t('compare.seasons')}</h2></header>
-    <SeasonTable player={p} rows={allRows} lang={lang} />
+    <SeasonTabs client:visible items={[{ player: p, rows: allRows }]} lang={lang} />
   </section>
 
   <section class="tile tile-md col gap-md" aria-labelledby="cmp-heading">

@@ -270,6 +270,13 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .tbl th:last-child, .tbl td:last-child { padding-right: var(--s-xl); }
 .tbl .r { text-align: right; }
 .tbl tfoot td { background: var(--surface-2); font: 700 12px/16px var(--font-head); border-top: 1px solid var(--border); }
+.season-bar { padding: var(--s-md) var(--s-xl) var(--s-xs); }
+.ga-apps { font-size: 11px; color: var(--muted); }
+/* Bảng theo mùa nhiều cột: nén khoảng cách để 2 bảng cạnh nhau vừa khung trên màn rộng */
+.tbl-seasons th, .tbl-seasons td { padding-inline: 10px; }
+.tbl-seasons th:first-child, .tbl-seasons td:first-child { padding-left: var(--s-lg); }
+.tbl-seasons th:last-child, .tbl-seasons td:last-child { padding-right: var(--s-lg); }
+.tbl.tbl-seasons td.team { max-width: 7rem; }
 .tbl td.team { max-width: 13rem; overflow: hidden; text-overflow: ellipsis; }
 .tbl .bar-cell { width: 9rem; min-width: 6rem; }
 .list { list-style: none; margin: 0; padding: 0; }
