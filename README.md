@@ -5,7 +5,7 @@ Chọn 2 cầu thủ bóng đá bất kỳ và so sánh thống kê đối đầ
 > ⚠ Dữ liệu trong `src/data/players/` hiện là **dữ liệu minh họa của cầu thủ hư cấu**, được sinh bởi `scripts/generate-demo-data.mjs`.
 
 ## Tính năng
-- **3 ngôn ngữ**: tiếng Việt, English, Español (`/vi/`, `/en/`, `/es/`)
+- **3 ngôn ngữ**: English (mặc định), tiếng Việt, Español (`/en/`, `/vi/`, `/es/`)
 - **Cập nhật hằng ngày** tự động (GitHub Actions), có kiểm tra bất thường và hàng chờ duyệt
 - Trang chủ: tìm cầu thủ (gõ không dấu), cặp nổi bật, trận gần đây, bảng xếp hạng
 - So sánh **mọi cặp** cầu thủ: `/compare/<a>-vs-<b>/`

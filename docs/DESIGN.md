@@ -76,7 +76,7 @@ giải `intl_*` chỉ đi với đội tuyển, định dạng mùa/ngày hợp 
 
 ## 3b. Đa ngôn ngữ
 
-- URL: `/<lang>/...` cho mọi trang; `/` đọc lựa chọn đã lưu → ngôn ngữ trình duyệt → tiếng Việt.
+- URL: `/<lang>/...` cho mọi trang; `/` đọc lựa chọn ngôn ngữ đã lưu, nếu chưa có thì vào tiếng Anh (`DEFAULT_LANG = 'en'`).
 - `hreflang` cho cả 3 ngôn ngữ + `x-default`, `og:locale`, `<html lang>`.
 - Chuỗi giao diện: `src/i18n/vi.ts` là gốc; `en.ts`, `es.ts` có kiểu `Dict` nên **thiếu khóa là build lỗi**.
   Số nhiều viết `"{n} goal|{n} goals"`, chọn bằng `Intl.PluralRules`.

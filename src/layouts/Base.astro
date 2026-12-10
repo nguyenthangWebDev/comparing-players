@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { LOCALES, LOCALE_TAG, useTranslations, type Lang } from '../i18n';
+import { DEFAULT_LANG, LOCALES, LOCALE_TAG, useTranslations, type Lang } from '../i18n';
 import { href, localeHref, stripLocale, RELATIVE_LINKS } from '../lib/paths';
 import { getPlayers, getFeatured, META } from '../lib/data';
 import { compareHref } from '../lib/pairs';
@@ -46,7 +46,7 @@ const navItems = [
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={new URL(`/${l}${logical}`, site).href} />)}
-    <link rel="alternate" hreflang="x-default" href={new URL(`/${'vi'}${logical}`, site).href} />
+    <link rel="alternate" hreflang="x-default" href={new URL(`/${DEFAULT_LANG}${logical}`, site).href} />
     <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t('site.name')} />

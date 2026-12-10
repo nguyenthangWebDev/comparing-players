@@ -1,5 +1,5 @@
 ---
-// Trang gốc "/": chọn ngôn ngữ theo lựa chọn đã lưu → ngôn ngữ trình duyệt → tiếng Việt.
+// Trang gốc "/": dùng ngôn ngữ người xem đã tự chọn trước đó, nếu chưa chọn thì tiếng Anh (mặc định).
 import { LOCALES, DEFAULT_LANG, useTranslations } from '../i18n';
 import { localeHref, RELATIVE_LINKS } from '../lib/paths';
 const targets = Object.fromEntries(LOCALES.map((l) => [l, localeHref(l, '/')]));
@@ -16,9 +16,7 @@ const targets = Object.fromEntries(LOCALES.map((l) => [l, localeHref(l, '/')]));
     <script is:inline define:vars={{ locales: LOCALES, fallback: DEFAULT_LANG, targets, relative: RELATIVE_LINKS }}>
       let pick = null;
       try { pick = localStorage.getItem('lang'); } catch {}
-      if (!locales.includes(pick)) {
-        pick = (navigator.languages || [navigator.language]).map((l) => String(l).slice(0, 2).toLowerCase()).find((l) => locales.includes(l)) || fallback;
-      }
+      if (!locales.includes(pick)) pick = fallback;
       location.replace(relative ? new URL(targets[pick], location.href).href : targets[pick]);
     </script>
   </head>

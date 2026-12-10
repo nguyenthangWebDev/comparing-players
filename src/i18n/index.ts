@@ -11,9 +11,9 @@ import { es } from './es';
 export type I18nKey = keyof typeof vi;
 export type Dict = Record<I18nKey, string>;
 
-export const LOCALES = ['vi', 'en', 'es'] as const;
+export const LOCALES = ['en', 'vi', 'es'] as const;
 export type Lang = (typeof LOCALES)[number];
-export const DEFAULT_LANG: Lang = 'vi';
+export const DEFAULT_LANG: Lang = 'en';
 
 /** Thẻ BCP 47 cho Intl (số, ngày, tên quốc gia) và hreflang. */
 export const LOCALE_TAG: Record<Lang, string> = { vi: 'vi-VN', en: 'en-GB', es: 'es-ES' };
