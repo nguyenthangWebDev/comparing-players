@@ -3,7 +3,7 @@
  * không có danh hiệu, Quả bóng vàng hay kiểu ghi bàn (đầu, sút xa) vì nguồn dữ liệu chưa có.
  */
 import type { Player, SeasonRow } from './schema';
-import { DEFAULT_FILTER, add, aggregate, bySeason, filterRows, seasonStart, sub, type CompetitionPreset, type StatsFilter, type Totals } from './stats';
+import { DEFAULT_FILTER, add, ageAt, aggregate, bySeason, filterRows, seasonEnd, seasonStart, sub, type CompetitionPreset, type StatsFilter, type Totals } from './stats';
 
 const per90 = (n: number | null, minutes: number | null) => (n !== null && minutes !== null && minutes > 0 ? (n * 90) / minutes : null);
 
@@ -89,7 +89,7 @@ export function bestRateSeason(p: Player, minMinutes = 900): { season: string; v
   return s ?? null;
 }
 
-export type RecordKind = 'bestSeason' | 'hatTricks' | 'nationalGoals' | 'gaPer90' | 'goalsPerGame' | 'careerGoals';
+export type RecordKind = 'bestSeason' | 'hatTricks' | 'nationalGoals' | 'gaPer90' | 'goalsPerGame' | 'careerGoals' | 'u21' | 'youngest100';
 export interface RecordItem { kind: RecordKind; player: Player; value: number; season?: string }
 
 /** Kỷ lục trong cơ sở dữ liệu của site. */
@@ -125,7 +125,29 @@ export function records(players: Player[], minMinutes = 3000): RecordItem[] {
     const gpg = max(totals.filter((x) => x.t.apps >= 100), (x) => x.t.goals / x.t.apps);
     if (gpg) out.push({ kind: 'goalsPerGame', player: gpg.p, value: gpg.t.goals / gpg.t.apps });
   }
+
+  // Bàn trước tuổi 21 (các mùa bắt đầu khi chưa tròn 21)
+  const u21 = max(players.map((p) => ({ p, g: aggregate(filterRows(p, { ...DEFAULT_FILTER, maxAge: 20 })).goals })), (x) => x.g);
+  if (u21 && u21.g > 0) out.push({ kind: 'u21', player: u21.p, value: u21.g });
+
+  // Trẻ nhất cán mốc 100 bàn (tuổi tính ở cuối mùa đạt mốc)
+  const young = players
+    .map((p) => ({ p, age: ageAtGoals(p, 100) }))
+    .filter((x): x is { p: Player; age: number } => x.age !== null)
+    .sort((x, y) => x.age - y.age)[0];
+  if (young) out.push({ kind: 'youngest100', player: young.p, value: young.age });
   return out;
+}
+
+/** Tuổi (cuối mùa) khi cán mốc `n` bàn; null nếu chưa đạt. Độ chi tiết theo mùa, như mọi số liệu tuổi trên site. */
+export function ageAtGoals(p: Player, n: number): number | null {
+  const rows = [...filterRows(p, DEFAULT_FILTER)].sort((x, y) => seasonEnd(x.season).getTime() - seasonEnd(y.season).getTime());
+  let sum = 0;
+  for (const r of rows) {
+    sum += r.goals;
+    if (sum >= n) return ageAt(p.birthDate, seasonEnd(r.season));
+  }
+  return null;
 }
 
 export interface ClubSpell { team: string; from: string; to: string; current: boolean; apps: number; goals: number; assists: number | null }
