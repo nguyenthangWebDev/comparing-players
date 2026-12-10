@@ -344,10 +344,15 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .combo-a .field:focus-within { border-color: var(--a); }
 .combo-b .field:focus-within { border-color: var(--b); }
 .combo .field input { font-weight: 500; }
-.combo-list {
-  position: absolute; z-index: 40; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: var(--s-xs); list-style: none;
-  background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); box-shadow: 0 16px 40px rgb(0 0 0 / .35); max-height: 320px; overflow: auto;
+.combo-pop {
+  position: absolute; z-index: 40; left: 0; right: 0; top: calc(100% + 4px); display: flex; flex-direction: column;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); box-shadow: 0 16px 40px rgb(0 0 0 / .35); overflow: hidden;
 }
+.combo-list { margin: 0; padding: var(--s-xs); list-style: none; max-height: min(360px, 55vh); overflow: auto; overscroll-behavior: contain; }
+.combo-head, .combo-foot { padding: var(--s-xs) var(--s-sm); font-size: 12px; line-height: 16px; color: var(--muted); }
+.combo-head { border-bottom: 1px solid var(--border); font-weight: 600; letter-spacing: .2px; }
+.combo-foot { border-top: 1px solid var(--border); }
+.combo-goals { margin-left: auto; font-variant-numeric: tabular-nums; flex-shrink: 0; font-size: 12px; color: var(--muted); }
 .combo-list li { display: flex; align-items: center; gap: var(--s-sm); padding: var(--s-sm); border-radius: 6px; cursor: pointer; }
 .combo-list li.active { background: var(--surface-2); }
 .combo-text { display: flex; flex-direction: column; min-width: 0; }

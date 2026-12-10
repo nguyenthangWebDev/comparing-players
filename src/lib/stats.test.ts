@@ -150,7 +150,7 @@ describe('URL', () => {
   });
 });
 
-import { initials, normalize, searchPlayers } from './search';
+import { initials, normalize, searchPlayers, topScorers } from './search';
 describe('tìm cầu thủ', () => {
   const items = [
     { slug: 'tomas', name: 'Tomás Arriaga', fullName: 'Tomás Arriaga Ruiz', team: 'Valdora CF' },
@@ -168,6 +168,11 @@ describe('tìm cầu thủ', () => {
     expect(searchPlayers(items, '').length).toBe(3);
   });
   it('chữ cái đầu', () => expect(initials('Tomás Arriaga Ruiz')).toBe('TA'));
+  it('gợi ý khi chưa gõ: ghi nhiều bàn nhất, thiếu số bàn xếp cuối', () => {
+    const g = [{ ...items[0], goals: 5 }, { ...items[1] }, { ...items[2], goals: 9 }];
+    expect(topScorers(g, 2).map((x) => x.slug)).toEqual(['rui', 'tomas']);
+    expect(searchPlayers(items, 'r', Infinity).length).toBe(3);
+  });
 });
 
 describe('số liệu thiếu (nguồn chỉ có trận + bàn)', () => {

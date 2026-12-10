@@ -10,7 +10,7 @@ export function playerOptions(players: Player[], tr: Translator): PlayerOption[]
     return {
       slug: p.slug, name: p.name, fullName: p.fullName, team: p.currentTeam,
       meta: `${tr.position(p.position)} · ${tr.country(p.nationality)}`,
-      hasMinutes: tot.minutes !== null, hasAssists: tot.assists !== null,
+      goals: tot.goals, hasMinutes: tot.minutes !== null, hasAssists: tot.assists !== null,
     };
   });
 }

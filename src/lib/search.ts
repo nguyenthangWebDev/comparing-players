@@ -27,5 +27,12 @@ export function searchPlayers<T extends SearchItem>(items: T[], query: string, l
   return scored.sort((x, y) => y.score - x.score || x.item.name.localeCompare(y.item.name)).slice(0, limit).map((s) => s.item);
 }
 
+/** Cầu thủ nổi bật khi chưa gõ: ghi nhiều bàn nhất (thiếu số bàn xếp cuối). */
+export function topScorers<T extends SearchItem & { goals?: number }>(items: T[], limit = 10): T[] {
+  return [...items]
+    .sort((x, y) => (y.goals ?? -1) - (x.goals ?? -1) || x.name.localeCompare(y.name))
+    .slice(0, limit);
+}
+
 export const initials = (name: string) =>
   name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]!.toUpperCase()).join('');
