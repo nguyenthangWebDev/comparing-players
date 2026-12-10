@@ -1,0 +1,258 @@
+{
+  "slug": "nick-woltemade",
+  "name": "Nick Woltemade",
+  "fullName": "Nick Woltemade",
+  "birthDate": "2002-02-14",
+  "nationality": "DE",
+  "position": "FW",
+  "heightCm": 198,
+  "currentTeam": "Juventus",
+  "externalIds": {
+    "wikipedia": "Nick_Woltemade"
+  },
+  "honours": {
+    "trophies": 3,
+    "league": 1,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Nick_Woltemade",
+    "updatedAt": "2026-12-06"
+  },
+  "seasons": [
+    {
+      "season": "2019-2020",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "2. Bundesliga",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Werder Bremen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 30,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "Werder Bremen II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 1,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2022-2023",
+      "team": "Werder Bremen II",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Regionalliga Nord",
+      "apps": 2,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2022-2023",
+      "team": "SV Elversberg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "3. Liga",
+      "apps": 31,
+      "goals": 10
+    },
+    {
+      "season": "2022-2023",
+      "team": "SV Elversberg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 28,
+      "goals": 12
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfB Stuttgart",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 33,
+      "goals": 8
+    },
+    {
+      "season": "2025-2026",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Newcastle United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Juventus",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2025",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2026",
+      "team": "DE",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    }
+  ]
+}

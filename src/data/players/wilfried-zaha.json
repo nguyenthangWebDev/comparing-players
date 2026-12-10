@@ -1,0 +1,499 @@
+{
+  "slug": "wilfried-zaha",
+  "name": "Wilfried Zaha",
+  "fullName": "Dazet Wilfried Armel Zaha",
+  "birthDate": "1992-11-10",
+  "nationality": "CI",
+  "position": "W",
+  "heightCm": 182,
+  "currentTeam": "Charlotte FC",
+  "externalIds": {
+    "wikipedia": "Wilfried_Zaha"
+  },
+  "honours": {
+    "trophies": 4,
+    "league": 1,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Wilfried_Zaha",
+    "updatedAt": "2026-05-23"
+  },
+  "seasons": [
+    {
+      "season": "2009-2010",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 41,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 41,
+      "goals": 6
+    },
+    {
+      "season": "2011-2012",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2012-2013",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 43,
+      "goals": 6
+    },
+    {
+      "season": "2012-2013",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2013-2014",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Manchester United",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Cardiff City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 12,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Cardiff City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 31,
+      "goals": 4
+    },
+    {
+      "season": "2014-2015",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 35,
+      "goals": 7
+    },
+    {
+      "season": "2016-2017",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 29,
+      "goals": 9
+    },
+    {
+      "season": "2018-2019",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 10
+    },
+    {
+      "season": "2018-2019",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 4
+    },
+    {
+      "season": "2019-2020",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 30,
+      "goals": 11
+    },
+    {
+      "season": "2020-2021",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 33,
+      "goals": 14
+    },
+    {
+      "season": "2021-2022",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 27,
+      "goals": 7
+    },
+    {
+      "season": "2022-2023",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 30,
+      "goals": 9
+    },
+    {
+      "season": "2023-2024",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte FC",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Major League Soccer",
+      "apps": 31,
+      "goals": 10
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte FC",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte FC",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Major League Soccer",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2017",
+      "team": "CI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2018",
+      "team": "CI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "CI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2020",
+      "team": "CI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "CI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "CI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "CI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "CI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    }
+  ]
+}

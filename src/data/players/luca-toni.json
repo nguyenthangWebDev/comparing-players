@@ -4,14 +4,25 @@
   "fullName": "Luca Toni",
   "birthDate": "1977-05-26",
   "nationality": "IT",
-  "position": "FW",
+  "position": "ST",
+  "heightCm": 193,
   "currentTeam": "",
   "externalIds": {
     "wikipedia": "Luca_Toni"
   },
+  "honours": {
+    "trophies": 7,
+    "league": 2,
+    "continental": 0,
+    "worldCup": 1,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 1
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Luca_Toni",
     "updatedAt": "2026-12-06"
   },

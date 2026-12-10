@@ -3,15 +3,26 @@
   "name": "Brahim Díaz",
   "fullName": "Brahim Abdelkader Díaz",
   "birthDate": "1999-08-03",
-  "nationality": "ES",
+  "nationality": "MA",
   "position": "AM",
+  "heightCm": 170,
   "currentTeam": "Real Madrid",
   "externalIds": {
     "wikipedia": "Brahim_Díaz"
   },
+  "honours": {
+    "trophies": 10,
+    "league": 4,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Brahim_D%C3%ADaz",
     "updatedAt": "2026-11-28"
   },
@@ -323,13 +334,31 @@
       "goals": 0
     },
     {
-      "season": "2021",
-      "team": "ES",
+      "season": "2024",
+      "team": "MA",
       "teamType": "national",
       "competitionType": "intl_mixed",
       "competition": "Internationals (incl. friendlies)",
-      "apps": 1,
-      "goals": 1
+      "apps": 8,
+      "goals": 7
+    },
+    {
+      "season": "2025",
+      "team": "MA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2026",
+      "team": "MA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 18,
+      "goals": 4
     }
   ]
 }

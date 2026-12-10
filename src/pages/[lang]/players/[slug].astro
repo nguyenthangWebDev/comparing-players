@@ -2,6 +2,7 @@
 import SourceNote from '../../../components/SourceNote.astro';
 import Base from '../../../layouts/Base.astro';
 import SeasonTable from '../../../components/SeasonTable';
+import { INDIVIDUAL_HONOURS, TEAM_HONOURS } from '../../../lib/honours';
 import { getPlayers, BUILD_DATE } from '../../../lib/data';
 import { compareHref } from '../../../lib/pairs';
 import { localeHref } from '../../../lib/paths';
@@ -73,7 +74,7 @@ const natAst = natComps.some((x) => x.assists !== null);
           <span class="pill pill-sm" style="cursor:default"><span class="dot dot-live" aria-hidden="true" /> {tr.tn('player.seasons', tot.seasons)}</span>
         </div>
         <h1 class="t-display">{p.name}</h1>
-        <p class="t-body-md muted num">{p.fullName} · {lifeSpan(p) ?? t('unit.age', { n: currentAge(p, now) })} · {p.currentTeam || t('player.retired')} · {tr.country(p.nationality)}</p>
+        <p class="t-body-md muted num">{p.fullName} · {lifeSpan(p) ?? t('unit.age', { n: currentAge(p, now) })}{p.heightCm && <> · {t('player.height', { n: p.heightCm })}</>} · {p.currentTeam || t('player.retired')} · {tr.country(p.nationality)}</p>
       </div>
     </div>
     {rival && <a class="btn btn-primary btn-round" href={localeHref(lang, compareHref(p.slug, rival.slug))}>{t('player.compareVs', { name: rival.name })} →</a>}
@@ -96,6 +97,31 @@ const natAst = natComps.some((x) => x.assists !== null);
       <div class="hbar" style="margin:4px 0" aria-hidden="true"><i class="fill-live" style={`width:${Math.min((rate ?? perGame) / (rate === null ? 1 : 1.5), 1) * 100}%`} /></div>
       <span class="t-body-sm muted">{rate === null ? t('player.noMinutes') : bestRate ? t('player.bestRate', { v: formatValue(bestRate.value, 'dec2', tr.tag), season: bestRate.season }) : '—'}</span>
     </article>
+  </section>
+
+  <section aria-labelledby="hon-heading" class="tile tile-md col gap-md">
+    <h2 id="hon-heading" class="t-hl-md">{t('honours.title')}</h2>
+    {p.honours ? (
+      <>
+        <dl class="honours-grid num">
+          {TEAM_HONOURS.map((k) => (
+            <div class={k === 'trophies' ? 'hon-main' : ''}>
+              <dt>{t(`honours.${k}`)}</dt>
+              <dd class={k === 'trophies' ? 'c-a' : p.honours![k] ? '' : 'muted'}>{tr.num(p.honours![k])}</dd>
+            </div>
+          ))}
+        </dl>
+        {INDIVIDUAL_HONOURS.some((k) => p.honours![k] > 0) && (
+          <div class="row wrap-row gap-xs" aria-label={t('honours.individual')}>
+            <span class="t-label-sm upper muted">{t('honours.individual')}</span>
+            {INDIVIDUAL_HONOURS.filter((k) => p.honours![k] > 0).map((k) => (
+              <span class="pill pill-sm num" style="cursor:default"><b>{tr.num(p.honours![k])}×</b> {t(`honours.${k}`)}</span>
+            ))}
+          </div>
+        )}
+        <p class="t-body-sm muted">{t('honours.note')}</p>
+      </>
+    ) : <p class="t-body-sm muted">{t('honours.none')}</p>}
   </section>
 
   <section aria-labelledby="club-heading" class="tile tile-flush">

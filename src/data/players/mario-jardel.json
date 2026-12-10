@@ -5,13 +5,24 @@
   "birthDate": "1973-09-18",
   "nationality": "BR",
   "position": "FW",
+  "heightCm": 188,
   "currentTeam": "",
   "externalIds": {
     "wikipedia": "Mário_Jardel"
   },
+  "honours": {
+    "trophies": 22,
+    "league": 6,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 2
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/M%C3%A1rio_Jardel",
     "updatedAt": "2026-12-09"
   },

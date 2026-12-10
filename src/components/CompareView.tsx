@@ -9,6 +9,7 @@ import { filterFromParams, filterToParams } from '../lib/url-state';
 import { useTranslations, type Lang } from '../i18n';
 import { localeHref } from '../lib/paths';
 import MetricRow from './MetricRow';
+import { honourComparisons } from '../lib/honours';
 import CumulativeChart from './CumulativeChart';
 import SeasonTable from './SeasonTable';
 import { initials } from '../lib/search';
@@ -73,6 +74,8 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
   const winsB = decided.filter((c) => c.winner === 'b').length;
 
   const short: [string, string] = [initials(left.name), initials(right.name)];
+  /** Danh hiệu cả sự nghiệp — không phụ thuộc bộ lọc giải/mùa, không tính vào "dẫn x/y". */
+  const honourRows = honourComparisons(left, right);
   const leader = winsA === winsB ? null : winsA > winsB ? { p: left, side: 'a', n: winsA } : { p: right, side: 'b', n: winsB };
   const rate = comparison.find((c) => c.metric.key === 'gaPer90')!;
   const ratePct = rate.a && rate.b && leader
@@ -139,7 +142,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
             </span>
           </span>
           <nav aria-label={t('compare.jump')} class="row wrap-row gap-xs">
-            {(['overview', 'split', 'chart', 'milestones', 'seasons'] as const).map((k) => (
+            {(['overview', 'split', 'chart', 'milestones', ...(honourRows.length ? ['honours' as const] : []), 'seasons'] as const).map((k) => (
               <a key={k} class="pill pill-sm" href={`#${k}`}>{t(`compare.jump.${k}`)}</a>
             ))}
           </nav>
@@ -302,6 +305,16 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
           );
         })}
       </section>
+
+      {honourRows.length > 0 && (
+        <section id="honours" class="tile col gap-md" aria-labelledby="h-honours">
+          <h2 id="h-honours" class="t-hl-md">{t('honours.title')}</h2>
+          <div class="col gap-md">
+            {honourRows.map((c) => <MetricRow c={c} tr={tr} short={short} key={c.metric.key} />)}
+          </div>
+          <p class="t-body-sm muted">{t('honours.note')}</p>
+        </section>
+      )}
 
       {/* 7) Theo mùa */}
       <section id="seasons" class="tile tile-flush" aria-labelledby="h-seasons">

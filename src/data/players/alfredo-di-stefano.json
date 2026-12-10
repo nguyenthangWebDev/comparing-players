@@ -4,15 +4,26 @@
   "fullName": "Alfredo Stéfano Di Stéfano Laulhé",
   "birthDate": "1926-07-04",
   "deathDate": "2014-07-07",
-  "nationality": "AR",
+  "nationality": "ES",
   "position": "FW",
+  "heightCm": 178,
   "currentTeam": "",
   "externalIds": {
     "wikipedia": "Alfredo_Di_Stéfano"
   },
+  "honours": {
+    "trophies": 27,
+    "league": 10,
+    "continental": 5,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 2,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
     "updatedAt": "2026-12-10"
   },
@@ -459,13 +470,49 @@
       "goals": 0
     },
     {
-      "season": "1947",
-      "team": "AR",
+      "season": "1957",
+      "team": "ES",
       "teamType": "national",
       "competitionType": "intl_mixed",
       "competition": "Internationals (incl. friendlies)",
-      "apps": 6,
+      "apps": 7,
+      "goals": 7
+    },
+    {
+      "season": "1958",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1959",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
       "goals": 6
+    },
+    {
+      "season": "1960",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 6
+    },
+    {
+      "season": "1961",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
     }
   ]
 }

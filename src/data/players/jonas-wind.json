@@ -1,0 +1,310 @@
+{
+  "slug": "jonas-wind",
+  "name": "Jonas Wind",
+  "fullName": "Jonas Older Wind",
+  "birthDate": "1999-02-07",
+  "nationality": "DK",
+  "position": "ST",
+  "heightCm": 190,
+  "currentTeam": "Braga",
+  "externalIds": {
+    "wikipedia": "Jonas_Wind"
+  },
+  "honours": {
+    "trophies": 2,
+    "league": 2,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Jonas_Wind",
+    "updatedAt": "2026-10-29"
+  },
+  "seasons": [
+    {
+      "season": "2017-2018",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Danish Superliga",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2017-2018",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Danish Superliga",
+      "apps": 21,
+      "goals": 6
+    },
+    {
+      "season": "2018-2019",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Danish Superliga",
+      "apps": 13,
+      "goals": 7
+    },
+    {
+      "season": "2019-2020",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2020-2021",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Danish Superliga",
+      "apps": 28,
+      "goals": 15
+    },
+    {
+      "season": "2020-2021",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Danish Superliga",
+      "apps": 16,
+      "goals": 6
+    },
+    {
+      "season": "2021-2022",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Copenhagen",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 5
+    },
+    {
+      "season": "2021-2022",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 14,
+      "goals": 5
+    },
+    {
+      "season": "2022-2023",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 24,
+      "goals": 6
+    },
+    {
+      "season": "2022-2023",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 34,
+      "goals": 11
+    },
+    {
+      "season": "2023-2024",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 31,
+      "goals": 9
+    },
+    {
+      "season": "2024-2025",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "VfL Wolfsburg",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Braga",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Braga",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Braga",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "DK",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2021",
+      "team": "DK",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2022",
+      "team": "DK",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "DK",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2024",
+      "team": "DK",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "DK",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    }
+  ]
+}

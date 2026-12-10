@@ -13,6 +13,8 @@ export interface PlayerCard {
   age: number;
   /** "1927–2006 †" nếu đã mất (thay cho tuổi), '' nếu còn sống */
   life: string;
+  /** Danh hiệu tập thể; null = nguồn không có mục danh hiệu */
+  trophies: number | null;
   /** Năm bắt đầu / kết thúc sự nghiệp CLB (năm bắt đầu mùa) */
   from: number; to: number;
   /** Bàn thắng theo năm, từ `from` tới `to` (0 nếu năm đó không có bàn) */
@@ -20,7 +22,7 @@ export interface PlayerCard {
 }
 
 /** Gói danh sách thẻ thành chuỗi gọn (mảng đối tượng tuần tự hóa vào HTML rất dài). Mỗi dòng một cầu thủ. */
-const FIELDS = ['slug', 'name', 'team', 'country', 'position', 'group', 'goals', 'assists', 'apps', 'national', 'age', 'from', 'to', 'trend', 'life'] as const;
+const FIELDS = ['slug', 'name', 'team', 'country', 'position', 'group', 'goals', 'assists', 'apps', 'national', 'age', 'from', 'to', 'trend', 'life', 'trophies'] as const;
 export const packCards = (cards: PlayerCard[]) => cards.map((c) => FIELDS.map((k) => {
   const v = c[k];
   return k === 'trend' ? (v as number[]).join(',') : v === null ? '' : String(v).replace(/[|\n]/g, ' ');
@@ -31,7 +33,7 @@ export const unpackCards = (data: string): PlayerCard[] => data.split('\n').filt
   return {
     slug: v[0], name: v[1], team: v[2], country: v[3], position: v[4], group: v[5] as PosGroup,
     goals: n(6), assists: v[7] === '' ? null : n(7), apps: n(8), national: n(9), age: n(10), from: n(11), to: n(12),
-    trend: v[13] ? v[13].split(',').map(Number) : [], life: v[14] ?? '',
+    trend: v[13] ? v[13].split(',').map(Number) : [], life: v[14] ?? '', trophies: v[15] === undefined || v[15] === '' ? null : n(15),
   };
 });
 

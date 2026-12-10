@@ -5,13 +5,24 @@
   "birthDate": "1988-02-14",
   "nationality": "AR",
   "position": "W",
+  "heightCm": 178,
   "currentTeam": "Rosario Central",
   "externalIds": {
     "wikipedia": "Ángel_Di_María"
   },
+  "honours": {
+    "trophies": 37,
+    "league": 8,
+    "continental": 1,
+    "worldCup": 1,
+    "intlMajor": 2,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/%C3%81ngel_Di_Mar%C3%ADa",
     "updatedAt": "2026-11-29"
   },

@@ -21,6 +21,7 @@
  * Mỗi cầu thủ được đối chiếu với dòng tổng của chính bảng; lệch là bỏ qua cầu thủ đó và GIỮ NGUYÊN
  * dữ liệu cũ trong CSDL — một trang Wikipedia bị sửa hỏng không làm hỏng dữ liệu đang chạy.
  */
+import { parseHeight, parseHonours } from './wiki-honours.mjs';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { openDb } from '../db/client.ts';
@@ -233,7 +234,7 @@ function fillRows(rs, width) {
 }
 
 function seasonLabel(s) {
-  const t = link(s).text.replace(/\s/g, '');
+  const t = link(s).text.replace(/\s/g, '').replace(/[*†‡]+$/, ''); // "1993*" = có chú thích
   let m = t.match(/^(\d{4})[–\-/](\d{2}|\d{4})$/);
   if (m) {
     const y = Number(m[1]);
@@ -332,6 +333,9 @@ const seniorCountry = (target) => {
   return m && !/under|olympic|youth|\bU-?\d/i.test(target) ? m[1] : null;
 };
 
+/** Cùng một đội tuyển: trùng tên, hoặc hai tên của cùng liên đoàn (SFR/FR Yugoslavia → Serbia, Tây Đức → Đức). */
+const sameTeam = (a, b) => a === b || (a != null && b != null && NAME_TO_CODE[a] !== undefined && NAME_TO_CODE[a] === NAME_TO_CODE[b]);
+
 function parseIntl(table) {
   const rs = rows(table);
   const { cols, headerRows } = columns(rs);
@@ -347,43 +351,45 @@ function parseIntl(table) {
   const yearCol = cols.findIndex((c) => /year|season/i.test(c.group));
   if (yearCol < 0) throw new Error('bảng đội tuyển không có cột năm');
 
-  const out = [];
-  let team = null, country = null, total = null, seniorDone = false;
+  // Gom theo từng đội tuyển (đội một); đội kế thừa gộp làm một (sameTeam). Cầu thủ đổi đội tuyển
+  // (vd. Zaha: Anh 2 trận giao hữu → Bờ Biển Ngà) lấy đội đá nhiều trận nhất.
+  const teams = []; // { name, rows, total }
+  const teamOf = (name) => {
+    let t = teams.find((x) => sameTeam(x.name, name));
+    if (!t) teams.push(t = { name, rows: [], totals: [] });
+    return t;
+  };
+  let team = null; // tên đội của hàng hiện tại (đội một) hoặc null (đội trẻ/khác)
   for (const r of rs.slice(headerRows)) {
     const cells = expand(r.cells);
     if (r.firstHeader) {
       const label = r.cells[0].text;
-      if (/total/i.test(label) && country && team === country && !seniorDone) {
-        total = [num(cells.at(allApps - width) ?? ''), num(cells.at(allGoals - width) ?? '')];
-        seniorDone = true;
+      if (/total/i.test(label) && team) {
+        teamOf(team).totals.push([num(cells.at(allApps - width) ?? ''), num(cells.at(allGoals - width) ?? '')]);
       }
       // Một số bảng ghi tên đội ở ô tiêu đề hàng
-      const c = seniorCountry(link(label).target);
-      if (c && cells.length < width) { team = c; country ??= c; }
+      const target = link(label).target;
+      if (target && cells.length < width && /national/i.test(target)) team = seniorCountry(target);
       continue;
     }
     let row;
-    if (cells.length === 1 && seniorCountry(link(r.cells[0].text).target) !== undefined && link(r.cells[0].text).target) {
-      const c = seniorCountry(link(r.cells[0].text).target);
-      team = c ?? link(r.cells[0].text).target;
-      if (c && !country) country = c;
-      // hàng chỉ có tên đội (rowspan), các hàng sau thiếu cột đầu
+    const target0 = link(r.cells[0].text).target;
+    if (cells.length === 1 && target0 && seniorCountry(target0) !== undefined) {
+      team = seniorCountry(target0); // hàng chỉ có tên đội (rowspan), các hàng sau thiếu cột đầu
       continue;
     }
     if (cells.length === width) {
-      const target = link(r.cells[0].text).target;
-      const c = seniorCountry(target);
-      team = c ?? target ?? r.cells[0].text;
-      if (c && !country) country = c;
+      team = target0 && /national/i.test(target0) ? seniorCountry(target0) : seniorCountry(target0) ?? (target0 ? null : r.cells[0].text);
       row = cells;
-    } else if (cells.length === width - 1 && team) row = [team, ...cells];
+    } else if (cells.length === width - 1 && team !== undefined) row = [team, ...cells];
     else throw new Error(`hàng đội tuyển lạ (${cells.length}/${width} ô): ${cells.slice(0, 4).join(' | ')}`);
-    if (!country || team !== country || seniorDone) continue;
+    if (!team) continue;
     if (/total/i.test(row[yearCol])) continue;
     const season = seasonLabel(row[yearCol]);
+    const out = teamOf(team).rows;
     const push = (type, competition, a, g) => {
       const apps = num(row[a]), goals = num(row[g]);
-      if (apps) out.push({ season, team: country, teamType: 'national', competitionType: type, competition, apps, goals: goals ?? 0 });
+      if (apps) out.push({ season, team, teamType: 'national', competitionType: type, competition, apps, goals: goals ?? 0 });
     };
     if (split) {
       push('intl_tournament', 'Competitive internationals', comp.apps, comp.goals);
@@ -392,7 +398,16 @@ function parseIntl(table) {
       push('intl_mixed', 'Internationals (incl. friendlies)', allApps, allGoals);
     }
   }
-  return { rows: out, total, country };
+  const appsOf = (t) => t.rows.reduce((n, x) => n + x.apps, 0);
+  const main = teams.filter((t) => t.rows.length).sort((x, y) => appsOf(y) - appsOf(x))[0];
+  if (!main) return { rows: [], total: null, country: teams[0]?.name ?? null };
+  // Dòng tổng: có thể một dòng chung, hoặc mỗi tên đội một dòng (Tây Đức + Đức) → lấy cách khớp với các hàng;
+  // không khớp thì để dòng cuối, bước đối chiếu phía sau sẽ báo lỗi và bỏ qua trang (không đoán).
+  const sum = [appsOf(main), main.rows.reduce((n, x) => n + x.goals, 0)];
+  const eq = (t) => t && t[0] === sum[0] && t[1] === sum[1];
+  const added = main.totals.length > 1 ? main.totals.reduce((a, t) => [a[0] + (t[0] ?? 0), a[1] + (t[1] ?? 0)], [0, 0]) : null;
+  const total = main.totals.find(eq) ?? (eq(added) ? added : main.totals.at(-1) ?? null);
+  return { rows: main.rows.map((x) => ({ ...x, team: main.name })), total, country: main.name };
 }
 
 // ---------- infobox ----------
@@ -450,6 +465,8 @@ const COUNTRY_ALIASES = {
   'Cape Verde': 'CV', 'North Macedonia': 'MK', Russia: 'RU', Iran: 'IR', Syria: 'SY', 'Bosnia and Herzegovina': 'BA',
   // Liên đoàn kế thừa (FIFA coi là cùng một đội tuyển)
   'West Germany': 'DE',
+  // Nam Tư / Serbia & Montenegro: FIFA coi Serbia là liên đoàn kế thừa
+  Yugoslavia: 'RS', 'FR Yugoslavia': 'RS', 'Serbia and Montenegro': 'RS',
   'Trinidad and Tobago': 'TT',
   // Intl trả cùng tên "Serbia" cho mã cũ YU (Nam Tư) — phải chỉ rõ
   Serbia: 'RS',
@@ -550,7 +567,7 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
       notes.push(`dòng tổng ĐTQG của nguồn ghi ${n.total.join('/')}, cộng từng năm ra ${ia}/${ig}`);
     }
     // Đối chiếu thêm với số trận/bàn ĐTQG trong infobox (do người khác cập nhật riêng)
-    const caps = Object.keys(info).filter((k) => /^national_team\d+$/.test(k) && seniorCountry(link(info[k]).target) === n.country);
+    const caps = Object.keys(info).filter((k) => /^national_team\d+$/.test(k) && sameTeam(seniorCountry(link(info[k]).target), n.country));
     for (const k of caps) {
       const i = k.match(/\d+$/)[0];
       const [a, g] = [Number(link(clean(info[`national_caps${i}`] ?? '')).text.replace(/\{\{[^}]*\}\}/g, '').replace(/\D/g, '')), Number(link(clean(info[`national_goals${i}`] ?? '')).text.replace(/\{\{[^}]*\}\}/g, '').replace(/\D/g, ''))];
@@ -565,6 +582,8 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
     // Lấy chữ hiển thị của liên kết: "[[Midfielder|Winger]]" là tiền vệ cánh, không phải tiền vệ trung tâm
     const pos = entry.position ?? position(clean(info.position ?? '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1'));
     if (!pos) throw new Error(`không rõ vị trí: "${info.position}"`);
+    const hon = parseHonours(wikitext);
+    const height = parseHeight(wikitext);
     const died = entry.deathDate ?? deathDate(info.death_date ?? wikitext.match(/\|\s*death_date\s*=([^\n]*)/)?.[1]);
     // Người đã mất thì không còn "đội hiện tại" dù bảng/infobox còn ghi.
     const current = died ? '' : currentClub(clean(info.currentclub ?? info.current_club ?? '').trim(), c.rows);
@@ -578,12 +597,14 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
       nationality: country,
       position: pos,
       ...(entry.foot ? { foot: entry.foot } : {}),
+      ...(height ? { heightCm: height } : {}),
       currentTeam: current,
       // Giữ mã ở các nguồn khác đã ghép trước đó (vd. apiFootball), chỉ đặt lại mã Wikipedia
       externalIds: { ...(existing?.externalIds ?? {}), wikipedia: page },
+      ...(hon ? { honours: hon } : {}),
       dataSource: {
         type: 'import',
-        note: 'Wikipedia "Career statistics" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); "Other" = super cups, Club World Cup and similar.' +
+        note: 'Wikipedia "Career statistics" (CC BY-SA 4.0): apps and goals only' + (hon ? '; honours counted from the "Honours" section (senior titles, runners-up excluded).' : '.') + ' Reserve teams are flagged (not counted by default); "Other" = super cups, Club World Cup and similar.' +
           (n.rows.some((r) => r.competitionType === 'intl_mixed') ? ' International friendlies are not split out by the source.' : ' Competitive internationals include qualifiers.'),
         url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page)}`,
         // Ngày ghi trên bảng; không có thì ngày trang được sửa; không có nữa thì giữ ngày cũ trong CSDL.

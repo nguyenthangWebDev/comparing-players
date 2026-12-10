@@ -4,14 +4,25 @@
   "fullName": "Mario Gómez García",
   "birthDate": "1985-07-10",
   "nationality": "DE",
-  "position": "FW",
+  "position": "ST",
+  "heightCm": 189,
   "currentTeam": "",
   "externalIds": {
     "wikipedia": "Mario_Gómez"
   },
+  "honours": {
+    "trophies": 7,
+    "league": 4,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Mario_G%C3%B3mez",
     "updatedAt": "2026-11-26"
   },

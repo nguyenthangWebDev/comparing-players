@@ -1,0 +1,366 @@
+{
+  "slug": "samuel-chukwueze",
+  "name": "Samuel Chukwueze",
+  "fullName": "Samuel Chimerenka Chukwueze",
+  "birthDate": "1999-05-22",
+  "nationality": "NG",
+  "position": "W",
+  "heightCm": 172,
+  "currentTeam": "AC Milan",
+  "externalIds": {
+    "wikipedia": "Samuel_Chukwueze"
+  },
+  "honours": {
+    "trophies": 3,
+    "league": 0,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Samuel_Chukwueze",
+    "updatedAt": "2026-10-18"
+  },
+  "seasons": [
+    {
+      "season": "2017-2018",
+      "team": "Villarreal B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 11,
+      "goals": 2,
+      "reserve": true
+    },
+    {
+      "season": "2018-2019",
+      "team": "Villarreal B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 9,
+      "goals": 2,
+      "reserve": true
+    },
+    {
+      "season": "2018-2019",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 26,
+      "goals": 5
+    },
+    {
+      "season": "2018-2019",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 37,
+      "goals": 3
+    },
+    {
+      "season": "2019-2020",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 28,
+      "goals": 4
+    },
+    {
+      "season": "2020-2021",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 27,
+      "goals": 3
+    },
+    {
+      "season": "2021-2022",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 37,
+      "goals": 6
+    },
+    {
+      "season": "2022-2023",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "2022-2023",
+      "team": "Villarreal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 24,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 26,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "AC Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Fulham",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 23,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Fulham",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Fulham",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 2
+    },
+    {
+      "season": "2020",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2025",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "NG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 0
+    }
+  ]
+}

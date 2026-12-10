@@ -5,13 +5,24 @@
   "birthDate": "1992-02-23",
   "nationality": "BR",
   "position": "DM",
+  "heightCm": 185,
   "currentTeam": "Inter Miami",
   "externalIds": {
     "wikipedia": "Casemiro"
   },
+  "honours": {
+    "trophies": 23,
+    "league": 3,
+    "continental": 5,
+    "worldCup": 0,
+    "intlMajor": 1,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Casemiro",
     "updatedAt": "2026-12-06"
   },

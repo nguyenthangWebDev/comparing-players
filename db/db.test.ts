@@ -186,12 +186,14 @@ describe('chuyển từ cấu trúc cũ (0001/0002) sang cấu trúc chuẩn hó
                      values ('wikipedia', 'Pedri', 'pedri', '2026-12-07T12:06:08Z', 'Pedri')`);
     await old.query(`insert into update_log (player_slug, source, action, summary) values ('pedri', 'seed-json', 'insert', '{"after":{}}'::jsonb)`);
 
-    expect(await migrate(old)).toEqual(['0003_normalize.sql', '0004_catalog.sql', '0005_death_date.sql']);
-    for (const p of players) expect(await loadPlayer(old, p.slug)).toEqual(p);
+    expect(await migrate(old)).toEqual(['0003_normalize.sql', '0004_catalog.sql', '0005_death_date.sql', '0006_honours_height.sql']);
+    // Cấu trúc cũ không có ngày mất/chiều cao/danh hiệu → sau chuyển đổi các trường đó trống
+    const legacy = ({ deathDate: _d, heightCm: _h, honours: _o, ...rest }: Player): Player => rest;
+    for (const p of players) expect(await loadPlayer(old, p.slug)).toEqual(legacy(p));
     expect((await playerIndex(old)).find((p) => p.slug === 'thierry-henry')!.status).toBe('retired');
     expect((await getRevisions(old, 'wikipedia')).get('Pedri')!.revisionAt).toBe('2026-12-07T12:06:08.000Z');
     expect((await recentLog(old)).map((e) => `${e.slug}:${e.source}`)).toEqual(['pedri:seed-json']);
-    expect((await savePlayer(old, players[0], { source: 'test' })).action).toBe('unchanged');
+    expect((await savePlayer(old, legacy(players[0]), { source: 'test' })).action).toBe('unchanged');
     await old.close();
   }, 60_000);
 });

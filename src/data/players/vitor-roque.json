@@ -1,0 +1,274 @@
+{
+  "slug": "vitor-roque",
+  "name": "Vitor Roque",
+  "fullName": "Vitor Hugo Roque Ferreira",
+  "birthDate": "2005-02-28",
+  "nationality": "BR",
+  "position": "FW",
+  "heightCm": 172,
+  "currentTeam": "Palmeiras",
+  "externalIds": {
+    "wikipedia": "Vitor_Roque"
+  },
+  "honours": {
+    "trophies": 4,
+    "league": 0,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Vitor_Roque",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "team": "Cruzeiro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série B",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "Cruzeiro",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série B",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "Cruzeiro",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2022",
+      "team": "Cruzeiro",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 3
+    },
+    {
+      "season": "2022",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 29,
+      "goals": 5
+    },
+    {
+      "season": "2022",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2023",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 25,
+      "goals": 12
+    },
+    {
+      "season": "2023",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2023",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "Athletico Paranaense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2023-2024",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 14,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Betis",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 22,
+      "goals": 4
+    },
+    {
+      "season": "2024-2025",
+      "team": "Betis",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "Betis",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 33,
+      "goals": 16
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 4
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 23,
+      "goals": 5
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    }
+  ]
+}

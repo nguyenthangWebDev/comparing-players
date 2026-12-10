@@ -5,13 +5,24 @@
   "birthDate": "1971-09-20",
   "nationality": "SE",
   "position": "ST",
+  "heightCm": 177,
   "currentTeam": "",
   "externalIds": {
     "wikipedia": "Henrik_Larsson"
   },
+  "honours": {
+    "trophies": 17,
+    "league": 8,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 1
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Henrik_Larsson",
     "updatedAt": "2026-12-10"
   },

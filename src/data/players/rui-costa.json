@@ -5,13 +5,24 @@
   "birthDate": "1972-03-29",
   "nationality": "PT",
   "position": "AM",
+  "heightCm": 180,
   "currentTeam": "",
   "externalIds": {
     "wikipedia": "Rui_Costa"
   },
+  "honours": {
+    "trophies": 10,
+    "league": 2,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Rui_Costa",
     "updatedAt": "2026-12-10"
   },

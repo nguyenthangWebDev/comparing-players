@@ -10,14 +10,16 @@ import { PAGE_SIZES, pageList, unpackCards, type PlayerCard, type PosGroup, type
 export type { PlayerCard, PosGroup } from '../lib/player-cards';
 
 type Status = 'all' | 'active' | 'retired';
-type SortKey = 'goals' | 'rate' | 'apps' | 'national' | 'young' | 'name';
-const SORTS: SortKey[] = ['goals', 'rate', 'apps', 'national', 'young', 'name'];
+type SortKey = 'goals' | 'rate' | 'apps' | 'national' | 'trophies' | 'young' | 'name';
+const SORTS: SortKey[] = ['goals', 'rate', 'apps', 'national', 'trophies', 'young', 'name'];
 const rateOf = (c: PlayerCard) => (c.apps ? c.goals / c.apps : 0);
 const SORT_FN: Record<SortKey, (a: PlayerCard, b: PlayerCard) => number> = {
   goals: (a, b) => b.goals - a.goals,
   rate: (a, b) => rateOf(b) - rateOf(a),
   apps: (a, b) => b.apps - a.apps,
   national: (a, b) => b.national - a.national,
+  // Thiếu dữ liệu xếp cuối (không coi là 0)
+  trophies: (a, b) => (b.trophies ?? -1) - (a.trophies ?? -1),
   young: (a, b) => a.age - b.age,
   name: (a, b) => a.name.localeCompare(b.name),
 };
@@ -225,6 +227,7 @@ export default function PlayerGrid({ data, lang, preselect = [], children }: {
                   {th('apps', t('table.apps'), 'r')}
                   {th('rate', t('metric.goalsPerGame'), 'r')}
                   {th('national', t('players.stat.national'), 'r')}
+                  {th('trophies', t('players.col.trophies'), 'r')}
                   {th('young', t('table.age'), 'r')}
                   {th(null, t('players.col.pos'))}
                   {th(null, t('players.col.career'))}
@@ -246,6 +249,7 @@ export default function PlayerGrid({ data, lang, preselect = [], children }: {
                       <td class="r num">{tr.num(c.apps)}</td>
                       <td class="r num">{formatValue(rateOf(c), 'dec2', tr.tag)}</td>
                       <td class="r num">{tr.num(c.national)}</td>
+                      <td class="r num">{c.trophies === null ? '—' : tr.num(c.trophies)}</td>
                       <td class="r num">{c.life || c.age}</td>
                       <td class="muted">{c.position}</td>
                       <td class="muted num">{career(c)}</td>

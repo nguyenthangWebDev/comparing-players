@@ -5,13 +5,24 @@
   "birthDate": "2001-09-05",
   "nationality": "GB-ENG",
   "position": "W",
+  "heightCm": 178,
   "currentTeam": "Arsenal",
   "externalIds": {
     "wikipedia": "Bukayo_Saka"
   },
+  "honours": {
+    "trophies": 5,
+    "league": 1,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Bukayo_Saka",
     "updatedAt": "2026-10-21"
   },

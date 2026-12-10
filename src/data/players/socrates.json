@@ -1,0 +1,356 @@
+{
+  "slug": "socrates",
+  "name": "Sócrates",
+  "fullName": "Sócrates Brasileiro Sampaio de Souza Vieira de Oliveira",
+  "birthDate": "1954-02-19",
+  "deathDate": "2011-12-04",
+  "nationality": "BR",
+  "position": "CM",
+  "heightCm": 192,
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Sócrates"
+  },
+  "honours": {
+    "trophies": 7,
+    "league": 0,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/S%C3%B3crates",
+    "updatedAt": "2026-12-03"
+  },
+  "seasons": [
+    {
+      "season": "1973",
+      "team": "Botafogo-SP",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1974",
+      "team": "Botafogo-SP",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 24,
+      "goals": 4
+    },
+    {
+      "season": "1975",
+      "team": "Botafogo-SP",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 15,
+      "goals": 7
+    },
+    {
+      "season": "1976",
+      "team": "Botafogo-SP",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 19,
+      "goals": 5
+    },
+    {
+      "season": "1976",
+      "team": "Botafogo-SP",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 25,
+      "goals": 14
+    },
+    {
+      "season": "1977",
+      "team": "Botafogo-SP",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 16,
+      "goals": 9
+    },
+    {
+      "season": "1977",
+      "team": "Botafogo-SP",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 42,
+      "goals": 18
+    },
+    {
+      "season": "1978",
+      "team": "Botafogo-SP",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 22,
+      "goals": 10
+    },
+    {
+      "season": "1978",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 47,
+      "goals": 23
+    },
+    {
+      "season": "1979",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 29,
+      "goals": 10
+    },
+    {
+      "season": "1980",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 16,
+      "goals": 13
+    },
+    {
+      "season": "1980",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 29,
+      "goals": 15
+    },
+    {
+      "season": "1981",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1981",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 36,
+      "goals": 22
+    },
+    {
+      "season": "1982",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "1982",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 37,
+      "goals": 18
+    },
+    {
+      "season": "1983",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 20,
+      "goals": 15
+    },
+    {
+      "season": "1983",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 32,
+      "goals": 21
+    },
+    {
+      "season": "1984",
+      "team": "Corinthians",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 13,
+      "goals": 7
+    },
+    {
+      "season": "1984-1985",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 25,
+      "goals": 6
+    },
+    {
+      "season": "1984-1985",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1984-1985",
+      "team": "Fiorentina",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1986",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "1986",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1987",
+      "team": "Flamengo",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1988",
+      "team": "Santos",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "1989",
+      "team": "Santos",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 20,
+      "goals": 5
+    },
+    {
+      "season": "1989",
+      "team": "Botafogo-SP",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série B",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Garforth Town",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "NCEFL",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1979",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "1980",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "1981",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 15,
+      "goals": 6
+    },
+    {
+      "season": "1982",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "1983",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "1985",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1986",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    }
+  ]
+}

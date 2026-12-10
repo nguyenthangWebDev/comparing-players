@@ -4,14 +4,25 @@
   "fullName": "Michael James Owen",
   "birthDate": "1979-12-14",
   "nationality": "GB-ENG",
-  "position": "FW",
+  "position": "ST",
+  "heightCm": 173,
   "currentTeam": "",
   "externalIds": {
     "wikipedia": "Michael_Owen"
   },
+  "honours": {
+    "trophies": 10,
+    "league": 1,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 1,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Michael_Owen",
     "updatedAt": "2026-12-01"
   },

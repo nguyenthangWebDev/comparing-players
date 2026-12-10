@@ -4,14 +4,25 @@
   "fullName": "Mehdi Taremi",
   "birthDate": "1992-07-18",
   "nationality": "IR",
-  "position": "FW",
+  "position": "ST",
+  "heightCm": 187,
   "currentTeam": "Al Wasl",
   "externalIds": {
     "wikipedia": "Mehdi_Taremi"
   },
+  "honours": {
+    "trophies": 14,
+    "league": 3,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Mehdi_Taremi",
     "updatedAt": "2026-05-17"
   },

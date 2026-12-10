@@ -4,14 +4,25 @@
   "fullName": "Robert David Keane",
   "birthDate": "1980-07-08",
   "nationality": "IE",
-  "position": "FW",
+  "position": "ST",
+  "heightCm": 176,
   "currentTeam": "",
   "externalIds": {
     "wikipedia": "Robbie_Keane"
   },
+  "honours": {
+    "trophies": 6,
+    "league": 1,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Robbie_Keane",
     "updatedAt": "2026-12-08"
   },

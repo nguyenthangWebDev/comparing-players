@@ -513,6 +513,15 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .pager .pill:disabled { opacity: .4; cursor: default; }
 .pager-gap { padding-inline: 4px; align-self: center; }
 .list-top { scroll-margin-top: 90px; }
+/* Danh hiệu */
+.decorated { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--s-xl); }
+.honours-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s-sm); margin: 0; }
+.honours-grid > div { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--r); padding: var(--s-sm) var(--s-md); display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 2px; min-width: 0; }
+.honours-grid dt { font-size: 11px; line-height: 14px; font-weight: 600; color: var(--muted); text-wrap: balance; }
+.honours-grid dd { margin: 0; font: 700 22px/28px var(--font-head); }
+.honours-grid .hon-main dd { font-size: 28px; line-height: 32px; }
+@media (max-width: 900px) { .honours-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .honours-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .honours-grid .hon-main { grid-column: 1 / -1; } }
 @media (max-width: 767px) { .list-top { scroll-margin-top: 12px; } }
 
 /* ---------- Giao diện sáng: tinh chỉnh ----------

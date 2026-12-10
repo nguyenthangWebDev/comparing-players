@@ -33,7 +33,7 @@ const cards: PlayerCard[] = players
       slug: p.slug, name: p.name, team: p.currentTeam, country: tr.country(p.nationality), position: tr.position(p.position),
       group: GROUP[p.position], goals: tot.goals, assists: tot.assists, apps: tot.apps,
       national: aggregate(rows.filter((r) => r.teamType === 'national')).goals,
-      age: currentAge(p), life: lifeSpan(p) ?? '', from, to, trend,
+      age: currentAge(p), life: lifeSpan(p) ?? '', trophies: p.honours?.trophies ?? null, from, to, trend,
     };
   })
   .sort((x, y) => Number(y.slug === fa.slug) - Number(x.slug === fa.slug) || Number(y.slug === fb.slug) - Number(x.slug === fb.slug) || y.goals - x.goals);

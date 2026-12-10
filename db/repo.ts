@@ -4,7 +4,7 @@
  * (đội, giải, quốc gia, nguồn, mã ngoài) khi ghi và ghép lại khi đọc.
  * Mọi thứ ghi vào đều qua schema zod (src/lib/schema.ts) trước.
  */
-import { player as playerSchema, seasonRow as seasonRowSchema, type Player, type SeasonRow } from '../src/lib/schema';
+import { honours as honoursSchema, player as playerSchema, seasonRow as seasonRowSchema, type Player, type SeasonRow } from '../src/lib/schema';
 import type { Db } from './client';
 import { overlay, type OverlayResult } from './overlay';
 
@@ -30,7 +30,7 @@ function rowToSeason(r: DbRow): SeasonRow {
 
 interface PlayerHead {
   id: string | number; slug: string; name: string; full_name: string; birth_date: string; death_date?: string | null; nationality: string;
-  position: string; foot: string | null; current_team: string | null; status: PlayerStatus;
+  position: string; foot: string | null; height_cm?: number | null; honours?: Player['honours'] | null; current_team: string | null; status: PlayerStatus;
   source_code: string; kind: Player['dataSource']['type']; note: string | null; url: string | null; as_of: string;
 }
 
@@ -44,8 +44,11 @@ function toPlayer(h: PlayerHead, ext: Record<string, string | number>, seasons: 
     nationality: h.nationality,
     position: h.position as Player['position'],
     ...(h.foot ? { foot: h.foot as Player['foot'] } : {}),
+    ...(h.height_cm ? { heightCm: Number(h.height_cm) } : {}),
     currentTeam: h.current_team ?? '',
     externalIds: Object.fromEntries(Object.entries(ext).sort(([a], [b]) => a.localeCompare(b))),
+    // jsonb tự xếp lại khóa: dựng lại theo thứ tự của schema để so sánh/xuất JSON ổn định
+    ...(h.honours ? { honours: Object.fromEntries(honoursSchema.keyof().options.map((k) => [k, Number(h.honours![k])])) as NonNullable<Player['honours']> } : {}),
     dataSource: {
       type: h.kind,
       ...(h.note !== null ? { note: h.note } : {}),
@@ -70,7 +73,7 @@ export function providerOf(p: Player): string {
 // ---------- đọc ----------
 
 const HEAD_SQL = `
-  select p.id, p.slug, p.name, p.full_name, p.birth_date::text as birth_date, p.death_date::text as death_date, p.nationality, p.position, p.foot,
+  select p.id, p.slug, p.name, p.full_name, p.birth_date::text as birth_date, p.death_date::text as death_date, p.nationality, p.position, p.foot, p.height_cm, p.honours,
          t.name as current_team, p.status, ps.source_code, ps.kind, ps.note, ps.url, ps.as_of::text as as_of
   from players p
   join player_sources ps on ps.player_id = p.id
@@ -185,14 +188,16 @@ export async function savePlayer(db: Db, input: Player, opts: { source: string; 
 
     // Cầu thủ
     const [{ id }] = await tx.query<{ id: string | number }>(
-      `insert into players (slug, name, full_name, birth_date, nationality, position, foot, current_team_id, status, death_date)
-       values ($1, $2, $3, $4, $5, $6, $7, (select id from teams where kind = 'club' and name = $8), $9, $10)
+      `insert into players (slug, name, full_name, birth_date, nationality, position, foot, current_team_id, status, death_date, height_cm, honours)
+       values ($1, $2, $3, $4, $5, $6, $7, (select id from teams where kind = 'club' and name = $8), $9, $10, $11, $12::text::jsonb)
        on conflict (slug) do update set
          name = excluded.name, full_name = excluded.full_name, birth_date = excluded.birth_date, death_date = excluded.death_date,
+         height_cm = excluded.height_cm, honours = excluded.honours,
          nationality = excluded.nationality, position = excluded.position, foot = excluded.foot,
          current_team_id = excluded.current_team_id, updated_at = now()
        returning id`,
-      [p.slug, p.name, p.fullName, p.birthDate, p.nationality, p.position, p.foot ?? null, p.currentTeam, opts.status ?? inferStatus(p), p.deathDate ?? null]);
+      [p.slug, p.name, p.fullName, p.birthDate, p.nationality, p.position, p.foot ?? null, p.currentTeam, opts.status ?? inferStatus(p), p.deathDate ?? null,
+       p.heightCm ?? null, p.honours ? J(p.honours) : null]);
 
     await tx.query('delete from player_external_ids where player_id = $1', [id]);
     await tx.query(
@@ -320,7 +325,7 @@ export async function saveSupplement(
 function roundTrip(p: Player): Player {
   return toPlayer(
     { id: 0, slug: p.slug, name: p.name, full_name: p.fullName, birth_date: p.birthDate, death_date: p.deathDate ?? null, nationality: p.nationality,
-      position: p.position, foot: p.foot ?? null, current_team: p.currentTeam || null, status: 'active',
+      position: p.position, foot: p.foot ?? null, height_cm: p.heightCm ?? null, honours: p.honours ?? null, current_team: p.currentTeam || null, status: 'active',
       source_code: providerOf(p), kind: p.dataSource.type, note: p.dataSource.note ?? null, url: p.dataSource.url ?? null,
       as_of: p.dataSource.updatedAt },
     p.externalIds,

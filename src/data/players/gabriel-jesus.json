@@ -4,14 +4,25 @@
   "fullName": "Gabriel Fernando de Jesus",
   "birthDate": "1997-04-03",
   "nationality": "BR",
-  "position": "FW",
+  "position": "ST",
+  "heightCm": 175,
   "currentTeam": "Barcelona",
   "externalIds": {
     "wikipedia": "Gabriel_Jesus"
   },
+  "honours": {
+    "trophies": 15,
+    "league": 6,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 1,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Gabriel_Jesus",
     "updatedAt": "2026-12-08"
   },

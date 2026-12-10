@@ -1,0 +1,202 @@
+{
+  "slug": "estevao",
+  "name": "Estêvão",
+  "fullName": "Estêvão Willian Almeida de Oliveira Gonçalves",
+  "birthDate": "2007-04-24",
+  "nationality": "BR",
+  "position": "W",
+  "heightCm": 178,
+  "currentTeam": "Chelsea",
+  "externalIds": {
+    "wikipedia": "Estêvão_Willian"
+  },
+  "honours": {
+    "trophies": 1,
+    "league": 0,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Est%C3%AAv%C3%A3o_Willian",
+    "updatedAt": "2026-12-05"
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 31,
+      "goals": 13
+    },
+    {
+      "season": "2024",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 14,
+      "goals": 5
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "2025",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 22,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2026-2027",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "2026",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 2
+    }
+  ]
+}

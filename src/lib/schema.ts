@@ -68,6 +68,25 @@ export const seasonRow = z
     message: 'Với đội tuyển, team phải là mã quốc gia (ví dụ "AR")',
   });
 
+const count = z.number().int().min(0);
+/** Danh hiệu: tập thể (đội một, không tính á quân/đội trẻ) và vài giải cá nhân lớn. */
+export const honours = z.object({
+  /** Tổng danh hiệu tập thể */
+  trophies: count,
+  /** Vô địch quốc gia */
+  league: count,
+  /** Cúp CLB châu lục cao nhất (C1/Champions League, Libertadores…) */
+  continental: count,
+  worldCup: count,
+  /** Euro, Copa América, CAN, Asian Cup, Gold Cup */
+  intlMajor: count,
+  ballonDor: count,
+  /** FIFA World Player of the Year / The Best */
+  worldBest: count,
+  goldenShoe: count,
+});
+export type Honours = z.infer<typeof honours>;
+
 export const player = z.object({
   slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   name: z.string(),
@@ -78,9 +97,13 @@ export const player = z.object({
   nationality: countryCode,
   position: z.enum(POSITIONS),
   foot: z.enum(['left', 'right', 'both']).optional(),
+  /** Chiều cao (cm), từ infobox */
+  heightCm: z.number().int().min(140).max(220).optional(),
   currentTeam: z.string(),
   /** Mã cầu thủ ở các nhà cung cấp dữ liệu, để luồng cập nhật tự động tìm đúng người. */
   externalIds: z.record(z.string(), z.union([z.string(), z.number()])).default({}),
+  /** Danh hiệu (mục "Honours" của nguồn). Không có = nguồn không có mục này, KHÔNG phải 0 danh hiệu. */
+  honours: honours.optional(),
   dataSource: z.object({
     /** demo = dữ liệu minh họa; manual = nhập tay đã kiểm chứng; import = nhập từ nguồn có giấy phép */
     type: z.enum(['demo', 'manual', 'import']),

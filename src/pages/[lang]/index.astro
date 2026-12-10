@@ -48,6 +48,11 @@ const scorers = scorerRows(players);
 const season = currentClubSeason(players);
 const seasonTop = season ? seasonLeaders(players, season, 5) : [];
 const rateTop = activeRateLeaders(players, 150, 5);
+/** Nhiều danh hiệu nhất (chỉ người nguồn có mục danh hiệu) */
+const topBy = (k: 'trophies' | 'ballonDor') => players.filter((p) => (p.honours?.[k] ?? 0) > 0)
+  .sort((x, y) => y.honours![k] - x.honours![k] || x.name.localeCompare(y.name)).slice(0, 5)
+  .map((p) => ({ player: p, value: p.honours![k] }));
+const honourLists = ([['honours.trophies', topBy('trophies')], ['honours.ballonDor', topBy('ballonDor')]] as const).filter(([, r]) => r.length > 0);
 const stars = risingStars(players, now, 23, 4);
 const tryPairs = [
   ...featured.slice(QUICK).map(([a, b]) => ({ a, b, note: '' })),
@@ -156,6 +161,35 @@ const lastUpdate = players.map((p) => p.dataSource.updatedAt).sort().at(-1);
       </div>
     </article>
   </section>
+
+  <!-- Nhiều danh hiệu nhất -->
+  {honourLists.length > 0 && (
+    <section class="tile tile-md col gap-md num" aria-labelledby="h-decorated" data-flip>
+      <h3 id="h-decorated" class="t-hl-sm">{t('home.decorated')}</h3>
+      <div class="decorated">
+        {honourLists.map(([label, rows]) => (
+          <div class="col gap-sm">
+            <h4 class="t-label-sm upper muted">{t(label)}</h4>
+            <ol class="list col gap-sm t-body-sm home-list">
+              {rows.map((r, i) => {
+                const side = sideOf(r.player.slug);
+                return (
+                  <li class="col" style="gap:4px">
+                    <div class="row between gap-sm">
+                      <a class="ellipsis" href={playerLink(r.player.slug)}><span class="muted">{i + 1}.</span> <span class="fw-500">{r.player.name}</span></a>
+                      <span class={`fw-600 ${side ? `c-${side}` : ''}`}>{tr.num(r.value)}</span>
+                    </div>
+                    <div class="hbar" aria-hidden="true"><i class={side ? `fill-${side}` : 'fill-live'} style={`width:${(r.value / rows[0].value) * 100}%`} /></div>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+        ))}
+      </div>
+      <p class="t-label-sm muted">{t('honours.note')}</p>
+    </section>
+  )}
 
   <!-- Kỷ lục -->
   <section class="tile col gap-md num" aria-labelledby="h-records" data-flip>
