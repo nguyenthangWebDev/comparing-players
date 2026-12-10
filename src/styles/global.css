@@ -100,6 +100,7 @@ button, input, select { font: inherit; color: inherit; }
 .c-live { color: var(--live); }
 .fw-500 { font-weight: 500; }
 .fw-600 { font-weight: 600; }
+.fw-700 { font-weight: 700; }
 .pretty { text-wrap: pretty; }
 .ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
@@ -277,6 +278,15 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .tbl-seasons th:first-child, .tbl-seasons td:first-child { padding-left: var(--s-lg); }
 .tbl-seasons th:last-child, .tbl-seasons td:last-child { padding-right: var(--s-lg); }
 .tbl.tbl-seasons td.team { max-width: 7rem; }
+/* Đối chiếu theo tuổi: A | Tuổi | B */
+.tbl-age { table-layout: fixed; }
+.tbl-age th.c, .tbl-age td.c { text-align: center; width: 4.5rem; }
+.tbl-age th.age-col { font: 700 14px/18px var(--font-head); color: var(--text); letter-spacing: 0; border-bottom: 0; background: var(--surface-2); }
+.age-side { display: inline-flex; flex-direction: column; gap: 2px; min-width: 0; max-width: 100%; }
+.tbl-age td.r .age-side { align-items: flex-end; }
+.age-team { font-size: 12px; line-height: 16px; color: var(--muted); max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.age-summary { padding: var(--s-md) var(--s-xl); border-top: 1px solid var(--border); margin: 0; }
+@media (max-width: 559px) { .season-legend { display: none; } .tbl-age th:first-child, .tbl-age td:first-child { padding-left: var(--s-md); } .tbl-age th:last-child, .tbl-age td:last-child { padding-right: var(--s-md); } }
 .tbl td.team { max-width: 13rem; overflow: hidden; text-overflow: ellipsis; }
 .tbl .bar-cell { width: 9rem; min-width: 6rem; }
 .list { list-style: none; margin: 0; padding: 0; }

@@ -26,3 +26,16 @@ describe('bảng theo mùa tách theo nhóm giải', () => {
     expect(bd.seasons.map((s) => [s.season, s.goals])).toEqual([['2020', 4]]);
   });
 });
+
+import { byAge } from './season-breakdown';
+describe('gộp theo tuổi', () => {
+  it('tuổi tròn lúc bắt đầu mùa; 2 mùa cùng tuổi thì cộng dồn', () => {
+    const m = byAge({ birthDate: '1990-09-01' } as Player, [
+      row('2019', 'league', 10, 5, 'Harbor City SC'),
+      row('2019-2020', 'league', 20, 8),
+      row('2020-2021', 'league', 30, 12),
+    ]);
+    expect([...m.keys()]).toEqual([28, 29]); // 01/01/2019 và 01/08/2019 đều 28 tuổi
+    expect(m.get(28)).toEqual({ apps: 30, goals: 13, teams: ['Harbor City SC', 'Valdora CF'], seasons: ['2019', '2019-2020'] });
+  });
+});

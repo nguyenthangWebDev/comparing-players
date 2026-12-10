@@ -1,7 +1,7 @@
 import { useState } from 'preact/hooks';
 import type { Player, SeasonRow } from '../lib/schema';
 import { aggregate } from '../lib/stats';
-import { seasonBreakdown, type BreakdownKey, type BreakdownScope, type BreakdownSeason, type Cell } from '../lib/season-breakdown';
+import { byAge, seasonBreakdown, type BreakdownKey, type BreakdownScope, type BreakdownSeason, type Cell } from '../lib/season-breakdown';
 import { useTranslations, type Lang } from '../i18n';
 
 type SortKey = 'season' | 'total' | BreakdownKey;
@@ -18,6 +18,8 @@ export default function SeasonTabs({ items, lang }: {
   const { t } = useTranslations(lang);
   const [tab, setTab] = useState<BreakdownScope>('club');
   const [sort, setSort] = useState<SortKey>('season');
+  const [view, setView] = useState<'season' | 'age'>('season');
+  const pair = items.length === 2;
   const available = SCOPES.filter((s) => items.some((it) => it.rows.some((r) => r.teamType === s)));
   const scope = available.includes(tab) ? tab : available[0] ?? 'club';
   return (
@@ -32,13 +34,24 @@ export default function SeasonTabs({ items, lang }: {
             ))}
           </div>
         ) : <span class="t-label-md">{available[0] && t(`filter.scope.${available[0]}`)}</span>}
-        <span class="t-body-sm muted">{t('season.legend')}</span>
+        {pair && (
+          <div class="seg" role="group" aria-label={t('season.view')}>
+            {(['season', 'age'] as const).map((v) => (
+              <button type="button" key={v} aria-pressed={view === v} onClick={() => setView(v)}>{t(`season.view.${v}`)}</button>
+            ))}
+          </div>
+        )}
+        <span class="t-body-sm muted season-legend">{t(pair && view === 'age' ? 'season.age.legend' : 'season.legend')}</span>
       </div>
-      <div class={items.length > 1 ? 'bento bento-md-2' : ''} style={{ gap: 0 }}>
-        {items.map((it) => (
-          <SeasonTable key={it.player.slug} {...it} scope={scope} sort={sort} onSort={setSort} lang={lang} />
-        ))}
-      </div>
+      {pair && view === 'age' ? (
+        <AgeTable items={items} scope={scope} lang={lang} />
+      ) : (
+        <div class={items.length > 1 ? 'bento bento-md-2' : ''} style={{ gap: 0 }}>
+          {items.map((it) => (
+            <SeasonTable key={it.player.slug} {...it} scope={scope} sort={sort} onSort={setSort} lang={lang} />
+          ))}
+        </div>
+      )}
     </div>
   );
 }
@@ -126,6 +139,71 @@ function SeasonTable({ player, rows, side, lang, scope, sort, onSort }: {
           )}
         </table>
       </div>
+    </div>
+  );
+}
+
+/**
+ * Đối chiếu theo tuổi: mỗi dòng một độ tuổi, hai cầu thủ hai bên (A | Tuổi | B).
+ * Bên ghi nhiều bàn hơn ở tuổi đó được tô màu; chỉ 3 cột nên điện thoại không phải cuộn ngang.
+ */
+function AgeTable({ items, scope, lang }: {
+  items: { player: Player; rows: SeasonRow[]; side?: 'a' | 'b' }[]; scope: BreakdownScope; lang: Lang;
+}) {
+  const tr = useTranslations(lang);
+  const { t } = tr;
+  const [L, R] = items;
+  const ml = byAge(L.player, L.rows.filter((r) => r.teamType === scope));
+  const mr = byAge(R.player, R.rows.filter((r) => r.teamType === scope));
+  const ages = [...new Set([...ml.keys(), ...mr.keys()])].sort((x, y) => x - y);
+  const team = (x: string) => (scope === 'national' ? tr.country(x) : x);
+  let winsL = 0, winsR = 0, ties = 0, both = 0;
+  const rows = ages.map((age) => {
+    const l = ml.get(age), r = mr.get(age);
+    let win: 'a' | 'b' | null = null;
+    if (l && r) {
+      both++;
+      if (l.goals > r.goals) { win = 'a'; winsL++; } else if (r.goals > l.goals) { win = 'b'; winsR++; } else ties++;
+    }
+    return { age, l, r, win };
+  });
+  const side = (x: ReturnType<typeof ml.get>, s: 'a' | 'b', win: 'a' | 'b' | null) => x ? (
+    <div class="age-side">
+      <span class="num"><span class={win === s ? `fw-700 c-${s}` : win ? 'muted fw-500' : 'fw-600'}>{tr.num(x.goals)}</span> <span class="ga-apps">({tr.num(x.apps)})</span></span>
+      <span class="age-team" title={`${x.teams.map(team).join(', ')} · ${x.seasons.join(', ')}`}>{x.teams.map(team).join(', ')}</span>
+    </div>
+  ) : <span class="muted">–</span>;
+  const lead = winsL === winsR ? null : winsL > winsR ? { p: L.player, n: winsL } : { p: R.player, n: winsR };
+  return (
+    <div class="col">
+      <div class="table-scroll">
+        <table class="tbl tbl-age">
+          <caption class="sr-only">{t('season.view.age')} · {t(`filter.scope.${scope}`)}</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="r"><span class="row gap-xs" style={{ justifyContent: 'flex-end' }}><span class="dot dot-a" aria-hidden="true" />{L.player.name}</span></th>
+              <th scope="col" class="c">{t('table.age')}</th>
+              <th scope="col"><span class="row gap-xs"><span class="dot dot-b" aria-hidden="true" />{R.player.name}</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.length === 0 && <tr><td colSpan={3} class="muted">{t('compare.empty')}</td></tr>}
+            {rows.map(({ age, l, r, win }) => (
+              <tr key={age}>
+                <td class="r">{side(l, 'a', win)}</td>
+                <th scope="row" class="c age-col">{age}</th>
+                <td>{side(r, 'b', win)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {both > 0 && (
+        <p class="t-body-sm muted age-summary">
+          {lead ? t('season.age.lead', { name: lead.p.name, n: lead.n, total: both }) : t('season.age.even', { total: both })}
+          {ties > 0 && ` · ${t('season.age.ties', { n: ties })}`}
+        </p>
+      )}
     </div>
   );
 }

@@ -53,3 +53,23 @@ export function seasonBreakdown(p: Player, rows: SeasonRow[], scope: BreakdownSc
   const cols = GROUPS[scope].map((g) => g.key).filter((k) => totals[k]);
   return { cols, seasons, totals };
 }
+
+export interface AgeRow { apps: number; goals: number; teams: string[]; seasons: string[] }
+
+/**
+ * Gộp số liệu theo tuổi (tuổi tròn lúc bắt đầu mùa) để đặt hai cầu thủ cạnh nhau ở cùng độ tuổi.
+ * Một tuổi có thể gồm 2 mùa (vd. chuyển từ giải theo năm dương lịch sang mùa kiểu châu Âu).
+ */
+export function byAge(p: Player, rows: SeasonRow[]): Map<number, AgeRow> {
+  const out = new Map<number, AgeRow>();
+  for (const s of bySeason(p, rows)) {
+    const age = Math.floor(s.ageAtStart);
+    const a = out.get(age) ?? { apps: 0, goals: 0, teams: [], seasons: [] };
+    a.apps += s.apps;
+    a.goals += s.goals;
+    for (const t of s.teams) if (!a.teams.includes(t)) a.teams.push(t);
+    a.seasons.push(s.season);
+    out.set(age, a);
+  }
+  return out;
+}
