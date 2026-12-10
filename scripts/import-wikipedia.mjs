@@ -25,7 +25,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { openDb } from '../db/client.ts';
 import { migrate } from '../db/migrate.ts';
-import { getRevisions, loadPlayer, playerIndex, savePlayer, setRevision, touchRevision } from '../db/repo.ts';
+import { getRevisions, inferStatus, loadPlayer, playerIndex, savePlayer, setRevision, setStatus, touchRevision } from '../db/repo.ts';
 
 const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
@@ -206,6 +206,28 @@ const num = (s) => {
 
 const expand = (cells) => cells.flatMap((c) => Array.from({ length: c.span }, () => c.text));
 
+/**
+ * Trải các hàng dữ liệu thành lưới đủ `width` cột, theo đúng luật rowspan/colspan của bảng:
+ * ô có rowspan=n chiếm chỗ ở n-1 hàng tiếp theo (vd. tên CLB, hoặc cột "Division" gộp nhiều mùa).
+ * full[i] === undefined nghĩa là hàng thiếu ô; overflow = hàng thừa ô.
+ */
+function fillRows(rs, width) {
+  const carry = Array(width).fill(null);
+  return rs.map((r) => {
+    const full = Array(width).fill(undefined);
+    for (let i = 0; i < width; i++) if (carry[i]?.left > 0) { full[i] = carry[i].text; carry[i].left--; }
+    let col = 0, overflow = false;
+    for (const c of r.cells) for (let k = 0; k < c.span; k++) {
+      while (col < width && full[col] !== undefined) col++;
+      if (col >= width) { overflow = true; continue; }
+      full[col] = c.text;
+      if (c.rowspan > 1) carry[col] = { text: c.text, left: c.rowspan - 1 };
+      col++;
+    }
+    return { ...r, full, complete: full.every((x) => x !== undefined), overflow };
+  });
+}
+
 function seasonLabel(s) {
   const t = link(s).text.replace(/\s/g, '');
   let m = t.match(/^(\d{4})[–\-/](\d{2}|\d{4})$/);
@@ -244,12 +266,16 @@ function parseClub(table) {
   const width = cols.length;
   const groups = [...new Set(cols.map((c) => c.group))].slice(2);
   const plan = [];
+  // Cột "Division" đứng riêng (không thuộc nhóm League) → dùng làm tên giải cho nhóm League
+  const soloDiv = cols.findIndex((c) => /^division$/i.test(c.group) && c.group === c.sub);
   for (const g of groups) {
+    if (/^division$/i.test(g) && soloDiv >= 0) continue;
     const type = clubGroupType(g);
     if (!type) throw new Error(`nhóm cột CLB không rõ: "${g}"`);
     if (type === 'total') continue;
     const idx = (sub) => cols.findIndex((c) => c.group === g && new RegExp(`^${sub}$`, 'i').test(c.sub));
-    const apps = idx('apps?'), goals = idx('goals?'), div = idx('division|league');
+    const apps = idx('apps?'), goals = idx('goals?');
+    const div = idx('division|league') >= 0 ? idx('division|league') : type === 'league' ? soloDiv : -1;
     if (apps < 0 || goals < 0) throw new Error(`nhóm "${g}" thiếu cột Apps/Goals`);
     plan.push({ type, apps, goals, div, label: /state/i.test(g) ? 'State league' : null });
   }
@@ -259,16 +285,15 @@ function parseClub(table) {
   let rowTotals = [0, 0];
   const out = [];
   let club = null, total = null;
-  for (const r of rs.slice(headerRows)) {
+  for (const r of fillRows(rs.slice(headerRows), width)) {
     const cells = expand(r.cells);
     if (r.firstHeader) {
       if (/career total/i.test(r.cells[0].text)) total = cells.slice(-2).map(num);
       continue;
     }
-    let row;
-    if (cells.length === width) { club = link(r.cells[0].text).text.replace(/^→\s*/, '').replace(/\s*\(loan\)$/i, ''); row = cells; }
-    else if (cells.length === width - 1 && club) row = [club, ...cells];
-    else throw new Error(`hàng CLB lạ (${cells.length}/${width} ô): ${cells.slice(0, 4).join(' | ')}`);
+    if (!r.complete || r.overflow) throw new Error(`hàng CLB lạ (${cells.length}/${width} ô): ${cells.slice(0, 4).join(' | ')}`);
+    const row = r.full;
+    club = link(row[0]).text.replace(/^→\s*/, '').replace(/\s*\(loan\)$/i, '');
     if (/total/i.test(row[1])) continue;
     const season = seasonLabel(row[1]);
     // Mỗi hàng phải tự khớp: tổng các giải = cột Total của chính hàng đó
@@ -429,6 +454,33 @@ function updatedDate(heading) {
   return d && !isNaN(d) ? d.toISOString().slice(0, 10) : null;
 }
 
+/**
+ * CLB hiện tại, hoặc '' nếu không còn thi đấu. Ô current_club của infobox không đủ tin:
+ * người đã giải nghệ hay ghi đội họ đang làm HLV / cộng tác ("Salernitana (technical collaborator)"),
+ * còn người đang đá đôi khi để trống. Quy tắc:
+ *   1. Ô infobox có chức danh trong ngoặc (HLV, giám đốc…) → bỏ.
+ *   2. Ô infobox trùng một CLB trong 2 mùa gần nhất của bảng (kể cả CLB chủ quản khi đang cho mượn),
+ *      và mùa CLB gần nhất mới kết thúc chưa quá 1 năm → nhận.
+ *   3. Không thì: bảng có mùa đang diễn ra (vd. 2026-2027 khi đang là 12/2026) → CLB của mùa đó.
+ */
+function currentClub(raw, clubRows, now = new Date()) {
+  const rows = clubRows.filter((r) => !r.reserve);
+  if (!rows.length) return '';
+  const start = (s) => Number(s.slice(0, 4));
+  const end = (s) => (s.includes('-') ? new Date(Date.UTC(start(s) + 1, 5, 30)) : new Date(Date.UTC(start(s), 11, 31)));
+  const last = rows.at(-1);
+  const recent = rows.filter((r) => start(r.season) >= start(last.season) - 1);
+  const fresh = end(last.season) >= new Date(now.getTime() - 365 * 864e5);
+  const norm = (x) => x.toLowerCase().replace(/\b(fc|cf|sc|ac|f\.c\.)\b|[^a-z0-9à-ÿ ]/g, '').replace(/\s+/g, ' ').trim();
+  const role = /\((?:[^)]*\b(?:coach|manager|director|collaborator|ambassador|president|assistant|staff|owner|scout)\b[^)]*)\)/i;
+  const cur = raw && !role.test(raw) ? link(raw.replace(/\(on loan[^)]*\)/i, '')).text.trim() : '';
+  if (cur && fresh) {
+    const hit = recent.find((r) => norm(r.team).includes(norm(cur)) || norm(cur).includes(norm(r.team)));
+    if (hit) return cur;
+  }
+  return end(last.season) >= now ? last.team : '';
+}
+
 const sum = (rs) => [rs.reduce((a, r) => a + r.apps, 0), rs.reduce((a, r) => a + r.goals, 0)];
 
 // ---------- chạy ----------
@@ -481,15 +533,11 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
     const country = entry.nationality ?? NAME_TO_CODE[n.country];
     if (!country) throw new Error(`không có mã quốc gia cho "${n.country}"`);
     for (const r of n.rows) r.team = NAME_TO_CODE[n.country] ?? country;
-    const name = entry.name ?? (clean((info.name ?? '').split(/<br\s*\/?>/i)[0]).replace(/\{\{[\s\S]*?\}\}/g, '').trim() || page.replace(/_\(.*\)$/, '').replace(/_/g, ' '));
+    // Bỏ tước hiệu in nhỏ ("<small>Sir</small><br>David Beckham") trước khi lấy dòng tên đầu tiên
+    const name = entry.name ?? (clean((info.name ?? '').replace(/<small>[\s\S]*?<\/small>/gi, '').replace(/^(\s*<br\s*\/?>)+/i, '').split(/<br\s*\/?>/i)[0]).replace(/\{\{[\s\S]*?\}\}/g, '').trim() || page.replace(/_\(.*\)$/, '').replace(/_/g, ' '));
     const pos = entry.position ?? position(clean(info.position ?? ''));
     if (!pos) throw new Error(`không rõ vị trí: "${info.position}"`);
-    const currentRaw = clean(info.currentclub ?? info.current_club ?? '').trim();
-    // currentclub của người đã giải nghệ thường là đội họ đang làm HLV → chỉ nhận nếu trùng CLB cuối trong bảng
-    const lastClub = c.rows.filter((r) => !r.reserve).at(-1)?.team ?? '';
-    const cur = currentRaw ? link(currentRaw).text : '';
-    const norm = (x) => x.toLowerCase().replace(/\b(fc|cf|sc|ac|f\.c\.)\b|[^a-z0-9à-ÿ ]/g, '').trim();
-    const current = cur && (norm(lastClub).includes(norm(cur)) || norm(cur).includes(norm(lastClub))) ? cur : '';
+    const current = currentClub(clean(info.currentclub ?? info.current_club ?? '').trim(), c.rows);
 
     const data = {
       slug: entry.slug ?? slugify(name),
@@ -519,6 +567,11 @@ for (const entry of CONFIG.players.filter((e) => !ONLY || ONLY.includes(e.page))
     if (CHECK) continue;
     const saved = await savePlayer(db, data, { source: 'wikipedia' });
     report.saved[saved.action]++;
+    // Trạng thái theo dữ liệu mới: có CLB hiện tại → đang đá (cả khi trước đó bị xếp nhầm là giải nghệ)
+    const status = data.currentTeam ? 'active' : inferStatus(data);
+    if (existing && existing.status !== status && await setStatus(db, data.slug, status, 'wikipedia')) {
+      report.ok[report.ok.length - 1] += ` · trạng thái ${existing.status} → ${status}`;
+    }
     if (saved.action === 'update') {
       const d = (k) => `${saved.after[k][0] - saved.before[k][0] >= 0 ? '+' : ''}${saved.after[k][0] - saved.before[k][0]} trận/${saved.after[k][1] - saved.before[k][1] >= 0 ? '+' : ''}${saved.after[k][1] - saved.before[k][1]} bàn`;
       report.ok[report.ok.length - 1] += ` → cập nhật (CLB ${d('club')}, ĐTQG ${d('national')})`;

@@ -1,0 +1,425 @@
+{
+  "slug": "ollie-watkins",
+  "name": "Ollie Watkins",
+  "fullName": "Oliver George Arthur Watkins",
+  "birthDate": "1995-12-30",
+  "nationality": "GB-ENG",
+  "position": "FW",
+  "currentTeam": "Al-Hilal",
+  "externalIds": {
+    "wikipedia": "Ollie_Watkins"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Ollie_Watkins",
+    "updatedAt": "2026-12-07"
+  },
+  "seasons": [
+    {
+      "season": "2013-2014",
+      "team": "Exeter City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "League Two",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Exeter City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "League Two",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Exeter City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Exeter City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "League Two",
+      "apps": 20,
+      "goals": 8
+    },
+    {
+      "season": "2015-2016",
+      "team": "Exeter City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Exeter City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "League Two",
+      "apps": 45,
+      "goals": 13
+    },
+    {
+      "season": "2016-2017",
+      "team": "Exeter City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Exeter City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2014-2015",
+      "team": "Weston-super-Mare",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Conference South",
+      "apps": 24,
+      "goals": 10
+    },
+    {
+      "season": "2014-2015",
+      "team": "Weston-super-Mare",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Brentford",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 45,
+      "goals": 10
+    },
+    {
+      "season": "2017-2018",
+      "team": "Brentford",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Brentford",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Brentford",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 41,
+      "goals": 10
+    },
+    {
+      "season": "2018-2019",
+      "team": "Brentford",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Brentford",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Brentford",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 46,
+      "goals": 25
+    },
+    {
+      "season": "2019-2020",
+      "team": "Brentford",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Brentford",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 37,
+      "goals": 14
+    },
+    {
+      "season": "2020-2021",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 35,
+      "goals": 11
+    },
+    {
+      "season": "2021-2022",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 37,
+      "goals": 15
+    },
+    {
+      "season": "2022-2023",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 37,
+      "goals": 19
+    },
+    {
+      "season": "2023-2024",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 8
+    },
+    {
+      "season": "2024-2025",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 38,
+      "goals": 16
+    },
+    {
+      "season": "2024-2025",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 37,
+      "goals": 16
+    },
+    {
+      "season": "2025-2026",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Aston Villa",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 15,
+      "goals": 5
+    },
+    {
+      "season": "2026-2027",
+      "team": "Al-Hilal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Saudi Pro League",
+      "apps": 10,
+      "goals": 8
+    },
+    {
+      "season": "2026-2027",
+      "team": "Al-Hilal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "2021",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2022",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2025",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "GB-ENG",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    }
+  ]
+}

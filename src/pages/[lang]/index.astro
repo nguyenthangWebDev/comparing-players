@@ -170,7 +170,7 @@ const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) =>
             <span class={`av av-${i ? 'b' : 'a'}`} aria-hidden="true">{initials(p.name)}</span>
             <div class="col">
               <h2 class="t-hl-md">{p.name}</h2>
-              <p class="t-body-sm muted num">{t('unit.age', { n: currentAge(p, now) })}{p.currentTeam ? ` · ${p.currentTeam}` : ''} · {tr.country(p.nationality)}</p>
+              <p class="t-body-sm muted num">{t('unit.age', { n: currentAge(p, now) })} · {p.currentTeam || t('player.retired')} · {tr.country(p.nationality)}</p>
             </div>
           </a>
         </>

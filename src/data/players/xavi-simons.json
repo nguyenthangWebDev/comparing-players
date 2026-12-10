@@ -1,0 +1,254 @@
+{
+  "slug": "xavi-simons",
+  "name": "Xavi Simons",
+  "fullName": "Xavi Quentin Shay Simons",
+  "birthDate": "2003-04-21",
+  "nationality": "NL",
+  "position": "AM",
+  "currentTeam": "Tottenham Hotspur",
+  "externalIds": {
+    "wikipedia": "Xavi_Simons"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Xavi_Simons",
+    "updatedAt": "2026-04-25"
+  },
+  "seasons": [
+    {
+      "season": "2020-2021",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "PSV",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 34,
+      "goals": 19
+    },
+    {
+      "season": "2022-2023",
+      "team": "PSV",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "PSV",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "PSV",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 32,
+      "goals": 8
+    },
+    {
+      "season": "2023-2024",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 25,
+      "goals": 10
+    },
+    {
+      "season": "2024-2025",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "RB Leipzig",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 28,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Tottenham Hotspur",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2022",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2025",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2026",
+      "team": "NL",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    }
+  ]
+}

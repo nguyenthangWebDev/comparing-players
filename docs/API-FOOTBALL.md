@@ -54,7 +54,7 @@ npm run api-football -- add <mã cầu thủ> --seasons 2022-2024 --national <m�
 npm run db:seed -- --force
 ```
 
-> **Đừng `add` đè lên 48 cầu thủ đã nhập từ Wikipedia** (Haaland, Kane…): file mới sẽ thay file cũ và
+> **Đừng `add` đè lên các cầu thủ đã nhập từ Wikipedia** (Haaland, Kane…): file mới sẽ thay file cũ và
 > trang web chỉ còn các mùa 2022–2024. Dùng `add` cho cầu thủ **mới**. Với cầu thủ đã có, dùng
 > `enrich` (mục 3b) để lấy thêm kiến tạo, số phút.
 

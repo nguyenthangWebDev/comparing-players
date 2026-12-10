@@ -1,0 +1,749 @@
+{
+  "slug": "andriy-shevchenko",
+  "name": "Andriy Shevchenko",
+  "fullName": "Andriy Shevchenko",
+  "birthDate": "1976-09-29",
+  "nationality": "UA",
+  "position": "ST",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Andriy_Shevchenko"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Andriy_Shevchenko",
+    "updatedAt": "2026-10-22"
+  },
+  "seasons": [
+    {
+      "season": "1992-1993",
+      "team": "Dynamo-2 Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ukrainian First League",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "1993-1994",
+      "team": "Dynamo-2 Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ukrainian First League",
+      "apps": 31,
+      "goals": 12
+    },
+    {
+      "season": "1993-1994",
+      "team": "Dynamo-2 Kyiv",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1994-1995",
+      "team": "Dynamo-2 Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ukrainian First League",
+      "apps": 13,
+      "goals": 4
+    },
+    {
+      "season": "1994-1995",
+      "team": "Dynamo-2 Kyiv",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 5
+    },
+    {
+      "season": "1996-1997",
+      "team": "Dynamo-2 Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ukrainian First League",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1994-1995",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Vyshcha Liha",
+      "apps": 17,
+      "goals": 1
+    },
+    {
+      "season": "1994-1995",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1994-1995",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1995-1996",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Vyshcha Liha",
+      "apps": 31,
+      "goals": 16
+    },
+    {
+      "season": "1995-1996",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1995-1996",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "1996-1997",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Vyshcha Liha",
+      "apps": 20,
+      "goals": 6
+    },
+    {
+      "season": "1997-1998",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Vyshcha Liha",
+      "apps": 23,
+      "goals": 19
+    },
+    {
+      "season": "1997-1998",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 8
+    },
+    {
+      "season": "1997-1998",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 6
+    },
+    {
+      "season": "1998-1999",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Vyshcha Liha",
+      "apps": 26,
+      "goals": 18
+    },
+    {
+      "season": "1998-1999",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 5
+    },
+    {
+      "season": "1998-1999",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 10
+    },
+    {
+      "season": "1999-2000",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 32,
+      "goals": 24
+    },
+    {
+      "season": "1999-2000",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "1999-2000",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1999-2000",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 34,
+      "goals": 24
+    },
+    {
+      "season": "2000-2001",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2000-2001",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 14,
+      "goals": 9
+    },
+    {
+      "season": "2001-2002",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 14
+    },
+    {
+      "season": "2001-2002",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2002-2003",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 24,
+      "goals": 5
+    },
+    {
+      "season": "2002-2003",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2002-2003",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 4
+    },
+    {
+      "season": "2003-2004",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 32,
+      "goals": 24
+    },
+    {
+      "season": "2003-2004",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2003-2004",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2004-2005",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 17
+    },
+    {
+      "season": "2004-2005",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 6
+    },
+    {
+      "season": "2004-2005",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 3
+    },
+    {
+      "season": "2005-2006",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 28,
+      "goals": 19
+    },
+    {
+      "season": "2005-2006",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 9
+    },
+    {
+      "season": "2006-2007",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 30,
+      "goals": 4
+    },
+    {
+      "season": "2006-2007",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2006-2007",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "2006-2007",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2006-2007",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 17,
+      "goals": 5
+    },
+    {
+      "season": "2007-2008",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2007-2008",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2009-2010",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 18,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2009-2010",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ukrainian Premier League",
+      "apps": 21,
+      "goals": 7
+    },
+    {
+      "season": "2009-2010",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ukrainian Premier League",
+      "apps": 18,
+      "goals": 10
+    },
+    {
+      "season": "2010-2011",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 5
+    },
+    {
+      "season": "2011-2012",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ukrainian Premier League",
+      "apps": 16,
+      "goals": 6
+    },
+    {
+      "season": "2011-2012",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Dynamo Kyiv",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "1995",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1996",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1997",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "1998",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1999",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2000",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "2001",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 6
+    },
+    {
+      "season": "2002",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2003",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2004",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "2005",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2006",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 5
+    },
+    {
+      "season": "2007",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2008",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2009",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2010",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2011",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2012",
+      "team": "UA",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 2
+    }
+  ]
+}

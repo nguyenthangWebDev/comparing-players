@@ -1,0 +1,582 @@
+{
+  "slug": "martin-degaard",
+  "name": "Martin Ødegaard",
+  "fullName": "Martin Ødegaard",
+  "birthDate": "1998-12-17",
+  "nationality": "NO",
+  "position": "CM",
+  "currentTeam": "Arsenal",
+  "externalIds": {
+    "wikipedia": "Martin_Ødegaard"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Martin_%C3%98degaard",
+    "updatedAt": "2026-11-07"
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "team": "Strømsgodset 3",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Norwegian Fourth Division",
+      "apps": 11,
+      "goals": 4
+    },
+    {
+      "season": "2013",
+      "team": "Strømsgodset 2",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Norwegian Second Division",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "Strømsgodset 2",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Norwegian Second Division",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2014",
+      "team": "Strømsgodset",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Tippeligaen",
+      "apps": 23,
+      "goals": 5
+    },
+    {
+      "season": "2014",
+      "team": "Strømsgodset",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "Strømsgodset",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid Castilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 11,
+      "goals": 1,
+      "reserve": true
+    },
+    {
+      "season": "2015-2016",
+      "team": "Real Madrid Castilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 34,
+      "goals": 1,
+      "reserve": true
+    },
+    {
+      "season": "2015-2016",
+      "team": "Real Madrid Castilla",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid Castilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 13,
+      "goals": 3,
+      "reserve": true
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Heerenveen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 14,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Heerenveen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Heerenveen",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Heerenveen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 24,
+      "goals": 2
+    },
+    {
+      "season": "2017-2018",
+      "team": "Heerenveen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Vitesse",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 31,
+      "goals": 8
+    },
+    {
+      "season": "2018-2019",
+      "team": "Vitesse",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2018-2019",
+      "team": "Vitesse",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 31,
+      "goals": 4
+    },
+    {
+      "season": "2019-2020",
+      "team": "Real Sociedad",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2020-2021",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 14,
+      "goals": 1
+    },
+    {
+      "season": "2020-2021",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2021-2022",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 36,
+      "goals": 7
+    },
+    {
+      "season": "2021-2022",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 37,
+      "goals": 15
+    },
+    {
+      "season": "2022-2023",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 35,
+      "goals": 8
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 30,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 24,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2014",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2020",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2023",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 2
+    }
+  ]
+}

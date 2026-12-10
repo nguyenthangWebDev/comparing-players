@@ -8,6 +8,7 @@ import { useTranslations, type Lang } from '../i18n';
 
 export type PosGroup = 'fw' | 'mf' | 'df' | 'gk';
 export interface PlayerCard {
+  /** team = '' khi đã giải nghệ */
   slug: string; name: string; team: string; country: string; position: string; group: PosGroup;
   /** null = nguồn không có kiến tạo (vd. Wikipedia) */
   goals: number; assists: number | null; apps: number;
@@ -21,6 +22,8 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
   const { t } = tr;
   const [query, setQuery] = useState('');
   const [group, setGroup] = useState<PosGroup | 'all'>('all');
+  const [status, setStatus] = useState<'all' | 'active' | 'retired'>('all');
+  const statusOf = (c: PlayerCard) => (c.team ? 'active' : 'retired');
   const [picked, setPicked] = useState<string[]>(preselect.slice(0, 2));
   const groups = (['fw', 'mf', 'df', 'gk'] as const).filter((g) => cards.some((c) => c.group === g));
   // Thanh so sánh dùng bàn/trận: chỉ số mọi cầu thủ đều có, nên các thẻ so được với nhau
@@ -28,8 +31,9 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
 
   const shown = useMemo(() => {
     const q = normalize(query.trim());
-    return cards.filter((c) => (group === 'all' || c.group === group) && (!q || normalize(`${c.name} ${c.team} ${c.country}`).includes(q)));
-  }, [cards, query, group]);
+    return cards.filter((c) => (group === 'all' || c.group === group) && (status === 'all' || statusOf(c) === status)
+      && (!q || normalize(`${c.name} ${c.team} ${c.country}`).includes(q)));
+  }, [cards, query, group, status]);
 
   const toggle = (slug: string) => setPicked((cur) => {
     if (cur.includes(slug)) return cur.filter((s) => s !== slug);
@@ -53,6 +57,13 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
             <button key={g} type="button" class="pill pill-muted" aria-pressed={group === g} onClick={() => setGroup(g)}>{t(`players.group.${g}`)}</button>
           ))}
         </div>
+        <div class="row wrap-row gap-xs" role="group" aria-label={t('players.status')}>
+          {(['active', 'retired'] as const).map((s) => (
+            <button key={s} type="button" class="pill pill-muted" aria-pressed={status === s} onClick={() => setStatus(status === s ? 'all' : s)}>
+              {t(`players.status.${s}`)} <span class="muted num">{cards.filter((c) => statusOf(c) === s).length}</span>
+            </button>
+          ))}
+        </div>
       </div>
       </section>
 
@@ -71,7 +82,9 @@ export default function PlayerGrid({ cards, lang, preselect = [], children }: {
                     <a href={localeHref(lang, `/players/${c.slug}/`)} class="ellipsis" style={{ textDecoration: 'none' }}>
                       <h2 class="t-hl-sm" style={{ display: 'inline' }}>{c.name}</h2>
                     </a>
-                    <span class="t-body-sm muted ellipsis">{c.team ? `${c.team} · ${c.country}` : c.country}</span>
+                    <span class="t-body-sm muted ellipsis">
+                      {c.team ? <span class="club-name">{c.team}</span> : <span class="retired-tag">{t('player.retired')}</span>} · {c.country}
+                    </span>
                   </div>
                 </div>
                 <button type="button" class={`pill pill-sm shrink-0 ${side ? `pill-${side}` : ''}`} aria-pressed={side !== null} onClick={() => toggle(c.slug)}>

@@ -1,0 +1,974 @@
+{
+  "slug": "sergio-ramos",
+  "name": "Sergio Ramos",
+  "fullName": "Sergio Ramos García",
+  "birthDate": "1986-03-30",
+  "nationality": "ES",
+  "position": "CB",
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Sergio_Ramos"
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. Competitive internationals include qualifiers.",
+    "url": "https://en.wikipedia.org/wiki/Sergio_Ramos",
+    "updatedAt": "2025-12-06"
+  },
+  "seasons": [
+    {
+      "season": "2003-2004",
+      "team": "Sevilla Atlético",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 26,
+      "goals": 2
+    },
+    {
+      "season": "2003-2004",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 31,
+      "goals": 2
+    },
+    {
+      "season": "2004-2005",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2005-2006",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 4
+    },
+    {
+      "season": "2005-2006",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2005-2006",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 5
+    },
+    {
+      "season": "2006-2007",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 5
+    },
+    {
+      "season": "2007-2008",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 4
+    },
+    {
+      "season": "2008-2009",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2009-2010",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 4
+    },
+    {
+      "season": "2009-2010",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 31,
+      "goals": 3
+    },
+    {
+      "season": "2010-2011",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 3
+    },
+    {
+      "season": "2011-2012",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2011-2012",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 26,
+      "goals": 4
+    },
+    {
+      "season": "2012-2013",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2012-2013",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 4
+    },
+    {
+      "season": "2013-2014",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 27,
+      "goals": 4
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 23,
+      "goals": 2
+    },
+    {
+      "season": "2015-2016",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 28,
+      "goals": 7
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 26,
+      "goals": 4
+    },
+    {
+      "season": "2017-2018",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 28,
+      "goals": 6
+    },
+    {
+      "season": "2018-2019",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2018-2019",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 35,
+      "goals": 11
+    },
+    {
+      "season": "2019-2020",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2019-2020",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 15,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 12,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 33,
+      "goals": 2
+    },
+    {
+      "season": "2022-2023",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 28,
+      "goals": 3
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Monterrey",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Liga MX",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2024-2025",
+      "team": "Monterrey",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Monterrey",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Monterrey",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Liga MX",
+      "apps": 19,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Monterrey",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2005",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2005",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2007",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2008",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2008",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2011",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2011",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2012",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2012",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2013",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2013",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2014",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2015",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2017",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2018",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2018",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2019",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2020",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2020",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 2,
+      "goals": 0
+    }
+  ]
+}

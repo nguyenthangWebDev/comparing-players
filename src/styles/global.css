@@ -378,3 +378,7 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 
 /* Thuộc tính hidden luôn thắng các lớp đặt display (grid/flex) — dùng cho các bản dựng sẵn được bật/tắt. */
 [hidden] { display: none !important; }
+
+/* Danh sách cầu thủ: CLB hiện tại nổi hơn quốc tịch; người đã giải nghệ ghi nhãn nghiêng */
+.club-name { color: var(--text); font-weight: 500; }
+.retired-tag { font-style: italic; }

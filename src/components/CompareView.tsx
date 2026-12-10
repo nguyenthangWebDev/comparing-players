@@ -110,7 +110,7 @@ export default function CompareView({ a, b, nowIso, lang }: Props) {
                       <a href={localeHref(lang, `/players/${p.slug}/`)}><h2 class="t-hl-md">{p.name}</h2></a>
                     </div>
                     <p class="t-body-sm muted num">
-                      {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)}{p.currentTeam ? ` · ${p.currentTeam}` : ''} · {tr.country(p.nationality)}
+                      {t('unit.age', { n: currentAge(p, now) })} · {tr.position(p.position)} · {p.currentTeam || t('player.retired')} · {tr.country(p.nationality)}
                     </p>
                   </div>
                 </div>

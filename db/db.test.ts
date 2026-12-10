@@ -105,12 +105,20 @@ describe('CSDL', () => {
 
 describe('chuẩn hóa', () => {
   it('mỗi đội / giải chỉ một dòng; dòng thống kê chỉ giữ khóa; tra theo đội bằng SQL', async () => {
-    for (const s of allSlugs()) await savePlayer(db, read(s), { source: 'test' });
+    const all = allSlugs().map(read);
+    for (const p of all) await savePlayer(db, p, { source: 'test' });
+    // Số mong đợi tính từ chính các file JSON (dữ liệu lớn dần theo thời gian)
+    const rows = all.flatMap((p) => p.seasons);
+    const distinct = (f: (r: (typeof rows)[number]) => string) => new Set(rows.map(f)).size;
     expect(await count("select count(*) from teams where kind = 'club' and name = 'Barcelona'")).toBe(1);
-    expect(await count("select count(*) from player_season_stats s join teams t on t.id = s.team_id where t.name = 'Barcelona'")).toBe(354);
-    expect(await count('select count(*) from teams')).toBeLessThan(200);
-    expect(await count('select count(*) from competitions')).toBe(68);
-    expect(await count('select count(*) from player_season_stats')).toBe(3311);
+    expect(await count("select count(*) from player_season_stats s join teams t on t.id = s.team_id where t.name = 'Barcelona'"))
+      .toBe(rows.filter((r) => r.teamType === 'club' && r.team === 'Barcelona').length);
+    // Mỗi đội chỉ một dòng dù xuất hiện ở hàng nghìn dòng thống kê
+    expect(await count('select count(*) from teams')).toBe(new Set([...rows.map((r) => `${r.teamType}|${r.team}`),
+      ...all.filter((p) => p.currentTeam).map((p) => `club|${p.currentTeam}`)]).size);
+    expect(await count('select count(*) from teams')).toBeLessThan(rows.length / 5);
+    expect(await count('select count(*) from competitions')).toBe(distinct((r) => `${r.competitionType}|${r.competition}`));
+    expect(await count('select count(*) from player_season_stats')).toBe(rows.length);
     const [top] = await db.query<{ slug: string }>(
       `select p.slug from player_season_stats s join teams t on t.id = s.team_id join players p on p.id = s.player_id
        where t.name = 'Barcelona' group by p.slug order by sum(s.goals) desc limit 1`);
