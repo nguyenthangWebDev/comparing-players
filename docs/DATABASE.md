@@ -64,7 +64,8 @@ Cấu trúc nằm ở `db/migrations/*.sql` — SQL Postgres chuẩn, chạy gi�
 Supabase và Neon. Muốn đổi cấu trúc: thêm file mới (số tiếp theo, vd. `0006_….sql`), không sửa file cũ (CSDL đang chạy
 đã áp file cũ rồi). `0003` tự chuyển dữ liệu từ cấu trúc cũ sang. `0005` thêm `players.death_date`
 (trình nhập Wikipedia đọc từ infobox; web hiện "1927–2006 †" thay cho tuổi). `0006` thêm `players.honours` (jsonb: số danh hiệu đếm từ mục
-"Honours" — xem `scripts/wiki-honours.mjs`; null = nguồn không có mục này) và `players.height_cm`.
+"Honours" — xem `scripts/wiki-honours.mjs`; null = nguồn không có mục này) và `players.height_cm`. `0007` thêm bảng `json_sync`: mã băm nội dung từng file JSON
+lần cuối seed/export, để `db:seed` biết file nào vừa đổi từ git.
 
 **Ràng buộc CSDL tự giữ** (dữ liệu sai bị từ chối ngay khi ghi, không chờ tới lúc build):
 - Khóa ngoài: không có dòng thống kê trỏ tới đội / giải / cầu thủ không tồn tại.
@@ -102,7 +103,7 @@ Mặc định (không đặt `DATABASE_URL`) dùng **PGlite**: Postgres chạy n
 
 ```bash
 npm install
-npm run db:seed          # nạp các cầu thủ từ src/data/players/*.json (đồng bộ: thêm người mới, cập nhật người có bản JSON không cũ hơn CSDL)
+npm run db:seed          # nạp các cầu thủ từ src/data/players/*.json (đồng bộ: thêm người mới, nạp lại người có file JSON đã đổi kể từ lần seed/export trước; file không đổi thì giữ bản trong CSDL)
 npm run data:wikipedia   # cập nhật từ Wikipedia
 npm run db:export        # xuất ra JSON cho web
 npm run dev

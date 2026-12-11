@@ -9,7 +9,13 @@ import { ApiFootballClient } from './client';
 import { enrichPlayer, harvest } from './catalog';
 
 const REAL = JSON.parse(readFileSync(new URL('./fixtures/players-1100-2024.json', import.meta.url), 'utf8')).response;
-const haaland = (): Player => JSON.parse(readFileSync('src/data/players/erling-haaland.json', 'utf8'));
+/** Haaland như Wikipedia nhập (bỏ phần API-Football đã ghép sẵn trong file dữ liệu thật). */
+const haaland = (): Player => {
+  const p: Player = JSON.parse(readFileSync('src/data/players/erling-haaland.json', 'utf8'));
+  const { apiFootball: _id, ...externalIds } = p.externalIds;
+  const seasons = p.seasons.map(({ starts: _s, minutes: _m, assists: _a, penaltyGoals: _p, ...r }) => r);
+  return { ...p, externalIds, seasons };
+};
 
 type Route = (path: string, q: URLSearchParams) => any[] | { errors: any };
 function fakeClient(route: Route, maxRequests = 50) {

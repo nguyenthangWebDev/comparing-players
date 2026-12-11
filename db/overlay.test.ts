@@ -8,6 +8,11 @@ const R = (o: Partial<SeasonRow>): SeasonRow => ({
 });
 
 describe('ghép số liệu bổ sung', () => {
+  it('nguồn phụ có trận nhưng 0 phút (không có chi tiết) → không ghép, để trống thay vì ghi 0', () => {
+    const r = overlay([R({ apps: 2, goals: 0 })], [R({ apps: 2, goals: 0, starts: 0, minutes: 0, assists: 0, penaltyGoals: 0 })]);
+    expect(r.rows[0]).toEqual(R({ apps: 2, goals: 0 }));
+    expect(r.skipped[0].reason).toContain('0 phút');
+  });
   it('khớp khi bàn bằng nhau, trận lệch ≤ 1; giữ trận/bàn của nguồn chính', () => {
     const { rows, matched, skipped } = overlay([R({})], [R({ apps: 32, starts: 31, minutes: 2741, assists: 3, penaltyGoals: 3 })]);
     expect(rows[0]).toEqual(R({ starts: 31, minutes: 2741, assists: 3, penaltyGoals: 3 }));

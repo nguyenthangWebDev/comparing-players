@@ -5,16 +5,27 @@
   "birthDate": "1988-08-21",
   "nationality": "PL",
   "position": "ST",
+  "heightCm": 186,
   "currentTeam": "Chicago Fire",
   "externalIds": {
     "apiFootball": 521,
     "wikipedia": "Robert_Lewandowski"
   },
+  "honours": {
+    "trophies": 33,
+    "league": 14,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 2,
+    "goldenShoe": 2
+  },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-05"
   },
   "seasons": [
     {

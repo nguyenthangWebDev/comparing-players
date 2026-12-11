@@ -186,7 +186,7 @@ describe('chuyển từ cấu trúc cũ (0001/0002) sang cấu trúc chuẩn hó
                      values ('wikipedia', 'Pedri', 'pedri', '2026-12-07T12:06:08Z', 'Pedri')`);
     await old.query(`insert into update_log (player_slug, source, action, summary) values ('pedri', 'seed-json', 'insert', '{"after":{}}'::jsonb)`);
 
-    expect(await migrate(old)).toEqual(['0003_normalize.sql', '0004_catalog.sql', '0005_death_date.sql', '0006_honours_height.sql']);
+    expect(await migrate(old)).toEqual(['0003_normalize.sql', '0004_catalog.sql', '0005_death_date.sql', '0006_honours_height.sql', '0007_json_sync.sql']);
     // Cấu trúc cũ không có ngày mất/chiều cao/danh hiệu → sau chuyển đổi các trường đó trống
     const legacy = ({ deathDate: _d, heightCm: _h, honours: _o, ...rest }: Player): Player => rest;
     for (const p of players) expect(await loadPlayer(old, p.slug)).toEqual(legacy(p));
@@ -196,4 +196,16 @@ describe('chuyển từ cấu trúc cũ (0001/0002) sang cấu trúc chuẩn hó
     expect((await savePlayer(old, legacy(players[0]), { source: 'test' })).action).toBe('unchanged');
     await old.close();
   }, 60_000);
+});
+
+import { shouldLoadJson } from './json-sync';
+describe('db:seed chọn nạp file JSON', () => {
+  const base = { inDb: true, force: false, synced: 'h1', current: 'h1' };
+  it('file không đổi kể từ lần đồng bộ trước → giữ bản CSDL (vd. enrich chưa xuất)', () => expect(shouldLoadJson(base)).toBe(false));
+  it('file đổi sau git pull → nạp, kể cả khi ngày nguồn trong CSDL mới hơn', () => expect(shouldLoadJson({ ...base, current: 'h2' })).toBe(true));
+  it('CSDL cũ chưa ghi lần đồng bộ → nạp bản JSON', () => expect(shouldLoadJson({ ...base, synced: undefined })).toBe(true));
+  it('cầu thủ mới hoặc --force → nạp', () => {
+    expect(shouldLoadJson({ ...base, inDb: false })).toBe(true);
+    expect(shouldLoadJson({ ...base, force: true })).toBe(true);
+  });
 });

@@ -8,6 +8,8 @@
  *   - Phía nguồn phụ: nhiều dòng cùng khóa thì cộng lại. Phía nguồn chính: phải đúng MỘT dòng.
  *   - Số bàn phải bằng nhau, số trận lệch tối đa 1 (các nguồn hay lệch 1 trận vào sân từ ghế dự bị).
  *   - Nguồn chính giữ nguyên trận và bàn; chỉ nhận thêm các trường trong OVERLAY_FIELDS.
+ *   - Nguồn phụ có trận nhưng 0 phút = nguồn không có chi tiết giải đó (vd. API-Football với King Cup) →
+ *     không ghép, để trống thay vì ghi 0 phút / 0 kiến tạo (thiếu ≠ 0).
  */
 import type { SeasonRow } from '../src/lib/schema';
 
@@ -50,6 +52,10 @@ export function overlay(primary: SeasonRow[], supplement: SeasonRow[]): OverlayR
     const k = overlayKey(r);
     const s = sum.get(k);
     if (!s || count.get(k) !== 1) return r;
+    if (s.apps > 0 && s.minutes === 0) {
+      skipped.push({ key: k, reason: `nguồn phụ không có chi tiết (${s.apps} trận nhưng 0 phút)` });
+      return r;
+    }
     if (s.goals !== r.goals || Math.abs(s.apps - r.apps) > 1) {
       skipped.push({ key: k, reason: `lệch số liệu: trận ${r.apps}/${s.apps}, bàn ${r.goals}/${s.goals} (chính/phụ)` });
       return r;
