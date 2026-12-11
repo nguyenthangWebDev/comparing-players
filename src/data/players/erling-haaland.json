@@ -8,6 +8,7 @@
   "heightCm": 195,
   "currentTeam": "Manchester City",
   "externalIds": {
+    "apiFootball": 1100,
     "wikipedia": "Erling_Haaland"
   },
   "honours": {
@@ -259,7 +260,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 35,
-      "goals": 36
+      "goals": 36,
+      "starts": 34,
+      "minutes": 2776,
+      "assists": 8,
+      "penaltyGoals": 7
     },
     {
       "season": "2022-2023",
@@ -268,7 +273,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 4,
-      "goals": 3
+      "goals": 3,
+      "starts": 4,
+      "minutes": 221,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -277,7 +286,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 2,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 107,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -286,7 +299,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 11,
-      "goals": 12
+      "goals": 12,
+      "starts": 11,
+      "minutes": 845,
+      "assists": 1,
+      "penaltyGoals": 1
     },
     {
       "season": "2022-2023",
@@ -304,7 +321,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 31,
-      "goals": 27
+      "goals": 27,
+      "starts": 30,
+      "minutes": 2556,
+      "assists": 5,
+      "penaltyGoals": 7
     },
     {
       "season": "2023-2024",
@@ -313,7 +334,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 3,
-      "goals": 5
+      "goals": 5,
+      "starts": 3,
+      "minutes": 254,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -322,7 +347,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 9,
-      "goals": 6
+      "goals": 6,
+      "starts": 9,
+      "minutes": 779,
+      "assists": 1,
+      "penaltyGoals": 2
     },
     {
       "season": "2023-2024",
@@ -331,7 +360,11 @@
       "competitionType": "super_cup",
       "competition": "Other (super cups, Club World Cup, …)",
       "apps": 2,
-      "goals": 0
+      "goals": 0,
+      "starts": 2,
+      "minutes": 154,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -340,7 +373,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 31,
-      "goals": 22
+      "goals": 22,
+      "starts": 31,
+      "minutes": 2741,
+      "assists": 3,
+      "penaltyGoals": 3
     },
     {
       "season": "2024-2025",
@@ -349,7 +386,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 3,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 151,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -358,7 +399,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 9,
-      "goals": 8
+      "goals": 8,
+      "starts": 9,
+      "minutes": 772,
+      "assists": 0,
+      "penaltyGoals": 2
     },
     {
       "season": "2024-2025",

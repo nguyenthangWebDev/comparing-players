@@ -9,6 +9,7 @@
   "heightCm": 187,
   "currentTeam": "Al-Nassr",
   "externalIds": {
+    "apiFootball": 874,
     "wikipedia": "Cristiano_Ronaldo"
   },
   "honours": {
@@ -702,7 +703,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 10,
-      "goals": 1
+      "goals": 1,
+      "starts": 7,
+      "minutes": 526,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -711,7 +716,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 6,
-      "goals": 2
+      "goals": 2,
+      "starts": 6,
+      "minutes": 531,
+      "assists": 2,
+      "penaltyGoals": 1
     },
     {
       "season": "2022-2023",
@@ -720,7 +729,11 @@
       "competitionType": "league",
       "competition": "Saudi Pro League",
       "apps": 16,
-      "goals": 14
+      "goals": 14,
+      "starts": 16,
+      "minutes": 1434,
+      "assists": 2,
+      "penaltyGoals": 5
     },
     {
       "season": "2022-2023",
@@ -729,7 +742,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 2,
-      "goals": 0
+      "goals": 0,
+      "starts": 0,
+      "minutes": 0,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -747,7 +764,11 @@
       "competitionType": "league",
       "competition": "Saudi Pro League",
       "apps": 31,
-      "goals": 35
+      "goals": 35,
+      "starts": 31,
+      "minutes": 2647,
+      "assists": 11,
+      "penaltyGoals": 8
     },
     {
       "season": "2023-2024",
@@ -756,7 +777,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 4,
-      "goals": 3
+      "goals": 3,
+      "starts": 0,
+      "minutes": 0,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -783,7 +808,11 @@
       "competitionType": "league",
       "competition": "Saudi Pro League",
       "apps": 30,
-      "goals": 25
+      "goals": 25,
+      "starts": 30,
+      "minutes": 2625,
+      "assists": 3,
+      "penaltyGoals": 8
     },
     {
       "season": "2024-2025",
@@ -792,7 +821,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 1,
-      "goals": 0
+      "goals": 0,
+      "starts": 0,
+      "minutes": 0,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -801,7 +834,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 8,
-      "goals": 8
+      "goals": 8,
+      "starts": 7,
+      "minutes": 571,
+      "assists": 0,
+      "penaltyGoals": 2
     },
     {
       "season": "2024-2025",

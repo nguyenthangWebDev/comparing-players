@@ -8,6 +8,7 @@
   "heightCm": 183,
   "currentTeam": "Los Angeles FC",
   "externalIds": {
+    "apiFootball": 186,
     "wikipedia": "Son_Heung-min"
   },
   "honours": {
@@ -413,7 +414,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 36,
-      "goals": 10
+      "goals": 10,
+      "starts": 33,
+      "minutes": 2899,
+      "assists": 6,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -422,7 +427,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 3,
-      "goals": 2
+      "goals": 2,
+      "starts": 3,
+      "minutes": 265,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -431,7 +440,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 8,
-      "goals": 2
+      "goals": 2,
+      "starts": 8,
+      "minutes": 624,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -440,7 +453,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 35,
-      "goals": 17
+      "goals": 17,
+      "starts": 34,
+      "minutes": 2948,
+      "assists": 10,
+      "penaltyGoals": 2
     },
     {
       "season": "2023-2024",
@@ -449,7 +466,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 1,
-      "goals": 0
+      "goals": 0,
+      "starts": 0,
+      "minutes": 19,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -458,7 +479,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 30,
-      "goals": 7
+      "goals": 7,
+      "starts": 24,
+      "minutes": 2116,
+      "assists": 9,
+      "penaltyGoals": 1
     },
     {
       "season": "2024-2025",
@@ -467,7 +492,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 2,
-      "goals": 0
+      "goals": 0,
+      "starts": 1,
+      "minutes": 120,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -476,7 +505,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 4,
-      "goals": 1
+      "goals": 1,
+      "starts": 3,
+      "minutes": 280,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -485,7 +518,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 10,
-      "goals": 3
+      "goals": 3,
+      "starts": 9,
+      "minutes": 673,
+      "assists": 1,
+      "penaltyGoals": 1
     },
     {
       "season": "2025",

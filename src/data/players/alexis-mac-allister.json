@@ -8,6 +8,7 @@
   "heightCm": 176,
   "currentTeam": "Liverpool",
   "externalIds": {
+    "apiFootball": 6716,
     "wikipedia": "Alexis_Mac_Allister"
   },
   "honours": {
@@ -169,7 +170,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 35,
-      "goals": 10
+      "goals": 10,
+      "starts": 31,
+      "minutes": 2886,
+      "assists": 2,
+      "penaltyGoals": 6
     },
     {
       "season": "2022-2023",
@@ -178,7 +183,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 5,
-      "goals": 2
+      "goals": 2,
+      "starts": 4,
+      "minutes": 422,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2019-2020",
@@ -214,7 +223,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 33,
-      "goals": 5
+      "goals": 5,
+      "starts": 32,
+      "minutes": 2611,
+      "assists": 5,
+      "penaltyGoals": 1
     },
     {
       "season": "2023-2024",
@@ -223,7 +236,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 3,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 207,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -232,7 +249,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 4,
-      "goals": 0
+      "goals": 0,
+      "starts": 3,
+      "minutes": 273,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -241,7 +262,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 6,
-      "goals": 1
+      "goals": 1,
+      "starts": 4,
+      "minutes": 408,
+      "assists": 2,
+      "penaltyGoals": 1
     },
     {
       "season": "2024-2025",
@@ -250,7 +275,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 35,
-      "goals": 5
+      "goals": 5,
+      "starts": 32,
+      "minutes": 2607,
+      "assists": 5,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -259,7 +288,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 6,
-      "goals": 0
+      "goals": 0,
+      "starts": 4,
+      "minutes": 285,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -268,7 +301,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 8,
-      "goals": 2
+      "goals": 2,
+      "starts": 7,
+      "minutes": 674,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2025-2026",

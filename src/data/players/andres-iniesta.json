@@ -5,26 +5,16 @@
   "birthDate": "1984-05-11",
   "nationality": "ES",
   "position": "CM",
-  "heightCm": 171,
   "currentTeam": "",
   "externalIds": {
+    "apiFootball": 33243,
     "wikipedia": "Andrés_Iniesta"
-  },
-  "honours": {
-    "trophies": 33,
-    "league": 10,
-    "continental": 4,
-    "worldCup": 1,
-    "intlMajor": 2,
-    "ballonDor": 0,
-    "worldBest": 0,
-    "goldenShoe": 0
   },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. Competitive internationals include qualifiers.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. Competitive internationals include qualifiers.",
     "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
-    "updatedAt": "2026-12-01"
+    "updatedAt": "2026-12-09"
   },
   "seasons": [
     {
@@ -677,7 +667,11 @@
       "competitionType": "league",
       "competition": "J1 League",
       "apps": 24,
-      "goals": 2
+      "goals": 2,
+      "starts": 17,
+      "minutes": 1478,
+      "assists": 3,
+      "penaltyGoals": 0
     },
     {
       "season": "2022",
@@ -686,7 +680,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 1,
-      "goals": 0
+      "goals": 0,
+      "starts": 0,
+      "minutes": 6,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022",
@@ -695,7 +693,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 1,
-      "goals": 0
+      "goals": 0,
+      "starts": 0,
+      "minutes": 30,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022",
@@ -704,7 +706,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 1,
-      "goals": 1
+      "goals": 1,
+      "starts": 1,
+      "minutes": 115,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023",
@@ -713,7 +719,11 @@
       "competitionType": "league",
       "competition": "J1 League",
       "apps": 4,
-      "goals": 0
+      "goals": 0,
+      "starts": 1,
+      "minutes": 95,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023",
@@ -722,7 +732,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 2,
-      "goals": 0
+      "goals": 0,
+      "starts": 0,
+      "minutes": 47,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -731,7 +745,11 @@
       "competitionType": "league",
       "competition": "UAE Pro League",
       "apps": 20,
-      "goals": 5
+      "goals": 5,
+      "starts": 17,
+      "minutes": 1594,
+      "assists": 0,
+      "penaltyGoals": 3
     },
     {
       "season": "2023-2024",

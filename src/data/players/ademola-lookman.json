@@ -8,6 +8,7 @@
   "heightCm": 174,
   "currentTeam": "Atlético Madrid",
   "externalIds": {
+    "apiFootball": 18767,
     "wikipedia": "Ademola_Lookman"
   },
   "honours": {
@@ -232,7 +233,11 @@
       "competitionType": "league",
       "competition": "Serie A",
       "apps": 31,
-      "goals": 13
+      "goals": 13,
+      "starts": 27,
+      "minutes": 1734,
+      "assists": 6,
+      "penaltyGoals": 3
     },
     {
       "season": "2022-2023",
@@ -241,7 +246,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 2,
-      "goals": 2
+      "goals": 2,
+      "starts": 1,
+      "minutes": 126,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -250,7 +259,11 @@
       "competitionType": "league",
       "competition": "Serie A",
       "apps": 31,
-      "goals": 11
+      "goals": 11,
+      "starts": 22,
+      "minutes": 1900,
+      "assists": 7,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -259,7 +272,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 3,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 187,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -268,7 +285,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 11,
-      "goals": 5
+      "goals": 5,
+      "starts": 9,
+      "minutes": 722,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -286,7 +307,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 7,
-      "goals": 5
+      "goals": 5,
+      "starts": 6,
+      "minutes": 483,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -295,7 +320,11 @@
       "competitionType": "super_cup",
       "competition": "Other (super cups, Club World Cup, …)",
       "apps": 2,
-      "goals": 0
+      "goals": 0,
+      "starts": 2,
+      "minutes": 124,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2025-2026",

@@ -8,6 +8,7 @@
   "heightCm": 189,
   "currentTeam": "Al Rayyan",
   "externalIds": {
+    "apiFootball": 2825,
     "wikipedia": "Aleksandar_Mitrović"
   },
   "honours": {
@@ -340,7 +341,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 24,
-      "goals": 14
+      "goals": 14,
+      "starts": 23,
+      "minutes": 2015,
+      "assists": 1,
+      "penaltyGoals": 4
     },
     {
       "season": "2022-2023",
@@ -349,7 +354,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 4,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 211,
+      "assists": 2,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -358,7 +367,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 1,
-      "goals": 0
+      "goals": 0,
+      "starts": 0,
+      "minutes": 32,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -367,7 +380,11 @@
       "competitionType": "league",
       "competition": "Saudi Pro League",
       "apps": 28,
-      "goals": 28
+      "goals": 28,
+      "starts": 28,
+      "minutes": 2334,
+      "assists": 5,
+      "penaltyGoals": 11
     },
     {
       "season": "2023-2024",
@@ -394,7 +411,11 @@
       "competitionType": "league",
       "competition": "Saudi Pro League",
       "apps": 23,
-      "goals": 19
+      "goals": 19,
+      "starts": 23,
+      "minutes": 1927,
+      "assists": 2,
+      "penaltyGoals": 3
     },
     {
       "season": "2024-2025",
@@ -412,7 +433,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 8,
-      "goals": 6
+      "goals": 6,
+      "starts": 7,
+      "minutes": 615,
+      "assists": 4,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",

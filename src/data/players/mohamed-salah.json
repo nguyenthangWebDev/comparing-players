@@ -8,6 +8,7 @@
   "heightCm": 175,
   "currentTeam": "Trabzonspor",
   "externalIds": {
+    "apiFootball": 306,
     "wikipedia": "Mohamed_Salah"
   },
   "honours": {
@@ -448,7 +449,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 38,
-      "goals": 19
+      "goals": 19,
+      "starts": 37,
+      "minutes": 3297,
+      "assists": 12,
+      "penaltyGoals": 2
     },
     {
       "season": "2022-2023",
@@ -457,7 +462,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 3,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 199,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -466,7 +475,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 1,
-      "goals": 1
+      "goals": 1,
+      "starts": 1,
+      "minutes": 90,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -475,7 +488,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 8,
-      "goals": 8
+      "goals": 8,
+      "starts": 8,
+      "minutes": 624,
+      "assists": 2,
+      "penaltyGoals": 1
     },
     {
       "season": "2022-2023",
@@ -493,7 +510,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 32,
-      "goals": 18
+      "goals": 18,
+      "starts": 31,
+      "minutes": 2535,
+      "assists": 10,
+      "penaltyGoals": 5
     },
     {
       "season": "2023-2024",
@@ -502,7 +523,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 1,
-      "goals": 1
+      "goals": 1,
+      "starts": 1,
+      "minutes": 77,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -511,7 +536,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 2,
-      "goals": 1
+      "goals": 1,
+      "starts": 1,
+      "minutes": 120,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -520,7 +549,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 9,
-      "goals": 5
+      "goals": 5,
+      "starts": 4,
+      "minutes": 398,
+      "assists": 3,
+      "penaltyGoals": 2
     },
     {
       "season": "2024-2025",
@@ -529,7 +562,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 38,
-      "goals": 29
+      "goals": 29,
+      "starts": 38,
+      "minutes": 3377,
+      "assists": 18,
+      "penaltyGoals": 9
     },
     {
       "season": "2024-2025",
@@ -538,7 +575,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 5,
-      "goals": 2
+      "goals": 2,
+      "starts": 4,
+      "minutes": 312,
+      "assists": 1,
+      "penaltyGoals": 1
     },
     {
       "season": "2024-2025",
@@ -547,7 +588,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 9,
-      "goals": 3
+      "goals": 3,
+      "starts": 9,
+      "minutes": 808,
+      "assists": 4,
+      "penaltyGoals": 1
     },
     {
       "season": "2025-2026",

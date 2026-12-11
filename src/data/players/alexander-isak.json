@@ -8,6 +8,7 @@
   "heightCm": 190,
   "currentTeam": "Liverpool",
   "externalIds": {
+    "apiFootball": 2864,
     "wikipedia": "Alexander_Isak"
   },
   "honours": {
@@ -218,7 +219,11 @@
       "competitionType": "league",
       "competition": "La Liga",
       "apps": 2,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 154,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -227,7 +232,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 22,
-      "goals": 10
+      "goals": 10,
+      "starts": 17,
+      "minutes": 1527,
+      "assists": 1,
+      "penaltyGoals": 2
     },
     {
       "season": "2022-2023",
@@ -236,7 +245,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 1,
-      "goals": 0
+      "goals": 0,
+      "starts": 1,
+      "minutes": 46,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -245,7 +258,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 4,
-      "goals": 0
+      "goals": 0,
+      "starts": 2,
+      "minutes": 108,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -263,7 +280,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 4,
-      "goals": 2
+      "goals": 2,
+      "starts": 4,
+      "minutes": 332,
+      "assists": 0,
+      "penaltyGoals": 1
     },
     {
       "season": "2023-2024",
@@ -272,7 +293,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 1,
-      "goals": 1
+      "goals": 1,
+      "starts": 1,
+      "minutes": 62,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -281,7 +306,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 5,
-      "goals": 1
+      "goals": 1,
+      "starts": 4,
+      "minutes": 313,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -290,7 +319,11 @@
       "competitionType": "league",
       "competition": "Premier League",
       "apps": 34,
-      "goals": 23
+      "goals": 23,
+      "starts": 34,
+      "minutes": 2769,
+      "assists": 6,
+      "penaltyGoals": 4
     },
     {
       "season": "2024-2025",
@@ -299,7 +332,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 2,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 87,
+      "assists": 0,
+      "penaltyGoals": 1
     },
     {
       "season": "2024-2025",
@@ -308,7 +345,11 @@
       "competitionType": "league_cup",
       "competition": "League cup",
       "apps": 6,
-      "goals": 3
+      "goals": 3,
+      "starts": 6,
+      "minutes": 463,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2025-2026",

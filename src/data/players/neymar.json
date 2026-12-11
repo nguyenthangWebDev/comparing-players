@@ -8,6 +8,7 @@
   "heightCm": 175,
   "currentTeam": "Santos",
   "externalIds": {
+    "apiFootball": 276,
     "wikipedia": "Neymar"
   },
   "honours": {
@@ -493,7 +494,11 @@
       "competitionType": "league",
       "competition": "Ligue 1",
       "apps": 20,
-      "goals": 13
+      "goals": 13,
+      "starts": 18,
+      "minutes": 1553,
+      "assists": 11,
+      "penaltyGoals": 2
     },
     {
       "season": "2022-2023",
@@ -502,7 +507,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 2,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 180,
+      "assists": 3,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -511,7 +520,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 6,
-      "goals": 2
+      "goals": 2,
+      "starts": 6,
+      "minutes": 540,
+      "assists": 2,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -529,7 +542,11 @@
       "competitionType": "league",
       "competition": "Saudi Pro League",
       "apps": 3,
-      "goals": 0
+      "goals": 0,
+      "starts": 2,
+      "minutes": 206,
+      "assists": 2,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -538,7 +555,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 2,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 180,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -547,7 +568,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 2,
-      "goals": 0
+      "goals": 0,
+      "starts": 0,
+      "minutes": 42,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2025",

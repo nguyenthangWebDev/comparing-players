@@ -5,26 +5,16 @@
   "birthDate": "1988-08-21",
   "nationality": "PL",
   "position": "ST",
-  "heightCm": 186,
   "currentTeam": "Chicago Fire",
   "externalIds": {
+    "apiFootball": 521,
     "wikipedia": "Robert_Lewandowski"
-  },
-  "honours": {
-    "trophies": 33,
-    "league": 14,
-    "continental": 1,
-    "worldCup": 0,
-    "intlMajor": 0,
-    "ballonDor": 0,
-    "worldBest": 2,
-    "goldenShoe": 2
   },
   "dataSource": {
     "type": "import",
-    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only. Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-09"
   },
   "seasons": [
     {
@@ -603,7 +593,11 @@
       "competitionType": "league",
       "competition": "La Liga",
       "apps": 34,
-      "goals": 23
+      "goals": 23,
+      "starts": 34,
+      "minutes": 2851,
+      "assists": 7,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -612,7 +606,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 3,
-      "goals": 2
+      "goals": 2,
+      "starts": 3,
+      "minutes": 270,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2022-2023",
@@ -621,7 +619,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 7,
-      "goals": 6
+      "goals": 6,
+      "starts": 7,
+      "minutes": 622,
+      "assists": 0,
+      "penaltyGoals": 1
     },
     {
       "season": "2022-2023",
@@ -639,7 +641,11 @@
       "competitionType": "league",
       "competition": "La Liga",
       "apps": 35,
-      "goals": 19
+      "goals": 19,
+      "starts": 33,
+      "minutes": 2758,
+      "assists": 8,
+      "penaltyGoals": 4
     },
     {
       "season": "2023-2024",
@@ -648,7 +654,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 3,
-      "goals": 2
+      "goals": 2,
+      "starts": 1,
+      "minutes": 125,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -657,7 +667,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 9,
-      "goals": 3
+      "goals": 3,
+      "starts": 9,
+      "minutes": 736,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -693,7 +707,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 13,
-      "goals": 11
+      "goals": 11,
+      "starts": 13,
+      "minutes": 983,
+      "assists": 0,
+      "penaltyGoals": 3
     },
     {
       "season": "2024-2025",
@@ -702,7 +720,11 @@
       "competitionType": "super_cup",
       "competition": "Other (super cups, Club World Cup, …)",
       "apps": 2,
-      "goals": 1
+      "goals": 1,
+      "starts": 2,
+      "minutes": 163,
+      "assists": 1,
+      "penaltyGoals": 1
     },
     {
       "season": "2025-2026",

@@ -8,6 +8,7 @@
   "heightCm": 175,
   "currentTeam": "Neom",
   "externalIds": {
+    "apiFootball": 1467,
     "wikipedia": "Alexandre_Lacazette"
   },
   "honours": {
@@ -478,7 +479,11 @@
       "competitionType": "league",
       "competition": "Ligue 1",
       "apps": 35,
-      "goals": 27
+      "goals": 27,
+      "starts": 34,
+      "minutes": 2938,
+      "assists": 5,
+      "penaltyGoals": 6
     },
     {
       "season": "2022-2023",
@@ -487,7 +492,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 4,
-      "goals": 4
+      "goals": 4,
+      "starts": 3,
+      "minutes": 263,
+      "assists": 1,
+      "penaltyGoals": 0
     },
     {
       "season": "2023-2024",
@@ -496,7 +505,11 @@
       "competitionType": "league",
       "competition": "Ligue 1",
       "apps": 29,
-      "goals": 19
+      "goals": 19,
+      "starts": 27,
+      "minutes": 2306,
+      "assists": 2,
+      "penaltyGoals": 2
     },
     {
       "season": "2023-2024",
@@ -505,7 +518,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 6,
-      "goals": 3
+      "goals": 3,
+      "starts": 5,
+      "minutes": 414,
+      "assists": 2,
+      "penaltyGoals": 1
     },
     {
       "season": "2024-2025",
@@ -514,7 +531,11 @@
       "competitionType": "league",
       "competition": "Ligue 1",
       "apps": 30,
-      "goals": 15
+      "goals": 15,
+      "starts": 24,
+      "minutes": 2061,
+      "assists": 2,
+      "penaltyGoals": 5
     },
     {
       "season": "2024-2025",
@@ -523,7 +544,11 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 2,
-      "goals": 0
+      "goals": 0,
+      "starts": 1,
+      "minutes": 92,
+      "assists": 0,
+      "penaltyGoals": 0
     },
     {
       "season": "2024-2025",
@@ -532,7 +557,11 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 10,
-      "goals": 4
+      "goals": 4,
+      "starts": 4,
+      "minutes": 552,
+      "assists": 1,
+      "penaltyGoals": 1
     },
     {
       "season": "2025-2026",
