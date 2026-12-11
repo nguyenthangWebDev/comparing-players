@@ -29,9 +29,11 @@ export function PlayerPickers({ players, lang, a, b, setA, setB }: {
 const FEATURED = 10;
 const MAX_RESULTS = 50;
 
-export function Combo({ id, side, label, players, value, onChange, lang }: {
+export function Combo({ id, side, label, players, value, onChange, lang, loading }: {
   id: string; side: 'a' | 'b'; label: string; players: PlayerOption[]; value: string;
   onChange: (slug: string) => void; lang: Lang;
+  /** Danh sách đang tải (ô ở trang hồ sơ nạp danh sách khi người dùng chạm vào). */
+  loading?: boolean;
 }) {
   const { t, tn, num } = useTranslations(lang);
   const selected = players.find((p) => p.slug === value);
@@ -108,7 +110,7 @@ export function Combo({ id, side, label, players, value, onChange, lang }: {
             <div class="combo-head">{t('search.featured')}</div>
           )}
           <ul id={listId} role="listbox" class="combo-list" aria-label={label}>
-            {results.length === 0 && <li class="combo-empty" role="presentation">{t('search.noResults')}</li>}
+            {results.length === 0 && <li class="combo-empty" role="presentation">{loading ? t('compare.any.loading') : t('search.noResults')}</li>}
             {results.map((p, i) => (
               <li
                 key={p.slug}
@@ -128,7 +130,7 @@ export function Combo({ id, side, label, players, value, onChange, lang }: {
               </li>
             ))}
           </ul>
-          {!q && <div class="combo-foot">{t('search.typeHint', { n: num(players.length) })}</div>}
+          {!q && players.length > 0 && <div class="combo-foot">{t('search.typeHint', { n: num(players.length) })}</div>}
         </div>
       )}
     </div>

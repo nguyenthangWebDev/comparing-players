@@ -540,6 +540,18 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .pager .pill:disabled { opacity: .4; cursor: default; }
 .pager-gap { padding-inline: 4px; align-self: center; }
 .list-top { scroll-margin-top: 90px; }
+/* Trang so sánh: thanh nhảy mục dính dưới header (header dính từ 768px; nhỏ hơn thì dính sát mép trên) */
+.jump-bar {
+  position: sticky; top: 57px; z-index: 20; display: flex; gap: var(--s-xs); overflow-x: auto; scrollbar-width: none;
+  margin-block: calc(var(--s-xl) * -0.5); padding: var(--s-sm) 0;
+  background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px);
+}
+.jump-bar::-webkit-scrollbar { display: none; }
+.jump-bar .pill { flex: none; text-decoration: none; }
+.jump-bar .pill.on { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+@media (max-width: 767px) { .jump-bar { top: 0; } }
+/* html đã có scroll-padding-top 80px; cộng thêm phần thanh nhảy mục dưới header dính */
+@media (min-width: 768px) { #overview, #split, #chart, #milestones, #honours, #seasons { scroll-margin-top: 36px; } }
 /* Danh hiệu */
 .decorated { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--s-xl); }
 .honours-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s-sm); margin: 0; }

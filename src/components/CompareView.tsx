@@ -121,6 +121,29 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
     history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
     setSwapped(!swapped);
   };
+  const sections = (['overview', 'split', 'chart', 'milestones', ...(honourRows.length ? ['honours' as const] : []), 'seasons'] as const);
+  const [current, setCurrent] = useState<string | null>(null);
+  // Mục đang xem = mục cuối cùng có đầu mục đã cuộn qua vạch ~1/3 màn hình
+  useEffect(() => {
+    const onScroll = () => {
+      const line = innerHeight / 3;
+      let cur: string | null = null;
+      for (const k of sections) {
+        const el = document.getElementById(k);
+        if (el && el.getBoundingClientRect().top <= line) cur = k;
+      }
+      setCurrent(cur);
+      // Chỉ cuộn ngang trong thanh (scrollIntoView sẽ kéo cả trang về, giành cuộn với người dùng)
+      const bar = document.querySelector<HTMLElement>('.jump-bar');
+      const a = cur ? bar?.querySelector<HTMLElement>(`a[href="#${cur}"]`) : null;
+      if (bar && a && (a.offsetLeft < bar.scrollLeft || a.offsetLeft + a.offsetWidth > bar.scrollLeft + bar.clientWidth)) {
+        bar.scrollLeft = a.offsetLeft - 16;
+      }
+    };
+    onScroll();
+    addEventListener('scroll', onScroll, { passive: true });
+    return () => removeEventListener('scroll', onScroll);
+  }, [sections.length]);
   /** Đổi một bên; chọn trùng người bên kia thì coi như đổi bên. */
   const pick = (side: 'a' | 'b', slug: string) => {
     setEditing(null);
@@ -187,13 +210,17 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
               {decided.length > 0 && <span class="muted"> · {t('compare.counted', { list: decided.map((c) => t(c.metric.label as never)).join(', ') })}</span>}
             </span>
           </span>
-          <nav aria-label={t('compare.jump')} class="row wrap-row gap-xs">
-            {(['overview', 'split', 'chart', 'milestones', ...(honourRows.length ? ['honours' as const] : []), 'seasons'] as const).map((k) => (
-              <a key={k} class="pill pill-sm" href={`#${k}`}>{t(`compare.jump.${k}`)}</a>
-            ))}
-          </nav>
         </div>
       </section>
+
+      {/* Thanh nhảy mục: dính trên cùng khi cuộn, tô sáng mục đang xem */}
+      <nav aria-label={t('compare.jump')} class="jump-bar">
+        {sections.map((k) => (
+          <a key={k} class={`pill pill-sm ${current === k ? 'on' : ''}`} href={`#${k}`} aria-current={current === k ? 'true' : undefined}>
+            {t(`compare.jump.${k}`)}
+          </a>
+        ))}
+      </nav>
 
       {/* 2) Bộ lọc */}
       <section class="tile filters" aria-label={t('filter.group')}>

@@ -2,6 +2,8 @@
 import SourceNote from '../../../components/SourceNote.astro';
 import Base from '../../../layouts/Base.astro';
 import SeasonTabs from '../../../components/SeasonTable';
+import CompareWith from '../../../components/CompareWith';
+import { similarPlayers } from '../../../lib/similar';
 import { INDIVIDUAL_HONOURS, TEAM_HONOURS } from '../../../lib/honours';
 import { getPlayers, BUILD_DATE } from '../../../lib/data';
 import { compareHref } from '../../../lib/pairs';
@@ -42,6 +44,8 @@ const all = [p, ...others];
 const pairMate = getFeatured(all).map(([x, y]) => (x.slug === p.slug ? y : y.slug === p.slug ? x : null)).find(Boolean);
 const rival = pairMate ?? [...others].sort((x, y) => aggregate(filterRows(y, DEFAULT_FILTER)).goals - aggregate(filterRows(x, DEFAULT_FILTER)).goals)[0];
 
+// Gợi ý so sánh: đối thủ chính trước, rồi người cùng tuyến, cùng thời, số bàn gần nhau
+const suggestions = [rival, ...similarPlayers(p, others, 9).filter((o) => o.slug !== rival?.slug)].filter(Boolean).slice(0, 9);
 const pctFmt = (x: number) => tr.num(x, { style: 'percent', maximumFractionDigits: 0 });
 const tiles = (['goals', 'assists', 'apps'] as const).map((k) => ({ k, ...clubNationalSplit(p, k) })).filter((x) => x.total !== null);
 // (B+KT)/90 cần phút và kiến tạo; nguồn thiếu (Wikipedia) thì ô này hiện bàn/trận thay vào.
@@ -191,8 +195,10 @@ const natAst = natComps.some((x) => x.assists !== null);
 
   <section class="tile tile-md col gap-md" aria-labelledby="cmp-heading">
     <h2 id="cmp-heading" class="t-hl-sm">{t('player.compareWith')}</h2>
+    <CompareWith client:visible slug={p.slug} lang={lang} />
+    <span class="t-label-md upper muted">{t('player.similar')}</span>
     <div class="row wrap-row gap-xs">
-      {others.map((o) => <a class="pill" href={localeHref(lang, compareHref(p.slug, o.slug))}>{o.name}</a>)}
+      {suggestions.map((o) => <a class="pill" href={localeHref(lang, compareHref(p.slug, o.slug))}>{o.name}</a>)}
     </div>
   </section>
   <p class="t-body-sm muted">{t('data.updated', { date: tr.date(p.dataSource.updatedAt) })}</p>

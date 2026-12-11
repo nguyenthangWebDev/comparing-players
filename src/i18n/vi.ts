@@ -136,6 +136,8 @@ export const vi = {
   'match.away': 'sân khách',
 
   'player.compareWith': 'So sánh với',
+  'player.compareSearch': 'Tìm cầu thủ để so sánh',
+  'player.similar': 'Gợi ý: cùng vị trí, cùng thời',
   'player.club': 'CLB',
   'player.national': 'Đội tuyển',
 

@@ -138,6 +138,8 @@ export const es: Dict = {
   'match.away': 'visitante',
 
   'player.compareWith': 'Comparar con',
+  'player.compareSearch': 'Busca un jugador para comparar',
+  'player.similar': 'Sugeridos: misma posición, misma época',
   'player.club': 'Club',
   'player.national': 'Selección',
 
