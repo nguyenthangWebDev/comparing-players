@@ -136,3 +136,16 @@ giữa các lần chạy bằng cache của GitHub Actions.
 
 `npm test` chạy cả `db/db.test.ts` trên PGlite trong bộ nhớ: khứ hồi JSON → CSDL → JSON giữ nguyên
 từng byte cho mọi cầu thủ, số liệu thiếu vẫn là thiếu, dữ liệu sai schema bị từ chối, nhật ký ghi đúng.
+
+## Sao lưu và khôi phục
+
+```bash
+npm run db:backup                         # → backup/db-backup.json.gz (mọi bảng, nén)
+npm run db:restore -- backup/db-backup.json.gz   # GHI ĐÈ CSDL hiện tại, rồi:
+npm run db:export
+```
+
+File sao lưu chứa cả những thứ không có trong `src/data/players/*.json`: tiến độ `enrich`/`harvest` (bảng `af_jobs`,
+để không tốn lại quota), số liệu gốc và danh mục API-Football, nhật ký thay đổi. Thư mục `backup/` bị git bỏ qua vì
+repo công khai mà số liệu gốc API-Football không nên đăng lại; cất file ở chỗ riêng (iCloud, USB, repo riêng tư).
+Key API trong `.env` không nằm trong bản sao lưu — lưu riêng.

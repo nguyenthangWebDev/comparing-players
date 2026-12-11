@@ -209,3 +209,24 @@ describe('db:seed chọn nạp file JSON', () => {
     expect(shouldLoadJson({ ...base, force: true })).toBe(true);
   });
 });
+
+import { backupDb, restoreDb } from './backup';
+import { markSynced } from './json-sync';
+describe('sao lưu / khôi phục CSDL', () => {
+  it('khôi phục ra đúng mọi bảng; id tiếp tục tăng sau khi khôi phục', async () => {
+    for (const s of ['erling-haaland', 'lionel-messi', 'pedri']) await savePlayer(db, read(s), { source: 'test' });
+    await markSynced(db, 'pedri', '{}');
+    const b = JSON.parse(JSON.stringify(await backupDb(db)));
+    expect(b.tables.players).toHaveLength(3);
+
+    const other = await openDb({ dir: 'memory://' });
+    await migrate(other);
+    await savePlayer(other, read('kylian-mbappe'), { source: 'test' }); // dữ liệu cũ ở CSDL đích bị thay hết
+    await restoreDb(other, b);
+    expect((await backupDb(other)).tables).toEqual(b.tables);
+    expect(await loadPlayer(other, 'erling-haaland')).toEqual(await loadPlayer(db, 'erling-haaland'));
+    expect(await loadPlayer(other, 'kylian-mbappe')).toBeNull();
+    expect((await savePlayer(other, read('kylian-mbappe'), { source: 'test' })).action).toBe('insert');
+    await other.close();
+  });
+});

@@ -10,3 +10,6 @@ pipeline/.cache/
 .cache/
 .data/
 .shots/
+
+# Bản sao lưu CSDL (npm run db:backup) — có số liệu gốc API-Football, không đưa lên repo công khai
+backup/

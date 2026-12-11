@@ -19,6 +19,8 @@
     "db:seed": "tsx db/seed-from-json.ts",
     "db:export": "tsx db/export-json.ts",
     "db:log": "tsx db/log.ts",
+    "db:backup": "tsx db/backup-cli.ts",
+    "db:restore": "tsx db/restore-cli.ts",
     "db:prepare": "npm run db:seed && npm run db:export"
   },
   "dependencies": {
