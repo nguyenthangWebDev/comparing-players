@@ -180,3 +180,13 @@ máy chủ đám mây; nếu vậy, chạy các lệnh trên từ máy của b�
 
 Chạy trong môi trường có proxy (như máy chủ của Claude), Node cần `NODE_USE_ENV_PROXY=1` mới đi qua proxy.
 Trên máy bạn thì không cần.
+
+## Lịch thi đấu sắp tới ("Trận kế tiếp" ở trang so sánh)
+
+- `npm run fixtures:fetch` (cần `API_FOOTBALL_KEY`) gọi `/fixtures` theo từng giải trong `src/data/fixture-leagues.json`
+  (1 request/giải, mặc định 8 giải, 14 ngày tới) và ghi `src/data/fixtures.json`.
+- **Chỉ chạy trên máy bạn hoặc GitHub Actions**, không chạy từ máy chủ cloud của phiên làm việc.
+- Gói Free không xem được mùa hiện tại: script gặp `PlanError` thì giữ nguyên file cũ. File được tặng kèm hiện là
+  dữ liệu minh họa (`"source": "demo"`) và giao diện ghi rõ "Dữ liệu minh họa" cho tới khi có lịch thật.
+- Cầu thủ được ghép với trận bằng tên CLB hiện tại (`currentTeam`, đã chuẩn hóa); cầu thủ đã giải nghệ hiện "Đã giải nghệ".
+- Workflow hằng ngày có bước "Lấy lịch thi đấu sắp tới" (`continue-on-error`, chỉ chạy khi có secret).

@@ -92,6 +92,12 @@ jobs:
           if [ -n "$IN_APPROVE" ]; then [[ "$IN_APPROVE" =~ ^[A-Za-z0-9:,._-]+$ ]] || { echo "approve sai định dạng"; exit 1; }; args+=(--approve "$IN_APPROVE"); fi
           npm run data:update -- "${args[@]}"
 
+      - name: Lấy lịch thi đấu sắp tới
+        # Chỉ chạy khi có secret API_FOOTBALL_KEY. Gói Free không xem được mùa hiện tại: script giữ nguyên lịch cũ.
+        if: env.API_FOOTBALL_KEY != ''
+        continue-on-error: true
+        run: npm run fixtures:fetch
+
       - name: Đồng bộ trận mới về CSDL
         # Luồng trận đấu (API-Football) ghi vào JSON → nạp ngược để CSDL luôn là bản đầy đủ nhất
         run: npm run db:seed -- --force

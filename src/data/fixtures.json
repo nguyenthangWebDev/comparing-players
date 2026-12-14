@@ -1,0 +1,62 @@
+{
+ "updatedAt": "2026-12-14T04:23:00Z",
+ "source": "demo",
+ "fixtures": [
+  {
+   "id": 9000001,
+   "date": "2026-12-15T19:00:00Z",
+   "league": "MLS",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Chase Stadium",
+   "home": {
+    "name": "Inter Miami"
+   },
+   "away": {
+    "name": "Los Angeles FC"
+   }
+  },
+  {
+   "id": 9000002,
+   "date": "2026-12-16T20:00:00Z",
+   "league": "Saudi Pro League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Al-Awwal Park",
+   "home": {
+    "name": "Al Nassr"
+   },
+   "away": {
+    "name": "Al Hilal"
+   }
+  },
+  {
+   "id": 9000003,
+   "date": "2026-12-17T20:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Etihad Stadium",
+   "home": {
+    "name": "Manchester City"
+   },
+   "away": {
+    "name": "Liverpool"
+   }
+  },
+  {
+   "id": 9000004,
+   "date": "2026-12-18T20:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Camp Nou",
+   "home": {
+    "name": "Barcelona"
+   },
+   "away": {
+    "name": "Real Madrid"
+   }
+  }
+ ]
+}

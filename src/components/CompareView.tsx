@@ -11,6 +11,7 @@ import { localeHref } from '../lib/paths';
 import { compareHref } from '../lib/pairs';
 import { Combo, type PlayerOption } from './PlayerSearch';
 import Portrait from './Portrait';
+import NextMatches from './NextMatches';
 import MetricRow, { diffLabel, metricLead } from './MetricRow';
 import { honourComparisons } from '../lib/honours';
 import CumulativeChart from './CumulativeChart';
@@ -227,6 +228,8 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
           </span>
         </div>
       </section>
+
+      <NextMatches lang={lang} who={[{ name: left.name, team: left.currentTeam, side: 'a' }, { name: right.name, team: right.currentTeam, side: 'b' }]} />
 
       {/* Bảng nhanh 3 chỉ số: thanh chung thang, xuất phát từ mép giữa */}
       <section class="quick" aria-label={t('compare.quick')}>

@@ -15,6 +15,7 @@
     "build:preview": "node scripts/build-preview.mjs",
     "data:update": "tsx pipeline/update.ts",
     "api-football": "tsx pipeline/api-football.ts",
+    "fixtures:fetch": "tsx scripts/api-football-fixtures.ts",
     "db:migrate": "tsx db/migrate.ts",
     "db:seed": "tsx db/seed-from-json.ts",
     "db:export": "tsx db/export-json.ts",
