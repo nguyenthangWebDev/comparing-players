@@ -35,30 +35,19 @@ export default function HomeHero({ players, lang, left, right, quick, title, kic
   const target = () => localeHref(lang, compareHref(a, b));
 
   return (
-    <section class="bento bento-12">
-      <div class="tile span-5 col between gap-lg">
-        <div class="col gap-sm">
-          <span class="t-label-md upper c-live">{kicker}</span>
-          <h1 class="t-display">{title}</h1>
-          <p class="t-body-md muted pretty">{assistsOk ? subtitle : subtitleBasic}</p>
-        </div>
-        <dl class="hero-stats divider-top">
-          {stats.map(([v, l]) => (
-            <div key={l}><dd class="t-hl-md num">{v}</dd><dt class="t-label-sm muted">{l}</dt></div>
-          ))}
-        </dl>
+    <section class="hero-pc" aria-labelledby="h-hero">
+      <div class="hero-text">
+        <span class="hero-kicker">{kicker}</span>
+        <h1 id="h-hero" class="hero-title">{title}</h1>
+        <p class="hero-sub pretty">{assistsOk ? subtitle : subtitleBasic}</p>
       </div>
 
       <form
-        class="tile span-7 col between gap-lg"
+        class="hero-form col gap-md"
         onSubmit={(e) => { e.preventDefault(); if (ready) location.href = target(); }}
       >
-        <div class="row wrap-row between gap-sm">
-          <span class="t-label-md upper muted">{t('home.quick')}</span>
-          <span class="t-body-sm muted">{t('home.quick.hint', { n: players.length })}</span>
-        </div>
         <PlayerPickers players={players} lang={lang} a={a} b={b} setA={setA} setB={setB} />
-        <div class="row wrap-row between gap-md divider-top">
+        <div class="row wrap-row between gap-md hero-actions">
           <div class="row wrap-row gap-xs">
             {quick.map(([x, y, label]) => {
               const on = (a === x && b === y) || (a === y && b === x);
@@ -72,6 +61,11 @@ export default function HomeHero({ players, lang, left, right, quick, title, kic
             {ready ? `${t('home.compareNow')} →` : a && a === b ? t('search.same') : t('search.pickTwo')}
           </button>
         </div>
+        <dl class="hero-stats">
+          {stats.map(([v, l]) => (
+            <div key={l}><dd class="num">{v}</dd><dt>{l}</dt></div>
+          ))}
+        </dl>
       </form>
     </section>
   );

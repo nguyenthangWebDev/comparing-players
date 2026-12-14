@@ -3,7 +3,7 @@ import type { Dict } from './index';
 /** English. Plurals: "one|other". */
 export const en: Dict = {
   'lang.name': 'English',
-  'site.name': 'Player Compare',
+  'site.name': 'Playercompare',
   'nav.main': 'Main navigation',
   'nav.players': 'Players',
   'nav.about': 'Methodology',

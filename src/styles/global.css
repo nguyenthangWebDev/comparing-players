@@ -552,7 +552,7 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 }
 
 /* ---------- Trang chủ ---------- */
-.hero-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-sm); margin: 0; }
+.hero-stats { margin: 0; }
 .hero-stats > div { display: flex; flex-direction: column-reverse; gap: 2px; }
 .hero-stats dd { margin: 0; }
 .hero-stats dt, .players-summary dt { text-wrap: balance; }
@@ -678,3 +678,79 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
 .home-tablist button { min-height: 44px; }
 .home-panel[hidden] { display: none; }
 .home-panel > .tile, .home-panel > section { box-shadow: none; }
+
+/* ==========================================================================
+   Diện mạo Playercompare (theo bản mockup đã duyệt): nền navy, chữ Inter đậm,
+   nút nhấn màu lime, thẻ bo lớn, hero lớn ở trang chủ, thẻ cầu thủ tô theo bên A/B.
+   ========================================================================== */
+:root {
+  --bg: #0a101d; --surface: #121a2a; --surface-2: #172235; --border: #27344a;
+  --text: #f1f5fc; --muted: #a4b2c9;
+  --primary: #d8fc72; --on-primary: #17230b;
+  --card-a: #142e35; --card-b: #332734;
+  --r-card: 19px;
+  --font-head: var(--font-body);
+}
+:root[data-theme='light'] {
+  --bg: #f4f6f2; --surface: #ffffff; --surface-2: #edf2eb; --border: #d9e2d8;
+  --text: #15251f; --muted: #4f645b;
+  --primary: #164934; --on-primary: #ffffff;
+  --card-a: #e3f3ed; --card-b: #f8ede4;
+}
+.t-display, .t-hl-lg, .t-hl-md, .t-hl-sm, .t-stat { font-family: var(--font-body); font-weight: 800; letter-spacing: -.035em; }
+h1, h2, h3 { letter-spacing: -.03em; }
+.site-header { background: var(--surface); backdrop-filter: none; }
+.site-header .wrap { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 70px; padding-block: 0; }
+.site-header .header-tools { justify-self: end; }
+.brand { gap: 10px; }
+.brand-mark { width: 33px; height: 33px; border-radius: 9px; background: var(--primary); color: var(--on-primary); border: 0; font-size: 21px; line-height: 1; }
+.brand-name { font: 850 21px/1 var(--font-body); letter-spacing: -.06em; text-transform: none; }
+.brand-tag { display: none !important; }
+.main-nav { gap: 4px; }
+.main-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 9px; font-weight: 680; }
+.main-nav a[aria-current='page'] { background: var(--surface-2); text-decoration: none; }
+@media (max-width: 860px) {
+  .site-header .wrap { grid-template-columns: 1fr auto; row-gap: 4px; padding-block: 8px; }
+  .main-nav { grid-column: 1 / -1; order: 3; justify-content: space-between; }
+  .main-nav a { padding: 0 8px; font-size: 13px; }
+}
+/* Nút chính màu lime */
+.btn-primary { font-weight: 750; }
+/* Hero trang chủ */
+.hero-pc { display: grid; gap: 22px; padding: 36px 28px 30px; border-radius: 24px; background: radial-gradient(ellipse at 80% 0%, var(--card-a), transparent 65%), var(--bg); }
+.hero-text { display: grid; gap: 14px; }
+.hero-kicker { color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.hero-title { max-width: 860px; font: 850 clamp(38px, 5.6vw, 72px)/1.04 var(--font-body); letter-spacing: -.045em; margin: 0; text-wrap: balance; }
+.hero-sub { color: var(--muted); font-size: 16px; line-height: 1.5; margin: 0; max-width: 640px; }
+.hero-form { padding: 0; background: none; border: 0; }
+.hero-form .psearch { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: end; }
+.hero-actions { align-items: center; }
+.hero-actions .btn-primary { min-height: 48px; padding-inline: 24px; font-size: 15px; }
+.hero-stats { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 6px 0 0; padding-top: 14px; border-top: 1px solid var(--border); }
+.hero-stats div { display: flex; flex-direction: column-reverse; }
+.hero-stats dd { margin: 0; font: 800 22px/1.2 var(--font-body); letter-spacing: -.03em; }
+.hero-stats dt { font-size: 12px; color: var(--muted); }
+@media (max-width: 720px) {
+  .hero-pc { padding: 24px 16px 20px; border-radius: 18px; }
+  .hero-form .psearch { grid-template-columns: minmax(0, 1fr); }
+  .hero-form .psearch .btn-icon { justify-self: center; }
+  .hero-actions .btn-primary { width: 100%; justify-content: center; }
+}
+/* Thẻ cầu thủ ở trang so sánh: tô theo bên, đường sân và chữ cái lớn làm nền */
+.head-card { position: relative; isolation: isolate; overflow: hidden; min-height: 168px; justify-content: flex-end; }
+.head-a { background: var(--card-a); } .head-b { background: var(--card-b); }
+.head-card::before { content: ''; position: absolute; z-index: -2; inset: 12px 16px; border: 1px solid currentColor; border-radius: 8px; opacity: .12;
+  background: linear-gradient(90deg, transparent 49.8%, currentColor 50%, transparent 50.2%), radial-gradient(circle, transparent 35px, currentColor 36px, transparent 37px); }
+.head-a { color: var(--a); } .head-b { color: var(--b); }
+.head-card > * { color: var(--text); }
+.head-card .av { position: absolute; z-index: -1; right: 0; top: 0; width: 48%; height: 100%; border: 0; background: none; border-radius: 0;
+  font: 950 clamp(46px, 9vw, 130px)/1 var(--font-body); letter-spacing: -.12em; opacity: .3; display: grid; place-items: center; overflow: hidden; }
+.head-a .av { color: var(--a); } .head-b .av { color: var(--b); }
+.head-card .who { min-height: 90px; }
+.head-card h2 { font-size: clamp(22px, 3.2vw, 40px); font-weight: 850; letter-spacing: -.04em; }
+.head-card .divider-top { border-top-color: color-mix(in srgb, currentColor 25%, transparent); }
+@media (max-width: 480px) {
+  .main-nav { gap: 0; overflow-x: auto; scrollbar-width: none; }
+  .main-nav a { padding: 0 7px; font-size: 12.5px; flex: none; }
+  .brand-name { font-size: 18px; }
+}

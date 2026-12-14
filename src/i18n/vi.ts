@@ -1,7 +1,7 @@
 /** Tiếng Việt — ngôn ngữ gốc: mọi khóa phải có ở đây trước. Số nhiều: "một|nhiều" (tiếng Việt chỉ cần một dạng). */
 export const vi = {
   'lang.name': 'Tiếng Việt',
-  'site.name': 'So Sánh Cầu Thủ',
+  'site.name': 'Playercompare',
   'nav.main': 'Điều hướng chính',
   'nav.players': 'Cầu thủ',
   'nav.about': 'Phương pháp',
