@@ -737,7 +737,8 @@ h1, h2, h3 { letter-spacing: -.03em; }
   .hero-actions .btn-primary { width: 100%; justify-content: center; }
 }
 /* Thẻ cầu thủ ở trang so sánh: tô theo bên, đường sân và chữ cái lớn làm nền */
-.head-card { position: relative; isolation: isolate; overflow: hidden; min-height: 168px; justify-content: flex-end; }
+.head-card { position: relative; isolation: isolate; min-height: 168px; justify-content: flex-end; }
+.head-card:focus-within, .head-card:has(.combo-pop) { z-index: 30; }
 .head-a { background: var(--card-a); } .head-b { background: var(--card-b); }
 .head-card::before { content: ''; position: absolute; z-index: -2; inset: 12px 16px; border: 1px solid currentColor; border-radius: 8px; opacity: .12;
   background: linear-gradient(90deg, transparent 49.8%, currentColor 50%, transparent 50.2%), radial-gradient(circle, transparent 35px, currentColor 36px, transparent 37px); }
