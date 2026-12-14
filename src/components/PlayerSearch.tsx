@@ -9,6 +9,8 @@ export interface PlayerOption extends SearchItem {
   goals?: number;
   /** Có bản đồ nhiệt (dữ liệu StatsBomb) cho cầu thủ này. */
   heat?: boolean;
+  /** Đường dẫn gọn tới ảnh chân dung (lib/photo-url), nếu có ảnh giấy phép tự do. */
+  photo?: string;
   /** Nguồn có số phút / kiến tạo (Wikipedia thì không) — để ẩn chế độ "Mỗi 90'" và chữ "kiến tạo". */
   hasMinutes?: boolean;
   hasAssists?: boolean;

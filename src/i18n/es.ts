@@ -176,6 +176,7 @@ export const es: Dict = {
   'season.detail.none': "Sin datos",
   'metric.fewerMin': "{name}: {d} min menos",
   'compare.quick': "Cifras clave",
+  'photo.credit': "Foto: Wikipedia / Wikimedia Commons (licencia libre); autor y licencia en",
   'season.apps': "{n} partidos",
 
   'unit.goals': '{n} gol|{n} goles',
@@ -244,7 +245,7 @@ export const es: Dict = {
   'about.updates': 'Actualización diaria',
   'about.updates.body': 'Cada día un proceso automático obtiene los partidos recién terminados, los valida, retiene lo inusual para revisión humana y actualiza el sitio. Cada jugador muestra la fecha de su última actualización.',
   'about.sources': 'Fuentes de datos',
-  'about.sources.body': 'Cada jugador indica el tipo de fuente. Los datos de demostración (jugadores ficticios) siempre llevan un aviso.',
+  'about.sources.body': "Cada jugador indica el tipo de fuente. Los datos de demostración (jugadores ficticios) siempre llevan un aviso. Las fotos proceden de Wikipedia / Wikimedia Commons (solo imágenes con licencia libre); autor y licencia en la página de cada archivo, enlazada al final de cada perfil.",
 
   'notFound.title': 'Página no encontrada',
   'notFound.back': 'Volver al inicio para elegir dos jugadores',

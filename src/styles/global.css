@@ -777,3 +777,30 @@ html { scroll-padding-top: 120px; }
 #players-heading { font: 850 clamp(40px, 6vw, 72px)/1.04 var(--font-body); letter-spacing: -.045em; margin: 0; }
 section[aria-labelledby='players-heading'] .c-live { color: var(--muted); letter-spacing: .15em; }
 .profile-hero > .profile-cta { color: var(--on-primary); }
+
+/* Ảnh chân dung làm nền thẻ (mờ dần về trái) */
+.photo-bg { position: absolute; z-index: -1; right: 0; top: 0; width: 48%; height: 100%; object-fit: cover; object-position: 50% 14%; pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 36%), linear-gradient(0deg, transparent, #000 22%); -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent, #000 36%), linear-gradient(0deg, transparent, #000 22%); mask-composite: intersect; }
+.profile-hero .photo-bg { width: 42%; object-position: 50% 12%; }
+.profile-hero .av { position: absolute; z-index: -1; right: 0; top: 0; width: 46%; height: 100%; display: grid; place-items: center; overflow: hidden; border: 0; background: none; border-radius: 0;
+  font: 950 clamp(60px, 14vw, 190px)/1 var(--font-body); letter-spacing: -.12em; color: var(--a); opacity: .3; }
+/* Danh sách: ảnh trong avatar tròn */
+.av { position: relative; overflow: hidden; }
+.av-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; }
+/* Thẻ cặp nổi bật ở trang chủ */
+.face-card { position: relative; isolation: isolate; overflow: hidden; min-height: 230px; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 22px 24px;
+  border: 1px solid var(--border); border-radius: 19px; background: var(--card-a); color: var(--text); text-decoration: none; }
+.face-card.face-b { background: var(--card-b); }
+.face-card::before { content: ''; position: absolute; z-index: -2; inset: 14px 18px; border: 1px solid currentColor; border-radius: 8px; opacity: .1;
+  background: linear-gradient(90deg, transparent 49.8%, currentColor 50%, transparent 50.2%), radial-gradient(circle, transparent 35px, currentColor 36px, transparent 37px); }
+.face-card .av { position: absolute; z-index: -1; right: 0; top: 0; width: 48%; height: 100%; display: grid; place-items: center; border: 0; background: none; border-radius: 0;
+  font: 950 clamp(46px, 9vw, 130px)/1 var(--font-body); letter-spacing: -.12em; opacity: .3; }
+.face-a .av { color: var(--a); } .face-b .av { color: var(--b); }
+.face-badge { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border: 1px solid currentColor; border-radius: 999px; background: var(--bg); font-size: 12px; font-weight: 750; }
+.face-badge-a { color: var(--a); } .face-badge-b { color: var(--b); }
+.face-name { margin: 4px 0 0; font: 850 clamp(24px, 3.4vw, 42px)/1.05 var(--font-body); letter-spacing: -.04em; }
+.face-sub { margin: 0; color: var(--text); }
+.face-card:hover .face-name { text-decoration: underline; }
+.faceoff { gap: var(--s-md); }
+@media (min-width: 640px) { .faceoff .face-b { flex-direction: column; text-align: left; } }

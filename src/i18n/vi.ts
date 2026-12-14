@@ -174,6 +174,7 @@ export const vi = {
   'season.detail.none': "Không có dữ liệu",
   'metric.fewerMin': "{name} ít hơn {d} phút",
   'compare.quick': "Ba chỉ số chính",
+  'photo.credit': "Ảnh: Wikipedia / Wikimedia Commons (giấy phép tự do), tác giả và giấy phép xem tại",
   'season.apps': "{n} trận",
 
   'unit.goals': '{n} bàn',
@@ -242,7 +243,7 @@ export const vi = {
   'about.updates': 'Cập nhật hằng ngày',
   'about.updates.body': 'Mỗi ngày một quy trình tự động lấy các trận vừa kết thúc, kiểm tra tính hợp lệ, giữ lại những số liệu bất thường để người duyệt, rồi cập nhật trang. Mỗi cầu thủ ghi rõ ngày cập nhật.',
   'about.sources': 'Nguồn dữ liệu',
-  'about.sources.body': 'Mỗi cầu thủ ghi rõ loại nguồn. Dữ liệu minh họa (cầu thủ hư cấu) luôn có cảnh báo.',
+  'about.sources.body': "Mỗi cầu thủ ghi rõ loại nguồn. Dữ liệu minh họa (cầu thủ hư cấu) luôn có cảnh báo. Ảnh cầu thủ lấy từ Wikipedia / Wikimedia Commons (chỉ ảnh giấy phép tự do); tác giả và giấy phép ghi trên trang tệp của từng ảnh, liên kết ở cuối trang hồ sơ.",
 
   'notFound.title': 'Không tìm thấy trang',
   'notFound.back': 'Về trang chủ để chọn 2 cầu thủ',

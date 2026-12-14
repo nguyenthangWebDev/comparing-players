@@ -176,6 +176,7 @@ export const en: Dict = {
   'season.detail.none': "No data",
   'metric.fewerMin': "{name}: {d} min fewer",
   'compare.quick': "Key numbers",
+  'photo.credit': "Photo: Wikipedia / Wikimedia Commons (free licence); author and licence at",
   'season.apps': "{n} apps",
 
   'unit.goals': '{n} goal|{n} goals',
@@ -244,7 +245,7 @@ export const en: Dict = {
   'about.updates': 'Daily updates',
   'about.updates.body': 'Every day an automated job fetches newly finished matches, validates them, holds back anything unusual for human review, then updates the site. Each player shows the date of their latest update.',
   'about.sources': 'Data sources',
-  'about.sources.body': 'Each player states the type of source. Demo data (fictional players) always carries a warning.',
+  'about.sources.body': "Each player states the type of source. Demo data (fictional players) always carries a warning. Player photos come from Wikipedia / Wikimedia Commons (free-licence images only); author and licence are on each image's file page, linked at the bottom of each profile.",
 
   'notFound.title': 'Page not found',
   'notFound.back': 'Back to the home page to pick two players',

@@ -2,6 +2,8 @@
 import SourceNote from '../../../components/SourceNote.astro';
 import Base from '../../../layouts/Base.astro';
 import SeasonTabs from '../../../components/SeasonTable';
+import Portrait from '../../../components/Portrait';
+import { photoPath, photoPage } from '../../../lib/photos';
 import CompareWith from '../../../components/CompareWith';
 import HeatmapPanel from '../../../components/HeatmapPanel';
 import { existsSync } from 'node:fs';
@@ -66,6 +68,7 @@ const natComps = [...natRows.reduce((m, r) => {
   return m.set(r.competition, cur);
 }, new Map<string, { competition: string; type: string; apps: number; goals: number; assists: number | null; from: string; to: string }>()).values()].sort((x, y) => y.goals - x.goals);
 const natTot = aggregate(natRows);
+const photo = photoPath(p.slug);
 const hasHeat = existsSync(`src/data/heatmaps/${p.slug}.json`);
 const natAst = natComps.some((x) => x.assists !== null);
 ---
@@ -73,7 +76,7 @@ const natAst = natComps.some((x) => x.assists !== null);
   {p.dataSource.type === 'demo' && <p class="banner">⚠ {t('data.demo')}</p>}
 
   <section aria-label={t('player.profile')} class="profile-hero" data-active={p.currentTeam ? 'true' : 'false'}>
-    <span class="profile-mark" aria-hidden="true">{initials(p.name)}</span>
+    <Portrait client:load initials={initials(p.name)} path={photo} side="a" />
     <div class="col gap-sm profile-main">
       <div class="row wrap-row gap-sm">
         <span class="t-label-sm upper muted">{t('player.kicker', { position: tr.position(p.position) })}</span>
@@ -215,6 +218,7 @@ const natAst = natComps.some((x) => x.assists !== null);
     <SeasonTabs client:visible items={[{ player: p, rows: allRows }]} lang={lang} />
   </section>
 
+  {photo && <p class="t-body-sm muted">{t('photo.credit')} <a href={photoPage(photo)} rel="noopener">Wikimedia Commons</a></p>}
   <p class="t-body-sm muted">{t('data.updated', { date: tr.date(p.dataSource.updatedAt) })}</p>
   <SourceNote players={[p]} lang={lang} />
 </Base>

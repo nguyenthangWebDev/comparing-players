@@ -1,3 +1,4 @@
+import Portrait from './Portrait';
 import { useEffect, useState } from 'preact/hooks';
 import { flipView, type AgeMode, type Cmp, type FeaturedView, type FeaturedViews, type Fr, type Orient } from '../lib/featured';
 import { compareHref } from '../lib/pairs';
@@ -114,12 +115,11 @@ export default function HomeFeatured({ views, frToggle, lang }: { views: Feature
             return (
               <>
                 {i === 1 && <div class="vs-wrap row" style={{ justifyContent: 'center' }}><span class="vs-chip">VS</span></div>}
-                <a key={s} href={localeHref(lang, `/players/${p.slug}/`)} class={`row gap-md side-${s}`}>
-                  <span class={`av av-${s}`} aria-hidden="true">{p.short}</span>
-                  <div class="col">
-                    <h3 class="t-hl-md">{p.name}</h3>
-                    <p class="t-body-sm muted num">{p.life ?? t('unit.age', { n: p.age })} · {p.team || t('player.retired')} · {p.country}</p>
-                  </div>
+                <a key={s} href={localeHref(lang, `/players/${p.slug}/`)} class={`face-card face-${s}`}>
+                  <Portrait side={s} initials={p.short} path={p.photo} />
+                  <span class={`face-badge face-badge-${s}`}><span class={`dot dot-${s}`} aria-hidden="true" /> {s.toUpperCase()} · {t('compare.wins', { n: v.wins[i], total: v.decided })}</span>
+                  <h3 class="face-name">{p.name}</h3>
+                  <p class="t-body-sm num face-sub">{p.country} · {p.life ?? t('unit.age', { n: p.age })}<br />{p.team || t('player.retired')}</p>
                 </a>
               </>
             );

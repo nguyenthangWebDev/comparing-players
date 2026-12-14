@@ -1,3 +1,4 @@
+import { photoUrl } from '../lib/photo-url';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { compareHref } from '../lib/pairs';
@@ -181,7 +182,10 @@ export default function PlayerGrid({ data, lang, preselect = [], children }: {
               <article key={c.slug} class={`tile tile-md col gap-md pcard ${side ? `pcard-${side}` : ''}`}>
                 <div class="row between gap-sm" style={{ alignItems: 'flex-start' }}>
                   <div class="row gap-md" style={{ minWidth: 0 }}>
-                    <span class={`av av-44 ${side ? `av-${side}` : ''}`} aria-hidden="true">{initials(c.name)}</span>
+                    <span class={`av av-44 ${side ? `av-${side}` : ''}`} aria-hidden="true">
+                      {c.photo ? <img class="av-img" src={photoUrl(c.photo, 120)} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onError={(e) => ((e.target as HTMLImageElement).style.display = 'none')} /> : null}
+                      <span class="av-txt">{initials(c.name)}</span>
+                    </span>
                     <div class="col" style={{ minWidth: 0, gap: '2px' }}>
                       <a href={localeHref(lang, `/players/${c.slug}/`)} class="ellipsis pcard-name">
                         <span class="rank num">{rank + 1}</span>

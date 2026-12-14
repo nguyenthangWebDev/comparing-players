@@ -10,6 +10,7 @@ import { useTranslations, type Lang } from '../i18n';
 import { localeHref } from '../lib/paths';
 import { compareHref } from '../lib/pairs';
 import { Combo, type PlayerOption } from './PlayerSearch';
+import Portrait from './Portrait';
 import MetricRow, { diffLabel, metricLead } from './MetricRow';
 import { honourComparisons } from '../lib/honours';
 import CumulativeChart from './CumulativeChart';
@@ -184,7 +185,7 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
                   </div>
                 ) : (
                   <div class="who">
-                    <span class={`av av-${side}`} aria-hidden="true">{initials(p.name)}</span>
+                    <Portrait side={side} initials={initials(p.name)} path={players?.find((o) => o.slug === p.slug)?.photo} />
                     <div class="col gap-xs" style={{ minWidth: 0 }}>
                       <div class="row gap-sm name-row">
                         <span class={`dot dot-lg dot-${side}`} aria-hidden="true" />
