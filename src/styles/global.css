@@ -135,7 +135,7 @@ button, input, select { font: inherit; color: inherit; }
 @media (min-width: 640px) { .bento-sm-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1024px) {
   .bento-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-  .span-5 { grid-column: span 5; } .span-6 { grid-column: span 6; } .span-7 { grid-column: span 7; }
+  .span-12 { grid-column: 1 / -1; } .span-5 { grid-column: span 5; } .span-6 { grid-column: span 6; } .span-7 { grid-column: span 7; }
   .bento-lg-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
@@ -754,3 +754,4 @@ h1, h2, h3 { letter-spacing: -.03em; }
   .main-nav a { padding: 0 7px; font-size: 12.5px; flex: none; }
   .brand-name { font-size: 18px; }
 }
+.home-tablist [role='tab'][aria-selected='true'] { background: var(--primary); color: var(--on-primary); }
