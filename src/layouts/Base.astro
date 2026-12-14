@@ -25,6 +25,7 @@ const navItems = [
   { path: '/', label: t('nav.home'), current: logical === '/' },
   { path: '/players/', label: t('nav.players'), current: logical.startsWith('/players/') },
   { path: compareHref(fa.slug, fb.slug), label: t('nav.compare'), current: logical.startsWith('/compare/') },
+  { path: '/fixtures/', label: t('nav.fixtures'), current: logical.startsWith('/fixtures/') },
   { path: '/about/', label: t('nav.about'), current: logical.startsWith('/about/') },
 ];
 ---

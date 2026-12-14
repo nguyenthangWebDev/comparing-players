@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import FixturesBoard from '../../components/FixturesBoard';
+import { useTranslations, type Lang } from '../../i18n';
+import { langPaths } from '../../lib/i18n-paths';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const { t } = useTranslations(lang);
+---
+<Base lang={lang} title={t('seo.fixtures.title')} description={t('seo.fixtures.desc')}>
+  <h1 class="t-display fx-title">{t('fix.title')}</h1>
+  <FixturesBoard client:load lang={lang} />
+</Base>
