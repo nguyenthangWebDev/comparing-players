@@ -756,3 +756,24 @@ h1, h2, h3 { letter-spacing: -.03em; }
   .brand-name { font-size: 18px; }
 }
 .home-tablist [role='tab'][aria-selected='true'] { background: var(--primary); color: var(--on-primary); }
+
+/* Hồ sơ cầu thủ: thẻ hero tô màu như mockup */
+.profile-hero { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--s-lg);
+  min-height: 220px; padding: 28px; border: 1px solid var(--border); border-radius: 24px; background: var(--card-a); color: var(--a); }
+.profile-hero::before { content: ''; position: absolute; z-index: -2; inset: 16px 20px; border: 1px solid currentColor; border-radius: 8px; opacity: .14;
+  background: linear-gradient(90deg, transparent 49.8%, currentColor 50%, transparent 50.2%), radial-gradient(circle, transparent 35px, currentColor 36px, transparent 37px); }
+.profile-hero > * { color: var(--text); }
+.profile-mark { position: absolute; z-index: -1; right: 0; top: 0; width: 46%; height: 100%; display: grid; place-items: center; overflow: hidden;
+  font: 950 clamp(60px, 14vw, 190px)/1 var(--font-body); letter-spacing: -.12em; color: var(--a); opacity: .3; }
+.profile-name { margin: 0; font: 850 clamp(34px, 5.5vw, 68px)/1.02 var(--font-body); letter-spacing: -.045em; text-wrap: balance; }
+.profile-sub { margin: 0; line-height: 1.6; }
+.profile-main { min-width: 0; max-width: 100%; }
+.profile-cta { position: relative; z-index: 1; }
+@media (max-width: 720px) { .profile-hero { padding: 18px; min-height: 190px; border-radius: 18px; } .profile-cta { width: 100%; justify-content: center; } }
+html { scroll-padding-top: 120px; }
+#p-overview, #p-compare, #p-honours, #p-clubs, #p-heat, #p-seasons { scroll-margin-top: 120px; }
+/* Danh sách cầu thủ: tiêu đề lớn, không khung */
+.players-head, section[aria-labelledby='players-heading'] { background: none; border: 0; padding: 0; }
+#players-heading { font: 850 clamp(40px, 6vw, 72px)/1.04 var(--font-body); letter-spacing: -.045em; margin: 0; }
+section[aria-labelledby='players-heading'] .c-live { color: var(--muted); letter-spacing: .15em; }
+.profile-hero > .profile-cta { color: var(--on-primary); }
