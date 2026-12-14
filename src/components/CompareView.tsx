@@ -10,7 +10,7 @@ import { useTranslations, type Lang } from '../i18n';
 import { localeHref } from '../lib/paths';
 import { compareHref } from '../lib/pairs';
 import { Combo, type PlayerOption } from './PlayerSearch';
-import MetricRow from './MetricRow';
+import MetricRow, { diffLabel, metricLead } from './MetricRow';
 import { honourComparisons } from '../lib/honours';
 import CumulativeChart from './CumulativeChart';
 import SeasonTabs from './SeasonTable';
@@ -217,6 +217,34 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
         </div>
       </section>
 
+      {/* Bảng nhanh 3 chỉ số: thanh chung thang, xuất phát từ mép giữa */}
+      <section class="quick" aria-label={t('compare.quick')}>
+        {(['goals', 'assists', 'goalsPerGame'] as const).map((k) => {
+          const c = comparison.find((x) => x.metric.key === k);
+          if (!c) return null;
+          const fa = formatValue(c.a, c.metric.format, tr.tag), fb = formatValue(c.b, c.metric.format, tr.tag);
+          const total = Math.abs(c.a ?? 0) + Math.abs(c.b ?? 0);
+          const lastName = (n: string) => n.trim().split(/\s+/).slice(-1)[0];
+          const who = c.winner === 'a' ? lastName(left.name) : c.winner === 'b' ? lastName(right.name) : undefined;
+          return (
+            <div class="quick-card" key={k}>
+              <div class="quick-head">
+                <h3 class="t-label-md">{t(c.metric.label as never)}</h3>
+                <span class={`t-label-sm ${c.winner === 'a' || c.winner === 'b' ? `c-${c.winner}` : 'muted'}`}>{diffLabel(c, tr, who, metricLead(c, tr))}</span>
+              </div>
+              <div class="quick-line num">
+                <span class={`quick-n ${c.winner === 'a' ? 'c-a' : ''} ${c.a === null ? 'muted' : ''}`}>{fa}</span>
+                <span class={`quick-n quick-r ${c.winner === 'b' ? 'c-b' : ''} ${c.b === null ? 'muted' : ''}`}>{fb}</span>
+              </div>
+              <div class="quick-track" aria-hidden="true">
+                <i class="bar-a" style={{ flex: total ? Math.abs(c.a ?? 0) : 1 }} />
+                <i class="bar-b" style={{ flex: total ? Math.abs(c.b ?? 0) : 1 }} />
+              </div>
+            </div>
+          );
+        })}
+      </section>
+
       {/* Thanh nhảy mục: dính trên cùng khi cuộn, tô sáng mục đang xem */}
       <nav aria-label={t('compare.jump')} class="jump-bar">
         {sections.map((k) => (
@@ -398,7 +426,7 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
       {/* 7) Theo mùa */}
       <section id="seasons" class="tile tile-flush" aria-labelledby="h-seasons">
         <header class="tile-head"><h2 id="h-seasons" class="t-hl-md">{t('compare.seasons')}</h2></header>
-        <SeasonTabs lang={lang} items={[{ player: left, rows: leftRows, side: 'a' }, { player: right, rows: rightRows, side: 'b' }]} />
+        <SeasonTabs lang={lang} lock={filter.scope === 'all' ? null : filter.scope} items={[{ player: left, rows: leftRows, side: 'a' }, { player: right, rows: rightRows, side: 'b' }]} />
       </section>
     </div>
   );

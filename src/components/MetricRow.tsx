@@ -14,6 +14,19 @@ export function metricLead(c: MetricComparison, tr: Translator): string | null {
   return tr.num(c.metric.better === 'lower' ? -pct : pct, { style: 'percent', maximumFractionDigits: 1, signDisplay: 'always' });
 }
 
+/** Dòng chênh lệch dưới tên chỉ số: ai dẫn và dẫn bao nhiêu, hoặc lý do không phân định. */
+export function diffLabel(c: MetricComparison, tr: Translator, who?: string, lead?: string | null): string {
+  if (c.a === null || c.b === null) {
+    return c.a === null && c.b === null ? tr.t('season.missingBoth') : c.a === null ? tr.t('season.missingA') : tr.t('season.missingB');
+  }
+  if (c.winner !== 'a' && c.winner !== 'b') return tr.t('season.tied');
+  if (c.metric.format === 'int' && c.metric.better === 'lower') {
+    const d = Math.abs(roundForFormat(c.a, 'int') - roundForFormat(c.b, 'int'));
+    return tr.t('metric.fewerMin', { name: who ?? '', d: tr.num(d) });
+  }
+  return `${who ?? ''} ${lead ?? ''}`.trim();
+}
+
 /**
  * Một hàng chỉ số theo thiết kế Bento Night: giá trị trái · nhãn (+chênh lệch, viết tắt bên dẫn) · giá trị phải,
  * thanh hai chiều bên dưới. Bên dẫn tô màu của bên đó, bên thua mờ đi.
@@ -34,7 +47,7 @@ export default function MetricRow({ c, tr, short, big = false }: {
         <span class="mlabel">
           {tr.t(c.metric.label)}
           {c.metric.better === 'lower' && <span class="muted" title={tr.t('metric.lowerBetter')}> ↓</span>}
-          {lead && <span class="muted"> ({lead}{who ? ` ${who}` : ''})</span>}
+          <span class={`mdiff ${c.winner === 'a' || c.winner === 'b' ? `c-${c.winner}` : 'muted'}`}>{diffLabel(c, tr, who, lead)}</span>
         </span>
         <span class={`mval mval-b ${c.winner === 'b' ? 'win-b' : ''}`}>{fb}</span>
       </div>

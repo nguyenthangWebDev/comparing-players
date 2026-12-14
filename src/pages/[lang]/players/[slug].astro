@@ -105,6 +105,15 @@ const natAst = natComps.some((x) => x.assists !== null);
     </article>
   </section>
 
+  <section class="tile tile-md col gap-md" aria-labelledby="cmp-heading">
+    <h2 id="cmp-heading" class="t-hl-sm">{t('player.compareWith')}</h2>
+    <CompareWith client:visible slug={p.slug} lang={lang} />
+    <span class="t-label-md upper muted">{t('player.similar')}</span>
+    <div class="row wrap-row gap-xs">
+      {suggestions.map((o) => <a class="pill" href={localeHref(lang, compareHref(p.slug, o.slug))}>{o.name}</a>)}
+    </div>
+  </section>
+
   <section aria-labelledby="hon-heading" class="tile tile-md col gap-md">
     <h2 id="hon-heading" class="t-hl-md">{t('honours.title')}</h2>
     {p.honours ? (
@@ -197,14 +206,6 @@ const natAst = natComps.some((x) => x.assists !== null);
     <SeasonTabs client:visible items={[{ player: p, rows: allRows }]} lang={lang} />
   </section>
 
-  <section class="tile tile-md col gap-md" aria-labelledby="cmp-heading">
-    <h2 id="cmp-heading" class="t-hl-sm">{t('player.compareWith')}</h2>
-    <CompareWith client:visible slug={p.slug} lang={lang} />
-    <span class="t-label-md upper muted">{t('player.similar')}</span>
-    <div class="row wrap-row gap-xs">
-      {suggestions.map((o) => <a class="pill" href={localeHref(lang, compareHref(p.slug, o.slug))}>{o.name}</a>)}
-    </div>
-  </section>
   <p class="t-body-sm muted">{t('data.updated', { date: tr.date(p.dataSource.updatedAt) })}</p>
   <SourceNote players={[p]} lang={lang} />
 </Base>
