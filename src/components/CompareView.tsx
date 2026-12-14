@@ -14,6 +14,7 @@ import MetricRow from './MetricRow';
 import { honourComparisons } from '../lib/honours';
 import CumulativeChart from './CumulativeChart';
 import SeasonTabs from './SeasonTable';
+import HeatmapPanel from './HeatmapPanel';
 import { initials } from '../lib/search';
 import { bestRateSeason, bestSeason, clubNationalSplit } from '../lib/insights';
 
@@ -121,7 +122,10 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
     history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
     setSwapped(!swapped);
   };
-  const sections = (['overview', 'split', 'chart', 'milestones', ...(honourRows.length ? ['honours' as const] : []), 'seasons'] as const);
+  // Bản đồ nhiệt chỉ có với cầu thủ nằm trong dữ liệu mở của StatsBomb (cờ heat do trang truyền vào)
+  const heatOf = (slug: string) => players?.find((o) => o.slug === slug)?.heat === true;
+  const showHeat = heatOf(left.slug) || heatOf(right.slug);
+  const sections = (['overview', 'split', 'chart', 'milestones', ...(honourRows.length ? ['honours' as const] : []), ...(showHeat ? ['heatmap' as const] : []), 'seasons'] as const);
   const [current, setCurrent] = useState<string | null>(null);
   // Mục đang xem = mục cuối cùng có đầu mục đã cuộn qua vạch ~1/3 màn hình
   useEffect(() => {
@@ -388,6 +392,8 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
           <p class="t-body-sm muted">{t('honours.note')}</p>
         </section>
       )}
+
+      {showHeat && <HeatmapPanel lang={lang} who={[{ slug: left.slug, name: left.name, side: 'a', has: heatOf(left.slug) }, { slug: right.slug, name: right.name, side: 'b', has: heatOf(right.slug) }]} />}
 
       {/* 7) Theo mùa */}
       <section id="seasons" class="tile tile-flush" aria-labelledby="h-seasons">

@@ -3,6 +3,8 @@ import SourceNote from '../../../components/SourceNote.astro';
 import Base from '../../../layouts/Base.astro';
 import SeasonTabs from '../../../components/SeasonTable';
 import CompareWith from '../../../components/CompareWith';
+import HeatmapPanel from '../../../components/HeatmapPanel';
+import { existsSync } from 'node:fs';
 import { similarPlayers } from '../../../lib/similar';
 import { INDIVIDUAL_HONOURS, TEAM_HONOURS } from '../../../lib/honours';
 import { getPlayers, BUILD_DATE } from '../../../lib/data';
@@ -187,6 +189,8 @@ const natAst = natComps.some((x) => x.assists !== null);
       </div>
     </section>
   )}
+
+  {existsSync(`src/data/heatmaps/${p.slug}.json`) && <HeatmapPanel client:visible lang={lang} who={[{ slug: p.slug, name: p.name }]} />}
 
   <section aria-labelledby="seasons-heading" class="tile tile-flush">
     <header class="tile-head"><h2 id="seasons-heading" class="t-hl-md">{t('compare.seasons')}</h2></header>

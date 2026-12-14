@@ -7,6 +7,8 @@ export interface PlayerOption extends SearchItem {
   meta: string;
   /** Tổng số bàn (bộ lọc mặc định) — để gợi ý cầu thủ nổi bật khi chưa gõ. */
   goals?: number;
+  /** Có bản đồ nhiệt (dữ liệu StatsBomb) cho cầu thủ này. */
+  heat?: boolean;
   /** Nguồn có số phút / kiến tạo (Wikipedia thì không) — để ẩn chế độ "Mỗi 90'" và chữ "kiến tạo". */
   hasMinutes?: boolean;
   hasAssists?: boolean;
