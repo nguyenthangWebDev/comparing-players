@@ -60,6 +60,7 @@ const tryPairs = [
 ];
 const recs = records(players);
 const recent = recentContributions(players, logs, 6);
+const tabs = [stars.length > 0 && 'talent', 'pairs', honourLists.length > 0 && 'awards', 'records', recent.length > 0 && 'recent'].filter(Boolean) as string[];
 const teamLabel = (team: string, type: string) => (type === 'national' ? tr.country(team) : team);
 const shortSeason = (s: string) => (s.includes('-') ? `${s.slice(0, 4)}–${s.slice(7, 9)}` : s);
 const hasDemo = players.some((p) => p.dataSource.type === 'demo');
@@ -110,10 +111,18 @@ const lastUpdate = players.map((p) => p.dataSource.updatedAt).sort().at(-1);
     </article>
   </section>
 
-  <!-- Ngôi sao trẻ · Cặp nên thử -->
+  <!-- Các khối khám phá gom thành tab (theo bản thiết kế): tài năng trẻ · cặp nên thử · danh hiệu · kỷ lục · gần đây -->
+  <section class="tile home-tabs" aria-label={t('home.explore')}>
+    <div class="seg home-tablist" role="tablist" aria-label={t('home.explore')}>
+      {tabs.map((k, i) => (
+        <button type="button" role="tab" id={`tab-${k}`} aria-controls={`panel-${k}`} aria-selected={i === 0} tabindex={i === 0 ? 0 : -1} data-tab={k}>{t(`home.tab.${k}`)}</button>
+      ))}
+    </div>
+
+  <div role="tabpanel" id="panel-talent" aria-labelledby="tab-talent" data-panel="talent" class="home-panel">
   <section class="bento bento-12" data-flip>
     {stars.length > 0 && (
-      <article class="tile tile-md col gap-md span-7 num" aria-labelledby="h-rising">
+      <article class="tile tile-md col gap-md span-12 num" aria-labelledby="h-rising">
         <div class="row between gap-sm">
           <h3 id="h-rising" class="t-hl-sm">{t('home.rising')}</h3>
           <span class="t-label-sm muted">{t('home.rising.note', { n: 23 })}</span>
@@ -143,7 +152,12 @@ const lastUpdate = players.map((p) => p.dataSource.updatedAt).sort().at(-1);
       </article>
     )}
 
-    <article class={`tile tile-md col gap-md ${stars.length ? 'span-5' : 'span-12'}`} aria-labelledby="h-try">
+  </section>
+  </div>
+
+  <div role="tabpanel" id="panel-pairs" aria-labelledby="tab-pairs" data-panel="pairs" class="home-panel" hidden>
+  <section class="bento bento-12" data-flip>
+    <article class="tile tile-md col gap-md span-12" aria-labelledby="h-try">
       <div class="row between">
         <h3 id="h-try" class="t-hl-sm">{t('home.try')}</h3>
         <a class="t-label-sm muted link-more" href={localeHref(lang, '/compare/')}>{t('home.try.any')} →</a>
@@ -163,6 +177,9 @@ const lastUpdate = players.map((p) => p.dataSource.updatedAt).sort().at(-1);
   </section>
 
   <!-- Nhiều danh hiệu nhất -->
+  </div>
+
+  <div role="tabpanel" id="panel-awards" aria-labelledby="tab-awards" data-panel="awards" class="home-panel" hidden>
   {honourLists.length > 0 && (
     <section class="tile tile-md col gap-md num" aria-labelledby="h-decorated" data-flip>
       <h3 id="h-decorated" class="t-hl-sm">{t('home.decorated')}</h3>
@@ -191,7 +208,9 @@ const lastUpdate = players.map((p) => p.dataSource.updatedAt).sort().at(-1);
     </section>
   )}
 
-  <!-- Kỷ lục -->
+  </div>
+
+  <div role="tabpanel" id="panel-records" aria-labelledby="tab-records" data-panel="records" class="home-panel" hidden>
   <section class="tile col gap-md num" aria-labelledby="h-records" data-flip>
     <div class="row between">
       <h3 id="h-records" class="t-hl-sm">{t('home.records')}</h3>
@@ -214,6 +233,9 @@ const lastUpdate = players.map((p) => p.dataSource.updatedAt).sort().at(-1);
     </div>
   </section>
 
+  </div>
+
+  <div role="tabpanel" id="panel-recent" aria-labelledby="tab-recent" data-panel="recent" class="home-panel" hidden>
   {recent.length > 0 && (
     <section class="tile tile-md col gap-md" aria-labelledby="h-recent">
       <div class="row between">
@@ -235,6 +257,8 @@ const lastUpdate = players.map((p) => p.dataSource.updatedAt).sort().at(-1);
       </ul>
     </section>
   )}
+  </div>
+  </section>
 
   {wiki.length > 0 && (
     <p class="t-body-sm muted source-note">
@@ -242,4 +266,35 @@ const lastUpdate = players.map((p) => p.dataSource.updatedAt).sort().at(-1);
       <a href={localeHref(lang, '/about/')}>{t('home.source.more')}</a>
     </p>
   )}
+
+  <script>
+    // Tab khám phá: chuột, chạm và phím mũi tên/Home/End
+    const list = document.querySelector<HTMLElement>('.home-tablist');
+    if (list) {
+      const tabs = [...list.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+      const show = (tab: HTMLButtonElement, focus = false) => {
+        for (const t of tabs) {
+          const on = t === tab;
+          t.setAttribute('aria-selected', String(on));
+          t.tabIndex = on ? 0 : -1;
+          const panel = document.getElementById(t.getAttribute('aria-controls')!);
+          if (panel) panel.hidden = !on;
+        }
+        if (focus) tab.focus();
+      };
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => show(t));
+        t.addEventListener('keydown', (e) => {
+          const k = (e as KeyboardEvent).key;
+          const next = k === 'ArrowRight' ? i + 1 : k === 'ArrowLeft' ? i - 1 : k === 'Home' ? 0 : k === 'End' ? tabs.length - 1 : -1;
+          if (next < 0) return;
+          e.preventDefault();
+          show(tabs[(next + tabs.length) % tabs.length], true);
+        });
+      });
+      // Chỉ hiện panel của tab đang chọn ban đầu; panel không có tab (rỗng) bị ẩn
+      const first = tabs[0];
+      if (first) show(first);
+    }
+  </script>
 </Base>

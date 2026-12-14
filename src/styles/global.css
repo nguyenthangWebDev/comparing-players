@@ -658,3 +658,23 @@ a.pill:hover, button.pill:hover { border-color: var(--muted); }
   .quick-head { display: grid; gap: 1px; text-align: center; }
   .quick-n { font-size: clamp(16px, 5vw, 24px); }
 }
+
+/* Bộ lọc thu gọn */
+.filters-wrap { display: grid; gap: var(--s-sm); }
+.presets { display: flex; gap: 6px; flex-wrap: wrap; }
+.presets button { min-height: 44px; padding: 0 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--text); font-weight: 650; font-size: 13px; cursor: pointer; }
+.presets button[aria-pressed='true'] { background: var(--primary); color: var(--on-primary); border-color: transparent; }
+.filter-panel { display: grid; gap: var(--s-md); padding: var(--s-md) var(--s-lg); }
+.filter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--s-md); align-items: end; }
+.check-row { justify-content: space-between; min-height: 44px; font-size: 14px; gap: 10px; }
+.check-row input { width: 20px; height: 20px; }
+.chips-applied { display: flex; gap: 6px; flex-wrap: wrap; }
+.chips-applied .pill { min-height: 44px; }
+@media (max-width: 559px) { .presets button { padding: 0 10px; } .filter-panel { padding: var(--s-md); } }
+
+/* Tab khám phá ở trang chủ */
+.home-tabs { display: grid; gap: var(--s-md); }
+.home-tablist { display: flex; flex-wrap: wrap; justify-self: start; max-width: 100%; border-radius: 16px; }
+.home-tablist button { min-height: 44px; }
+.home-panel[hidden] { display: none; }
+.home-panel > .tile, .home-panel > section { box-shadow: none; }

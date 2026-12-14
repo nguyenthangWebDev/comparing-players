@@ -51,6 +51,9 @@ function ChangePlayer({ side, label, players, current, lang, onPick, onClose }: 
   );
 }
 
+/** Giải nào hợp với phạm vi nào (CLB không có giải quốc tế; đội tuyển chỉ có giải quốc tế). */
+const allowedComp = (scope: Scope, c: CompetitionPreset) =>
+  scope === 'club' ? c !== 'intl_tournament' : scope === 'national' ? c === 'all' || c === 'intl_tournament' : true;
 const SCOPES: Scope[] = ['all', 'club', 'national'];
 const PRESETS: CompetitionPreset[] = ['all', 'league', 'continental', 'cups', 'intl_tournament'];
 const GROUPS = ['volume', 'efficiency', 'advanced'] as const;
@@ -63,6 +66,7 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
   const [swapped, setSwapped] = useState(false);
   const [copied, setCopied] = useState(false);
   const [editing, setEditing] = useState<'a' | 'b' | null>(null);
+  const [filtersOpen, setFiltersOpen] = useState(false);
 
   // Đọc trạng thái từ URL sau khi hydrate (HTML tĩnh luôn là góc nhìn mặc định → tốt cho SEO).
   useEffect(() => {
@@ -89,6 +93,12 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
 
   const [left, right] = swapped ? [b, a] : [a, b];
   const ageLimit = sameAgeLimit(left, right, now);
+  const activeChips: { key: string; text: string; clear: Partial<StatsFilter> }[] = [];
+  if (filter.scope !== DEFAULT_FILTER.scope) activeChips.push({ key: 'scope', text: t(`filter.scope.${filter.scope}`), clear: { scope: 'all', competition: 'all' } });
+  if (filter.competition !== DEFAULT_FILTER.competition) activeChips.push({ key: 'comp', text: t(`filter.comp.${filter.competition}`), clear: { competition: 'all' } });
+  if (filter.maxAge !== null) activeChips.push({ key: 'age', text: `${t('filter.sameAge')} · ${t('unit.age', { n: filter.maxAge })}`, clear: { maxAge: null } });
+  if (filter.includeFriendlies !== DEFAULT_FILTER.includeFriendlies) activeChips.push({ key: 'fr', text: t(filter.includeFriendlies ? 'filter.friendlies' : 'filter.noFriendlies'), clear: { includeFriendlies: DEFAULT_FILTER.includeFriendlies } });
+  if (filter.includeReserves) activeChips.push({ key: 'res', text: t('filter.reserves'), clear: { includeReserves: false } });
 
   const leftRows = filterRows(left, filter);
   const rightRows = filterRows(right, filter);
@@ -254,45 +264,79 @@ export default function CompareView({ a, b, nowIso, lang, players, onPick }: Pro
         ))}
       </nav>
 
-      {/* 2) Bộ lọc */}
-      <section class="tile filters" aria-label={t('filter.group')}>
-        <div class="row wrap-row gap-md">
-          <div class="seg" role="group" aria-label={t('filter.scope')}>
-            {SCOPES.map((s) => (
-              <button type="button" key={s} aria-pressed={filter.scope === s} onClick={() => update({ scope: s, competition: 'all' })}>
-                {t(`filter.scope.${s}`)}
+      {/* 2) Bộ lọc: hàng nhanh + bảng thu gọn + các bộ lọc đang áp dụng */}
+      <section class="filters-wrap" aria-label={t('filter.group')}>
+        <div class="row wrap-row between gap-sm">
+          <div class="presets" role="group" aria-label={t('filter.presets')}>
+            <button type="button" aria-pressed={filter.maxAge === null} onClick={() => update({ maxAge: null })}>{t('filter.career')}</button>
+            <button type="button" aria-pressed={filter.maxAge !== null} title={t('filter.sameAge.hint', { age: ageLimit })}
+              onClick={() => update({ maxAge: filter.maxAge === null ? ageLimit : null })}>{t('filter.sameAge')}</button>
+            {(['club', 'national'] as const).map((sc) => (
+              <button type="button" key={sc} aria-pressed={filter.scope === sc} onClick={() => update({ scope: filter.scope === sc ? 'all' : sc, competition: 'all' })}>
+                {t(`filter.scope.${sc}`)}
               </button>
             ))}
           </div>
-          <label>
-            <span class="sr-only">{t('filter.competition')}</span>
-            <select class="select" value={filter.competition} onChange={(e) => update({ competition: (e.target as HTMLSelectElement).value as CompetitionPreset })}>
-              {PRESETS.map((c) => <option key={c} value={c}>{t(`filter.comp.${c}`)}</option>)}
-            </select>
-          </label>
-          <button
-            type="button" class="pill pill-muted" aria-pressed={filter.maxAge !== null}
-            title={t('filter.sameAge.hint', { age: ageLimit })}
-            onClick={() => update({ maxAge: filter.maxAge === null ? ageLimit : null })}
-          >{t('filter.sameAge')} (≤ {ageLimit})</button>
-          <label class="check">
-            <input type="checkbox" checked={filter.includeFriendlies} onChange={(e) => update({ includeFriendlies: (e.target as HTMLInputElement).checked })} />
-            {t('filter.friendlies')}
-          </label>
+          <div class="row gap-xs">
+            <button type="button" class="pill" aria-expanded={filtersOpen} aria-controls="filter-panel" onClick={() => setFiltersOpen(!filtersOpen)}>
+              {t('filter.group')}{activeChips.length > 0 && <span class="seg-n"> ({activeChips.length})</span>} {filtersOpen ? '▴' : '▾'}
+            </button>
+            <button
+              type="button" class="pill"
+              onClick={async () => {
+                try { await navigator.clipboard.writeText(location.href); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch {}
+              }}
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+              {t('share.copy')}
+            </button>
+          </div>
         </div>
-        <div class="row gap-xs">
-          <button type="button" class="pill pill-muted" onClick={() => update(DEFAULT_FILTER)}>{t('filter.reset')}</button>
-          <button
-            type="button" class="pill"
-            onClick={async () => {
-              try { await navigator.clipboard.writeText(location.href); setCopied(true); setTimeout(() => setCopied(false), 1500); } catch {}
-            }}
-          >
-            <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
-            {copied ? t('share.copied') : t('share.copy')}
-          </button>
-        </div>
-        {filter.maxAge !== null && <p class="t-body-sm muted hint">{t('filter.sameAge.hint', { age: filter.maxAge })}</p>}
+        <span role="status" class="sr-only">{copied ? t('share.copied') : ''}</span>
+        {copied && <p class="t-label-sm c-a" aria-hidden="true">{t('share.copied')}</p>}
+
+        {filtersOpen && (
+          <div id="filter-panel" class="tile filter-panel">
+            <div class="filter-grid">
+              <div class="col gap-xs">
+                <span class="t-label-sm muted">{t('filter.scope')}</span>
+                <div class="seg" role="group" aria-label={t('filter.scope')}>
+                  {SCOPES.map((sc) => (
+                    <button type="button" key={sc} aria-pressed={filter.scope === sc} onClick={() => update({ scope: sc, competition: 'all' })}>{t(`filter.scope.${sc}`)}</button>
+                  ))}
+                </div>
+              </div>
+              <label class="col gap-xs">
+                <span class="t-label-sm muted">{t('filter.competition')}</span>
+                <select class="select" value={filter.competition} onChange={(e) => update({ competition: (e.target as HTMLSelectElement).value as CompetitionPreset })}>
+                  {PRESETS.filter((c) => allowedComp(filter.scope, c)).map((c) => <option key={c} value={c}>{t(`filter.comp.${c}`)}</option>)}
+                </select>
+              </label>
+              <label class="check check-row">
+                <span>{t('filter.friendlies')}</span>
+                <input type="checkbox" checked={filter.includeFriendlies} onChange={(e) => update({ includeFriendlies: (e.target as HTMLInputElement).checked })} />
+              </label>
+              <label class="check check-row">
+                <span>{t('filter.reserves')}</span>
+                <input type="checkbox" checked={filter.includeReserves} onChange={(e) => update({ includeReserves: (e.target as HTMLInputElement).checked })} />
+              </label>
+            </div>
+            <div class="row between gap-sm">
+              <button type="button" class="pill pill-muted" onClick={() => update(DEFAULT_FILTER)} disabled={activeChips.length === 0}>{t('filter.reset')}</button>
+              <button type="button" class="pill" onClick={() => setFiltersOpen(false)}>{t('filter.done')}</button>
+            </div>
+          </div>
+        )}
+
+        {activeChips.length > 0 && (
+          <div class="chips-applied" role="group" aria-label={t('filter.applied')}>
+            {activeChips.map((c) => (
+              <button type="button" key={c.key} class="pill pill-sm" aria-label={t('filter.remove', { name: c.text })} onClick={() => update(c.clear)}>
+                {c.text} <span aria-hidden="true">×</span>
+              </button>
+            ))}
+          </div>
+        )}
       </section>
 
       {/* 3) Tổng quan */}
