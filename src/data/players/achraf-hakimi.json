@@ -25,7 +25,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Achraf_Hakimi",
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-12"
   },
   "seasons": [
     {
@@ -198,11 +198,7 @@
       "competitionType": "league",
       "competition": "Ligue 1",
       "apps": 28,
-      "goals": 5,
-      "starts": 27,
-      "minutes": 2055,
-      "assists": 3,
-      "penaltyGoals": 0
+      "goals": 5
     },
     {
       "season": "2022-2023",
@@ -211,11 +207,7 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 2,
-      "goals": 0,
-      "starts": 2,
-      "minutes": 121,
-      "assists": 0,
-      "penaltyGoals": 0
+      "goals": 0
     },
     {
       "season": "2022-2023",
@@ -224,11 +216,7 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 8,
-      "goals": 0,
-      "starts": 8,
-      "minutes": 587,
-      "assists": 2,
-      "penaltyGoals": 0
+      "goals": 0
     },
     {
       "season": "2022-2023",
@@ -246,11 +234,7 @@
       "competitionType": "league",
       "competition": "Ligue 1",
       "apps": 25,
-      "goals": 4,
-      "starts": 20,
-      "minutes": 1931,
-      "assists": 5,
-      "penaltyGoals": 0
+      "goals": 4
     },
     {
       "season": "2023-2024",
@@ -259,11 +243,7 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 3,
-      "goals": 0,
-      "starts": 3,
-      "minutes": 270,
-      "assists": 1,
-      "penaltyGoals": 0
+      "goals": 0
     },
     {
       "season": "2023-2024",
@@ -272,11 +252,7 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 11,
-      "goals": 1,
-      "starts": 11,
-      "minutes": 983,
-      "assists": 1,
-      "penaltyGoals": 0
+      "goals": 1
     },
     {
       "season": "2023-2024",
@@ -303,11 +279,7 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 5,
-      "goals": 1,
-      "starts": 4,
-      "minutes": 287,
-      "assists": 1,
-      "penaltyGoals": 0
+      "goals": 1
     },
     {
       "season": "2024-2025",
@@ -316,11 +288,7 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 17,
-      "goals": 4,
-      "starts": 17,
-      "minutes": 1541,
-      "assists": 5,
-      "penaltyGoals": 0
+      "goals": 4
     },
     {
       "season": "2024-2025",
@@ -364,7 +332,7 @@
       "teamType": "club",
       "competitionType": "league",
       "competition": "Ligue 1",
-      "apps": 10,
+      "apps": 11,
       "goals": 3
     },
     {

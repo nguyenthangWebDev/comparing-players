@@ -24,7 +24,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Nick_Woltemade",
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-14"
   },
   "seasons": [
     {
@@ -224,8 +224,8 @@
       "teamType": "club",
       "competitionType": "league",
       "competition": "Serie A",
-      "apps": 12,
-      "goals": 3
+      "apps": 13,
+      "goals": 4
     },
     {
       "season": "2026-2027",

@@ -25,7 +25,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-13"
   },
   "seasons": [
     {
@@ -325,11 +325,7 @@
       "competitionType": "league",
       "competition": "Ligue 1",
       "apps": 34,
-      "goals": 29,
-      "starts": 32,
-      "minutes": 2822,
-      "assists": 5,
-      "penaltyGoals": 3
+      "goals": 29
     },
     {
       "season": "2022-2023",
@@ -338,11 +334,7 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 1,
-      "goals": 5,
-      "starts": 1,
-      "minutes": 90,
-      "assists": 1,
-      "penaltyGoals": 0
+      "goals": 5
     },
     {
       "season": "2022-2023",
@@ -351,11 +343,7 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 8,
-      "goals": 7,
-      "starts": 7,
-      "minutes": 652,
-      "assists": 3,
-      "penaltyGoals": 1
+      "goals": 7
     },
     {
       "season": "2023-2024",
@@ -364,11 +352,7 @@
       "competitionType": "league",
       "competition": "Ligue 1",
       "apps": 29,
-      "goals": 27,
-      "starts": 24,
-      "minutes": 2159,
-      "assists": 7,
-      "penaltyGoals": 6
+      "goals": 27
     },
     {
       "season": "2023-2024",
@@ -377,11 +361,7 @@
       "competitionType": "domestic_cup",
       "competition": "National cup",
       "apps": 6,
-      "goals": 8,
-      "starts": 6,
-      "minutes": 540,
-      "assists": 3,
-      "penaltyGoals": 1
+      "goals": 8
     },
     {
       "season": "2023-2024",
@@ -390,11 +370,7 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 12,
-      "goals": 8,
-      "starts": 12,
-      "minutes": 1080,
-      "assists": 0,
-      "penaltyGoals": 2
+      "goals": 8
     },
     {
       "season": "2023-2024",
@@ -412,11 +388,7 @@
       "competitionType": "league",
       "competition": "La Liga",
       "apps": 34,
-      "goals": 31,
-      "starts": 34,
-      "minutes": 2917,
-      "assists": 3,
-      "penaltyGoals": 7
+      "goals": 31
     },
     {
       "season": "2024-2025",
@@ -434,11 +406,7 @@
       "competitionType": "continental",
       "competition": "Continental",
       "apps": 14,
-      "goals": 7,
-      "starts": 13,
-      "minutes": 1134,
-      "assists": 1,
-      "penaltyGoals": 0
+      "goals": 7
     },
     {
       "season": "2024-2025",
@@ -491,8 +459,8 @@
       "teamType": "club",
       "competitionType": "league",
       "competition": "La Liga",
-      "apps": 16,
-      "goals": 14
+      "apps": 17,
+      "goals": 15
     },
     {
       "season": "2026-2027",
