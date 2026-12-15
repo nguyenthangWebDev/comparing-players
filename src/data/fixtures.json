@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T00:47:11.285Z",
+ "updatedAt": "2026-12-15T03:10:05.536Z",
  "source": "football-data",
  "fixtures": [
   {
@@ -368,7 +368,7 @@
    "date": "2026-12-14T17:30:00Z",
    "league": "Serie A",
    "round": "Regular Season - 15",
-   "status": "FT",
+   "status": "NS",
    "home": {
     "name": "Atalanta BC",
     "logo": "https://crests.football-data.org/102.png"
@@ -376,10 +376,6 @@
    "away": {
     "name": "Genoa CFC",
     "logo": "https://crests.football-data.org/107.png"
-   },
-   "goals": {
-    "home": 3,
-    "away": 0
    }
   },
   {
@@ -387,7 +383,7 @@
    "date": "2026-12-14T19:45:00Z",
    "league": "Serie A",
    "round": "Regular Season - 15",
-   "status": "FT",
+   "status": "NS",
    "home": {
     "name": "Juventus FC",
     "logo": "https://crests.football-data.org/109.png"
@@ -395,10 +391,6 @@
    "away": {
     "name": "AC Monza",
     "logo": "https://crests.football-data.org/5911.png"
-   },
-   "goals": {
-    "home": 1,
-    "away": 2
    }
   },
   {
@@ -406,7 +398,7 @@
    "date": "2026-12-14T20:00:00Z",
    "league": "Premier League",
    "round": "Regular Season - 15",
-   "status": "FT",
+   "status": "NS",
    "home": {
     "name": "Hull City AFC",
     "logo": "https://crests.football-data.org/322.png"
@@ -414,10 +406,6 @@
    "away": {
     "name": "Tottenham Hotspur FC",
     "logo": "https://crests.football-data.org/73.png"
-   },
-   "goals": {
-    "home": 2,
-    "away": 0
    }
   },
   {
