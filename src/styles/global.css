@@ -919,3 +919,82 @@ section[aria-labelledby='players-heading'] .c-live { color: var(--muted); letter
   .fx-sc { min-width: 40px; font-size: 18px; }
   .fx-arrow { display: none; }
 }
+
+/* Lịch: thanh ngày dính khi cuộn, ngày active theo vị trí cuộn */
+.fx-head { border-bottom: 0; padding-bottom: 0; }
+.fx-bar { position: sticky; top: var(--fx-top, 0px); z-index: 25; padding: 8px var(--s-lg) 10px; border-bottom: 1px solid var(--border); background: var(--surface); }
+.fx-side { top: calc(var(--fx-top, 0px) + 16px); max-height: calc(100vh - var(--fx-top, 0px) - 32px); }
+.fx-group { scroll-margin-top: 140px; }
+
+/* Lịch: đầu trang giải kiểu mockup (biểu tượng lớn, cờ + quốc gia, chip mùa) và dải ngày gạch chân */
+.fx-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px var(--s-lg); padding: var(--s-xl) var(--s-lg) var(--s-md);
+  background: linear-gradient(120deg, hsl(var(--h, 220) 45% 20% / .85), var(--surface) 70%); }
+:root[data-theme='light'] .fx-head { background: linear-gradient(120deg, hsl(var(--h, 220) 60% 90%), var(--surface) 70%); }
+.fx-emblem { width: 72px; height: 72px; display: grid; place-items: center; }
+.fx-emblem img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 4px 10px rgb(0 0 0 / .35)); }
+.fx-emblem-fb { border-radius: 50%; background: hsl(var(--h, 220) 45% 24%); border: 1px solid color-mix(in srgb, hsl(var(--h, 220) 60% 60%) 45%, transparent); font: 800 22px/1 var(--font-head); color: #fff; }
+.fx-hmeta { min-width: 0; display: grid; gap: 8px; }
+.fx-sub { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin: 0; color: var(--muted); font-weight: 600; }
+.fx-flag { width: 20px; height: 20px; border-radius: 50%; object-fit: cover; }
+.fx-season { padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px; background: color-mix(in srgb, var(--surface) 70%, transparent); font-size: 13px; color: var(--text); }
+.fx-hside { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+.fx-strip { -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
+.fx-day { position: relative; background: transparent !important; color: var(--muted); }
+.fx-day::after { content: ''; position: absolute; left: 18%; right: 18%; bottom: 0; height: 2px; border-radius: 2px; background: transparent; }
+.fx-day[aria-pressed="true"] { color: var(--text); font-weight: 800; }
+.fx-day[aria-pressed="true"]::after { background: var(--primary); }
+.fx-day[aria-pressed="true"] .fx-dot[data-on] { background: var(--primary); }
+.fx-calbtn { background: var(--surface-2); color: var(--primary); border: 1px solid var(--border); }
+@media (max-width: 800px) {
+  .fx-head { grid-template-columns: auto minmax(0, 1fr); padding-top: var(--s-lg); }
+  .fx-emblem { width: 56px; height: 56px; }
+  .fx-hside { grid-column: 1 / -1; justify-content: flex-start; }
+}
+
+/* Lịch: nút Live (lọc các trận đang diễn ra) */
+.fx-livebtn { flex: none; display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-2); color: var(--muted); font: 700 13px/1 var(--font-body); cursor: pointer; }
+.fx-livebtn i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); }
+.fx-livebtn b { min-width: 18px; padding: 2px 5px; border-radius: 999px; background: var(--live); color: #04140d; font-size: 11px; text-align: center; }
+.fx-livebtn[data-on] { color: var(--text); }
+.fx-livebtn[data-on] i { background: var(--live); box-shadow: 0 0 0 0 color-mix(in srgb, var(--live) 60%, transparent); animation: fx-pulse 1.6s ease-out infinite; }
+.fx-livebtn[aria-pressed="true"] { border-color: var(--live); background: color-mix(in srgb, var(--live) 16%, var(--surface-2)); color: var(--text); }
+@keyframes fx-pulse { 70% { box-shadow: 0 0 0 7px transparent; } }
+@media (prefers-reduced-motion: reduce) { .fx-livebtn[data-on] i { animation: none; } }
+
+/* Lịch: tab Lịch đấu / Bảng xếp hạng và bảng xếp hạng */
+.fx-tabs { display: flex; gap: 4px; padding: 8px var(--s-lg) 0; border-bottom: 1px solid var(--border); background: var(--surface); }
+.fx-tab { min-height: 44px; padding: 0 16px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--muted); font: 700 14px/1 var(--font-body); cursor: pointer; }
+.fx-tab:hover { color: var(--text); }
+.fx-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--primary); }
+.st { padding: 0 0 var(--s-md); }
+.st-scroll { overflow-x: auto; }
+.st-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.st-table th, .st-table td { padding: 10px 8px; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--border); }
+.st-table thead th { background: var(--surface); color: var(--muted); font-size: 12px; font-weight: 700; }
+.st-table tbody tr:hover { background: var(--surface-2); }
+.st-table .st-team { text-align: left; width: 100%; }
+.st-team { font-weight: 700; }
+.st-team > span:not(.st-logo), .st-team > img + span { margin-left: 10px; }
+.st-team { display: table-cell; }
+.st-team img, .st-team .st-logo { display: inline-block; vertical-align: middle; width: 24px; height: 24px; border-radius: 50%; object-fit: contain; font-size: 9px; line-height: 24px; text-align: center; }
+.st-team > span { vertical-align: middle; }
+.st-pos { position: relative; width: 44px; padding-left: 14px !important; color: var(--muted); font-weight: 700; }
+.st-zbar { position: absolute; left: 0; top: 6px; bottom: 6px; width: 4px; border-radius: 0 4px 4px 0; background: transparent; }
+.st-cl .st-zbar { background: #4ea1ff; } .st-el .st-zbar { background: #ffb44a; } .st-rel .st-zbar { background: #ff6b6b; }
+.st-pts { font-size: 15px; }
+.st-formh { text-align: center; }
+.st-form { display: inline-flex; gap: 3px; }
+.st-f { width: 20px; height: 20px; display: grid; place-items: center; border-radius: 50%; font: 800 10px/1 var(--font-body); font-style: normal; color: #06120d; }
+.st-f-W { background: var(--live); } .st-f-D { background: #9aa8bd; } .st-f-L { background: #ff6b6b; }
+.st-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: var(--s-md) var(--s-lg) 0; list-style: none; color: var(--muted); font-size: 13px; }
+.st-legend li { display: inline-flex; align-items: center; gap: 8px; }
+.st-z { width: 10px; height: 10px; border-radius: 3px; }
+.st-z-cl { background: #4ea1ff; } .st-z-el { background: #ffb44a; } .st-z-rel { background: #ff6b6b; }
+@media (max-width: 640px) {
+  .st-opt { display: none; }
+  .st-table th, .st-table td { padding: 10px 6px; }
+  .st-pos { width: 36px; }
+}
+
+.fx-group + .fx-group { margin-top: var(--sp-6, 1.5rem); }
+.fx-group-h { margin: 0 0 var(--sp-2, .5rem); }

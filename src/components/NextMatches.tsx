@@ -48,7 +48,7 @@ export default function NextMatches({ who, lang }: { who: [Who, Who]; lang: Lang
       </div>
       {file && (
         <p class="t-label-sm muted next-foot">
-          {t('next.source')}: <a href={sourceInfo(file.source).url} rel="noopener">{sourceInfo(file.source).name}</a>
+          {t('next.source')}: {file.source === 'manual' ? t('data.manual') : <a href={sourceInfo(file.source).url} rel="noopener">{sourceInfo(file.source).name}</a>}
           {file.source === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(file.updatedAt) })}`}
         </p>
       )}
