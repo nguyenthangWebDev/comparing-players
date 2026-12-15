@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T04:42:32.169Z",
+ "updatedAt": "2026-12-15T06:03:55.148Z",
  "source": "football-data",
  "tables": {
   "Premier League": {
@@ -19,7 +19,7 @@
      "ga": 12,
      "gd": 13,
      "points": 34,
-     "form": ""
+     "form": "DDDDW"
     },
     {
      "pos": 2,
@@ -35,7 +35,7 @@
      "ga": 20,
      "gd": 10,
      "points": 28,
-     "form": ""
+     "form": "DDWDD"
     },
     {
      "pos": 3,
@@ -51,7 +51,7 @@
      "ga": 11,
      "gd": 17,
      "points": 27,
-     "form": ""
+     "form": "LLDDW"
     },
     {
      "pos": 4,
@@ -67,7 +67,7 @@
      "ga": 15,
      "gd": 6,
      "points": 26,
-     "form": ""
+     "form": "WDWLD"
     },
     {
      "pos": 5,
@@ -83,7 +83,7 @@
      "ga": 13,
      "gd": 15,
      "points": 25,
-     "form": ""
+     "form": "WWDDW"
     },
     {
      "pos": 6,
@@ -99,7 +99,7 @@
      "ga": 14,
      "gd": 7,
      "points": 24,
-     "form": ""
+     "form": "WWDWW"
     },
     {
      "pos": 7,
@@ -115,7 +115,7 @@
      "ga": 12,
      "gd": 7,
      "points": 24,
-     "form": ""
+     "form": "WWLWD"
     },
     {
      "pos": 8,
@@ -131,7 +131,7 @@
      "ga": 27,
      "gd": 3,
      "points": 23,
-     "form": ""
+     "form": "LLWWD"
     },
     {
      "pos": 9,
@@ -147,7 +147,7 @@
      "ga": 23,
      "gd": 4,
      "points": 22,
-     "form": ""
+     "form": "DDWDW"
     },
     {
      "pos": 10,
@@ -163,7 +163,7 @@
      "ga": 20,
      "gd": 1,
      "points": 22,
-     "form": ""
+     "form": "DWWLW"
     },
     {
      "pos": 11,
@@ -179,7 +179,7 @@
      "ga": 21,
      "gd": 0,
      "points": 22,
-     "form": ""
+     "form": "WWDLL"
     },
     {
      "pos": 12,
@@ -195,7 +195,7 @@
      "ga": 15,
      "gd": 1,
      "points": 20,
-     "form": ""
+     "form": "WWDDL"
     },
     {
      "pos": 13,
@@ -211,7 +211,7 @@
      "ga": 21,
      "gd": -4,
      "points": 18,
-     "form": ""
+     "form": "LDLDL"
     },
     {
      "pos": 14,
@@ -227,7 +227,7 @@
      "ga": 20,
      "gd": -5,
      "points": 15,
-     "form": ""
+     "form": "LWDDD"
     },
     {
      "pos": 15,
@@ -243,7 +243,7 @@
      "ga": 33,
      "gd": -17,
      "points": 15,
-     "form": ""
+     "form": "WLWLL"
     },
     {
      "pos": 16,
@@ -259,7 +259,7 @@
      "ga": 20,
      "gd": -5,
      "points": 13,
-     "form": ""
+     "form": "DLDDL"
     },
     {
      "pos": 17,
@@ -275,7 +275,7 @@
      "ga": 23,
      "gd": -11,
      "points": 13,
-     "form": ""
+     "form": "DLLWD"
     },
     {
      "pos": 18,
@@ -291,7 +291,7 @@
      "ga": 31,
      "gd": -13,
      "points": 12,
-     "form": ""
+     "form": "LDLLL"
     },
     {
      "pos": 19,
@@ -307,7 +307,7 @@
      "ga": 32,
      "gd": -13,
      "points": 11,
-     "form": ""
+     "form": "LLLWL"
     },
     {
      "pos": 20,
@@ -323,7 +323,7 @@
      "ga": 36,
      "gd": -16,
      "points": 11,
-     "form": ""
+     "form": "LLLDW"
     }
    ]
   },
@@ -344,7 +344,7 @@
      "ga": 18,
      "gd": 50,
      "points": 48,
-     "form": ""
+     "form": "WWWWW"
     },
     {
      "pos": 2,
@@ -360,7 +360,7 @@
      "ga": 14,
      "gd": 30,
      "points": 40,
-     "form": ""
+     "form": "WLWDW"
     },
     {
      "pos": 3,
@@ -376,7 +376,7 @@
      "ga": 22,
      "gd": 15,
      "points": 35,
-     "form": ""
+     "form": "WWLLD"
     },
     {
      "pos": 4,
@@ -392,7 +392,7 @@
      "ga": 23,
      "gd": 5,
      "points": 31,
-     "form": ""
+     "form": "WDLWD"
     },
     {
      "pos": 5,
@@ -408,7 +408,7 @@
      "ga": 23,
      "gd": 5,
      "points": 26,
-     "form": ""
+     "form": "DDWWD"
     },
     {
      "pos": 6,
@@ -424,7 +424,7 @@
      "ga": 34,
      "gd": -6,
      "points": 25,
-     "form": ""
+     "form": "LLLLW"
     },
     {
      "pos": 7,
@@ -440,7 +440,7 @@
      "ga": 17,
      "gd": 9,
      "points": 24,
-     "form": ""
+     "form": "LWDWD"
     },
     {
      "pos": 8,
@@ -456,7 +456,7 @@
      "ga": 20,
      "gd": 6,
      "points": 24,
-     "form": ""
+     "form": "WLWWW"
     },
     {
      "pos": 9,
@@ -472,7 +472,7 @@
      "ga": 24,
      "gd": 1,
      "points": 21,
-     "form": ""
+     "form": "DWWDD"
     },
     {
      "pos": 10,
@@ -488,7 +488,7 @@
      "ga": 36,
      "gd": -11,
      "points": 21,
-     "form": ""
+     "form": "WWWLD"
     },
     {
      "pos": 11,
@@ -504,7 +504,7 @@
      "ga": 24,
      "gd": -4,
      "points": 19,
-     "form": ""
+     "form": "DLLWD"
     },
     {
      "pos": 12,
@@ -520,7 +520,7 @@
      "ga": 29,
      "gd": -13,
      "points": 19,
-     "form": ""
+     "form": "DWDWL"
     },
     {
      "pos": 13,
@@ -536,7 +536,7 @@
      "ga": 17,
      "gd": 0,
      "points": 18,
-     "form": ""
+     "form": "DWDDD"
     },
     {
      "pos": 14,
@@ -552,7 +552,7 @@
      "ga": 30,
      "gd": -12,
      "points": 18,
-     "form": ""
+     "form": "LWWLL"
     },
     {
      "pos": 15,
@@ -568,7 +568,7 @@
      "ga": 23,
      "gd": -8,
      "points": 17,
-     "form": ""
+     "form": "LWDWD"
     },
     {
      "pos": 16,
@@ -584,7 +584,7 @@
      "ga": 19,
      "gd": -5,
      "points": 14,
-     "form": ""
+     "form": "DLLLD"
     },
     {
      "pos": 17,
@@ -600,7 +600,7 @@
      "ga": 30,
      "gd": -8,
      "points": 13,
-     "form": ""
+     "form": "DDLLD"
     },
     {
      "pos": 18,
@@ -616,7 +616,7 @@
      "ga": 26,
      "gd": -18,
      "points": 13,
-     "form": ""
+     "form": "LLDLL"
     },
     {
      "pos": 19,
@@ -632,7 +632,7 @@
      "ga": 26,
      "gd": -9,
      "points": 12,
-     "form": ""
+     "form": "LDLLD"
     },
     {
      "pos": 20,
@@ -648,7 +648,7 @@
      "ga": 40,
      "gd": -27,
      "points": 5,
-     "form": ""
+     "form": "LLLLL"
     }
    ]
   },
@@ -669,7 +669,7 @@
      "ga": 13,
      "gd": 21,
      "points": 39,
-     "form": ""
+     "form": "DWWDW"
     },
     {
      "pos": 2,
@@ -685,7 +685,7 @@
      "ga": 24,
      "gd": 19,
      "points": 34,
-     "form": ""
+     "form": "WDWDD"
     },
     {
      "pos": 3,
@@ -701,7 +701,7 @@
      "ga": 15,
      "gd": 16,
      "points": 34,
-     "form": ""
+     "form": "WWWWD"
     },
     {
      "pos": 4,
@@ -717,7 +717,7 @@
      "ga": 14,
      "gd": 27,
      "points": 33,
-     "form": ""
+     "form": "WWWLL"
     },
     {
      "pos": 5,
@@ -733,7 +733,7 @@
      "ga": 13,
      "gd": 12,
      "points": 32,
-     "form": ""
+     "form": "LWWLW"
     },
     {
      "pos": 6,
@@ -749,7 +749,7 @@
      "ga": 26,
      "gd": 9,
      "points": 27,
-     "form": ""
+     "form": "LLWDW"
     },
     {
      "pos": 7,
@@ -781,7 +781,7 @@
      "ga": 17,
      "gd": 2,
      "points": 22,
-     "form": ""
+     "form": "WDDWL"
     },
     {
      "pos": 9,
@@ -813,7 +813,7 @@
      "ga": 16,
      "gd": 4,
      "points": 20,
-     "form": ""
+     "form": "DWDLD"
     },
     {
      "pos": 11,
@@ -845,7 +845,7 @@
      "ga": 21,
      "gd": -10,
      "points": 17,
-     "form": ""
+     "form": "WLLLD"
     },
     {
      "pos": 13,
@@ -861,7 +861,7 @@
      "ga": 25,
      "gd": -4,
      "points": 16,
-     "form": ""
+     "form": "DLLDD"
     },
     {
      "pos": 14,
@@ -893,7 +893,7 @@
      "ga": 28,
      "gd": -14,
      "points": 13,
-     "form": ""
+     "form": "DLLWL"
     },
     {
      "pos": 16,
@@ -909,7 +909,7 @@
      "ga": 31,
      "gd": -11,
      "points": 12,
-     "form": ""
+     "form": "DLLWL"
     },
     {
      "pos": 17,
@@ -925,7 +925,7 @@
      "ga": 33,
      "gd": -15,
      "points": 12,
-     "form": ""
+     "form": "LLDLW"
     },
     {
      "pos": 18,
@@ -941,7 +941,7 @@
      "ga": 26,
      "gd": -15,
      "points": 11,
-     "form": ""
+     "form": "LLLLW"
     },
     {
      "pos": 19,
@@ -957,7 +957,7 @@
      "ga": 26,
      "gd": -16,
      "points": 11,
-     "form": ""
+     "form": "WLDWD"
     },
     {
      "pos": 20,
@@ -973,7 +973,7 @@
      "ga": 33,
      "gd": -17,
      "points": 9,
-     "form": ""
+     "form": "LDWLL"
     }
    ]
   },
@@ -994,7 +994,7 @@
      "ga": 11,
      "gd": 12,
      "points": 30,
-     "form": ""
+     "form": "WWLWW"
     },
     {
      "pos": 2,
@@ -1010,7 +1010,7 @@
      "ga": 19,
      "gd": 13,
      "points": 28,
-     "form": ""
+     "form": "WWWWW"
     },
     {
      "pos": 3,
@@ -1026,7 +1026,7 @@
      "ga": 14,
      "gd": 14,
      "points": 27,
-     "form": ""
+     "form": "WWDDW"
     },
     {
      "pos": 4,
@@ -1042,7 +1042,7 @@
      "ga": 13,
      "gd": 19,
      "points": 26,
-     "form": ""
+     "form": "WDDWL"
     },
     {
      "pos": 5,
@@ -1058,7 +1058,7 @@
      "ga": 23,
      "gd": 13,
      "points": 22,
-     "form": ""
+     "form": "WWDLL"
     },
     {
      "pos": 6,
@@ -1074,7 +1074,7 @@
      "ga": 25,
      "gd": -3,
      "points": 20,
-     "form": ""
+     "form": "DWDWD"
     },
     {
      "pos": 7,
@@ -1090,7 +1090,7 @@
      "ga": 23,
      "gd": 2,
      "points": 19,
-     "form": ""
+     "form": "LWDLL"
     },
     {
      "pos": 8,
@@ -1106,7 +1106,7 @@
      "ga": 27,
      "gd": -1,
      "points": 19,
-     "form": ""
+     "form": "LLLWW"
     },
     {
      "pos": 9,
@@ -1122,7 +1122,7 @@
      "ga": 25,
      "gd": 6,
      "points": 18,
-     "form": ""
+     "form": "LWWWL"
     },
     {
      "pos": 10,
@@ -1138,7 +1138,7 @@
      "ga": 23,
      "gd": -2,
      "points": 17,
-     "form": ""
+     "form": "WDDLW"
     },
     {
      "pos": 11,
@@ -1154,7 +1154,7 @@
      "ga": 18,
      "gd": 2,
      "points": 16,
-     "form": ""
+     "form": "LDWLW"
     },
     {
      "pos": 12,
@@ -1170,7 +1170,7 @@
      "ga": 28,
      "gd": -3,
      "points": 16,
-     "form": ""
+     "form": "LLWWL"
     },
     {
      "pos": 13,
@@ -1186,7 +1186,7 @@
      "ga": 24,
      "gd": -4,
      "points": 16,
-     "form": ""
+     "form": "WLLDW"
     },
     {
      "pos": 14,
@@ -1202,7 +1202,7 @@
      "ga": 28,
      "gd": -15,
      "points": 16,
-     "form": ""
+     "form": "WLDWL"
     },
     {
      "pos": 15,
@@ -1218,7 +1218,7 @@
      "ga": 21,
      "gd": -4,
      "points": 13,
-     "form": ""
+     "form": "DLWLL"
     },
     {
      "pos": 16,
@@ -1234,7 +1234,7 @@
      "ga": 21,
      "gd": -12,
      "points": 10,
-     "form": ""
+     "form": "LDLLW"
     },
     {
      "pos": 17,
@@ -1250,7 +1250,7 @@
      "ga": 32,
      "gd": -21,
      "points": 7,
-     "form": ""
+     "form": "LLLLL"
     },
     {
      "pos": 18,
@@ -1266,7 +1266,7 @@
      "ga": 34,
      "gd": -16,
      "points": 6,
-     "form": ""
+     "form": "LLDLD"
     }
    ]
   },
@@ -1287,7 +1287,7 @@
      "ga": 12,
      "gd": 19,
      "points": 35,
-     "form": ""
+     "form": "WWWWW"
     },
     {
      "pos": 2,
@@ -1303,7 +1303,7 @@
      "ga": 18,
      "gd": 11,
      "points": 27,
-     "form": ""
+     "form": "WLWWW"
     },
     {
      "pos": 3,
@@ -1319,7 +1319,7 @@
      "ga": 13,
      "gd": 8,
      "points": 24,
-     "form": ""
+     "form": "WWLDL"
     },
     {
      "pos": 4,
@@ -1335,7 +1335,7 @@
      "ga": 15,
      "gd": 5,
      "points": 23,
-     "form": ""
+     "form": "LWLWL"
     },
     {
      "pos": 5,
@@ -1351,7 +1351,7 @@
      "ga": 18,
      "gd": 3,
      "points": 23,
-     "form": ""
+     "form": "DDWWL"
     },
     {
      "pos": 6,
@@ -1367,7 +1367,7 @@
      "ga": 30,
      "gd": 2,
      "points": 23,
-     "form": ""
+     "form": "LDLWW"
     },
     {
      "pos": 7,
@@ -1383,7 +1383,7 @@
      "ga": 13,
      "gd": 3,
      "points": 22,
-     "form": ""
+     "form": "WLLDL"
     },
     {
      "pos": 8,
@@ -1399,7 +1399,7 @@
      "ga": 11,
      "gd": 3,
      "points": 22,
-     "form": ""
+     "form": "WDLWW"
     },
     {
      "pos": 9,
@@ -1415,7 +1415,7 @@
      "ga": 17,
      "gd": 6,
      "points": 21,
-     "form": ""
+     "form": "WWWLL"
     },
     {
      "pos": 10,
@@ -1431,7 +1431,7 @@
      "ga": 20,
      "gd": 5,
      "points": 20,
-     "form": ""
+     "form": "LDWLW"
     },
     {
      "pos": 11,
@@ -1447,7 +1447,7 @@
      "ga": 19,
      "gd": 3,
      "points": 20,
-     "form": ""
+     "form": "WLWLL"
     },
     {
      "pos": 12,
@@ -1463,7 +1463,7 @@
      "ga": 20,
      "gd": 0,
      "points": 18,
-     "form": ""
+     "form": "WDWLD"
     },
     {
      "pos": 13,
@@ -1479,7 +1479,7 @@
      "ga": 24,
      "gd": -7,
      "points": 15,
-     "form": ""
+     "form": "DWWDL"
     },
     {
      "pos": 14,
@@ -1495,7 +1495,7 @@
      "ga": 24,
      "gd": -11,
      "points": 14,
-     "form": ""
+     "form": "LWLLW"
     },
     {
      "pos": 15,
@@ -1511,7 +1511,7 @@
      "ga": 27,
      "gd": -6,
      "points": 13,
-     "form": ""
+     "form": "LLWLL"
     },
     {
      "pos": 16,
@@ -1527,7 +1527,7 @@
      "ga": 29,
      "gd": -13,
      "points": 13,
-     "form": ""
+     "form": "LDLDD"
     },
     {
      "pos": 17,
@@ -1543,7 +1543,7 @@
      "ga": 30,
      "gd": -17,
      "points": 11,
-     "form": ""
+     "form": "LLLLW"
     },
     {
      "pos": 18,
@@ -1559,7 +1559,7 @@
      "ga": 28,
      "gd": -14,
      "points": 8,
-     "form": ""
+     "form": "LLLWW"
     }
    ]
   },
@@ -1580,7 +1580,7 @@
      "ga": 10,
      "gd": 12,
      "points": 18,
-     "form": ""
+     "form": "WWWWW"
     },
     {
      "pos": 2,
@@ -1596,7 +1596,7 @@
      "ga": 8,
      "gd": 12,
      "points": 15,
-     "form": ""
+     "form": "WLWWW"
     },
     {
      "pos": 3,
@@ -1612,7 +1612,7 @@
      "ga": 8,
      "gd": 15,
      "points": 14,
-     "form": ""
+     "form": "WWWDD"
     },
     {
      "pos": 4,
@@ -1628,7 +1628,7 @@
      "ga": 6,
      "gd": 14,
      "points": 13,
-     "form": ""
+     "form": "LWWWD"
     },
     {
      "pos": 5,
@@ -1644,7 +1644,7 @@
      "ga": 6,
      "gd": 4,
      "points": 13,
-     "form": ""
+     "form": "WWLWD"
     },
     {
      "pos": 6,
@@ -1660,7 +1660,7 @@
      "ga": 7,
      "gd": 3,
      "points": 13,
-     "form": ""
+     "form": "LWWDW"
     },
     {
      "pos": 7,
@@ -1676,7 +1676,7 @@
      "ga": 12,
      "gd": 6,
      "points": 12,
-     "form": ""
+     "form": "WWLWL"
     },
     {
      "pos": 8,
@@ -1692,7 +1692,7 @@
      "ga": 6,
      "gd": 4,
      "points": 11,
-     "form": ""
+     "form": "WLWDD"
     },
     {
      "pos": 9,
@@ -1708,7 +1708,7 @@
      "ga": 8,
      "gd": 3,
      "points": 11,
-     "form": ""
+     "form": "WDWDL"
     },
     {
      "pos": 10,
@@ -1724,7 +1724,7 @@
      "ga": 8,
      "gd": 5,
      "points": 10,
-     "form": ""
+     "form": "WWLLD"
     },
     {
      "pos": 11,
@@ -1740,7 +1740,7 @@
      "ga": 11,
      "gd": 4,
      "points": 10,
-     "form": ""
+     "form": "LWWDL"
     },
     {
      "pos": 12,
@@ -1756,7 +1756,7 @@
      "ga": 12,
      "gd": 0,
      "points": 10,
-     "form": ""
+     "form": "LWWWD"
     },
     {
      "pos": 13,
@@ -1772,7 +1772,7 @@
      "ga": 8,
      "gd": 3,
      "points": 9,
-     "form": ""
+     "form": "LWWWL"
     },
     {
      "pos": 14,
@@ -1788,7 +1788,7 @@
      "ga": 8,
      "gd": 1,
      "points": 9,
-     "form": ""
+     "form": "LLWWW"
     },
     {
      "pos": 15,
@@ -1804,7 +1804,7 @@
      "ga": 12,
      "gd": 0,
      "points": 9,
-     "form": ""
+     "form": "WWWLL"
     },
     {
      "pos": 16,
@@ -1820,7 +1820,7 @@
      "ga": 16,
      "gd": -3,
      "points": 9,
-     "form": ""
+     "form": "WLLWW"
     },
     {
      "pos": 17,
@@ -1836,7 +1836,7 @@
      "ga": 13,
      "gd": -4,
      "points": 9,
-     "form": ""
+     "form": "LDWWD"
     },
     {
      "pos": 18,
@@ -1852,7 +1852,7 @@
      "ga": 12,
      "gd": 4,
      "points": 8,
-     "form": ""
+     "form": "DDWLL"
     },
     {
      "pos": 19,
@@ -1868,7 +1868,7 @@
      "ga": 6,
      "gd": 1,
      "points": 8,
-     "form": ""
+     "form": "WDLWD"
     },
     {
      "pos": 20,
@@ -1884,7 +1884,7 @@
      "ga": 11,
      "gd": 0,
      "points": 8,
-     "form": ""
+     "form": "LLWDD"
     },
     {
      "pos": 21,
@@ -1900,7 +1900,7 @@
      "ga": 5,
      "gd": 2,
      "points": 7,
-     "form": ""
+     "form": "WLLLW"
     },
     {
      "pos": 22,
@@ -1916,7 +1916,7 @@
      "ga": 12,
      "gd": 0,
      "points": 7,
-     "form": ""
+     "form": "LWWLD"
     },
     {
      "pos": 23,
@@ -1932,7 +1932,7 @@
      "ga": 7,
      "gd": 0,
      "points": 7,
-     "form": ""
+     "form": "WDLLL"
     },
     {
      "pos": 24,
@@ -1948,7 +1948,7 @@
      "ga": 14,
      "gd": -2,
      "points": 7,
-     "form": ""
+     "form": "DLWLW"
     },
     {
      "pos": 25,
@@ -1964,7 +1964,7 @@
      "ga": 14,
      "gd": -4,
      "points": 7,
-     "form": ""
+     "form": "LWLDW"
     },
     {
      "pos": 26,
@@ -1980,7 +1980,7 @@
      "ga": 13,
      "gd": -4,
      "points": 7,
-     "form": ""
+     "form": "WLLWD"
     },
     {
      "pos": 27,
@@ -1996,7 +1996,7 @@
      "ga": 11,
      "gd": -4,
      "points": 7,
-     "form": ""
+     "form": "LLDWW"
     },
     {
      "pos": 28,
@@ -2012,7 +2012,7 @@
      "ga": 13,
      "gd": -8,
      "points": 7,
-     "form": ""
+     "form": "WLDWL"
     },
     {
      "pos": 29,
@@ -2028,7 +2028,7 @@
      "ga": 10,
      "gd": 2,
      "points": 6,
-     "form": ""
+     "form": "LWLDD"
     },
     {
      "pos": 30,
@@ -2044,7 +2044,7 @@
      "ga": 19,
      "gd": -10,
      "points": 6,
-     "form": ""
+     "form": "LLLLW"
     },
     {
      "pos": 31,
@@ -2060,7 +2060,7 @@
      "ga": 10,
      "gd": -5,
      "points": 5,
-     "form": ""
+     "form": "LWLLD"
     },
     {
      "pos": 32,
@@ -2076,7 +2076,7 @@
      "ga": 13,
      "gd": -3,
      "points": 4,
-     "form": ""
+     "form": "LDLLW"
     },
     {
      "pos": 33,
@@ -2092,7 +2092,7 @@
      "ga": 15,
      "gd": -7,
      "points": 4,
-     "form": ""
+     "form": "LLLLD"
     },
     {
      "pos": 34,
@@ -2108,7 +2108,7 @@
      "ga": 15,
      "gd": -9,
      "points": 3,
-     "form": ""
+     "form": "WLLLL"
     },
     {
      "pos": 35,
@@ -2124,7 +2124,7 @@
      "ga": 18,
      "gd": -11,
      "points": 3,
-     "form": ""
+     "form": "WLLLL"
     },
     {
      "pos": 36,
@@ -2140,7 +2140,7 @@
      "ga": 22,
      "gd": -21,
      "points": 0,
-     "form": ""
+     "form": "LLLLL"
     }
    ]
   },
@@ -2550,7 +2550,7 @@
      "ga": 18,
      "gd": 36,
      "points": 38,
-     "form": ""
+     "form": "WWWWW"
     },
     {
      "pos": 2,
@@ -2566,7 +2566,7 @@
      "ga": 17,
      "gd": 25,
      "points": 35,
-     "form": ""
+     "form": "DWDWW"
     },
     {
      "pos": 3,
@@ -2582,7 +2582,7 @@
      "ga": 19,
      "gd": 15,
      "points": 33,
-     "form": ""
+     "form": "WWWWW"
     },
     {
      "pos": 4,
@@ -2598,7 +2598,7 @@
      "ga": 16,
      "gd": 19,
      "points": 30,
-     "form": ""
+     "form": "WDWWL"
     },
     {
      "pos": 5,
@@ -2614,7 +2614,7 @@
      "ga": 21,
      "gd": 10,
      "points": 27,
-     "form": ""
+     "form": "WWDLL"
     },
     {
      "pos": 6,
@@ -2630,7 +2630,7 @@
      "ga": 28,
      "gd": 16,
      "points": 26,
-     "form": ""
+     "form": "LLDLL"
     },
     {
      "pos": 7,
@@ -2646,7 +2646,7 @@
      "ga": 23,
      "gd": -1,
      "points": 24,
-     "form": ""
+     "form": "DWLDL"
     },
     {
      "pos": 8,
@@ -2662,7 +2662,7 @@
      "ga": 38,
      "gd": 0,
      "points": 20,
-     "form": ""
+     "form": "LLDDW"
     },
     {
      "pos": 9,
@@ -2678,7 +2678,7 @@
      "ga": 26,
      "gd": -1,
      "points": 20,
-     "form": ""
+     "form": "WLLWW"
     },
     {
      "pos": 10,
@@ -2694,7 +2694,7 @@
      "ga": 31,
      "gd": -9,
      "points": 20,
-     "form": ""
+     "form": "LLWWW"
     },
     {
      "pos": 11,
@@ -2710,7 +2710,7 @@
      "ga": 37,
      "gd": -10,
      "points": 20,
-     "form": ""
+     "form": "WLLWL"
     },
     {
      "pos": 12,
@@ -2726,7 +2726,7 @@
      "ga": 35,
      "gd": -3,
      "points": 19,
-     "form": ""
+     "form": "LWDLL"
     },
     {
      "pos": 13,
@@ -2742,7 +2742,7 @@
      "ga": 44,
      "gd": -16,
      "points": 18,
-     "form": ""
+     "form": "LLWLW"
     },
     {
      "pos": 14,
@@ -2758,7 +2758,7 @@
      "ga": 28,
      "gd": -11,
      "points": 17,
-     "form": ""
+     "form": "DWDDL"
     },
     {
      "pos": 15,
@@ -2774,7 +2774,7 @@
      "ga": 39,
      "gd": -15,
      "points": 13,
-     "form": ""
+     "form": "WLLDL"
     },
     {
      "pos": 16,
@@ -2790,7 +2790,7 @@
      "ga": 34,
      "gd": -13,
      "points": 11,
-     "form": ""
+     "form": "DLLDL"
     },
     {
      "pos": 17,
@@ -2806,7 +2806,7 @@
      "ga": 32,
      "gd": -13,
      "points": 10,
-     "form": ""
+     "form": "LWLLD"
     },
     {
      "pos": 18,
@@ -2822,7 +2822,7 @@
      "ga": 43,
      "gd": -29,
      "points": 8,
-     "form": ""
+     "form": "DLDWD"
     }
    ]
   },
@@ -2843,7 +2843,7 @@
      "ga": 9,
      "gd": 25,
      "points": 40,
-     "form": ""
+     "form": "WWWDW"
     },
     {
      "pos": 2,
@@ -2875,7 +2875,7 @@
      "ga": 15,
      "gd": 16,
      "points": 30,
-     "form": ""
+     "form": "WWLWW"
     },
     {
      "pos": 4,
@@ -2891,7 +2891,7 @@
      "ga": 12,
      "gd": 8,
      "points": 25,
-     "form": ""
+     "form": "WLWDL"
     },
     {
      "pos": 5,
@@ -2907,7 +2907,7 @@
      "ga": 12,
      "gd": 4,
      "points": 22,
-     "form": ""
+     "form": "WLDLD"
     },
     {
      "pos": 6,
@@ -2939,7 +2939,7 @@
      "ga": 14,
      "gd": 0,
      "points": 21,
-     "form": ""
+     "form": "DWWLL"
     },
     {
      "pos": 8,
@@ -2955,7 +2955,7 @@
      "ga": 19,
      "gd": -1,
      "points": 21,
-     "form": ""
+     "form": "WLLLD"
     },
     {
      "pos": 9,
@@ -2971,7 +2971,7 @@
      "ga": 20,
      "gd": 1,
      "points": 18,
-     "form": ""
+     "form": "LDWWL"
     },
     {
      "pos": 10,
@@ -2987,7 +2987,7 @@
      "ga": 21,
      "gd": -1,
      "points": 17,
-     "form": ""
+     "form": "LWLWD"
     },
     {
      "pos": 11,
@@ -3003,7 +3003,7 @@
      "ga": 24,
      "gd": -10,
      "points": 16,
-     "form": ""
+     "form": "LWWLW"
     },
     {
      "pos": 12,
@@ -3019,7 +3019,7 @@
      "ga": 26,
      "gd": -9,
      "points": 15,
-     "form": ""
+     "form": "WLLLD"
     },
     {
      "pos": 13,
@@ -3035,7 +3035,7 @@
      "ga": 14,
      "gd": 0,
      "points": 14,
-     "form": ""
+     "form": "DLDDW"
     },
     {
      "pos": 14,
@@ -3051,7 +3051,7 @@
      "ga": 26,
      "gd": -5,
      "points": 14,
-     "form": ""
+     "form": "LLDWL"
     },
     {
      "pos": 15,
@@ -3067,7 +3067,7 @@
      "ga": 27,
      "gd": -14,
      "points": 12,
-     "form": ""
+     "form": "LLDDW"
     },
     {
      "pos": 16,
@@ -3083,7 +3083,7 @@
      "ga": 24,
      "gd": -15,
      "points": 10,
-     "form": ""
+     "form": "LDDDL"
     },
     {
      "pos": 17,
@@ -3099,7 +3099,7 @@
      "ga": 28,
      "gd": -15,
      "points": 8,
-     "form": ""
+     "form": "LLLLL"
     },
     {
      "pos": 18,
@@ -3115,7 +3115,7 @@
      "ga": 23,
      "gd": -15,
      "points": 6,
-     "form": ""
+     "form": "LLLDW"
     }
    ]
   },
@@ -3136,7 +3136,7 @@
      "ga": 33,
      "gd": 43,
      "points": 82,
-     "form": ""
+     "form": "WWDDD"
     },
     {
      "pos": 2,
@@ -3152,7 +3152,7 @@
      "ga": 30,
      "gd": 35,
      "points": 75,
-     "form": ""
+     "form": "WLDLD"
     },
     {
      "pos": 3,
@@ -3168,7 +3168,7 @@
      "ga": 52,
      "gd": 11,
      "points": 72,
-     "form": ""
+     "form": "WWWWW"
     },
     {
      "pos": 4,
@@ -3184,7 +3184,7 @@
      "ga": 45,
      "gd": 13,
      "points": 63,
-     "form": ""
+     "form": "WWWLL"
     },
     {
      "pos": 5,
@@ -3200,7 +3200,7 @@
      "ga": 48,
      "gd": 6,
      "points": 60,
-     "form": ""
+     "form": "LDLWW"
     },
     {
      "pos": 6,
@@ -3216,7 +3216,7 @@
      "ga": 51,
      "gd": 6,
      "points": 58,
-     "form": ""
+     "form": "LLWLD"
     },
     {
      "pos": 7,
@@ -3232,7 +3232,7 @@
      "ga": 53,
      "gd": 5,
      "points": 56,
-     "form": ""
+     "form": "LWLWW"
     },
     {
      "pos": 8,
@@ -3248,7 +3248,7 @@
      "ga": 43,
      "gd": 5,
      "points": 53,
-     "form": ""
+     "form": "WLWLW"
     },
     {
      "pos": 9,
@@ -3264,7 +3264,7 @@
      "ga": 52,
      "gd": 0,
      "points": 53,
-     "form": ""
+     "form": "WWLWW"
     },
     {
      "pos": 10,
@@ -3280,7 +3280,7 @@
      "ga": 45,
      "gd": 1,
      "points": 52,
-     "form": ""
+     "form": "LDDLL"
     },
     {
      "pos": 11,
@@ -3296,7 +3296,7 @@
      "ga": 43,
      "gd": 1,
      "points": 49,
-     "form": ""
+     "form": "DLDWD"
     },
     {
      "pos": 12,
@@ -3312,7 +3312,7 @@
      "ga": 44,
      "gd": 3,
      "points": 47,
-     "form": ""
+     "form": "DWDWW"
     },
     {
      "pos": 13,
@@ -3328,7 +3328,7 @@
      "ga": 55,
      "gd": -11,
      "points": 47,
-     "form": ""
+     "form": "LLWDD"
     },
     {
      "pos": 14,
@@ -3344,7 +3344,7 @@
      "ga": 60,
      "gd": -16,
      "points": 44,
-     "form": ""
+     "form": "LWWLL"
     },
     {
      "pos": 15,
@@ -3360,7 +3360,7 @@
      "ga": 50,
      "gd": -8,
      "points": 44,
-     "form": ""
+     "form": "WDLWL"
     },
     {
      "pos": 16,
@@ -3376,7 +3376,7 @@
      "ga": 50,
      "gd": -8,
      "points": 44,
-     "form": ""
+     "form": "LDWLW"
     },
     {
      "pos": 17,
@@ -3392,7 +3392,7 @@
      "ga": 64,
      "gd": -16,
      "points": 43,
-     "form": ""
+     "form": "WLDLL"
     },
     {
      "pos": 18,
@@ -3408,7 +3408,7 @@
      "ga": 52,
      "gd": -8,
      "points": 41,
-     "form": ""
+     "form": "WLLWL"
     },
     {
      "pos": 19,
@@ -3424,7 +3424,7 @@
      "ga": 67,
      "gd": -25,
      "points": 32,
-     "form": ""
+     "form": "LWLLL"
     },
     {
      "pos": 20,
@@ -3440,7 +3440,7 @@
      "ga": 74,
      "gd": -37,
      "points": 25,
-     "form": ""
+     "form": "LLLWD"
     }
    ]
   },

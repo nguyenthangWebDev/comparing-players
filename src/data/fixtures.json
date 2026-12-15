@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T04:42:32.167Z",
+ "updatedAt": "2026-12-15T06:03:55.147Z",
  "source": "football-data",
  "fixtures": [
   {
@@ -694,7 +694,7 @@
    "date": "2026-12-14T17:30:00Z",
    "league": "Serie A",
    "round": "Regular Season - 15",
-   "status": "NS",
+   "status": "FT",
    "home": {
     "name": "Atalanta BC",
     "logo": "https://crests.football-data.org/102.png"
@@ -702,6 +702,10 @@
    "away": {
     "name": "Genoa CFC",
     "logo": "https://crests.football-data.org/107.png"
+   },
+   "goals": {
+    "home": 3,
+    "away": 0
    }
   },
   {
@@ -709,7 +713,7 @@
    "date": "2026-12-14T19:45:00Z",
    "league": "Serie A",
    "round": "Regular Season - 15",
-   "status": "NS",
+   "status": "FT",
    "home": {
     "name": "Juventus FC",
     "logo": "https://crests.football-data.org/109.png"
@@ -717,6 +721,10 @@
    "away": {
     "name": "AC Monza",
     "logo": "https://crests.football-data.org/5911.png"
+   },
+   "goals": {
+    "home": 1,
+    "away": 2
    }
   },
   {
@@ -762,7 +770,7 @@
    "date": "2026-12-14T20:15:00Z",
    "league": "Primeira Liga",
    "round": "Regular Season - 14",
-   "status": "NS",
+   "status": "FT",
    "home": {
     "name": "Sport Lisboa e Benfica",
     "logo": "https://crests.football-data.org/1903.png"
@@ -770,6 +778,10 @@
    "away": {
     "name": "Sporting Clube de Braga",
     "logo": "https://crests.football-data.org/5613.png"
+   },
+   "goals": {
+    "home": 3,
+    "away": 2
    }
   },
   {
