@@ -1,0 +1,31 @@
+{
+ "$comment": "Logo/cúp giải từ Wikimedia Commons, chỉ ảnh giấy phép tự do (lấy qua API Wikipedia, pilicense=free). Logo là nhãn hiệu của chủ sở hữu; chỉ dùng để nhận diện giải. Giải football-data.org dùng emblem của API.",
+ "UEFA Europa League": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/UEFA_Europa_League_logo_%282024_version%29.svg/250px-UEFA_Europa_League_logo_%282024_version%29.svg.png",
+  "file": "UEFA Europa League logo (2024 version).svg",
+  "license": "Public domain",
+  "author": "UEFA",
+  "page": "https://commons.wikimedia.org/wiki/File:UEFA_Europa_League_logo_(2024_version).svg"
+ },
+ "UEFA Conference League": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/UEFA_Conference_League_full_logo_%282024_version%29.svg/250px-UEFA_Conference_League_full_logo_%282024_version%29.svg.png",
+  "file": "UEFA Conference League full logo (2024 version).svg",
+  "license": "Public domain",
+  "author": "UEFA",
+  "page": "https://commons.wikimedia.org/wiki/File:UEFA_Conference_League_full_logo_(2024_version).svg"
+ },
+ "Vietnamese National Cup": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Vietnamese_National_Cup_logotype.svg/250px-Vietnamese_National_Cup_logotype.svg.png",
+  "file": "Vietnamese National Cup logotype.svg",
+  "license": "Public domain",
+  "author": "Studio DUY @ Vietnam Professional Football",
+  "page": "https://commons.wikimedia.org/wiki/File:Vietnamese_National_Cup_logotype.svg"
+ },
+ "FIFA U17 World Cup": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Trophy_U17.png/250px-Trophy_U17.png",
+  "file": "Trophy U17.png",
+  "license": "CC BY-SA 4.0",
+  "author": "Cementeɾo",
+  "page": "https://commons.wikimedia.org/wiki/File:Trophy_U17.png"
+ }
+}
