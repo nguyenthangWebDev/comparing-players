@@ -32,7 +32,7 @@ if (mf?.fixtures.length) {
 if (ms && Object.keys(ms.tables).length) {
   const cur = read<StandingsFile>('src/data/standings.json');
   const base = cur && cur.source !== 'demo' ? cur : null;
-  const out: StandingsFile = { updatedAt: new Date().toISOString(), source: base?.source ?? 'manual', tables: { ...(base?.tables ?? {}), ...ms.tables } };
+  const out: StandingsFile = { updatedAt: new Date().toISOString(), source: base?.source ?? 'manual', tables: { ...(base?.tables ?? {}), ...Object.fromEntries(Object.entries(ms.tables).map(([k, v]) => [k, { ...v, source: 'manual' as const }])) } };
   writeFileSync('src/data/standings.json', JSON.stringify(out, null, 1) + '\n');
   console.log(`standings.json: ${Object.keys(out.tables).length} giải.`);
 }

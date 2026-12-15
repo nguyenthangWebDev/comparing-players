@@ -16,7 +16,7 @@ export interface StandingRow {
   /** 5 trận gần nhất, cũ → mới: "WDLWW"; có thể rỗng. */
   form: string;
 }
-export interface StandingTable { season?: string; rows: StandingRow[] }
+export interface StandingTable { season?: string; /** 'manual' khi bảng này nhập tay/crawler (khác nguồn chung của file) */ source?: 'manual'; rows: StandingRow[] }
 export interface StandingsFile {
   updatedAt: string;
   source: 'demo' | 'football-data' | 'manual';

@@ -55,13 +55,18 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
     fetch(url).then((r) => (r.ok ? (r.json() as Promise<StandingsFile>) : null)).catch(() => null).then(setStandings);
   }, []);
   const table = league ? standings?.tables[league] ?? null : null;
-  useEffect(() => { if (!table) setView('matches'); }, [table]);
+  useEffect(() => {
+    // Đổi giải: mở tab Lịch đấu; giải chỉ có bảng xếp hạng (chưa có trận nào) thì mở thẳng tab bảng
+    if (table && file && !file.fixtures.some((f) => f.league === league)) setView('table');
+    else setView('matches');
+  }, [table, league, file]);
 
   const all = file?.fixtures ?? [];
   const leagues = useMemo(() => {
-    const ls = [...new Set(all.map((f) => f.league))].sort((a, b) => a.localeCompare(b));
+    // Giải có lịch hoặc có bảng xếp hạng (giải chỉ có bảng vẫn được chọn)
+    const ls = [...new Set([...all.map((f) => f.league), ...Object.keys(standings?.tables ?? {})])].sort((a, b) => a.localeCompare(b));
     return [...ls.filter((l) => favs.includes(l)), ...ls.filter((l) => !favs.includes(l))]; // yêu thích lên đầu
-  }, [all, favs]);
+  }, [all, favs, standings]);
   const shown = useMemo(() => all.filter((f) => !league || f.league === league), [all, league]);
   const byDay = useMemo(() => {
     const m = new Map<string, Fixture[]>();
@@ -193,8 +198,8 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
           <>
             <StandingsTable league={league} table={table} lang={lang} />
             <p class="t-label-sm muted fx-foot">
-              {t('tbl.source')}: {standings!.source === 'manual' ? t('data.manual') : <a href={sourceInfo(standings!.source).url} rel="noopener">{sourceInfo(standings!.source).name}</a>}
-              {standings!.source === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(standings!.updatedAt) })}`}
+              {t('tbl.source')}: {(table.source ?? standings!.source) === 'manual' ? t('data.manual') : <a href={sourceInfo(standings!.source).url} rel="noopener">{sourceInfo(standings!.source).name}</a>}
+              {(table.source ?? standings!.source) === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(standings!.updatedAt) })}`}
             </p>
           </>
         ) : (
@@ -260,6 +265,7 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
           <p class="t-label-sm muted fx-foot">
             {t('next.source')}: {file.source === 'manual' ? t('data.manual') : <a href={sourceInfo(file.source).url} rel="noopener">{sourceInfo(file.source).name}</a>}
             {file.source === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(file.updatedAt) })}`}
+            {file.source !== 'manual' && file.fixtures.some((f) => f.id < 0) ? ` · ${t('data.manualSome')}` : ''}
           </p>
         )}
           </>

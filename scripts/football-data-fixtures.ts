@@ -59,6 +59,10 @@ if (ok === 0) { console.log('Không giải nào lấy được: giữ nguyên l�
 const fixtures = mergeFixtures(api, manual);
 const file: FixtureFile = { updatedAt: new Date().toISOString(), source: 'football-data', fixtures, competitions };
 writeFileSync('src/data/fixtures.json', JSON.stringify(file, null, 1) + '\n');
+// Bảng nhập tay được giữ lại và thắng bảng cùng giải từ API (để lượt cập nhật tự động không xóa mất dữ liệu nhập tay)
+let manualTables: StandingsFile['tables'] = {};
+try { manualTables = (JSON.parse(readFileSync('src/data/standings-manual.json', 'utf8')) as { tables?: StandingsFile['tables'] }).tables ?? {}; } catch { /* không có file */ }
+for (const [k, v] of Object.entries(manualTables)) tables[k] = { ...v, source: 'manual' };
 if (Object.keys(tables).length) {
   const sf: StandingsFile = { updatedAt: new Date().toISOString(), source: 'football-data', tables };
   writeFileSync('src/data/standings.json', JSON.stringify(sf, null, 1) + '\n');

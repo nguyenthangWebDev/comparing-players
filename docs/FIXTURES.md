@@ -31,3 +31,8 @@ với trận từ API thì bản nhập tay thắng. Cần gõ lại sau mỗi v
 - `npm run fixtures:fd` lấy thêm `/competitions/{mã}/standings` cho từng giải (thêm 1 request/giải, nên chạy lâu hơn: khoảng 2–3 phút với 10 giải).
   Lỗi một giải chỉ bỏ qua bảng của giải đó. Vùng đi cúp/xuống hạng cấu hình trong `src/lib/standings.ts` (`ZONES`) cho 5 giải lớn.
 - Hiện file là dữ liệu minh họa (`scripts/demo-standings.mjs`) cho tới khi workflow chạy với khóa thật; **chưa chạy với API thật**.
+
+## Dữ liệu nhập tay và lượt cập nhật tự động
+`npm run fixtures:fd` luôn gộp lại `fixtures-manual.json` (bản nhập tay thắng) và `standings-manual.json` (bảng nhập tay thay bảng cùng giải,
+đánh dấu `source: "manual"`), nên lượt cập nhật tự động hằng ngày không xóa dữ liệu nhập tay. Giải chỉ có bảng xếp hạng (chưa có trận) vẫn hiện
+ở cột trái và mở thẳng tab bảng. Đặc tả dữ liệu: `docs/DATA-REQUEST.md`.

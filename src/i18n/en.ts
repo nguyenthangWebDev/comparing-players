@@ -235,6 +235,7 @@ export const en: Dict = {
   'fix.asia': 'Asia',
   'fix.world': 'World',
   'data.manual': 'Entered manually',
+  'data.manualSome': 'partly entered manually',
   'next.title': "Next match",
   'next.none': "No fixture scheduled",
   'next.retired': "Retired — no fixtures",

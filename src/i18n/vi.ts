@@ -233,6 +233,7 @@ export const vi = {
   'fix.asia': 'Châu Á',
   'fix.world': 'Thế giới',
   'data.manual': 'Nhập tay',
+  'data.manualSome': 'một phần nhập tay',
   'next.title': "Trận kế tiếp",
   'next.none': "Chưa có lịch thi đấu",
   'next.retired': "Đã giải nghệ — không có lịch thi đấu",
