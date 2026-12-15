@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { nextFixture, phaseOf, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
+import { crestHue, nextFixture, phaseOf, rebaseDemo, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
 import { useTranslations, type Lang } from '../i18n';
 import { RELATIVE_LINKS } from '../lib/paths';
 
@@ -9,7 +9,7 @@ interface Who { name: string; team: string; side: 'a' | 'b' }
 let cache: Promise<FixtureFile | null> | null = null;
 const fixturesUrl = () =>
   RELATIVE_LINKS ? new URL('data/fixtures.json', document.baseURI).toString() : '/data/fixtures.json';
-const load = () => (cache ??= fetch(fixturesUrl()).then((r) => (r.ok ? (r.json() as Promise<FixtureFile>) : null)).catch(() => null));
+const load = () => (cache ??= fetch(fixturesUrl()).then((r) => (r.ok ? (r.json() as Promise<FixtureFile>).then((f) => rebaseDemo(f, new Date())) : null)).catch(() => null));
 
 /**
  * Dải "Trận kế tiếp" của hai cầu thủ đang so sánh: mỗi người một thẻ (trận gần nhất của CLB hiện tại).
@@ -64,7 +64,7 @@ function Card({ f, home, side, lang, when }: { f: Fixture; home: boolean; side: 
   const score = f.goals && f.goals.home !== null && f.goals.away !== null ? `${f.goals.home} – ${f.goals.away}` : '—';
   const team = (x: Fixture['home']) => (
     <span class="next-team">
-      {x.logo ? <img src={x.logo} alt="" width="28" height="28" loading="lazy" referrerpolicy="no-referrer" /> : <span class="next-logo" aria-hidden="true">{x.name.slice(0, 2).toUpperCase()}</span>}
+      {x.logo ? <img src={x.logo} alt="" width="28" height="28" loading="lazy" referrerpolicy="no-referrer" /> : <span class="next-logo" style={{ '--h': crestHue(x.name) }} aria-hidden="true">{x.name.slice(0, 2).toUpperCase()}</span>}
       <span class="next-name">{x.name}</span>
     </span>
   );

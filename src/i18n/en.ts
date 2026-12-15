@@ -193,6 +193,7 @@ export const en: Dict = {
   'fix.jump': 'Jump to {date}, nearest matches',
   'seo.fixtures.title': 'Fixtures — Player Compare',
   'seo.fixtures.desc': 'Upcoming fixtures by league, grouped by day, in your own time zone.',
+  'fix.fav': 'Favourite',
   'next.title': "Next match",
   'next.none': "No fixture scheduled",
   'next.retired': "Retired — no fixtures",

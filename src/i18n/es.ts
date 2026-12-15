@@ -193,6 +193,7 @@ export const es: Dict = {
   'fix.jump': 'Ir al {date}, partidos más cercanos',
   'seo.fixtures.title': 'Calendario — Comparar Jugadores',
   'seo.fixtures.desc': 'Próximos partidos por liga, agrupados por día, en tu zona horaria.',
+  'fix.fav': 'Favorito',
   'next.title': "Próximo partido",
   'next.none': "Sin partido programado",
   'next.retired': "Retirado — sin partidos",

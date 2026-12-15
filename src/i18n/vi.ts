@@ -191,6 +191,7 @@ export const vi = {
   'fix.jump': 'Đến ngày {date}, có trận gần nhất',
   'seo.fixtures.title': 'Lịch thi đấu — Playercompare',
   'seo.fixtures.desc': 'Lịch thi đấu sắp tới theo giải, nhóm theo ngày, giờ theo múi giờ của bạn.',
+  'fix.fav': 'Yêu thích',
   'next.title': "Trận kế tiếp",
   'next.none': "Chưa có lịch thi đấu",
   'next.retired': "Đã giải nghệ — không có lịch thi đấu",

@@ -66,3 +66,27 @@ export function nextFixture(team: string, fixtures: Fixture[], now: Date): { fix
   }
   return best;
 }
+
+/** Màu ổn định cho huy hiệu giả (khi chưa có logo thật): cùng tên → cùng màu. */
+export function crestHue(name: string): number {
+  return [...teamKey(name) || name].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7) % 360;
+}
+
+const localDay = (d: Date) => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+/**
+ * Dữ liệu minh họa luôn được dời về quanh "hôm nay" (giữ nguyên khoảng cách giữa các trận),
+ * để trang không bị trống khi file minh họa đã cũ. Dữ liệu thật thì giữ nguyên.
+ */
+export function rebaseDemo(file: FixtureFile, now: Date): FixtureFile {
+  if (file.source !== 'demo') return file;
+  const days = Math.round((localDay(now) - localDay(new Date(file.updatedAt))) / 86400000);
+  if (!days) return file;
+  return {
+    ...file,
+    fixtures: file.fixtures.map((f) => {
+      const d = new Date(f.date);
+      d.setDate(d.getDate() + days);
+      return { ...f, date: d.toISOString() };
+    }),
+  };
+}

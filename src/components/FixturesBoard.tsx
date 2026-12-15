@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { phaseOf, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
+import { crestHue, phaseOf, rebaseDemo, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
 import { useTranslations, type Lang } from '../i18n';
 import { RELATIVE_LINKS } from '../lib/paths';
 
@@ -25,13 +25,23 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   const [league, setLeague] = useState('');
   const [sel, setSel] = useState(todayKey);
   const [cal, setCal] = useState(false);
+  const [favs, setFavs] = useState<string[]>([]);
+  useEffect(() => { try { setFavs(JSON.parse(localStorage.getItem('fx-fav') ?? '[]')); } catch { /* bỏ qua */ } }, []);
+  const toggleFav = (l: string) => {
+    const next = favs.includes(l) ? favs.filter((x) => x !== l) : [...favs, l];
+    setFavs(next);
+    try { localStorage.setItem('fx-fav', JSON.stringify(next)); } catch { /* bỏ qua */ }
+  };
 
   useEffect(() => {
-    fetch(fixturesUrl()).then((r) => (r.ok ? (r.json() as Promise<FixtureFile>) : null)).catch(() => null).then(setFile);
+    fetch(fixturesUrl()).then((r) => (r.ok ? (r.json() as Promise<FixtureFile>).then((f) => rebaseDemo(f, new Date())) : null)).catch(() => null).then(setFile);
   }, []);
 
   const all = file?.fixtures ?? [];
-  const leagues = useMemo(() => [...new Set(all.map((f) => f.league))].sort((a, b) => a.localeCompare(b)), [all]);
+  const leagues = useMemo(() => {
+    const ls = [...new Set(all.map((f) => f.league))].sort((a, b) => a.localeCompare(b));
+    return [...ls.filter((l) => favs.includes(l)), ...ls.filter((l) => !favs.includes(l))]; // yêu thích lên đầu
+  }, [all, favs]);
   const shown = useMemo(() => all.filter((f) => !league || f.league === league), [all, league]);
   const byDay = useMemo(() => {
     const m = new Map<string, Fixture[]>();
@@ -62,16 +72,23 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
         </button>
         {leagues.map((l) => (
           <button key={l} type="button" class="fx-lg" aria-pressed={league === l} onClick={() => setLeague(l)}>
-            <span class="fx-lg-ic" aria-hidden="true">{l.slice(0, 2).toUpperCase()}</span><span>{l}</span>
+            <span class="fx-lg-ic" style={{ '--h': crestHue(l) }} aria-hidden="true">{l.replace(/^(UEFA|Major League)\s+/, '').split(' ').map((w) => w[0]).join('').slice(0, 3).toUpperCase()}</span><span>{l}</span>{favs.includes(l) && <span class="fx-lg-star" aria-hidden="true">★</span>}
           </button>
         ))}
       </nav>
 
       <section class="fx-main" aria-labelledby="fx-h">
         <header class="fx-head">
-          <h2 id="fx-h" class="t-hl-lg">{league || t('fix.all')}</h2>
+          <div class="fx-title-row">
+            <h2 id="fx-h" class="t-hl-lg">{league || t('fix.all')}</h2>
+            {hasLive && <span class="fx-livechip"><i aria-hidden="true" />{t('fix.live')}</span>}
+            {league && (
+              <button type="button" class="fx-fav" aria-pressed={favs.includes(league)} onClick={() => toggleFav(league)}>
+                <span aria-hidden="true">{favs.includes(league) ? '★' : '☆'}</span> {t('fix.fav')}
+              </button>
+            )}
+          </div>
           <div class="fx-bar">
-            {hasLive && <span class="fx-live"><i aria-hidden="true" />{t('fix.live')}</span>}
             <button type="button" class="fx-arrow" aria-label={t('fix.prev')} onClick={() => setSel(addDays(sel, -1))}>‹</button>
             <ul class="fx-strip">
               {strip.map((k) => (
@@ -136,7 +153,7 @@ function Row({ f, lang, showLeague }: { f: Fixture; lang: Lang; showLeague: bool
   const g = f.goals && f.goals.home !== null && f.goals.away !== null ? f.goals : null;
   const team = (x: Fixture['home']) => (
     x.logo ? <img src={x.logo} alt="" width="28" height="28" loading="lazy" referrerpolicy="no-referrer" />
-      : <span class="fx-logo" aria-hidden="true">{x.name.slice(0, 2).toUpperCase()}</span>
+      : <span class="fx-logo" style={{ '--h': crestHue(x.name) }} aria-hidden="true">{x.name.slice(0, 2).toUpperCase()}</span>
   );
   return (
     <article class={`fx-row fx-${ph}`}>
