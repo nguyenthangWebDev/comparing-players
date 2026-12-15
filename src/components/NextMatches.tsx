@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { crestHue, nextFixture, phaseOf, rebaseDemo, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
+import { crestHue, sourceInfo, nextFixture, phaseOf, rebaseDemo, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
 import { useTranslations, type Lang } from '../i18n';
 import { RELATIVE_LINKS } from '../lib/paths';
 
@@ -48,7 +48,7 @@ export default function NextMatches({ who, lang }: { who: [Who, Who]; lang: Lang
       </div>
       {file && (
         <p class="t-label-sm muted next-foot">
-          {t('next.source')}: <a href="https://www.api-football.com/" rel="noopener">API-Football</a>
+          {t('next.source')}: <a href={sourceInfo(file.source).url} rel="noopener">{sourceInfo(file.source).name}</a>
           {file.source === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(file.updatedAt) })}`}
         </p>
       )}

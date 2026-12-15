@@ -1,0 +1,4 @@
+{
+  "$comment": "Lịch nhập tay (MLS, Saudi Pro League… hoặc sửa một trận của API). Cùng ngày + cùng cặp đội với trận từ API thì bản ở đây thắng. Mỗi trận: date (ISO UTC), league, status (NS = chưa đá), home/away {name, logo?}, round?, venue?, goals? {home, away}. Ví dụ: { \"date\": \"2026-12-20T00:30:00Z\", \"league\": \"MLS\", \"status\": \"NS\", \"home\": { \"name\": \"Inter Miami\" }, \"away\": { \"name\": \"Los Angeles FC\" }, \"venue\": \"Chase Stadium\" }",
+  "fixtures": []
+}

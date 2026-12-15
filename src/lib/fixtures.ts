@@ -20,7 +20,7 @@ export interface Fixture {
 export interface FixtureFile {
   updatedAt: string;
   /** 'demo' = dữ liệu minh họa (chưa có khóa API hoặc gói không cho xem mùa hiện tại) */
-  source: 'demo' | 'api-football';
+  source: 'demo' | 'api-football' | 'football-data';
   fixtures: Fixture[];
 }
 
@@ -89,4 +89,11 @@ export function rebaseDemo(file: FixtureFile, now: Date): FixtureFile {
       return { ...f, date: d.toISOString() };
     }),
   };
+}
+
+/** Nhãn + liên kết nguồn để ghi ở chân trang lịch. */
+export function sourceInfo(source: FixtureFile['source']): { name: string; url: string } {
+  return source === 'football-data'
+    ? { name: 'football-data.org', url: 'https://www.football-data.org/' }
+    : { name: 'API-Football', url: 'https://www.api-football.com/' };
 }

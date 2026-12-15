@@ -33,6 +33,7 @@ jobs:
       #   biến DATA_PROVIDER = demo | api-football,  secret API_FOOTBALL_KEY
       DATA_PROVIDER: ${{ vars.DATA_PROVIDER || 'demo' }}
       API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+      FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
       # Gói Free: đặt biến API_FOOTBALL_SEASONS = 2022-2024 (gói Free không có mùa hiện tại,
       # nên lịch chạy hằng ngày chỉ có ý nghĩa với gói trả phí — xem docs/API-FOOTBALL.md).
       API_FOOTBALL_SEASONS: ${{ vars.API_FOOTBALL_SEASONS }}
@@ -92,11 +93,12 @@ jobs:
           if [ -n "$IN_APPROVE" ]; then [[ "$IN_APPROVE" =~ ^[A-Za-z0-9:,._-]+$ ]] || { echo "approve sai định dạng"; exit 1; }; args+=(--approve "$IN_APPROVE"); fi
           npm run data:update -- "${args[@]}"
 
-      - name: Lấy lịch thi đấu sắp tới
-        # Chỉ chạy khi có secret API_FOOTBALL_KEY. Gói Free không xem được mùa hiện tại: script giữ nguyên lịch cũ.
-        if: env.API_FOOTBALL_KEY != ''
+      - name: Lấy lịch thi đấu sắp tới (football-data.org)
+        # Chỉ chạy khi có secret FOOTBALL_DATA_KEY. Lỗi/giới hạn → giữ nguyên lịch cũ. Lịch nhập tay: src/data/fixtures-manual.json.
+        # (API-Football gói Free không xem được mùa hiện tại nên không dùng cho lịch; script cũ vẫn có: npm run fixtures:fetch.)
+        if: env.FOOTBALL_DATA_KEY != ''
         continue-on-error: true
-        run: npm run fixtures:fetch
+        run: npm run fixtures:fd
 
       - name: Đồng bộ trận mới về CSDL
         # Luồng trận đấu (API-Football) ghi vào JSON → nạp ngược để CSDL luôn là bản đầy đủ nhất
