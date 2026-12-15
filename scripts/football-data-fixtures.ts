@@ -7,7 +7,7 @@
  * Khóa lấy miễn phí ở football-data.org; đặt vào GitHub Secrets với tên FOOTBALL_DATA_KEY. Không dán khóa vào chat/mã nguồn.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
-import { mapStandings, type FdStandings } from '../src/lib/standings';
+import { fillForm, mapStandings, type FdFinished, type FdStandings } from '../src/lib/standings';
 import type { StandingTable, StandingsFile } from '../src/lib/standings';
 import { mapMatch, mergeFixtures, type FdMatch, type ManualFixture } from '../src/lib/football-data';
 import type { Fixture, FixtureFile } from '../src/lib/fixtures';
@@ -50,8 +50,15 @@ for (const [i, c] of cfg.competitions.entries()) {
   await sleep(7000);
   const sr = await fetch(`https://api.football-data.org/v4/competitions/${c.code}/standings`, { headers: { 'X-Auth-Token': key } });
   if (sr.ok) {
-    const tb = mapStandings((await sr.json()) as FdStandings);
-    if (tb) { tables[c.name] = tb; console.log(`${c.name}: bảng xếp hạng ${tb.rows.length} đội`); }
+    let tb = mapStandings((await sr.json()) as FdStandings);
+    if (tb && tb.rows.some((r) => !r.form)) {
+      // Gói Free không trả phong độ → tính từ các trận đã đá cả mùa (1 request); lỗi thì để trống
+      await sleep(7000);
+      const fr = await fetch(`https://api.football-data.org/v4/competitions/${c.code}/matches?status=FINISHED`, { headers: { 'X-Auth-Token': key } });
+      if (fr.ok) tb = fillForm(tb, ((await fr.json()) as { matches?: FdFinished[] }).matches ?? []);
+      else console.log(`${c.name}: không lấy được trận đã đá để tính phong độ (HTTP ${fr.status}).`);
+    }
+    if (tb) { tables[c.name] = tb; console.log(`${c.name}: bảng xếp hạng ${tb.rows.length} đội, phong độ ${tb.rows.filter((r) => r.form).length} đội`); }
   } else console.log(`${c.name}: bảng xếp hạng không lấy được (HTTP ${sr.status}), bỏ qua.`);
 }
 if (ok === 0) { console.log('Không giải nào lấy được: giữ nguyên lịch cũ.'); process.exit(0); }

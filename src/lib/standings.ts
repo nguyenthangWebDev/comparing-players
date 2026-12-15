@@ -85,3 +85,40 @@ export function tablesOf(tables: StandingsFile['tables'] | undefined, league: st
     .filter(([k]) => baseLeague(k) === league)
     .map(([key, table]) => ({ key, label: key === league ? '' : key.slice(league.length + 3), table }));
 }
+
+/** Trận đã đá (đủ để tính phong độ); cùng dạng với FdMatch của football-data.org. */
+export interface FdFinished {
+  utcDate: string;
+  status: string;
+  stage?: string | null;
+  homeTeam: { name?: string | null; shortName?: string | null };
+  awayTeam: { name?: string | null; shortName?: string | null };
+  score?: { fullTime?: { home: number | null; away: number | null } };
+}
+
+/**
+ * Điền phong độ (5 trận gần nhất, cũ → mới) cho các dòng chưa có, từ danh sách trận đã đá cả mùa.
+ * Chỉ điền khi số trận tìm thấy của đội đúng bằng `played` của bảng (đủ dữ liệu); thiếu hay thừa → để trống, không đoán.
+ */
+export function fillForm(table: StandingTable, matches: FdFinished[]): StandingTable {
+  const done = matches.filter((m) => m.status === 'FINISHED' && m.score?.fullTime?.home != null && m.score.fullTime.away != null);
+  const tableStages = new Set(['REGULAR_SEASON', 'LEAGUE_STAGE', 'GROUP_STAGE']);
+  const staged = done.filter((m) => m.stage && tableStages.has(m.stage));
+  const pool = (staged.length ? staged : done).slice().sort((a, b) => a.utcDate.localeCompare(b.utcDate));
+  const nm = (t: { name?: string | null; shortName?: string | null }) => t.name ?? t.shortName ?? '';
+  const res = new Map<string, string[]>();
+  for (const m of pool) {
+    const h = m.score!.fullTime!.home!, a = m.score!.fullTime!.away!;
+    const push = (team: string, r: string) => { if (team) (res.get(team) ?? res.set(team, []).get(team)!).push(r); };
+    push(nm(m.homeTeam), h > a ? 'W' : h < a ? 'L' : 'D');
+    push(nm(m.awayTeam), a > h ? 'W' : a < h ? 'L' : 'D');
+  }
+  return {
+    ...table,
+    rows: table.rows.map((r) => {
+      if (r.form) return r;
+      const all = res.get(r.team.name) ?? [];
+      return all.length === r.played && all.length ? { ...r, form: all.slice(-5).join('') } : r;
+    }),
+  };
+}

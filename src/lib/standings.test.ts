@@ -39,3 +39,22 @@ describe('nhóm bảng', () => {
     expect(_to(tables, 'MLS')[0].label).toBe('');
   });
 });
+
+import { fillForm as _ff } from './standings';
+describe('fillForm', () => {
+  const row = (name: string, played: number) => ({ pos: 1, team: { name }, played, won: 0, draw: 0, lost: 0, gf: 0, ga: 0, gd: 0, points: 0, form: '' });
+  const m = (d: string, h: string, a: string, x: number, y: number, stage = 'REGULAR_SEASON') =>
+    ({ utcDate: d, status: 'FINISHED', stage, homeTeam: { name: h }, awayTeam: { name: a }, score: { fullTime: { home: x, away: y } } });
+  const ms = [m('2026-08-03', 'A', 'B', 0, 0), m('2026-08-01', 'A', 'B', 2, 1), m('2026-08-05', 'B', 'A', 3, 0), m('2026-07-01', 'A', 'Z', 1, 0, 'QUALIFICATION')];
+  it('tính cũ → mới, bỏ vòng loại', () => {
+    const t = _ff({ rows: [row('A', 3), row('B', 3)] }, ms);
+    expect(t.rows.map((r) => r.form)).toEqual(['WDL', 'LDW']);
+  });
+  it('thiếu trận → để trống', () => {
+    expect(_ff({ rows: [row('A', 4)] }, ms).rows[0].form).toBe('');
+  });
+  it('lấy 5 trận cuối', () => {
+    const many = Array.from({ length: 7 }, (_, i) => m(`2026-08-1${i}`, 'A', 'B', i % 2, 0));
+    expect(_ff({ rows: [row('A', 7)] }, many).rows[0].form).toBe('DWDWD');
+  });
+});
