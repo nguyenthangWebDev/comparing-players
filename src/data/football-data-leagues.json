@@ -1,13 +1,47 @@
 {
-  "$comment": "Giải lấy từ football-data.org (gói Free có các mã này). Mỗi giải tốn 1 request; gói Free giới hạn 10 request/phút nên script nghỉ 7 giây giữa các giải. MLS và Saudi Pro League không có trong gói Free: nhập tay ở fixtures-manual.json.",
+  "$comment": "Giải lấy từ football-data.org (các mã có trong gói Free). Mỗi giải tốn 1 request; gói Free giới hạn 10 request/phút nên script nghỉ 7 giây giữa các giải. Không có trong gói Free (theo hiểu biết, chưa xác minh): MLS, Saudi Pro League, Europa League, Copa Libertadores… → nhập tay ở fixtures-manual.json.",
   "days": 14,
   "pastDays": 2,
   "competitions": [
-    { "code": "PL", "name": "Premier League" },
-    { "code": "PD", "name": "La Liga" },
-    { "code": "SA", "name": "Serie A" },
-    { "code": "BL1", "name": "Bundesliga" },
-    { "code": "FL1", "name": "Ligue 1" },
-    { "code": "CL", "name": "UEFA Champions League" }
+    {
+      "code": "PL",
+      "name": "Premier League"
+    },
+    {
+      "code": "PD",
+      "name": "La Liga"
+    },
+    {
+      "code": "SA",
+      "name": "Serie A"
+    },
+    {
+      "code": "BL1",
+      "name": "Bundesliga"
+    },
+    {
+      "code": "FL1",
+      "name": "Ligue 1"
+    },
+    {
+      "code": "CL",
+      "name": "UEFA Champions League"
+    },
+    {
+      "code": "ELC",
+      "name": "Championship"
+    },
+    {
+      "code": "DED",
+      "name": "Eredivisie"
+    },
+    {
+      "code": "PPL",
+      "name": "Primeira Liga"
+    },
+    {
+      "code": "BSA",
+      "name": "Campeonato Brasileiro Série A"
+    }
   ]
 }

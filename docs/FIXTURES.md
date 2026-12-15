@@ -11,7 +11,7 @@ cho tới khi bạn bật nguồn thật theo các bước dưới đây.
    Chạy tay trên máy: `FOOTBALL_DATA_KEY=... npm run fixtures:fd` (chỉ máy bạn / Actions, không chạy từ cloud của phiên làm việc).
 
 ## Giải lấy từ API
-`src/data/football-data-leagues.json`: mã giải (PL, PD, SA, BL1, FL1, CL...), số ngày tới (`days`) và số ngày đã qua (`pastDays`).
+`src/data/football-data-leagues.json`: mã giải (PL, PD, SA, BL1, FL1, CL, ELC, DED, PPL, BSA), số ngày tới (`days`) và số ngày đã qua (`pastDays`).
 Gói Free: 10 request/phút (script nghỉ 7 giây giữa các giải). Giải không có trong gói (403) bị bỏ qua, không làm hỏng cả lượt.
 Gặp 429/401 giữa chừng hoặc không giải nào lấy được → giữ nguyên `fixtures.json` cũ, không ghi dữ liệu dở dang.
 
