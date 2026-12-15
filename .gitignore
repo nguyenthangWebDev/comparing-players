@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+.DS_Store
+dist-preview/
+pipeline/.cache/
+!.env.example
+.cache/
+.data/
+.shots/
+
+# Bản sao lưu CSDL (npm run db:backup) — có số liệu gốc API-Football, không đưa lên repo công khai
+backup/

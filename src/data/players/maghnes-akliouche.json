@@ -1,0 +1,213 @@
+{
+  "slug": "maghnes-akliouche",
+  "name": "Maghnes Akliouche",
+  "fullName": "Maghnes Akliouche",
+  "birthDate": "2002-02-25",
+  "nationality": "FR",
+  "position": "AM",
+  "heightCm": 183,
+  "currentTeam": "Paris Saint-Germain",
+  "externalIds": {
+    "wikipedia": "Maghnes_Akliouche"
+  },
+  "honours": {
+    "trophies": 1,
+    "league": 0,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Maghnes_Akliouche",
+    "updatedAt": "2026-12-08"
+  },
+  "seasons": [
+    {
+      "season": "2020-2021",
+      "team": "Monaco B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "National 2",
+      "apps": 6,
+      "goals": 0,
+      "reserve": true
+    },
+    {
+      "season": "2021-2022",
+      "team": "Monaco B",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "National 2",
+      "apps": 11,
+      "goals": 3,
+      "reserve": true
+    },
+    {
+      "season": "2021-2022",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 28,
+      "goals": 7
+    },
+    {
+      "season": "2023-2024",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 32,
+      "goals": 5
+    },
+    {
+      "season": "2024-2025",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2024-2025",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 31,
+      "goals": 6
+    },
+    {
+      "season": "2025-2026",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 0
+    }
+  ]
+}

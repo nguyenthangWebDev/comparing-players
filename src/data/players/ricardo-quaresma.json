@@ -1,0 +1,760 @@
+{
+  "slug": "ricardo-quaresma",
+  "name": "Ricardo Quaresma",
+  "fullName": "Ricardo Andrade Quaresma Bernardo",
+  "birthDate": "1983-09-26",
+  "nationality": "PT",
+  "position": "W",
+  "heightCm": 175,
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Ricardo_Quaresma"
+  },
+  "honours": {
+    "trophies": 19,
+    "league": 8,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 1,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Ricardo_Quaresma",
+    "updatedAt": "2026-11-25"
+  },
+  "seasons": [
+    {
+      "season": "2001-2002",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 28,
+      "goals": 3
+    },
+    {
+      "season": "2001-2002",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2001-2002",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 31,
+      "goals": 5
+    },
+    {
+      "season": "2002-2003",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Sporting CP",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 22,
+      "goals": 1
+    },
+    {
+      "season": "2003-2004",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 32,
+      "goals": 5
+    },
+    {
+      "season": "2004-2005",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2005-2006",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 29,
+      "goals": 5
+    },
+    {
+      "season": "2005-2006",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 26,
+      "goals": 6
+    },
+    {
+      "season": "2006-2007",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2006-2007",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 27,
+      "goals": 8
+    },
+    {
+      "season": "2007-2008",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2007-2008",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 13,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 11,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Chelsea",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 21,
+      "goals": 3
+    },
+    {
+      "season": "2010-2011",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2010-2011",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 5
+    },
+    {
+      "season": "2011-2012",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 25,
+      "goals": 5
+    },
+    {
+      "season": "2011-2012",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2012-2013",
+      "team": "Al Ahli",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "UAE Pro League",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "2012-2013",
+      "team": "Al Ahli",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 12,
+      "goals": 4
+    },
+    {
+      "season": "2013-2014",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2014-2015",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 30,
+      "goals": 6
+    },
+    {
+      "season": "2014-2015",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Porto",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "2015-2016",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 26,
+      "goals": 4
+    },
+    {
+      "season": "2015-2016",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 29,
+      "goals": 2
+    },
+    {
+      "season": "2016-2017",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2016-2017",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "2016-2017",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 26,
+      "goals": 4
+    },
+    {
+      "season": "2017-2018",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 26,
+      "goals": 3
+    },
+    {
+      "season": "2018-2019",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2019-2020",
+      "team": "Beşiktaş",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Kasımpaşa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 24,
+      "goals": 4
+    },
+    {
+      "season": "2020-2021",
+      "team": "Vitória Guimarães",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 28,
+      "goals": 4
+    },
+    {
+      "season": "2020-2021",
+      "team": "Vitória Guimarães",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Vitória Guimarães",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Vitória Guimarães",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Primeira Liga",
+      "apps": 23,
+      "goals": 2
+    },
+    {
+      "season": "2021-2022",
+      "team": "Vitória Guimarães",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Vitória Guimarães",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2007",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2008",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2010",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2011",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2012",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2014",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2015",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2016",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 17,
+      "goals": 4
+    },
+    {
+      "season": "2017",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2018",
+      "team": "PT",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    }
+  ]
+}

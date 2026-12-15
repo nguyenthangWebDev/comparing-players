@@ -1,0 +1,1545 @@
+{
+  "$comment": "Trang Wikipedia tiếng Anh cần nhập. Trường tùy chọn ghi đè giá trị đọc từ infobox: slug, name, fullName, position, foot, nationality, birthDate.",
+  "players": [
+    {
+      "page": "Lionel_Messi",
+      "slug": "lionel-messi",
+      "name": "Lionel Messi",
+      "fullName": "Lionel Andrés Messi",
+      "position": "W",
+      "foot": "left"
+    },
+    {
+      "page": "Cristiano_Ronaldo",
+      "slug": "cristiano-ronaldo",
+      "name": "Cristiano Ronaldo",
+      "fullName": "Cristiano Ronaldo dos Santos Aveiro",
+      "position": "FW",
+      "foot": "right"
+    },
+    {
+      "page": "Kylian_Mbappé"
+    },
+    {
+      "page": "Erling_Haaland"
+    },
+    {
+      "page": "Robert_Lewandowski"
+    },
+    {
+      "page": "Neymar"
+    },
+    {
+      "page": "Mohamed_Salah"
+    },
+    {
+      "page": "Harry_Kane"
+    },
+    {
+      "page": "Karim_Benzema"
+    },
+    {
+      "page": "Luis_Suárez_(Uruguayan_footballer)"
+    },
+    {
+      "page": "Zlatan_Ibrahimović"
+    },
+    {
+      "page": "Kevin_De_Bruyne"
+    },
+    {
+      "page": "Luka_Modrić"
+    },
+    {
+      "page": "Vinícius_Júnior"
+    },
+    {
+      "page": "Jude_Bellingham"
+    },
+    {
+      "page": "Lamine_Yamal"
+    },
+    {
+      "page": "Son_Heung-min"
+    },
+    {
+      "page": "Antoine_Griezmann"
+    },
+    {
+      "page": "Thomas_Müller"
+    },
+    {
+      "page": "Sergio_Agüero"
+    },
+    {
+      "page": "Wayne_Rooney"
+    },
+    {
+      "page": "Thierry_Henry"
+    },
+    {
+      "page": "Didier_Drogba"
+    },
+    {
+      "page": "Samuel_Eto'o"
+    },
+    {
+      "page": "Raúl_(footballer)"
+    },
+    {
+      "page": "Ronaldinho"
+    },
+    {
+      "page": "Kaká"
+    },
+    {
+      "page": "Andrés_Iniesta"
+    },
+    {
+      "page": "Xavi_(footballer,_born_1980)"
+    },
+    {
+      "page": "Gareth_Bale"
+    },
+    {
+      "page": "Eden_Hazard"
+    },
+    {
+      "page": "Pedri"
+    },
+    {
+      "page": "Rodri_(footballer,_born_1996)"
+    },
+    {
+      "page": "Phil_Foden"
+    },
+    {
+      "page": "Bukayo_Saka"
+    },
+    {
+      "page": "Cole_Palmer"
+    },
+    {
+      "page": "Florian_Wirtz"
+    },
+    {
+      "page": "Jamal_Musiala"
+    },
+    {
+      "page": "Victor_Osimhen"
+    },
+    {
+      "page": "Lautaro_Martínez"
+    },
+    {
+      "page": "Julián_Álvarez"
+    },
+    {
+      "page": "Ousmane_Dembélé"
+    },
+    {
+      "page": "Edinson_Cavani"
+    },
+    {
+      "page": "Romelu_Lukaku"
+    },
+    {
+      "page": "Raphinha"
+    },
+    {
+      "page": "Federico_Valverde",
+      "position": "CM"
+    },
+    {
+      "page": "Bruno_Fernandes"
+    },
+    {
+      "page": "Virgil_van_Dijk"
+    },
+    {
+      "page": "Alexander_Isak"
+    },
+    {
+      "page": "Viktor_Gyökeres"
+    },
+    {
+      "page": "Zinedine_Zidane"
+    },
+    {
+      "page": "Ronaldo_(Brazilian_footballer)",
+      "slug": "ronaldo-nazario",
+      "name": "Ronaldo Nazário",
+      "fullName": "Ronaldo Luís Nazário de Lima"
+    },
+    {
+      "page": "Rivaldo"
+    },
+    {
+      "page": "Luís_Figo"
+    },
+    {
+      "page": "Andriy_Shevchenko",
+      "birthDate": "1976-09-29"
+    },
+    {
+      "page": "David_Beckham"
+    },
+    {
+      "page": "Steven_Gerrard"
+    },
+    {
+      "page": "Frank_Lampard"
+    },
+    {
+      "page": "Andrea_Pirlo"
+    },
+    {
+      "page": "Francesco_Totti"
+    },
+    {
+      "page": "Alessandro_Del_Piero"
+    },
+    {
+      "page": "Paolo_Maldini"
+    },
+    {
+      "page": "Ruud_van_Nistelrooy"
+    },
+    {
+      "page": "Robin_van_Persie"
+    },
+    {
+      "page": "Arjen_Robben"
+    },
+    {
+      "page": "Franck_Ribéry"
+    },
+    {
+      "page": "Michael_Owen"
+    },
+    {
+      "page": "Fernando_Torres"
+    },
+    {
+      "page": "David_Villa"
+    },
+    {
+      "page": "Sergio_Ramos"
+    },
+    {
+      "page": "Toni_Kroos"
+    },
+    {
+      "page": "Sergio_Busquets"
+    },
+    {
+      "page": "Diego_Maradona"
+    },
+    {
+      "page": "Marco_van_Basten"
+    },
+    {
+      "page": "Johan_Cruyff"
+    },
+    {
+      "page": "Miroslav_Klose"
+    },
+    {
+      "page": "Gabriel_Batistuta"
+    },
+    {
+      "page": "Romário",
+      "birthDate": "1966-01-29"
+    },
+    {
+      "page": "Roberto_Baggio"
+    },
+    {
+      "page": "Ángel_Di_María"
+    },
+    {
+      "page": "Mesut_Özil"
+    },
+    {
+      "page": "Khvicha_Kvaratskhelia"
+    },
+    {
+      "page": "Michael_Olise"
+    },
+    {
+      "page": "Martin_Ødegaard"
+    },
+    {
+      "page": "Declan_Rice"
+    },
+    {
+      "page": "Rafael_Leão"
+    },
+    {
+      "page": "Achraf_Hakimi"
+    },
+    {
+      "page": "Désiré_Doué"
+    },
+    {
+      "page": "Nico_Williams"
+    },
+    {
+      "page": "Rodrygo"
+    },
+    {
+      "page": "Dani_Olmo"
+    },
+    {
+      "page": "Arda_Güler"
+    },
+    {
+      "page": "Xavi_Simons"
+    },
+    {
+      "page": "Benjamin_Šeško"
+    },
+    {
+      "page": "Hugo_Ekitiké"
+    },
+    {
+      "page": "Bradley_Barcola"
+    },
+    {
+      "page": "Luis_Díaz_(footballer,_born_1997)"
+    },
+    {
+      "page": "Cody_Gakpo"
+    },
+    {
+      "page": "Ollie_Watkins"
+    },
+    {
+      "page": "Marcus_Rashford"
+    },
+    {
+      "page": "Dušan_Vlahović"
+    },
+    {
+      "page": "Paulo_Dybala"
+    },
+    {
+      "page": "Marcus_Thuram"
+    },
+    {
+      "page": "Endrick_(footballer,_born_2006)"
+    },
+    {
+      "page": "Joshua_Kimmich"
+    },
+    {
+      "page": "Bernardo_Silva"
+    },
+    {
+      "page": "Alexis_Mac_Allister"
+    },
+    {
+      "page": "Leroy_Sané"
+    },
+    {
+      "page": "Christian_Pulisic"
+    },
+    {
+      "page": "Kenan_Yıldız"
+    },
+    {
+      "page": "Darwin_Núñez"
+    },
+    {
+      "page": "Alexander_Sørloth"
+    },
+    {
+      "page": "Serhou_Guirassy"
+    },
+    {
+      "page": "Omar_Marmoush"
+    },
+    {
+      "page": "Mateo_Retegui"
+    },
+    {
+      "page": "Ademola_Lookman"
+    },
+    {
+      "page": "Bryan_Mbeumo"
+    },
+    {
+      "page": "Jarrod_Bowen"
+    },
+    {
+      "page": "Gabriel_Martinelli"
+    },
+    {
+      "page": "Kai_Havertz"
+    },
+    {
+      "page": "Gabriel_Jesus"
+    },
+    {
+      "page": "Leandro_Trossard"
+    },
+    {
+      "page": "Dominic_Solanke"
+    },
+    {
+      "page": "Nicolas_Jackson"
+    },
+    {
+      "page": "Jérémy_Doku"
+    },
+    {
+      "page": "Savinho"
+    },
+    {
+      "page": "Álvaro_Morata"
+    },
+    {
+      "page": "Iago_Aspas"
+    },
+    {
+      "page": "Ferran_Torres"
+    },
+    {
+      "page": "Mikel_Oyarzabal"
+    },
+    {
+      "page": "Ciro_Immobile"
+    },
+    {
+      "page": "Lorenzo_Insigne"
+    },
+    {
+      "page": "Federico_Chiesa"
+    },
+    {
+      "page": "Nicolò_Barella"
+    },
+    {
+      "page": "Hakan_Çalhanoğlu"
+    },
+    {
+      "page": "Moise_Kean"
+    },
+    {
+      "page": "Serge_Gnabry"
+    },
+    {
+      "page": "Kingsley_Coman"
+    },
+    {
+      "page": "Niclas_Füllkrug"
+    },
+    {
+      "page": "Timo_Werner"
+    },
+    {
+      "page": "Loïs_Openda"
+    },
+    {
+      "page": "Patrik_Schick"
+    },
+    {
+      "page": "Randal_Kolo_Muani"
+    },
+    {
+      "page": "Olivier_Giroud"
+    },
+    {
+      "page": "Alexandre_Lacazette"
+    },
+    {
+      "page": "Wissam_Ben_Yedder"
+    },
+    {
+      "page": "Jonathan_David"
+    },
+    {
+      "page": "Mason_Greenwood"
+    },
+    {
+      "page": "Memphis_Depay"
+    },
+    {
+      "page": "Riyad_Mahrez"
+    },
+    {
+      "page": "Sadio_Mané"
+    },
+    {
+      "page": "Roberto_Firmino"
+    },
+    {
+      "page": "Pierre-Emerick_Aubameyang"
+    },
+    {
+      "page": "Jamie_Vardy"
+    },
+    {
+      "page": "Raheem_Sterling"
+    },
+    {
+      "page": "Jack_Grealish"
+    },
+    {
+      "page": "Mason_Mount"
+    },
+    {
+      "page": "İlkay_Gündoğan"
+    },
+    {
+      "page": "Casemiro"
+    },
+    {
+      "page": "Aurélien_Tchouaméni"
+    },
+    {
+      "page": "Eduardo_Camavinga"
+    },
+    {
+      "page": "Brahim_Díaz"
+    },
+    {
+      "page": "Richarlison"
+    },
+    {
+      "page": "Gabriel_Barbosa"
+    },
+    {
+      "page": "Hulk_(footballer)"
+    },
+    {
+      "page": "Philippe_Coutinho"
+    },
+    {
+      "page": "Christian_Eriksen"
+    },
+    {
+      "page": "Takefusa_Kubo"
+    },
+    {
+      "page": "Kaoru_Mitoma"
+    },
+    {
+      "page": "Dejan_Kulusevski"
+    },
+    {
+      "page": "Ivan_Toney"
+    },
+    {
+      "page": "Dominik_Szoboszlai"
+    },
+    {
+      "page": "Victor_Boniface"
+    },
+    {
+      "page": "Santiago_Giménez"
+    },
+    {
+      "page": "Enzo_Fernández"
+    },
+    {
+      "page": "Rodrigo_De_Paul"
+    },
+    {
+      "page": "Alexis_Sánchez"
+    },
+    {
+      "page": "James_Rodríguez"
+    },
+    {
+      "page": "Radamel_Falcao"
+    },
+    {
+      "page": "Edin_Džeko"
+    },
+    {
+      "page": "Aleksandar_Mitrović"
+    },
+    {
+      "page": "Gonçalo_Ramos"
+    },
+    {
+      "page": "João_Félix"
+    },
+    {
+      "page": "Diogo_Jota"
+    },
+    {
+      "page": "Youssef_En-Nesyri"
+    },
+    {
+      "page": "Mohammed_Kudus"
+    },
+    {
+      "page": "Hakim_Ziyech"
+    },
+    {
+      "page": "Eusébio"
+    },
+    {
+      "page": "Gerd_Müller"
+    },
+    {
+      "page": "Ferenc_Puskás"
+    },
+    {
+      "page": "Alfredo_Di_Stéfano"
+    },
+    {
+      "page": "Franz_Beckenbauer"
+    },
+    {
+      "page": "George_Best"
+    },
+    {
+      "page": "Bobby_Charlton",
+      "name": "Bobby Charlton"
+    },
+    {
+      "page": "Michel_Platini"
+    },
+    {
+      "page": "Zico"
+    },
+    {
+      "page": "Lothar_Matthäus"
+    },
+    {
+      "page": "Karl-Heinz_Rummenigge"
+    },
+    {
+      "page": "Hristo_Stoichkov"
+    },
+    {
+      "page": "Gheorghe_Hagi"
+    },
+    {
+      "page": "Jürgen_Klinsmann"
+    },
+    {
+      "page": "Gary_Lineker"
+    },
+    {
+      "page": "Alan_Shearer"
+    },
+    {
+      "page": "Dennis_Bergkamp"
+    },
+    {
+      "page": "Patrick_Kluivert"
+    },
+    {
+      "page": "Hernán_Crespo"
+    },
+    {
+      "page": "Christian_Vieri"
+    },
+    {
+      "page": "Filippo_Inzaghi"
+    },
+    {
+      "page": "George_Weah"
+    },
+    {
+      "page": "Davor_Šuker"
+    },
+    {
+      "page": "Fernando_Morientes"
+    },
+    {
+      "page": "Pavel_Nedvěd"
+    },
+    {
+      "page": "Clarence_Seedorf"
+    },
+    {
+      "page": "Juan_Román_Riquelme"
+    },
+    {
+      "page": "Ryan_Giggs"
+    },
+    {
+      "page": "Paul_Scholes"
+    },
+    {
+      "page": "Carlos_Tevez"
+    },
+    {
+      "page": "Diego_Forlán"
+    },
+    {
+      "page": "Wesley_Sneijder"
+    },
+    {
+      "page": "Bastian_Schweinsteiger"
+    },
+    {
+      "page": "Philipp_Lahm"
+    },
+    {
+      "page": "Xabi_Alonso"
+    },
+    {
+      "page": "Cesc_Fàbregas"
+    },
+    {
+      "page": "Robert_Pires"
+    },
+    {
+      "page": "Fabio_Cannavaro"
+    },
+    {
+      "page": "Luca_Toni"
+    },
+    {
+      "page": "Mario_Gómez"
+    },
+    {
+      "page": "Klaas-Jan_Huntelaar"
+    },
+    {
+      "page": "Dimitar_Berbatov"
+    },
+    {
+      "page": "Ian_Rush"
+    },
+    {
+      "page": "Kenny_Dalglish"
+    },
+    {
+      "page": "Hugo_Sánchez"
+    },
+    {
+      "page": "Jean-Pierre_Papin"
+    },
+    {
+      "page": "Eric_Cantona"
+    },
+    {
+      "page": "Mario_Kempes"
+    },
+    {
+      "page": "Bebeto"
+    },
+    {
+      "page": "Adriano_(footballer,_born_February_1982)"
+    },
+    {
+      "page": "Rui_Costa"
+    },
+    {
+      "page": "Pauleta"
+    },
+    {
+      "page": "Nwankwo_Kanu"
+    },
+    {
+      "page": "Roger_Milla"
+    },
+    {
+      "page": "Emmanuel_Adebayor"
+    },
+    {
+      "page": "Yaya_Touré"
+    },
+    {
+      "page": "Michael_Ballack"
+    },
+    {
+      "page": "Antonio_Di_Natale"
+    },
+    {
+      "page": "Gonzalo_Higuaín"
+    },
+    {
+      "page": "David_Silva"
+    },
+    {
+      "page": "Juan_Mata"
+    },
+    {
+      "page": "Aritz_Aduriz"
+    },
+    {
+      "page": "Mario_Balotelli"
+    },
+    {
+      "page": "Cristian_Romero"
+    },
+    {
+      "page": "Antoine_Semenyo"
+    },
+    {
+      "page": "Viktor_Tsyhankov"
+    },
+    {
+      "page": "Mohamed_Amoura"
+    },
+    {
+      "page": "Rasmus_Højlund"
+    },
+    {
+      "page": "Alejandro_Garnacho"
+    },
+    {
+      "page": "Kobbie_Mainoo"
+    },
+    {
+      "page": "Morgan_Rogers"
+    },
+    {
+      "page": "Eberechi_Eze"
+    },
+    {
+      "page": "Anthony_Gordon_(footballer)"
+    },
+    {
+      "page": "Callum_Wilson_(footballer,_born_1992)"
+    },
+    {
+      "page": "Chris_Wood_(footballer,_born_1991)"
+    },
+    {
+      "page": "Jean-Philippe_Mateta"
+    },
+    {
+      "page": "Yoane_Wissa"
+    },
+    {
+      "page": "Matheus_Cunha"
+    },
+    {
+      "page": "João_Pedro_(footballer,_born_2001)"
+    },
+    {
+      "page": "Evanilson_(footballer,_born_1999)"
+    },
+    {
+      "page": "Antony_(footballer,_born_2000)"
+    },
+    {
+      "page": "Noni_Madueke"
+    },
+    {
+      "page": "Pedro_Neto"
+    },
+    {
+      "page": "Christopher_Nkunku"
+    },
+    {
+      "page": "Hwang_Hee-chan"
+    },
+    {
+      "page": "Lee_Kang-in"
+    },
+    {
+      "page": "Takumi_Minamino"
+    },
+    {
+      "page": "Ritsu_Dōan"
+    },
+    {
+      "page": "Ayase_Ueda"
+    },
+    {
+      "page": "Mehdi_Taremi"
+    },
+    {
+      "page": "Sardar_Azmoun"
+    },
+    {
+      "page": "Ayoze_Pérez"
+    },
+    {
+      "page": "Gerard_Moreno"
+    },
+    {
+      "page": "Borja_Iglesias"
+    },
+    {
+      "page": "Ante_Budimir"
+    },
+    {
+      "page": "Artem_Dovbyk"
+    },
+    {
+      "page": "Deniz_Undav"
+    },
+    {
+      "page": "Tim_Kleindienst"
+    },
+    {
+      "page": "Ermedin_Demirović"
+    },
+    {
+      "page": "Jonathan_Burkardt"
+    },
+    {
+      "page": "Amine_Gouiri"
+    },
+    {
+      "page": "Folarin_Balogun"
+    },
+    {
+      "page": "Lucas_Paquetá"
+    },
+    {
+      "page": "Bruno_Guimarães"
+    },
+    {
+      "page": "Pedro_(footballer,_born_1997)"
+    },
+    {
+      "page": "Germán_Cano"
+    },
+    {
+      "page": "Giovanni_Simeone"
+    },
+    {
+      "page": "Joaquín_Correa"
+    },
+    {
+      "page": "Scott_McTominay"
+    },
+    {
+      "page": "Tammy_Abraham"
+    },
+    {
+      "page": "Danny_Ings"
+    },
+    {
+      "page": "Dominic_Calvert-Lewin"
+    },
+    {
+      "page": "Wout_Weghorst"
+    },
+    {
+      "page": "Luuk_de_Jong"
+    },
+    {
+      "page": "Vangelis_Pavlidis"
+    },
+    {
+      "page": "Ayoub_El_Kaabi"
+    },
+    {
+      "page": "Brian_Brobbey"
+    },
+    {
+      "page": "Donyell_Malen"
+    },
+    {
+      "page": "Jadon_Sancho"
+    },
+    {
+      "page": "Luis_Muriel"
+    },
+    {
+      "page": "Duván_Zapata"
+    },
+    {
+      "page": "Jhon_Durán"
+    },
+    {
+      "page": "Enner_Valencia"
+    },
+    {
+      "page": "Michail_Antonio"
+    },
+    {
+      "page": "Teemu_Pukki"
+    },
+    {
+      "page": "Kasper_Dolberg"
+    },
+    {
+      "page": "Mauro_Icardi"
+    },
+    {
+      "page": "Carlos_Bacca"
+    },
+    {
+      "page": "Javier_Hernández"
+    },
+    {
+      "page": "Carlos_Vela"
+    },
+    {
+      "page": "Ali_Daei"
+    },
+    {
+      "page": "Just_Fontaine"
+    },
+    {
+      "page": "Jimmy_Greaves"
+    },
+    {
+      "page": "Uwe_Seeler"
+    },
+    {
+      "page": "Paolo_Rossi"
+    },
+    {
+      "page": "Teófilo_Cubillas"
+    },
+    {
+      "page": "Mário_Jardel"
+    },
+    {
+      "page": "Ronald_Koeman"
+    },
+    {
+      "page": "Rudi_Völler"
+    },
+    {
+      "page": "Oliver_Bierhoff"
+    },
+    {
+      "page": "Henrik_Larsson"
+    },
+    {
+      "page": "Ally_McCoist"
+    },
+    {
+      "page": "Robbie_Keane"
+    },
+    {
+      "page": "Robbie_Fowler"
+    },
+    {
+      "page": "Teddy_Sheringham"
+    },
+    {
+      "page": "Les_Ferdinand"
+    },
+    {
+      "page": "Andy_Cole"
+    },
+    {
+      "page": "Dwight_Yorke"
+    },
+    {
+      "page": "Jermain_Defoe"
+    },
+    {
+      "page": "Peter_Crouch"
+    },
+    {
+      "page": "Darren_Bent"
+    },
+    {
+      "page": "Emile_Heskey"
+    },
+    {
+      "page": "Nicolas_Anelka"
+    },
+    {
+      "page": "David_Trezeguet"
+    },
+    {
+      "page": "Sylvain_Wiltord"
+    },
+    {
+      "page": "Djibril_Cissé"
+    },
+    {
+      "page": "Roy_Makaay"
+    },
+    {
+      "page": "Ruud_Gullit"
+    },
+    {
+      "page": "Rafael_van_der_Vaart"
+    },
+    {
+      "page": "Dirk_Kuyt"
+    },
+    {
+      "page": "Vincenzo_Montella"
+    },
+    {
+      "page": "Gianfranco_Zola"
+    },
+    {
+      "page": "Javier_Saviola"
+    },
+    {
+      "page": "Pablo_Aimar"
+    },
+    {
+      "page": "Iván_Zamorano"
+    },
+    {
+      "page": "Marcelo_Salas"
+    },
+    {
+      "page": "Hakan_Şükür"
+    },
+    {
+      "page": "Emilio_Butragueño"
+    },
+    {
+      "page": "Shinji_Kagawa"
+    },
+    {
+      "page": "Keisuke_Honda"
+    },
+    {
+      "page": "Park_Ji-sung"
+    },
+    {
+      "page": "Tim_Cahill"
+    },
+    {
+      "page": "Landon_Donovan"
+    },
+    {
+      "page": "Clint_Dempsey"
+    },
+    {
+      "page": "Jared_Borgetti"
+    },
+    {
+      "page": "Cuauhtémoc_Blanco"
+    },
+    {
+      "page": "Asamoah_Gyan"
+    },
+    {
+      "page": "Frédéric_Kanouté"
+    },
+    {
+      "page": "Jay-Jay_Okocha"
+    },
+    {
+      "page": "Obafemi_Martins"
+    },
+    {
+      "page": "Mohamed_Aboutrika"
+    },
+    {
+      "page": "Fernando_Llorente"
+    },
+    {
+      "page": "Roberto_Soldado"
+    },
+    {
+      "page": "Kevin_Gameiro"
+    },
+    {
+      "page": "Bafétimbi_Gomis"
+    },
+    {
+      "page": "André-Pierre_Gignac"
+    },
+    {
+      "page": "Edin_Višća"
+    },
+    {
+      "page": "Stefan_Kießling"
+    },
+    {
+      "page": "Claudio_Pizarro"
+    },
+    {
+      "page": "Giovane_Élber"
+    },
+    {
+      "page": "Ailton_(footballer,_born_1973)"
+    },
+    {
+      "page": "Marco_Reus"
+    },
+    {
+      "page": "Mario_Götze"
+    },
+    {
+      "page": "Max_Kruse"
+    },
+    {
+      "page": "Arkadiusz_Milik"
+    },
+    {
+      "page": "Krzysztof_Piątek"
+    },
+    {
+      "page": "Ivan_Perišić"
+    },
+    {
+      "page": "Mario_Mandžukić"
+    },
+    {
+      "page": "Andrej_Kramarić"
+    },
+    {
+      "page": "Ivan_Rakitić"
+    },
+    {
+      "page": "Marek_Hamšík"
+    },
+    {
+      "page": "Dries_Mertens"
+    },
+    {
+      "page": "Lorenzo_Pellegrini"
+    },
+    {
+      "page": "Domenico_Berardi"
+    },
+    {
+      "page": "Andrea_Belotti"
+    },
+    {
+      "page": "Gianluca_Scamacca"
+    },
+    {
+      "page": "Fabio_Quagliarella"
+    },
+    {
+      "page": "Antonio_Cassano"
+    },
+    {
+      "page": "Mattia_Destro"
+    },
+    {
+      "page": "Joshua_Zirkzee"
+    },
+    {
+      "page": "Jonas_Wind"
+    },
+    {
+      "page": "Nico_Paz"
+    },
+    {
+      "page": "Franco_Mastantuono"
+    },
+    {
+      "page": "Estêvão_Willian"
+    },
+    {
+      "page": "Vitor_Roque"
+    },
+    {
+      "page": "João_Neves"
+    },
+    {
+      "page": "Vitinha_(footballer,_born_2000)"
+    },
+    {
+      "page": "Rayan_Cherki"
+    },
+    {
+      "page": "Maghnes_Akliouche"
+    },
+    {
+      "page": "Jørgen_Strand_Larsen"
+    },
+    {
+      "page": "Igor_Thiago"
+    },
+    {
+      "page": "Nick_Woltemade"
+    },
+    {
+      "page": "Mikel_Merino"
+    },
+    {
+      "page": "Martín_Zubimendi"
+    },
+    {
+      "page": "Fermín_López"
+    },
+    {
+      "page": "Iñaki_Williams"
+    },
+    {
+      "page": "Álex_Baena"
+    },
+    {
+      "page": "Yeremy_Pino"
+    },
+    {
+      "page": "Samu_Omorodion"
+    },
+    {
+      "page": "Giuliano_Simeone"
+    },
+    {
+      "page": "Teun_Koopmeiners"
+    },
+    {
+      "page": "Federico_Dimarco"
+    },
+    {
+      "page": "Ange-Yoan_Bonny"
+    },
+    {
+      "page": "Leon_Goretzka"
+    },
+    {
+      "page": "Karim_Adeyemi"
+    },
+    {
+      "page": "Jamie_Gittens"
+    },
+    {
+      "page": "Julian_Brandt"
+    },
+    {
+      "page": "Rúben_Neves"
+    },
+    {
+      "page": "Francisco_Conceição"
+    },
+    {
+      "page": "Pedro_Gonçalves_(footballer,_born_1998)"
+    },
+    {
+      "page": "Jhon_Arias_(footballer)"
+    },
+    {
+      "page": "Daichi_Kamada"
+    },
+    {
+      "page": "Cho_Gue-sung"
+    },
+    {
+      "page": "Oh_Hyeon-gyu"
+    },
+    {
+      "page": "Denis_Bouanga"
+    },
+    {
+      "page": "Cucho_Hernández"
+    },
+    {
+      "page": "Christian_Benteke"
+    },
+    {
+      "page": "Josef_Martínez"
+    },
+    {
+      "page": "Salem_Al-Dawsari"
+    },
+    {
+      "page": "Firas_Al-Buraikan"
+    },
+    {
+      "page": "Nicolas_Pépé"
+    },
+    {
+      "page": "Wilfried_Zaha"
+    },
+    {
+      "page": "Sébastien_Haller"
+    },
+    {
+      "page": "Simon_Adingra"
+    },
+    {
+      "page": "Samuel_Chukwueze"
+    },
+    {
+      "page": "Kelechi_Iheanacho"
+    },
+    {
+      "page": "Odion_Ighalo"
+    },
+    {
+      "page": "Stephan_El_Shaarawy"
+    },
+    {
+      "page": "Michael_Essien"
+    },
+    {
+      "page": "Sulley_Muntari"
+    },
+    {
+      "page": "Kevin-Prince_Boateng"
+    },
+    {
+      "page": "André_Ayew"
+    },
+    {
+      "page": "Jordan_Ayew"
+    },
+    {
+      "page": "Silvio_Piola"
+    },
+    {
+      "page": "Gunnar_Nordahl"
+    },
+    {
+      "page": "Sándor_Kocsis"
+    },
+    {
+      "page": "László_Kubala"
+    },
+    {
+      "page": "Raymond_Kopa"
+    },
+    {
+      "page": "Garrincha"
+    },
+    {
+      "page": "Sócrates"
+    },
+    {
+      "page": "Careca"
+    },
+    {
+      "page": "Jairzinho"
+    },
+    {
+      "page": "Tostão"
+    },
+    {
+      "page": "Roberto_Rivellino"
+    },
+    {
+      "page": "Kevin_Keegan",
+      "slug": "kevin-keegan",
+      "name": "Kevin Keegan"
+    },
+    {
+      "page": "Bryan_Robson"
+    },
+    {
+      "page": "Matthew_Le_Tissier"
+    },
+    {
+      "page": "Ian_Wright"
+    },
+    {
+      "page": "Michael_Laudrup"
+    },
+    {
+      "page": "Brian_Laudrup"
+    },
+    {
+      "page": "Jari_Litmanen"
+    },
+    {
+      "page": "Dejan_Savićević"
+    },
+    {
+      "page": "Predrag_Mijatović"
+    },
+    {
+      "page": "Dragan_Stojković"
+    },
+    {
+      "page": "Zvonimir_Boban"
+    },
+    {
+      "page": "Robert_Prosinečki"
+    },
+    {
+      "page": "Youri_Djorkaeff"
+    },
+    {
+      "page": "Christophe_Dugarry"
+    },
+    {
+      "page": "Patrick_Vieira"
+    },
+    {
+      "page": "Juninho_Pernambucano"
+    },
+    {
+      "page": "Diego_Milito"
+    },
+    {
+      "page": "Ariel_Ortega"
+    },
+    {
+      "page": "Marcelo_Gallardo"
+    },
+    {
+      "page": "Enzo_Francescoli"
+    },
+    {
+      "page": "Álvaro_Recoba"
+    },
+    {
+      "page": "Juan_Sebastián_Verón"
+    },
+    {
+      "page": "Esteban_Cambiasso"
+    },
+    {
+      "page": "Luís_Fabiano"
+    },
+    {
+      "page": "Fred_(footballer,_born_1983)"
+    },
+    {
+      "page": "Robinho"
+    },
+    {
+      "page": "Alexandre_Pato"
+    },
+    {
+      "page": "Deco"
+    },
+    {
+      "page": "Simão_Sabrosa"
+    },
+    {
+      "page": "Nuno_Gomes"
+    },
+    {
+      "page": "Ricardo_Quaresma"
+    },
+    {
+      "page": "Nani_(footballer,_born_1986)"
+    },
+    {
+      "page": "João_Moutinho"
+    },
+    {
+      "page": "Santi_Cazorla"
+    },
+    {
+      "page": "Joaquín_(footballer,_born_1981)"
+    },
+    {
+      "page": "Jesús_Navas"
+    },
+    {
+      "page": "Pedro_(footballer,_born_1987)"
+    },
+    {
+      "page": "Diego_Costa"
+    },
+    {
+      "page": "Michu"
+    },
+    {
+      "page": "Luis_García_(footballer,_born_1978)"
+    },
+    {
+      "page": "Giorgio_Chinaglia"
+    },
+    {
+      "page": "Roberto_Mancini"
+    },
+    {
+      "page": "Gianluca_Vialli"
+    },
+    {
+      "page": "Alessandro_Altobelli"
+    },
+    {
+      "page": "Giuseppe_Signori"
+    },
+    {
+      "page": "Roberto_Pruzzo"
+    }
+  ]
+}

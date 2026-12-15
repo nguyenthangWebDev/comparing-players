@@ -1,0 +1,553 @@
+{
+  "slug": "davor-suker",
+  "name": "Davor Šuker",
+  "fullName": "Davor Šuker",
+  "birthDate": "1968-01-01",
+  "nationality": "HR",
+  "position": "ST",
+  "heightCm": 183,
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Davor_Šuker"
+  },
+  "honours": {
+    "trophies": 4,
+    "league": 1,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. Competitive internationals include qualifiers.",
+    "url": "https://en.wikipedia.org/wiki/Davor_%C5%A0uker",
+    "updatedAt": "2026-12-10"
+  },
+  "seasons": [
+    {
+      "season": "1985-1986",
+      "team": "Osijek",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Yugoslav First League",
+      "apps": 10,
+      "goals": 3
+    },
+    {
+      "season": "1986-1987",
+      "team": "Osijek",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Yugoslav First League",
+      "apps": 26,
+      "goals": 9
+    },
+    {
+      "season": "1987-1988",
+      "team": "Osijek",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Yugoslav First League",
+      "apps": 29,
+      "goals": 10
+    },
+    {
+      "season": "1988-1989",
+      "team": "Osijek",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Yugoslav First League",
+      "apps": 26,
+      "goals": 18
+    },
+    {
+      "season": "1989-1990",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Yugoslav First League",
+      "apps": 28,
+      "goals": 12
+    },
+    {
+      "season": "1989-1990",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "1989-1990",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1990-1991",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Yugoslav First League",
+      "apps": 32,
+      "goals": 22
+    },
+    {
+      "season": "1990-1991",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1991-1992",
+      "team": "Dinamo Zagreb",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1991-1992",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 22,
+      "goals": 6
+    },
+    {
+      "season": "1991-1992",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "1992-1993",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 33,
+      "goals": 13
+    },
+    {
+      "season": "1992-1993",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1993-1994",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 24
+    },
+    {
+      "season": "1993-1994",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "1994-1995",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 17
+    },
+    {
+      "season": "1994-1995",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 3
+    },
+    {
+      "season": "1995-1996",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 16
+    },
+    {
+      "season": "1995-1996",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "1995-1996",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "1996-1997",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 38,
+      "goals": 24
+    },
+    {
+      "season": "1996-1997",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 5
+    },
+    {
+      "season": "1997-1998",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 10
+    },
+    {
+      "season": "1997-1998",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1997-1998",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "1997-1998",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 19,
+      "goals": 4
+    },
+    {
+      "season": "1998-1999",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Real Madrid",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1999-2000",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 22,
+      "goals": 8
+    },
+    {
+      "season": "1999-2000",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1999-2000",
+      "team": "Arsenal",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 2
+    },
+    {
+      "season": "2000-2001",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 11,
+      "goals": 2
+    },
+    {
+      "season": "2000-2001",
+      "team": "West Ham United",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2001-2002",
+      "team": "1860 Munich",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 14,
+      "goals": 4
+    },
+    {
+      "season": "2001-2002",
+      "team": "1860 Munich",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2002-2003",
+      "team": "1860 Munich",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2002-2003",
+      "team": "1860 Munich",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1992",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "1993",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1994",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "1994",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1995",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 7,
+      "goals": 8
+    },
+    {
+      "season": "1996",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "1996",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1997",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "1998",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 9,
+      "goals": 8
+    },
+    {
+      "season": "1998",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "1999",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "1999",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2000",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2000",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2001",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2001",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2002",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_tournament",
+      "competition": "Competitive internationals",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2002",
+      "team": "HR",
+      "teamType": "national",
+      "competitionType": "intl_friendly",
+      "competition": "Friendlies",
+      "apps": 2,
+      "goals": 1
+    }
+  ]
+}

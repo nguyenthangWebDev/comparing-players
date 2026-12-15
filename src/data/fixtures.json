@@ -1,0 +1,454 @@
+{
+ "updatedAt": "2026-12-15T04:00:00Z",
+ "source": "demo",
+ "fixtures": [
+  {
+   "id": 9000001,
+   "date": "2026-12-13T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "FT",
+   "venue": "Emirates Stadium",
+   "home": {
+    "name": "Chelsea"
+   },
+   "away": {
+    "name": "Everton"
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "id": 9000002,
+   "date": "2026-12-14T17:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "FT",
+   "venue": "Old Trafford",
+   "home": {
+    "name": "Brighton"
+   },
+   "away": {
+    "name": "Fulham"
+   },
+   "goals": {
+    "home": 3,
+    "away": 0
+   }
+  },
+  {
+   "id": 9000016,
+   "date": "2026-12-14T17:00:00Z",
+   "league": "Bundesliga",
+   "round": "Regular Season - 15",
+   "status": "FT",
+   "venue": "Allianz Arena",
+   "home": {
+    "name": "Borussia Dortmund"
+   },
+   "away": {
+    "name": "RB Leipzig"
+   },
+   "goals": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "id": 9000012,
+   "date": "2026-12-14T19:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 16",
+   "status": "FT",
+   "venue": "Olimpico",
+   "home": {
+    "name": "Napoli"
+   },
+   "away": {
+    "name": "Lazio"
+   },
+   "goals": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "id": 9000008,
+   "date": "2026-12-14T20:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 17",
+   "status": "FT",
+   "venue": "Camp Nou",
+   "home": {
+    "name": "Sevilla"
+   },
+   "away": {
+    "name": "Valencia"
+   },
+   "goals": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "id": 9000003,
+   "date": "2026-12-15T12:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "1H",
+   "venue": "St James' Park",
+   "home": {
+    "name": "Newcastle"
+   },
+   "away": {
+    "name": "West Ham"
+   },
+   "goals": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  {
+   "id": 9000013,
+   "date": "2026-12-15T17:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "venue": "Allianz Stadium",
+   "home": {
+    "name": "Juventus"
+   },
+   "away": {
+    "name": "Roma"
+   }
+  },
+  {
+   "id": 9000028,
+   "date": "2026-12-15T17:00:00Z",
+   "league": "Saudi Pro League",
+   "round": "Regular Season - 17",
+   "status": "1H",
+   "venue": "Kingdom Arena",
+   "home": {
+    "name": "Al Nassr"
+   },
+   "away": {
+    "name": "Al Hilal"
+   },
+   "goals": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "id": 9000004,
+   "date": "2026-12-15T19:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Anfield",
+   "home": {
+    "name": "Arsenal"
+   },
+   "away": {
+    "name": "Aston Villa"
+   }
+  },
+  {
+   "id": 9000009,
+   "date": "2026-12-15T20:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Santiago Bernabéu",
+   "home": {
+    "name": "Atlético Madrid"
+   },
+   "away": {
+    "name": "Villarreal"
+   }
+  },
+  {
+   "id": 9000019,
+   "date": "2026-12-15T20:00:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "venue": "Vélodrome",
+   "home": {
+    "name": "Paris Saint-Germain"
+   },
+   "away": {
+    "name": "Marseille"
+   }
+  },
+  {
+   "id": 9000025,
+   "date": "2026-12-15T23:00:00Z",
+   "league": "MLS",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Lumen Field",
+   "home": {
+    "name": "Inter Miami"
+   },
+   "away": {
+    "name": "Los Angeles FC"
+   }
+  },
+  {
+   "id": 9000017,
+   "date": "2026-12-16T17:00:00Z",
+   "league": "Bundesliga",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "venue": "BayArena",
+   "home": {
+    "name": "Bayern Munich"
+   },
+   "away": {
+    "name": "Bayer Leverkusen"
+   }
+  },
+  {
+   "id": 9000022,
+   "date": "2026-12-16T20:00:00Z",
+   "league": "UEFA Champions League",
+   "round": "League Stage - 6",
+   "status": "NS",
+   "venue": "Wembley",
+   "home": {
+    "name": "Real Madrid"
+   },
+   "away": {
+    "name": "Bayern Munich"
+   }
+  },
+  {
+   "id": 9000023,
+   "date": "2026-12-16T20:00:00Z",
+   "league": "UEFA Champions League",
+   "round": "League Stage - 6",
+   "status": "NS",
+   "venue": "Wembley",
+   "home": {
+    "name": "Manchester City"
+   },
+   "away": {
+    "name": "Inter"
+   }
+  },
+  {
+   "id": 9000026,
+   "date": "2026-12-17T01:00:00Z",
+   "league": "MLS",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Lumen Field",
+   "home": {
+    "name": "Seattle Sounders"
+   },
+   "away": {
+    "name": "LA Galaxy"
+   }
+  },
+  {
+   "id": 9000029,
+   "date": "2026-12-17T17:00:00Z",
+   "league": "Saudi Pro League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Kingdom Arena",
+   "home": {
+    "name": "Al Ittihad"
+   },
+   "away": {
+    "name": "Al Ahli"
+   }
+  },
+  {
+   "id": 9000014,
+   "date": "2026-12-17T19:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "venue": "Allianz Stadium",
+   "home": {
+    "name": "Inter"
+   },
+   "away": {
+    "name": "AC Milan"
+   }
+  },
+  {
+   "id": 9000020,
+   "date": "2026-12-17T19:00:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 16",
+   "status": "PST",
+   "venue": "Stade Louis II",
+   "home": {
+    "name": "Lyon"
+   },
+   "away": {
+    "name": "Monaco"
+   }
+  },
+  {
+   "id": 9000005,
+   "date": "2026-12-17T20:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Old Trafford",
+   "home": {
+    "name": "Manchester City"
+   },
+   "away": {
+    "name": "Liverpool"
+   }
+  },
+  {
+   "id": 9000024,
+   "date": "2026-12-17T20:00:00Z",
+   "league": "UEFA Champions League",
+   "round": "League Stage - 6",
+   "status": "NS",
+   "venue": "Wembley",
+   "home": {
+    "name": "Barcelona"
+   },
+   "away": {
+    "name": "Paris Saint-Germain"
+   }
+  },
+  {
+   "id": 9000006,
+   "date": "2026-12-18T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Stamford Bridge",
+   "home": {
+    "name": "Tottenham"
+   },
+   "away": {
+    "name": "Manchester United"
+   }
+  },
+  {
+   "id": 9000010,
+   "date": "2026-12-18T20:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Metropolitano",
+   "home": {
+    "name": "Barcelona"
+   },
+   "away": {
+    "name": "Real Madrid"
+   }
+  },
+  {
+   "id": 9000015,
+   "date": "2026-12-19T14:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "venue": "Diego Armando Maradona",
+   "home": {
+    "name": "Atalanta"
+   },
+   "away": {
+    "name": "Fiorentina"
+   }
+  },
+  {
+   "id": 9000018,
+   "date": "2026-12-19T14:00:00Z",
+   "league": "Bundesliga",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "venue": "BayArena",
+   "home": {
+    "name": "Eintracht Frankfurt"
+   },
+   "away": {
+    "name": "VfB Stuttgart"
+   }
+  },
+  {
+   "id": 9000011,
+   "date": "2026-12-19T18:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Camp Nou",
+   "home": {
+    "name": "Real Sociedad"
+   },
+   "away": {
+    "name": "Athletic Club"
+   }
+  },
+  {
+   "id": 9000027,
+   "date": "2026-12-19T23:00:00Z",
+   "league": "MLS",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Chase Stadium",
+   "home": {
+    "name": "New York City FC"
+   },
+   "away": {
+    "name": "Inter Miami"
+   }
+  },
+  {
+   "id": 9000007,
+   "date": "2026-12-20T17:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Emirates Stadium",
+   "home": {
+    "name": "Chelsea"
+   },
+   "away": {
+    "name": "Newcastle"
+   }
+  },
+  {
+   "id": 9000030,
+   "date": "2026-12-20T17:00:00Z",
+   "league": "Saudi Pro League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "venue": "Kingdom Arena",
+   "home": {
+    "name": "Al Nassr"
+   },
+   "away": {
+    "name": "Al Ettifaq"
+   }
+  },
+  {
+   "id": 9000021,
+   "date": "2026-12-20T20:00:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "venue": "Vélodrome",
+   "home": {
+    "name": "Lille"
+   },
+   "away": {
+    "name": "Nice"
+   }
+  }
+ ]
+}

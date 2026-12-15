@@ -1,0 +1,13 @@
+{
+  "$comment": "Cặp nổi bật do biên tập chọn; cặp đầu tiên lên màn hình chính trang chủ. Chỉ các cặp ở đây được dựng sẵn thành trang riêng; mọi cặp khác mở qua /compare/?a=…&b=….",
+  "pairs": [
+    ["lionel-messi", "cristiano-ronaldo"],
+    ["kylian-mbappe", "erling-haaland"],
+    ["harry-kane", "robert-lewandowski"],
+    ["lamine-yamal", "lionel-messi"],
+    ["mohamed-salah", "son-heung-min"],
+    ["thierry-henry", "didier-drogba"],
+    ["ronaldinho", "neymar"],
+    ["andres-iniesta", "xavi-hernandez"]
+  ]
+}

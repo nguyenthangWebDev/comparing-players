@@ -1,0 +1,14 @@
+{
+  "$comment": "Giải cần lấy lịch (mã giải của API-Football). Mỗi giải tốn 1 request mỗi lần chạy. Sửa danh sách này để thêm/bớt giải.",
+  "days": 14,
+  "leagues": [
+    { "id": 39, "name": "Premier League" },
+    { "id": 140, "name": "La Liga" },
+    { "id": 135, "name": "Serie A" },
+    { "id": 78, "name": "Bundesliga" },
+    { "id": 61, "name": "Ligue 1" },
+    { "id": 2, "name": "UEFA Champions League" },
+    { "id": 253, "name": "Major League Soccer" },
+    { "id": 307, "name": "Saudi Pro League" }
+  ]
+}

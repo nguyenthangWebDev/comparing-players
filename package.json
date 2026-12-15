@@ -1,0 +1,49 @@
+{
+  "name": "comparing-players",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "local": "npm run db:prepare && astro dev",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro sync && tsc --noEmit",
+    "test": "vitest run",
+    "data:demo": "node scripts/generate-demo-data.mjs",
+    "data:wikipedia": "tsx scripts/import-wikipedia.mjs",
+    "build:preview": "node scripts/build-preview.mjs",
+    "data:update": "tsx pipeline/update.ts",
+    "api-football": "tsx pipeline/api-football.ts",
+    "fixtures:fetch": "tsx scripts/api-football-fixtures.ts",
+    "fixtures:fd": "tsx scripts/football-data-fixtures.ts",
+    "db:migrate": "tsx db/migrate.ts",
+    "db:seed": "tsx db/seed-from-json.ts",
+    "db:export": "tsx db/export-json.ts",
+    "db:log": "tsx db/log.ts",
+    "db:backup": "tsx db/backup-cli.ts",
+    "db:restore": "tsx db/restore-cli.ts",
+    "db:prepare": "npm run db:seed && npm run db:export"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^6.1.6",
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "astro": "^6.4.8",
+    "postgres": "^4.3.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "vite": "^7"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

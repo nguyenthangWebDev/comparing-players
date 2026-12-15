@@ -1,0 +1,886 @@
+{
+  "slug": "jari-litmanen",
+  "name": "Jari Litmanen",
+  "fullName": "Jari Olavi Litmanen",
+  "birthDate": "1971-02-20",
+  "nationality": "FI",
+  "position": "AM",
+  "heightCm": 182,
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Jari_Litmanen"
+  },
+  "honours": {
+    "trophies": 23,
+    "league": 5,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Jari_Litmanen",
+    "updatedAt": "2026-11-27"
+  },
+  "seasons": [
+    {
+      "season": "1987",
+      "team": "Reipas Lahti",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Mestaruussarja",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "1987",
+      "team": "Reipas Lahti",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1988",
+      "team": "Reipas Lahti",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Mestaruussarja",
+      "apps": 26,
+      "goals": 8
+    },
+    {
+      "season": "1988",
+      "team": "Reipas Lahti",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1989",
+      "team": "Reipas Lahti",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Mestaruussarja",
+      "apps": 25,
+      "goals": 6
+    },
+    {
+      "season": "1989",
+      "team": "Reipas Lahti",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1990",
+      "team": "Reipas Lahti",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Veikkausliiga",
+      "apps": 26,
+      "goals": 14
+    },
+    {
+      "season": "1990",
+      "team": "Reipas Lahti",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1991",
+      "team": "HJK Helsinki",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Veikkausliiga",
+      "apps": 27,
+      "goals": 16
+    },
+    {
+      "season": "1991",
+      "team": "HJK Helsinki",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1992",
+      "team": "MyPa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Veikkausliiga",
+      "apps": 18,
+      "goals": 7
+    },
+    {
+      "season": "1992",
+      "team": "MyPa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "1992-1993",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "1992-1993",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1992-1993",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1993-1994",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 30,
+      "goals": 26
+    },
+    {
+      "season": "1993-1994",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "1993-1994",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 4
+    },
+    {
+      "season": "1993-1994",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "1994-1995",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 27,
+      "goals": 17
+    },
+    {
+      "season": "1994-1995",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1994-1995",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 6
+    },
+    {
+      "season": "1994-1995",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1995-1996",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 26,
+      "goals": 14
+    },
+    {
+      "season": "1995-1996",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1995-1996",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 9
+    },
+    {
+      "season": "1996-1997",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 16,
+      "goals": 6
+    },
+    {
+      "season": "1996-1997",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1996-1997",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "1996-1997",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 25,
+      "goals": 16
+    },
+    {
+      "season": "1997-1998",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "1997-1998",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "1998-1999",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 23,
+      "goals": 11
+    },
+    {
+      "season": "1998-1999",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1998-1999",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1998-1999",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 21,
+      "goals": 3
+    },
+    {
+      "season": "1999-2000",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1999-2000",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2000-2001",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2000-2001",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 21,
+      "goals": 4
+    },
+    {
+      "season": "2001-2002",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2001-2002",
+      "team": "Liverpool",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 14,
+      "goals": 5
+    },
+    {
+      "season": "2002-2003",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2003-2004",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Ajax",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2004",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Veikkausliiga",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "2004",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Hansa Rostock",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 13,
+      "goals": 1
+    },
+    {
+      "season": "2004-2005",
+      "team": "Hansa Rostock",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005",
+      "team": "Malmö FF",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Allsvenskan",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2005",
+      "team": "Malmö FF",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2006",
+      "team": "Malmö FF",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Allsvenskan",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2008",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Veikkausliiga",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2009",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Veikkausliiga",
+      "apps": 13,
+      "goals": 2
+    },
+    {
+      "season": "2009",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2009",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2010",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Veikkausliiga",
+      "apps": 21,
+      "goals": 5
+    },
+    {
+      "season": "2010",
+      "team": "Lahti",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2011",
+      "team": "HJK Helsinki",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Veikkausliiga",
+      "apps": 18,
+      "goals": 1
+    },
+    {
+      "season": "2011",
+      "team": "HJK Helsinki",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2011",
+      "team": "HJK Helsinki",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2011",
+      "team": "HJK Helsinki",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1989",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1990",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "1991",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "1992",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "1993",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "1994",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "1995",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "1996",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1997",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "1998",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1999",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2000",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2001",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 2
+    },
+    {
+      "season": "2002",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2003",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2004",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2005",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2006",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2007",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2008",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2009",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 1
+    },
+    {
+      "season": "2010",
+      "team": "FI",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    }
+  ]
+}

@@ -1,0 +1,805 @@
+{
+  "slug": "jesus-navas",
+  "name": "Jesús Navas",
+  "fullName": "Jesús Navas González",
+  "birthDate": "1985-11-21",
+  "nationality": "ES",
+  "position": "FB",
+  "heightCm": 170,
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Jesús_Navas"
+  },
+  "honours": {
+    "trophies": 15,
+    "league": 1,
+    "continental": 0,
+    "worldCup": 1,
+    "intlMajor": 2,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Jes%C3%BAs_Navas",
+    "updatedAt": "2026-12-08"
+  },
+  "seasons": [
+    {
+      "season": "2002-2003",
+      "team": "Sevilla Atlético",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Sevilla Atlético",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 23,
+      "goals": 3
+    },
+    {
+      "season": "2003-2004",
+      "team": "Sevilla Atlético",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Sevilla Atlético",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Segunda División B",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 23,
+      "goals": 2
+    },
+    {
+      "season": "2004-2005",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2004-2005",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 2
+    },
+    {
+      "season": "2005-2006",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 36,
+      "goals": 4
+    },
+    {
+      "season": "2007-2008",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 35,
+      "goals": 4
+    },
+    {
+      "season": "2008-2009",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2008-2009",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 4
+    },
+    {
+      "season": "2009-2010",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 9,
+      "goals": 4
+    },
+    {
+      "season": "2009-2010",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2010-2011",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 15,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 37,
+      "goals": 5
+    },
+    {
+      "season": "2011-2012",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2011-2012",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 37,
+      "goals": 0
+    },
+    {
+      "season": "2012-2013",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2013-2014",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 30,
+      "goals": 4
+    },
+    {
+      "season": "2013-2014",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2013-2014",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2013-2014",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 35,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2014-2015",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2014-2015",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 34,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2015-2016",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2015-2016",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 24,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2016-2017",
+      "team": "Manchester City",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 26,
+      "goals": 1
+    },
+    {
+      "season": "2017-2018",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2017-2018",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2018-2019",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 38,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2019-2020",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 34,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2020-2021",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 25,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2022-2023",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 29,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023-2024",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 15,
+      "goals": 1
+    },
+    {
+      "season": "2024-2025",
+      "team": "Sevilla",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2010",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 1
+    },
+    {
+      "season": "2011",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2012",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2013",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2014",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2020",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "ES",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    }
+  ]
+}

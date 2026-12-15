@@ -1,0 +1,204 @@
+{
+ "$comment": "Phản hồi thật của GET /players?id=1100&season=2024 (10/12/2026), đã bỏ các trường không dùng.",
+ "response": [
+  {
+   "player": {
+    "id": 1100,
+    "name": "E. Haaland",
+    "firstname": "Erling",
+    "lastname": "Braut Haaland",
+    "birth": {
+     "date": "2000-07-21",
+     "place": "Leeds",
+     "country": "England"
+    },
+    "nationality": "Norway",
+    "height": "195"
+   },
+   "statistics": [
+    {
+     "team": {
+      "id": 50,
+      "name": "Manchester City"
+     },
+     "league": {
+      "id": 39,
+      "name": "Premier League",
+      "country": "England",
+      "season": 2024
+     },
+     "games": {
+      "appearences": 32,
+      "lineups": 31,
+      "minutes": 2741,
+      "position": "Attacker",
+      "rating": "7.254838"
+     },
+     "goals": {
+      "total": 22,
+      "assists": 3
+     },
+     "penalty": {
+      "scored": 3
+     }
+    },
+    {
+     "team": {
+      "id": 50,
+      "name": "Manchester City"
+     },
+     "league": {
+      "id": 45,
+      "name": "FA Cup",
+      "country": "England",
+      "season": 2024
+     },
+     "games": {
+      "appearences": 3,
+      "lineups": 2,
+      "minutes": 151,
+      "position": "Attacker",
+      "rating": "6.500000"
+     },
+     "goals": {
+      "total": 1,
+      "assists": 0
+     },
+     "penalty": {
+      "scored": 0
+     }
+    },
+    {
+     "team": {
+      "id": 50,
+      "name": "Manchester City"
+     },
+     "league": {
+      "id": 48,
+      "name": "League Cup",
+      "country": "England",
+      "season": 2024
+     },
+     "games": {
+      "appearences": 0,
+      "lineups": 0,
+      "minutes": 0,
+      "position": "Attacker",
+      "rating": null
+     },
+     "goals": {
+      "total": 0,
+      "assists": null
+     },
+     "penalty": {
+      "scored": 0
+     }
+    },
+    {
+     "team": {
+      "id": 50,
+      "name": "Manchester City"
+     },
+     "league": {
+      "id": 2,
+      "name": "UEFA Champions League",
+      "country": "World",
+      "season": 2024
+     },
+     "games": {
+      "appearences": 10,
+      "lineups": 10,
+      "minutes": 772,
+      "position": "Attacker",
+      "rating": "7.422222"
+     },
+     "goals": {
+      "total": 8,
+      "assists": 0
+     },
+     "penalty": {
+      "scored": 2
+     }
+    },
+    {
+     "team": {
+      "id": 1090,
+      "name": "Norway"
+     },
+     "league": {
+      "id": 10,
+      "name": "Friendlies",
+      "country": "World",
+      "season": 2024
+     },
+     "games": {
+      "appearences": 4,
+      "lineups": 4,
+      "minutes": 317,
+      "position": "Attacker",
+      "rating": null
+     },
+     "goals": {
+      "total": 4,
+      "assists": null
+     },
+     "penalty": {
+      "scored": null
+     }
+    },
+    {
+     "team": {
+      "id": 1090,
+      "name": "Norway"
+     },
+     "league": {
+      "id": 5,
+      "name": "UEFA Nations League",
+      "country": "World",
+      "season": 2024
+     },
+     "games": {
+      "appearences": 6,
+      "lineups": 6,
+      "minutes": 536,
+      "position": "Attacker",
+      "rating": "8.22"
+     },
+     "goals": {
+      "total": 7,
+      "assists": 1
+     },
+     "penalty": {
+      "scored": 0
+     }
+    },
+    {
+     "team": {
+      "id": 1090,
+      "name": "Norway"
+     },
+     "league": {
+      "id": 32,
+      "name": "World Cup - Qualification Europe",
+      "country": "World",
+      "season": 2024
+     },
+     "games": {
+      "appearences": 8,
+      "lineups": 8,
+      "minutes": 706,
+      "position": "Attacker",
+      "rating": "8.25"
+     },
+     "goals": {
+      "total": 16,
+      "assists": 2
+     },
+     "penalty": {
+      "scored": 0
+     }
+    }
+   ]
+  }
+ ]
+}

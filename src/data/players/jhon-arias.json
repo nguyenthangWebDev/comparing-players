@@ -1,0 +1,427 @@
+{
+  "slug": "jhon-arias",
+  "name": "Jhon Arias",
+  "fullName": "Jhon Adolfo Arias Andrade",
+  "birthDate": "1997-09-21",
+  "nationality": "CO",
+  "position": "CM",
+  "heightCm": 170,
+  "currentTeam": "Palmeiras",
+  "externalIds": {
+    "wikipedia": "Jhon_Arias_(footballer)"
+  },
+  "honours": {
+    "trophies": 8,
+    "league": 0,
+    "continental": 2,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Jhon_Arias_(footballer)",
+    "updatedAt": "2026-12-09"
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "team": "Llaneros",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Categoría Primera B",
+      "apps": 31,
+      "goals": 5
+    },
+    {
+      "season": "2018",
+      "team": "Llaneros",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2019",
+      "team": "Patriotas",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Categoría Primera A",
+      "apps": 36,
+      "goals": 4
+    },
+    {
+      "season": "2019",
+      "team": "Patriotas",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "América de Cali",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Categoría Primera A",
+      "apps": 21,
+      "goals": 1
+    },
+    {
+      "season": "2020",
+      "team": "América de Cali",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "América de Cali",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2020",
+      "team": "América de Cali",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "Santa Fe",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Categoría Primera A",
+      "apps": 22,
+      "goals": 3
+    },
+    {
+      "season": "2021",
+      "team": "Santa Fe",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 19,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 33,
+      "goals": 7
+    },
+    {
+      "season": "2022",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 13,
+      "goals": 4
+    },
+    {
+      "season": "2022",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2022",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2023",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 29,
+      "goals": 7
+    },
+    {
+      "season": "2023",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 13,
+      "goals": 2
+    },
+    {
+      "season": "2023",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 2
+    },
+    {
+      "season": "2023",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 27,
+      "goals": 7
+    },
+    {
+      "season": "2024",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2024",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2024",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2024",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "2025",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 12,
+      "goals": 1
+    },
+    {
+      "season": "2025",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 10,
+      "goals": 1
+    },
+    {
+      "season": "2025",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2025",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "Fluminense",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Wolverhampton Wanderers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 23,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Wolverhampton Wanderers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Wolverhampton Wanderers",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 30,
+      "goals": 7
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 13,
+      "goals": 3
+    },
+    {
+      "season": "2026",
+      "team": "Palmeiras",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "2024",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 16,
+      "goals": 3
+    },
+    {
+      "season": "2025",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2026",
+      "team": "CO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 13,
+      "goals": 4
+    }
+  ]
+}

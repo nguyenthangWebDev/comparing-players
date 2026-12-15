@@ -1,0 +1,127 @@
+---
+import '../styles/global.css';
+import { DEFAULT_LANG, LOCALES, LOCALE_TAG, useTranslations, type Lang } from '../i18n';
+import { href, localeHref, stripLocale, RELATIVE_LINKS } from '../lib/paths';
+import { getPlayers, getFeatured, META } from '../lib/data';
+import { compareHref } from '../lib/pairs';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Dữ liệu có cấu trúc schema.org (JSON-LD) */
+  jsonLd?: Record<string, unknown>;
+}
+const { lang, title, description, jsonLd } = Astro.props;
+const tr = useTranslations(lang);
+const { t } = tr;
+const site = Astro.site ?? Astro.url;
+/** Đường dẫn không có tiền tố ngôn ngữ, ví dụ "/compare/a-vs-b/" */
+const logical = stripLocale(Astro.url.pathname, LOCALES);
+const canonical = new URL(`/${lang}${logical}`, site).href;
+const depth = Astro.url.pathname.split('/').filter(Boolean).length;
+const [[fa, fb]] = getFeatured(await getPlayers());
+const navItems = [
+  { path: '/', label: t('nav.home'), current: logical === '/' },
+  { path: '/players/', label: t('nav.players'), current: logical.startsWith('/players/') },
+  { path: compareHref(fa.slug, fb.slug), label: t('nav.compare'), current: logical.startsWith('/compare/') },
+  { path: '/fixtures/', label: t('nav.fixtures'), current: logical.startsWith('/fixtures/') },
+  { path: '/about/', label: t('nav.about'), current: logical.startsWith('/about/') },
+];
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    {RELATIVE_LINKS && (
+      <script is:inline define:vars={{ up: '../'.repeat(depth) || './' }}>
+        // Bản xem trước: mọi đường dẫn tương đối tính từ gốc site, bất kể trang đang ở độ sâu nào.
+        const b = document.createElement('base');
+        b.href = new URL(up, location.href).href;
+        document.head.prepend(b);
+      </script>
+    )}
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="claude:search" content="Trang web so sánh thống kê bóng đá giữa hai cầu thủ: bàn thắng, kiến tạo, hiệu suất, theo mùa và ở cùng độ tuổi, bằng tiếng Việt, tiếng Anh và tiếng Tây Ban Nha. Người xem tìm và chọn hai cầu thủ, lọc theo CLB, đội tuyển hoặc giải đấu, xem thanh so sánh hai bên, biểu đồ bàn thắng cộng dồn theo tuổi, trận gần đây và bảng xếp hạng. Kiểu trang head-to-head như các trang Messi vs Ronaldo." />
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={new URL(`/${l}${logical}`, site).href} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(`/${DEFAULT_LANG}${logical}`, site).href} />
+    <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t('site.name')} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={LOCALE_TAG[lang].replace('-', '_')} />
+    {LOCALES.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={LOCALE_TAG[l].replace('-', '_')} />)}
+    <meta name="twitter:card" content="summary_large_image" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <script is:inline>
+      // Áp chủ đề đã lưu trước khi vẽ trang để tránh nháy màu
+      try { const th = localStorage.getItem('theme'); if (th === 'light') document.documentElement.dataset.theme = th; } catch {}
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={localeHref(lang, '/')}>
+          <span class="brand-mark" aria-hidden="true">◈</span>
+          <span class="brand-name">{t('site.name')}</span>
+          <span class="brand-tag">{t('site.tagline')}</span>
+        </a>
+        <nav class="main-nav" aria-label={t('nav.main')}>
+          {navItems.map((n) => (
+            <a href={localeHref(lang, n.path)} aria-current={n.current ? 'page' : undefined}>{n.label}</a>
+          ))}
+        </nav>
+        <div class="header-tools">
+          <span class="pill updated-pill num" title={t('data.updated', { date: tr.dateTime(META.lastUpdated) })}>
+            <span class="dot dot-live" aria-hidden="true" /> {tr.numericDate(META.lastUpdated)}
+          </span>
+          <div class="lang-switch" role="group" aria-label={t('nav.language')}>
+            {LOCALES.map((l) => (
+              <a href={localeHref(l, logical)} hreflang={l} lang={l} data-lang={l}
+                 aria-current={l === lang ? 'true' : undefined} title={useTranslations(l).t('lang.name')}>{l.toUpperCase()}</a>
+            ))}
+          </div>
+          <button class="theme-toggle" type="button" id="theme-toggle" aria-label={t('theme.toggle')} title={t('theme.toggle')}>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap page-main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>{t('site.name')} · {t('footer.about')}</span>
+        <span>{t('data.disclaimer')}</span>
+      </div>
+    </footer>
+    <script>
+      const root = document.documentElement;
+      document.getElementById('theme-toggle')?.addEventListener('click', () => {
+        const light = root.dataset.theme === 'light';
+        if (light) delete root.dataset.theme; else root.dataset.theme = 'light';
+        try { localStorage.setItem('theme', light ? 'dark' : 'light'); } catch {}
+      });
+      // Nhớ ngôn ngữ người dùng chọn để trang gốc "/" chuyển đúng lần sau
+      document.querySelectorAll<HTMLAnchorElement>('.lang-switch a').forEach((a) =>
+        a.addEventListener('click', () => { try { localStorage.setItem('lang', a.dataset.lang!); } catch {} }),
+      );
+      // Menu cuộn ngang trên điện thoại: đưa mục đang mở vào tầm nhìn, đánh dấu khi còn mục khuất bên phải
+      const nav = document.querySelector<HTMLElement>('.main-nav');
+      if (nav) {
+        const cur = nav.querySelector<HTMLElement>('[aria-current="page"]');
+        if (cur && cur.offsetLeft + cur.offsetWidth > nav.clientWidth) nav.scrollLeft = cur.offsetLeft - 16;
+        const mark = () => nav.toggleAttribute('data-more', nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 4);
+        mark();
+        nav.addEventListener('scroll', mark, { passive: true });
+        addEventListener('resize', mark);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,446 @@
+{
+  "slug": "sandor-kocsis",
+  "name": "Sándor Kocsis",
+  "fullName": "Sándor Kocsis",
+  "birthDate": "1929-09-21",
+  "deathDate": "1979-07-22",
+  "nationality": "HU",
+  "position": "ST",
+  "heightCm": 177,
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Sándor_Kocsis"
+  },
+  "honours": {
+    "trophies": 11,
+    "league": 6,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_Kocsis",
+    "updatedAt": "2026-12-06"
+  },
+  "seasons": [
+    {
+      "season": "1945-1946",
+      "team": "Kőbányai TC",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "1946-1947",
+      "team": "Ferencváros",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "1947-1948",
+      "team": "Ferencváros",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 21,
+      "goals": 5
+    },
+    {
+      "season": "1948-1949",
+      "team": "Ferencváros",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 30,
+      "goals": 33
+    },
+    {
+      "season": "1949-1950",
+      "team": "Ferencváros",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 30,
+      "goals": 30
+    },
+    {
+      "season": "1950",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 15,
+      "goals": 24
+    },
+    {
+      "season": "1951",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 26,
+      "goals": 30
+    },
+    {
+      "season": "1951",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 3
+    },
+    {
+      "season": "1952",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 26,
+      "goals": 36
+    },
+    {
+      "season": "1952",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 13
+    },
+    {
+      "season": "1953",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 25,
+      "goals": 24
+    },
+    {
+      "season": "1954",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 26,
+      "goals": 33
+    },
+    {
+      "season": "1954",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 13
+    },
+    {
+      "season": "1955",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 21,
+      "goals": 17
+    },
+    {
+      "season": "1955",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 3
+    },
+    {
+      "season": "1955",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 6
+    },
+    {
+      "season": "1956",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nemzeti Bajnokság I",
+      "apps": 21,
+      "goals": 13
+    },
+    {
+      "season": "1956",
+      "team": "Budapest Honvéd",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "1957-1958",
+      "team": "Young Fellows Juventus",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Nationalliga A",
+      "apps": 11,
+      "goals": 7
+    },
+    {
+      "season": "1958-1959",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 4,
+      "goals": 4
+    },
+    {
+      "season": "1958-1959",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 11
+    },
+    {
+      "season": "1959-1960",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "1959-1960",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 5
+    },
+    {
+      "season": "1960-1961",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "1960-1961",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "1960-1961",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 6
+    },
+    {
+      "season": "1961-1962",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 20,
+      "goals": 17
+    },
+    {
+      "season": "1961-1962",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1961-1962",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "1962-1963",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "1962-1963",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "1962-1963",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 4
+    },
+    {
+      "season": "1963-1964",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 19,
+      "goals": 12
+    },
+    {
+      "season": "1963-1964",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "1963-1964",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 3
+    },
+    {
+      "season": "1964-1965",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1964-1965",
+      "team": "Barcelona",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1948",
+      "team": "HU",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "1949",
+      "team": "HU",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "1950",
+      "team": "HU",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 5
+    },
+    {
+      "season": "1951",
+      "team": "HU",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 6
+    },
+    {
+      "season": "1952",
+      "team": "HU",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 16
+    },
+    {
+      "season": "1953",
+      "team": "HU",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1954",
+      "team": "HU",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 14,
+      "goals": 23
+    },
+    {
+      "season": "1955",
+      "team": "HU",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 10
+    },
+    {
+      "season": "1956",
+      "team": "HU",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 7
+    }
+  ]
+}

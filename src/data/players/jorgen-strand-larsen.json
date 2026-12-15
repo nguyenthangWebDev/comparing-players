@@ -1,0 +1,328 @@
+{
+  "slug": "jorgen-strand-larsen",
+  "name": "Jørgen Strand Larsen",
+  "fullName": "Jørgen Strand Larsen",
+  "birthDate": "2000-02-06",
+  "nationality": "NO",
+  "position": "ST",
+  "heightCm": 194,
+  "currentTeam": "Crystal Palace",
+  "externalIds": {
+    "wikipedia": "Jørgen_Strand_Larsen"
+  },
+  "honours": {
+    "trophies": 1,
+    "league": 0,
+    "continental": 0,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/J%C3%B8rgen_Strand_Larsen",
+    "updatedAt": "2026-12-05"
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "team": "Sarpsborg 08",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eliteserien",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2017",
+      "team": "Sarpsborg 08",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2018",
+      "team": "Sarpsborg 08",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eliteserien",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2018",
+      "team": "Sarpsborg 08",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2019",
+      "team": "Sarpsborg 08",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eliteserien",
+      "apps": 23,
+      "goals": 4
+    },
+    {
+      "season": "2019",
+      "team": "Sarpsborg 08",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2020",
+      "team": "Sarpsborg 08",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eliteserien",
+      "apps": 16,
+      "goals": 2
+    },
+    {
+      "season": "2020-2021",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 31,
+      "goals": 9
+    },
+    {
+      "season": "2020-2021",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2021-2022",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 32,
+      "goals": 14
+    },
+    {
+      "season": "2021-2022",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 3
+    },
+    {
+      "season": "2022-2023",
+      "team": "Groningen",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Eredivisie",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2022-2023",
+      "team": "Celta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 32,
+      "goals": 4
+    },
+    {
+      "season": "2022-2023",
+      "team": "Celta",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2023-2024",
+      "team": "Celta",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "La Liga",
+      "apps": 37,
+      "goals": 13
+    },
+    {
+      "season": "2023-2024",
+      "team": "Celta",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Wolverhampton Wanderers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 35,
+      "goals": 14
+    },
+    {
+      "season": "2024-2025",
+      "team": "Wolverhampton Wanderers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2024-2025",
+      "team": "Wolverhampton Wanderers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2025-2026",
+      "team": "Wolverhampton Wanderers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 22,
+      "goals": 1
+    },
+    {
+      "season": "2025-2026",
+      "team": "Wolverhampton Wanderers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Wolverhampton Wanderers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2025-2026",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 14,
+      "goals": 3
+    },
+    {
+      "season": "2025-2026",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 12,
+      "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "2026-2027",
+      "team": "Crystal Palace",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2020",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2022",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2023",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2024",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2025",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2026",
+      "team": "NO",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 2
+    }
+  ]
+}

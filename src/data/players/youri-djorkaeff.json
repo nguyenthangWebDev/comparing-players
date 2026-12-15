@@ -1,0 +1,652 @@
+{
+  "slug": "youri-djorkaeff",
+  "name": "Youri Djorkaeff",
+  "fullName": "Youri Raffi Djorkaeff",
+  "birthDate": "1968-03-09",
+  "nationality": "FR",
+  "position": "AM",
+  "heightCm": 178,
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Youri_Djorkaeff"
+  },
+  "honours": {
+    "trophies": 8,
+    "league": 0,
+    "continental": 0,
+    "worldCup": 1,
+    "intlMajor": 1,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Youri_Djorkaeff",
+    "updatedAt": "2026-10-26"
+  },
+  "seasons": [
+    {
+      "season": "1984-1985",
+      "team": "Grenoble",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 2",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1985-1986",
+      "team": "Grenoble",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 2",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "1986-1987",
+      "team": "Grenoble",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championnat National",
+      "apps": 26,
+      "goals": 4
+    },
+    {
+      "season": "1987-1988",
+      "team": "Grenoble",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 2",
+      "apps": 19,
+      "goals": 8
+    },
+    {
+      "season": "1987-1988",
+      "team": "Grenoble",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1988-1989",
+      "team": "Grenoble",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 2",
+      "apps": 25,
+      "goals": 11
+    },
+    {
+      "season": "1988-1989",
+      "team": "Grenoble",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "1989-1990",
+      "team": "Grenoble",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 2",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1989-1990",
+      "team": "Strasbourg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 2",
+      "apps": 28,
+      "goals": 21
+    },
+    {
+      "season": "1989-1990",
+      "team": "Strasbourg",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1990-1991",
+      "team": "Strasbourg",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 2",
+      "apps": 7,
+      "goals": 4
+    },
+    {
+      "season": "1990-1991",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1",
+      "apps": 20,
+      "goals": 5
+    },
+    {
+      "season": "1990-1991",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1991-1992",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1",
+      "apps": 35,
+      "goals": 9
+    },
+    {
+      "season": "1991-1992",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "1991-1992",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "1992-1993",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1",
+      "apps": 32,
+      "goals": 11
+    },
+    {
+      "season": "1992-1993",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "1992-1993",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "1993-1994",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1",
+      "apps": 35,
+      "goals": 20
+    },
+    {
+      "season": "1993-1994",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1993-1994",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 11,
+      "goals": 3
+    },
+    {
+      "season": "1994-1995",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1",
+      "apps": 33,
+      "goals": 14
+    },
+    {
+      "season": "1994-1995",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1994-1995",
+      "team": "Monaco",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1995-1996",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Division 1",
+      "apps": 35,
+      "goals": 13
+    },
+    {
+      "season": "1995-1996",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 2
+    },
+    {
+      "season": "1995-1996",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1995-1996",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "1996-1997",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 33,
+      "goals": 14
+    },
+    {
+      "season": "1996-1997",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1996-1997",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 2
+    },
+    {
+      "season": "1997-1998",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 29,
+      "goals": 8
+    },
+    {
+      "season": "1997-1998",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1997-1998",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 0
+    },
+    {
+      "season": "1998-1999",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Serie A",
+      "apps": 25,
+      "goals": 8
+    },
+    {
+      "season": "1998-1999",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 6,
+      "goals": 4
+    },
+    {
+      "season": "1998-1999",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "1999-2000",
+      "team": "1. FC Kaiserslautern",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 25,
+      "goals": 11
+    },
+    {
+      "season": "1999-2000",
+      "team": "1. FC Kaiserslautern",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1999-2000",
+      "team": "1. FC Kaiserslautern",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 2
+    },
+    {
+      "season": "2000-2001",
+      "team": "1. FC Kaiserslautern",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 26,
+      "goals": 3
+    },
+    {
+      "season": "2000-2001",
+      "team": "1. FC Kaiserslautern",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2000-2001",
+      "team": "1. FC Kaiserslautern",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2001-2002",
+      "team": "1. FC Kaiserslautern",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Bundesliga",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Bolton Wanderers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 12,
+      "goals": 4
+    },
+    {
+      "season": "2001-2002",
+      "team": "Bolton Wanderers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Bolton Wanderers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Bolton Wanderers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 36,
+      "goals": 7
+    },
+    {
+      "season": "2002-2003",
+      "team": "Bolton Wanderers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Bolton Wanderers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Bolton Wanderers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 27,
+      "goals": 9
+    },
+    {
+      "season": "2003-2004",
+      "team": "Bolton Wanderers",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Bolton Wanderers",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2004-2005",
+      "team": "Blackburn Rovers",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Premier League",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2005",
+      "team": "MetroStars /New York Red Bulls",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Major LeagueSoccer",
+      "apps": 24,
+      "goals": 10
+    },
+    {
+      "season": "2005",
+      "team": "MetroStars /New York Red Bulls",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2006",
+      "team": "MetroStars /New York Red Bulls",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Major LeagueSoccer",
+      "apps": 21,
+      "goals": 2
+    },
+    {
+      "season": "2006",
+      "team": "MetroStars /New York Red Bulls",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1993",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1994",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "1995",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 5
+    },
+    {
+      "season": "1996",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 12,
+      "goals": 5
+    },
+    {
+      "season": "1997",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "1998",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 18,
+      "goals": 3
+    },
+    {
+      "season": "1999",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 9,
+      "goals": 3
+    },
+    {
+      "season": "2000",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 11,
+      "goals": 4
+    },
+    {
+      "season": "2001",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2002",
+      "team": "FR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 6,
+      "goals": 0
+    }
+  ]
+}

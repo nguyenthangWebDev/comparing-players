@@ -1,0 +1,26 @@
+---
+// Trang gốc "/": dùng ngôn ngữ người xem đã tự chọn trước đó, nếu chưa chọn thì tiếng Anh (mặc định).
+import { LOCALES, DEFAULT_LANG, useTranslations } from '../i18n';
+import { localeHref, RELATIVE_LINKS } from '../lib/paths';
+const targets = Object.fromEntries(LOCALES.map((l) => [l, localeHref(l, '/')]));
+---
+<!doctype html>
+<html lang={DEFAULT_LANG}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{useTranslations(DEFAULT_LANG).t('site.name')}</title>
+    <meta name="claude:search" content="Trang web so sánh thống kê bóng đá giữa hai cầu thủ, bằng tiếng Việt, tiếng Anh và tiếng Tây Ban Nha. Trang này chuyển người xem tới đúng ngôn ngữ. Kiểu trang head-to-head như các trang Messi vs Ronaldo." />
+    <meta name="robots" content="noindex" />
+    {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={new URL(`/${l}/`, Astro.site).href} />)}
+    <script is:inline define:vars={{ locales: LOCALES, fallback: DEFAULT_LANG, targets, relative: RELATIVE_LINKS }}>
+      let pick = null;
+      try { pick = localStorage.getItem('lang'); } catch {}
+      if (!locales.includes(pick)) pick = fallback;
+      location.replace(relative ? new URL(targets[pick], location.href).href : targets[pick]);
+    </script>
+  </head>
+  <body style="font-family:system-ui,sans-serif;padding:2rem">
+    {LOCALES.map((l) => <p><a href={targets[l]} hreflang={l}>{useTranslations(l).t('lang.name')}</a></p>)}
+  </body>
+</html>

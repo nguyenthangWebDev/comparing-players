@@ -1,0 +1,300 @@
+---
+import Base from '../../layouts/Base.astro';
+import HomeHero from '../../components/HomeHero';
+import HomeFeatured from '../../components/HomeFeatured';
+import TopScorers from '../../components/TopScorers';
+import { getPlayers, getMatches, getFeatured, BUILD_DATE } from '../../lib/data';
+import { featuredViews } from '../../lib/featured';
+import { compareHref } from '../../lib/pairs';
+import { localeHref } from '../../lib/paths';
+import { playerOptions } from '../../lib/options';
+import { activeRateLeaders, packScorers, currentClubSeason, legacyPairs, recentContributions, risingStars, scorerRows, seasonLeaders } from '../../lib/home';
+import { records } from '../../lib/insights';
+import { formatValue } from '../../lib/stats';
+import { useTranslations, type Lang } from '../../i18n';
+import { langPaths } from '../../lib/i18n-paths';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const tr = useTranslations(lang);
+const { t } = tr;
+
+const players = await getPlayers();
+const logs = await getMatches();
+const featured = getFeatured(players);
+const [fa, fb] = featured[0];
+const now = new Date(BUILD_DATE);
+const sideOf = (slug: string) => (slug === fa.slug ? 'a' : slug === fb.slug ? 'b' : null);
+const playerLink = (slug: string) => localeHref(lang, `/players/${slug}/`);
+const withAge = (href: string) => href + (href.includes('?') ? '&' : '?') + 'age=same';
+
+// ----- Đầu trang -----
+const options = playerOptions(players, tr);
+const QUICK = 3;
+const quick = featured.slice(0, QUICK).map(([x, y]) => [x.slug, y.slug, `${x.name.split(' ').at(-1)} vs ${y.name.split(' ').at(-1)}`]) as [string, string, string][];
+const active = players.filter((p) => p.currentTeam).length;
+const stats: [string, string][] = [
+  [tr.num(players.length), t('players.summary.total')],
+  [tr.num(active), t('players.status.active')],
+  [tr.num(players.length - active), t('players.status.retired')],
+  [tr.num(new Set(players.map((p) => p.nationality)).size), t('players.summary.countries')],
+];
+
+// ----- Cặp nổi bật: tính sẵn mọi bản -----
+const { views, frToggle } = featuredViews(fa, fb, now, tr.country);
+
+// ----- Các ô bên dưới -----
+const scorers = scorerRows(players);
+const season = currentClubSeason(players);
+const seasonTop = season ? seasonLeaders(players, season, 5) : [];
+const rateTop = activeRateLeaders(players, 150, 5);
+/** Nhiều danh hiệu nhất (chỉ người nguồn có mục danh hiệu) */
+const topBy = (k: 'trophies' | 'ballonDor') => players.filter((p) => (p.honours?.[k] ?? 0) > 0)
+  .sort((x, y) => y.honours![k] - x.honours![k] || x.name.localeCompare(y.name)).slice(0, 5)
+  .map((p) => ({ player: p, value: p.honours![k] }));
+const honourLists = ([['honours.trophies', topBy('trophies')], ['honours.ballonDor', topBy('ballonDor')]] as const).filter(([, r]) => r.length > 0);
+const stars = risingStars(players, now, 23, 4);
+const tryPairs = [
+  ...featured.slice(QUICK).map(([a, b]) => ({ a, b, note: '' })),
+  ...legacyPairs(players, featured.map(([a, b]) => [a.slug, b.slug]), 4).map(({ a, b, country }) => ({ a, b, note: t('home.try.legacy', { country: tr.country(country) }) })),
+];
+const recs = records(players);
+const recent = recentContributions(players, logs, 6);
+const tabs = [stars.length > 0 && 'talent', 'pairs', honourLists.length > 0 && 'awards', 'records', recent.length > 0 && 'recent'].filter(Boolean) as string[];
+const teamLabel = (team: string, type: string) => (type === 'national' ? tr.country(team) : team);
+const shortSeason = (s: string) => (s.includes('-') ? `${s.slice(0, 4)}–${s.slice(7, 9)}` : s);
+const hasDemo = players.some((p) => p.dataSource.type === 'demo');
+const realNames = players.filter((p) => p.dataSource.type !== 'demo').map((p) => p.name);
+const wiki = players.filter((p) => p.dataSource.url?.includes('wikipedia.org'));
+const lastUpdate = players.map((p) => p.dataSource.updatedAt).sort().at(-1);
+---
+<Base lang={lang} title={t('seo.home.title')} description={t('seo.home.desc')}
+  jsonLd={{ '@context': 'https://schema.org', '@type': 'WebSite', name: t('site.name'), inLanguage: lang }}>
+  {hasDemo && <p class="banner">⚠ {realNames.length ? t('data.mixed', { names: realNames.join(' & ') }) : t('data.demo')}</p>}
+
+  <HomeHero client:load players={options} lang={lang} left={fa.slug} right={fb.slug} quick={quick} stats={stats}
+    kicker={t('home.kicker')} title={t('home.title')} subtitle={t('home.subtitle')} subtitleBasic={t('home.subtitle.basic')} />
+
+  <HomeFeatured client:load views={views} frToggle={frToggle} lang={lang} />
+
+  <!-- Top ghi bàn · Đang thi đấu -->
+  <section class="bento bento-12" data-flip>
+    <TopScorers client:visible data={packScorers(scorers)} lang={lang} sides={[fa.slug, fb.slug]} />
+
+    <article class="tile tile-md col gap-lg span-5 num" aria-labelledby="h-active">
+      <div class="row between gap-sm">
+        <h3 id="h-active" class="t-hl-sm">{t('home.active')}</h3>
+        <span class="t-label-sm c-live row gap-xs"><span class="live-dot" aria-hidden="true" />{t('players.status.active')}</span>
+      </div>
+      {([
+        [season ? t('home.active.season', { season: shortSeason(season) }) : '', seasonTop, (v: number) => tr.num(v)],
+        [t('home.active.rate', { n: 150 }), rateTop, (v: number) => formatValue(v, 'dec2', tr.tag)],
+      ] as const).filter(([, rows]) => rows.length > 0).map(([title, rows, fmt]) => (
+        <div class="col gap-sm">
+          <h4 class="t-label-sm upper muted">{title}</h4>
+          <ol class="list col gap-sm t-body-sm home-list">
+            {rows.map((r, i) => {
+              const side = sideOf(r.player.slug);
+              return (
+                <li class="col" style="gap:4px">
+                  <div class="row between gap-sm">
+                    <a class="ellipsis" href={playerLink(r.player.slug)}><span class="muted">{i + 1}.</span> <span class="fw-500">{r.player.name}</span> <span class="muted">· {r.player.currentTeam}</span></a>
+                    <span class={`fw-600 ${side ? `c-${side}` : ''}`}>{fmt(r.value)}</span>
+                  </div>
+                  <div class="hbar" aria-hidden="true"><i class={side ? `fill-${side}` : 'fill-live'} style={`width:${(r.value / rows[0].value) * 100}%`} /></div>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      ))}
+    </article>
+  </section>
+
+  <!-- Các khối khám phá gom thành tab (theo bản thiết kế): tài năng trẻ · cặp nên thử · danh hiệu · kỷ lục · gần đây -->
+  <section class="tile home-tabs" aria-label={t('home.explore')}>
+    <div class="seg home-tablist" role="tablist" aria-label={t('home.explore')}>
+      {tabs.map((k, i) => (
+        <button type="button" role="tab" id={`tab-${k}`} aria-controls={`panel-${k}`} aria-selected={i === 0} tabindex={i === 0 ? 0 : -1} data-tab={k}>{t(`home.tab.${k}`)}</button>
+      ))}
+    </div>
+
+  <div role="tabpanel" id="panel-talent" aria-labelledby="tab-talent" data-panel="talent" class="home-panel">
+  <section class="bento bento-12" data-flip>
+    {stars.length > 0 && (
+      <article class="tile tile-md col gap-md span-12 num" aria-labelledby="h-rising">
+        <div class="row between gap-sm">
+          <h3 id="h-rising" class="t-hl-sm">{t('home.rising')}</h3>
+          <span class="t-label-sm muted">{t('home.rising.note', { n: 23 })}</span>
+        </div>
+        <ul class="list list-div home-list">
+          {stars.map((s) => {
+            const max = Math.max(s.goals, s.bestGoals) || 1;
+            return (
+              <li class="rising">
+                <div class="row between gap-sm">
+                  <a class="t-body-md fw-600 ellipsis" href={playerLink(s.star.slug)}>{s.star.name} <span class="muted fw-500">· {t('unit.age', { n: s.age })}</span></a>
+                  <a class="t-label-sm link-more shrink-0" href={withAge(localeHref(lang, compareHref(s.star.slug, s.best.slug)))}>{t('home.rising.cta')} →</a>
+                </div>
+                <div class="rising-bars t-body-sm">
+                  <span class="fw-600">{tr.num(s.goals)}</span>
+                  <div class="hbar hbar-8" aria-hidden="true"><i class="fill-live" style={`width:${(s.goals / max) * 100}%`} /></div>
+                  <span class="muted ellipsis">{s.star.name.split(' ').at(-1)}</span>
+                  <span class="fw-600 muted">{tr.num(s.bestGoals)}</span>
+                  <div class="hbar hbar-8" aria-hidden="true"><i style={`width:${(s.bestGoals / max) * 100}%`} /></div>
+                  <span class="muted ellipsis">{t('home.rising.best', { name: s.best.name })}</span>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+        <p class="t-label-sm muted">{t('home.rising.foot')}</p>
+      </article>
+    )}
+
+  </section>
+  </div>
+
+  <div role="tabpanel" id="panel-pairs" aria-labelledby="tab-pairs" data-panel="pairs" class="home-panel" hidden>
+  <section class="bento bento-12" data-flip>
+    <article class="tile tile-md col gap-md span-12" aria-labelledby="h-try">
+      <div class="row between">
+        <h3 id="h-try" class="t-hl-sm">{t('home.try')}</h3>
+        <a class="t-label-sm muted link-more" href={localeHref(lang, '/compare/')}>{t('home.try.any')} →</a>
+      </div>
+      <div class="col gap-sm t-body-sm">
+        {tryPairs.map(({ a, b, note }) => (
+          <a class="pair-row" href={localeHref(lang, compareHref(a.slug, b.slug))}>
+            <span class="col" style="min-width:0">
+              <span class="ellipsis">{a.name} vs {b.name}</span>
+              {note && <span class="t-label-sm muted ellipsis">{note}</span>}
+            </span>
+            <span class="muted">→</span>
+          </a>
+        ))}
+      </div>
+    </article>
+  </section>
+
+  <!-- Nhiều danh hiệu nhất -->
+  </div>
+
+  <div role="tabpanel" id="panel-awards" aria-labelledby="tab-awards" data-panel="awards" class="home-panel" hidden>
+  {honourLists.length > 0 && (
+    <section class="tile tile-md col gap-md num" aria-labelledby="h-decorated" data-flip>
+      <h3 id="h-decorated" class="t-hl-sm">{t('home.decorated')}</h3>
+      <div class="decorated">
+        {honourLists.map(([label, rows]) => (
+          <div class="col gap-sm">
+            <h4 class="t-label-sm upper muted">{t(label)}</h4>
+            <ol class="list col gap-sm t-body-sm home-list">
+              {rows.map((r, i) => {
+                const side = sideOf(r.player.slug);
+                return (
+                  <li class="col" style="gap:4px">
+                    <div class="row between gap-sm">
+                      <a class="ellipsis" href={playerLink(r.player.slug)}><span class="muted">{i + 1}.</span> <span class="fw-500">{r.player.name}</span></a>
+                      <span class={`fw-600 ${side ? `c-${side}` : ''}`}>{tr.num(r.value)}</span>
+                    </div>
+                    <div class="hbar" aria-hidden="true"><i class={side ? `fill-${side}` : 'fill-live'} style={`width:${(r.value / rows[0].value) * 100}%`} /></div>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+        ))}
+      </div>
+      <p class="t-label-sm muted">{t('honours.note')}</p>
+    </section>
+  )}
+
+  </div>
+
+  <div role="tabpanel" id="panel-records" aria-labelledby="tab-records" data-panel="records" class="home-panel" hidden>
+  <section class="tile col gap-md num" aria-labelledby="h-records" data-flip>
+    <div class="row between">
+      <h3 id="h-records" class="t-hl-sm">{t('home.records')}</h3>
+      <span class="t-label-sm muted">{t('home.records.note')}</span>
+    </div>
+    <div class="bento bento-sm-2 bento-lg-3" style="gap:12px">
+      {recs.map((r) => {
+        const side = sideOf(r.player.slug);
+        const value = r.kind === 'gaPer90' || r.kind === 'goalsPerGame' ? formatValue(r.value, 'dec2', tr.tag)
+          : r.kind === 'youngest100' ? t('unit.years', { v: formatValue(r.value, 'dec1', tr.tag) })
+          : r.kind === 'hatTricks' ? tr.num(r.value) : tr.tn('unit.goals', r.value);
+        return (
+          <a class="record" href={playerLink(r.player.slug)} style="text-decoration:none">
+            <span class={`t-hl-lg ${side ? `c-${side}` : ''}`}>{value}</span>
+            <span class="t-body-sm fw-500">{t(`record.${r.kind}`, { name: r.player.name, season: r.season ? shortSeason(r.season) : '' })}</span>
+            <span class="t-label-sm muted">{t(`record.${r.kind}.note`)}</span>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+
+  </div>
+
+  <div role="tabpanel" id="panel-recent" aria-labelledby="tab-recent" data-panel="recent" class="home-panel" hidden>
+  {recent.length > 0 && (
+    <section class="tile tile-md col gap-md" aria-labelledby="h-recent">
+      <div class="row between">
+        <h3 id="h-recent" class="t-hl-sm">{t('home.recent')}</h3>
+        <span class="t-label-sm c-live">{t('home.recent.live')}</span>
+      </div>
+      <ul class="list list-div t-body-sm num">
+        {recent.map(({ player, match }) => (
+          <li class="recent-item">
+            <div class="grow">
+              <a class="fw-500 ellipsis" style="display:block" href={playerLink(player.slug)}>{player.name} · {teamLabel(match.team, match.teamType)}</a>
+              <div class="t-label-sm muted ellipsis">{tr.shortDate(match.date)} · {t('match.vs', { opponent: teamLabel(match.opponent, match.teamType) })} · {match.competition}</div>
+            </div>
+            <span class="fw-600 shrink-0">
+              {[match.goals > 0 && tr.tn('unit.goals', match.goals), match.assists > 0 && tr.tn('unit.assistsShort', match.assists)].filter(Boolean).join(', ')}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+  </div>
+  </section>
+
+  {wiki.length > 0 && (
+    <p class="t-body-sm muted source-note">
+      {t('home.source', { n: wiki.length, date: lastUpdate ? tr.date(lastUpdate) : '' })}{' '}
+      <a href={localeHref(lang, '/about/')}>{t('home.source.more')}</a>
+    </p>
+  )}
+
+  <script>
+    // Tab khám phá: chuột, chạm và phím mũi tên/Home/End
+    const list = document.querySelector<HTMLElement>('.home-tablist');
+    if (list) {
+      const tabs = [...list.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+      const show = (tab: HTMLButtonElement, focus = false) => {
+        for (const t of tabs) {
+          const on = t === tab;
+          t.setAttribute('aria-selected', String(on));
+          t.tabIndex = on ? 0 : -1;
+          const panel = document.getElementById(t.getAttribute('aria-controls')!);
+          if (panel) panel.hidden = !on;
+        }
+        if (focus) tab.focus();
+      };
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => show(t));
+        t.addEventListener('keydown', (e) => {
+          const k = (e as KeyboardEvent).key;
+          const next = k === 'ArrowRight' ? i + 1 : k === 'ArrowLeft' ? i - 1 : k === 'Home' ? 0 : k === 'End' ? tabs.length - 1 : -1;
+          if (next < 0) return;
+          e.preventDefault();
+          show(tabs[(next + tabs.length) % tabs.length], true);
+        });
+      });
+      // Chỉ hiện panel của tab đang chọn ban đầu; panel không có tab (rỗng) bị ẩn
+      const first = tabs[0];
+      if (first) show(first);
+    }
+  </script>
+</Base>

@@ -1,0 +1,20 @@
+---
+import Base from '../../../layouts/Base.astro';
+import CompareLoader from '../../../components/CompareLoader';
+import { getPlayers, getFeatured, BUILD_DATE } from '../../../lib/data';
+import { playerOptions } from '../../../lib/options';
+import { useTranslations, type Lang } from '../../../i18n';
+import { langPaths } from '../../../lib/i18n-paths';
+
+/** So sánh 2 cầu thủ bất kỳ: /compare/?a=…&b=… — dữ liệu nạp khi mở (xem CompareLoader). */
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const tr = useTranslations(lang);
+const { t } = tr;
+const players = await getPlayers();
+const [fa, fb] = getFeatured(players)[0];
+---
+<Base lang={lang} title={t('seo.compareAny.title')} description={t('seo.compareAny.desc', { n: players.length })}>
+  <h1 class="sr-only">{t('seo.compareAny.title')}</h1>
+  <CompareLoader client:load players={playerOptions(players, tr)} lang={lang} nowIso={BUILD_DATE} defaultA={fa.slug} defaultB={fb.slug} />
+</Base>

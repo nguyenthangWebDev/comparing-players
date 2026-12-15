@@ -1,0 +1,224 @@
+---
+import SourceNote from '../../../components/SourceNote.astro';
+import Base from '../../../layouts/Base.astro';
+import SeasonTabs from '../../../components/SeasonTable';
+import Portrait from '../../../components/Portrait';
+import { photoPath, photoPage } from '../../../lib/photos';
+import CompareWith from '../../../components/CompareWith';
+import HeatmapPanel from '../../../components/HeatmapPanel';
+import { existsSync } from 'node:fs';
+import { similarPlayers } from '../../../lib/similar';
+import { INDIVIDUAL_HONOURS, TEAM_HONOURS } from '../../../lib/honours';
+import { getPlayers, BUILD_DATE } from '../../../lib/data';
+import { compareHref } from '../../../lib/pairs';
+import { localeHref } from '../../../lib/paths';
+import { initials } from '../../../lib/search';
+import { DEFAULT_FILTER, add, aggregate, currentAge, filterRows, formatValue, lifeSpan } from '../../../lib/stats';
+import { getFeatured } from '../../../lib/data';
+import { clubNationalSplit, clubSpells, bestRateSeason } from '../../../lib/insights';
+import { LOCALES, useTranslations, type Lang } from '../../../i18n';
+import type { Player } from '../../../lib/schema';
+
+export async function getStaticPaths() {
+  const players = await getPlayers();
+  return LOCALES.flatMap((lang) =>
+    players.map((p) => ({ params: { lang, slug: p.slug }, props: { player: p, others: players.filter((o) => o.slug !== p.slug) } })),
+  );
+}
+
+const lang = Astro.params.lang as Lang;
+const tr = useTranslations(lang);
+const { t } = tr;
+const { player: p, others } = Astro.props as { player: Player; others: Player[] };
+const now = new Date(BUILD_DATE);
+const allRows = filterRows(p, DEFAULT_FILTER);
+const natRows = filterRows(p, { ...DEFAULT_FILTER, scope: 'national' });
+const tot = aggregate(allRows);
+const title = t('seo.player.title', { name: p.name });
+/** Số đếm có thể thiếu (nguồn không có) → "—", không bao giờ ghi 0 thay. */
+const n = (v: number | null) => (v === null ? '—' : tr.num(v));
+const seoArgs = { name: p.fullName, position: tr.position(p.position), team: p.currentTeam || tr.country(p.nationality), goals: tr.num(tot.goals), apps: tr.num(tot.apps) };
+const description = tot.assists === null
+  ? t('seo.player.descBasic', seoArgs)
+  : t('seo.player.desc', { ...seoArgs, assists: tr.num(tot.assists) });
+const jsonLd = { '@context': 'https://schema.org', '@type': 'Person', name: p.fullName, birthDate: p.birthDate, nationality: p.nationality };
+
+// Đối thủ gợi ý: người cùng cặp nổi bật, nếu không thì người ghi nhiều bàn nhất còn lại
+const all = [p, ...others];
+const pairMate = getFeatured(all).map(([x, y]) => (x.slug === p.slug ? y : y.slug === p.slug ? x : null)).find(Boolean);
+const rival = pairMate ?? [...others].sort((x, y) => aggregate(filterRows(y, DEFAULT_FILTER)).goals - aggregate(filterRows(x, DEFAULT_FILTER)).goals)[0];
+
+// Gợi ý so sánh: đối thủ chính trước, rồi người cùng tuyến, cùng thời, số bàn gần nhau
+const suggestions = [rival, ...similarPlayers(p, others, 9).filter((o) => o.slug !== rival?.slug)].filter(Boolean).slice(0, 9);
+const pctFmt = (x: number) => tr.num(x, { style: 'percent', maximumFractionDigits: 0 });
+const tiles = (['goals', 'assists', 'apps'] as const).map((k) => ({ k, ...clubNationalSplit(p, k) })).filter((x) => x.total !== null);
+// (B+KT)/90 cần phút và kiến tạo; nguồn thiếu (Wikipedia) thì ô này hiện bàn/trận thay vào.
+const rate = tot.minutes && tot.assists !== null ? ((tot.goals + tot.assists) * 90) / tot.minutes : null;
+const perGame = tot.apps ? tot.goals / tot.apps : 0;
+const bestRate = bestRateSeason(p);
+const spells = clubSpells(p);
+const clubTot = spells.reduce<{ apps: number; goals: number; assists: number | null }>(
+  (s, x) => ({ apps: s.apps + x.apps, goals: s.goals + x.goals, assists: add(s.assists, x.assists) }), { apps: 0, goals: 0, assists: 0 });
+const maxSpellGoals = Math.max(...spells.map((x) => x.goals), 1);
+const natComps = [...natRows.reduce((m, r) => {
+  const cur = m.get(r.competition) ?? { competition: r.competition, type: r.competitionType, apps: 0, goals: 0, assists: 0, from: r.season, to: r.season };
+  cur.apps += r.apps; cur.goals += r.goals; cur.assists = add(cur.assists, r.assists ?? null);
+  if (r.season < cur.from) cur.from = r.season;
+  if (r.season > cur.to) cur.to = r.season;
+  return m.set(r.competition, cur);
+}, new Map<string, { competition: string; type: string; apps: number; goals: number; assists: number | null; from: string; to: string }>()).values()].sort((x, y) => y.goals - x.goals);
+const natTot = aggregate(natRows);
+const photo = photoPath(p.slug);
+const hasHeat = existsSync(`src/data/heatmaps/${p.slug}.json`);
+const natAst = natComps.some((x) => x.assists !== null);
+---
+<Base lang={lang} title={title} description={description} jsonLd={jsonLd}>
+  {p.dataSource.type === 'demo' && <p class="banner">⚠ {t('data.demo')}</p>}
+
+  <section aria-label={t('player.profile')} class="profile-hero" data-active={p.currentTeam ? 'true' : 'false'}>
+    <Portrait client:load initials={initials(p.name)} path={photo} side="a" />
+    <div class="col gap-sm profile-main">
+      <div class="row wrap-row gap-sm">
+        <span class="t-label-sm upper muted">{t('player.kicker', { position: tr.position(p.position) })}</span>
+        <span class="pill pill-sm" style="cursor:default"><span class={`dot ${p.currentTeam ? 'dot-live' : ''}`} aria-hidden="true" /> {p.currentTeam ? t('players.status.active') : t('players.status.retired')}</span>
+        <span class="pill pill-sm" style="cursor:default">{tr.tn('player.seasons', tot.seasons)}</span>
+      </div>
+      <h1 class="profile-name">{p.name}</h1>
+      <p class="t-body-md num profile-sub">{tr.country(p.nationality)} · {lifeSpan(p) ?? t('unit.age', { n: currentAge(p, now) })}{p.heightCm && <> · {t('player.height', { n: p.heightCm })}</>}<br />{p.currentTeam || t('player.retired')} · <span class="muted">{p.fullName}</span></p>
+    </div>
+    {rival && <a class="btn btn-primary btn-round profile-cta" href={localeHref(lang, compareHref(p.slug, rival.slug))}>{t('player.compareVs', { name: rival.name })} →</a>}
+  </section>
+
+  <nav class="jump-bar" aria-label={t('compare.jump')}>
+    <a class="pill pill-sm" href="#p-overview">{t('compare.jump.overview')}</a>
+    <a class="pill pill-sm" href="#p-compare">{t('player.compareWith')}</a>
+    <a class="pill pill-sm" href="#p-honours">{t('honours.title')}</a>
+    <a class="pill pill-sm" href="#p-clubs">{t('player.byClub')}</a>
+    {hasHeat && <a class="pill pill-sm" href="#p-heat">{t('compare.jump.heatmap')}</a>}
+    <a class="pill pill-sm" href="#p-seasons">{t('compare.seasons')}</a>
+  </nav>
+
+  <section id="p-overview" aria-label={t('player.career')} class="bento num" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px">
+    {tiles.map((x) => (
+      <article class="tile tile-md col gap-xs">
+        <span class="t-label-md muted">{t(`metric.${x.k}`)}</span>
+        <span class={`t-display ${x.k === 'goals' ? 'c-a' : x.total === null ? 'muted' : ''}`}>{n(x.total)}</span>
+        <div class="split" style="margin:4px 0" aria-hidden="true">
+          <i class="fill-a" style={`width:${x.clubShare * 100}%`} /><i class="fill-a soft" style={`width:${(1 - x.clubShare) * 100}%`} />
+        </div>
+        <span class="t-body-sm muted">{x.total === null ? t('player.noSource') : t('player.split', { club: n(x.club), pct: pctFmt(x.clubShare), nat: n(x.national) })}</span>
+      </article>
+    ))}
+    <article class="tile tile-md col gap-xs">
+      <span class="t-label-md muted">{t(rate === null ? 'metric.goalsPerGame' : 'metric.gaPer90')}</span>
+      <span class="t-display">{formatValue(rate ?? perGame, 'dec2', tr.tag)}</span>
+      <div class="hbar" style="margin:4px 0" aria-hidden="true"><i class="fill-live" style={`width:${Math.min((rate ?? perGame) / (rate === null ? 1 : 1.5), 1) * 100}%`} /></div>
+      <span class="t-body-sm muted">{rate === null ? t('player.noMinutes') : bestRate ? t('player.bestRate', { v: formatValue(bestRate.value, 'dec2', tr.tag), season: bestRate.season }) : '—'}</span>
+    </article>
+  </section>
+
+  <section id="p-compare" class="tile tile-md col gap-md" aria-labelledby="cmp-heading">
+    <h2 id="cmp-heading" class="t-hl-sm">{t('player.compareWith')}</h2>
+    <CompareWith client:visible slug={p.slug} lang={lang} />
+    <span class="t-label-md upper muted">{t('player.similar')}</span>
+    <div class="row wrap-row gap-xs">
+      {suggestions.map((o) => <a class="pill" href={localeHref(lang, compareHref(p.slug, o.slug))}>{o.name}</a>)}
+    </div>
+  </section>
+
+  <section id="p-honours" aria-labelledby="hon-heading" class="tile tile-md col gap-md">
+    <h2 id="hon-heading" class="t-hl-md">{t('honours.title')}</h2>
+    {p.honours ? (
+      <>
+        <dl class="honours-grid num">
+          {TEAM_HONOURS.map((k) => (
+            <div class={k === 'trophies' ? 'hon-main' : ''}>
+              <dt>{t(`honours.${k}`)}</dt>
+              <dd class={k === 'trophies' ? 'c-a' : p.honours![k] ? '' : 'muted'}>{tr.num(p.honours![k])}</dd>
+            </div>
+          ))}
+        </dl>
+        {INDIVIDUAL_HONOURS.some((k) => p.honours![k] > 0) && (
+          <div class="row wrap-row gap-xs" aria-label={t('honours.individual')}>
+            <span class="t-label-sm upper muted">{t('honours.individual')}</span>
+            {INDIVIDUAL_HONOURS.filter((k) => p.honours![k] > 0).map((k) => (
+              <span class="pill pill-sm num" style="cursor:default"><b>{tr.num(p.honours![k])}×</b> {t(`honours.${k}`)}</span>
+            ))}
+          </div>
+        )}
+        <p class="t-body-sm muted">{t('honours.note')}</p>
+      </>
+    ) : <p class="t-body-sm muted">{t('honours.none')}</p>}
+  </section>
+
+  <section id="p-clubs" aria-labelledby="club-heading" class="tile tile-flush">
+    <header class="tile-head">
+      <h2 id="club-heading" class="t-hl-md">{t('player.byClub')}</h2>
+      <span class="t-label-md muted num">{tr.tn('unit.goals', clubTot.goals)}{clubTot.assists !== null && <> · {tr.tn('unit.assists', clubTot.assists)}</>}</span>
+    </header>
+    <div class="table-scroll">
+      <table class="tbl tbl-sticky">
+        <thead><tr>
+          <th scope="col">{t('table.club')}</th><th scope="col" class="r">{t('table.goals')}</th>
+          <th scope="col" class="r">{t('table.apps')}</th>{clubTot.assists !== null && <th scope="col" class="r">{t('table.assists')}</th>}
+          <th scope="col">{t('player.share')}</th><th scope="col">{t('player.period')}</th>
+        </tr></thead>
+        <tbody>
+          {spells.map((x) => (
+            <tr>
+              <td class="fw-500">{x.team}</td>
+              <td class="r t-hl-sm c-a">{tr.num(x.goals)}</td>
+              <td class="r fw-600">{tr.num(x.apps)}</td>
+              {clubTot.assists !== null && <td class="r fw-600">{n(x.assists)}</td>}
+              <td class="bar-cell"><div class="hbar hbar-8" aria-hidden="true"><i class="fill-a" style={`width:${(x.goals / maxSpellGoals) * 100}%`} /></div></td>
+              <td class="muted">{x.from} – {x.current ? t('player.present') : x.to}</td>
+            </tr>
+          ))}
+        </tbody>
+        <tfoot><tr>
+          <td>{t('player.clubTotal')}</td><td class="r">{tr.num(clubTot.goals)}</td><td class="r">{tr.num(clubTot.apps)}</td>
+          {clubTot.assists !== null && <td class="r">{n(clubTot.assists)}</td>}<td class="muted">100%</td><td />
+        </tr></tfoot>
+      </table>
+    </div>
+  </section>
+
+  {natRows.length > 0 && (
+    <section aria-labelledby="nat-heading" class="tile tile-flush">
+      <header class="tile-head">
+        <h2 id="nat-heading" class="t-hl-md">{t('player.national')} · {tr.country(p.nationality)}</h2>
+        <span class="t-label-md muted num">{tr.tn('unit.goals', natTot.goals)} · {tr.tn('unit.apps', natTot.apps)}</span>
+      </header>
+      <div class="table-scroll">
+        <table class="tbl tbl-sticky">
+          <thead><tr>
+            <th scope="col">{t('table.competition')}</th><th scope="col" class="r">{t('table.goals')}</th>
+            <th scope="col" class="r">{t('table.apps')}</th>{natAst && <th scope="col" class="r">{t('table.assists')}</th>}<th scope="col">{t('player.period')}</th>
+          </tr></thead>
+          <tbody>
+            {natComps.map((x) => (
+              <tr>
+                <td class="fw-500">{x.competition}</td>
+                <td class="r t-hl-sm c-a">{tr.num(x.goals)}</td>
+                <td class="r fw-600">{tr.num(x.apps)}</td>
+                {natAst && <td class="r fw-600">{n(x.assists)}</td>}
+                <td class="muted">{x.from === x.to ? x.from : `${x.from} – ${x.to}`}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  {hasHeat && <div id="p-heat"><HeatmapPanel client:visible lang={lang} who={[{ slug: p.slug, name: p.name }]} /></div>}
+
+  <section id="p-seasons" aria-labelledby="seasons-heading" class="tile tile-flush">
+    <header class="tile-head"><h2 id="seasons-heading" class="t-hl-md">{t('compare.seasons')}</h2></header>
+    <SeasonTabs client:visible items={[{ player: p, rows: allRows }]} lang={lang} />
+  </section>
+
+  {photo && <p class="t-body-sm muted">{t('photo.credit')} <a href={photoPage(photo)} rel="noopener">Wikimedia Commons</a></p>}
+  <p class="t-body-sm muted">{t('data.updated', { date: tr.date(p.dataSource.updatedAt) })}</p>
+  <SourceNote players={[p]} lang={lang} />
+</Base>

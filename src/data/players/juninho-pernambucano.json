@@ -1,0 +1,823 @@
+{
+  "slug": "juninho-pernambucano",
+  "name": "Juninho Pernambucano",
+  "fullName": "Antônio Augusto Ribeiro Reis Júnior",
+  "birthDate": "1975-01-30",
+  "nationality": "BR",
+  "position": "AM",
+  "heightCm": 178,
+  "currentTeam": "",
+  "externalIds": {
+    "wikipedia": "Juninho_Pernambucano"
+  },
+  "honours": {
+    "trophies": 26,
+    "league": 10,
+    "continental": 1,
+    "worldCup": 0,
+    "intlMajor": 0,
+    "ballonDor": 0,
+    "worldBest": 0,
+    "goldenShoe": 0
+  },
+  "dataSource": {
+    "type": "import",
+    "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
+    "url": "https://en.wikipedia.org/wiki/Juninho_Pernambucano",
+    "updatedAt": "2026-11-23"
+  },
+  "seasons": [
+    {
+      "season": "1993",
+      "team": "Sport Recife",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1994",
+      "team": "Sport Recife",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 22,
+      "goals": 3
+    },
+    {
+      "season": "1994",
+      "team": "Sport Recife",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 2
+    },
+    {
+      "season": "1995",
+      "team": "Sport Recife",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1995",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 21,
+      "goals": 3
+    },
+    {
+      "season": "1996",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 15,
+      "goals": 7
+    },
+    {
+      "season": "1996",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "1996",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "1996",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 21,
+      "goals": 3
+    },
+    {
+      "season": "1996",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1997",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 18,
+      "goals": 4
+    },
+    {
+      "season": "1997",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "1997",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1997",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 21,
+      "goals": 1
+    },
+    {
+      "season": "1997",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1998",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 18,
+      "goals": 3
+    },
+    {
+      "season": "1998",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1998",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "1998",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "1998",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "1999",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 20,
+      "goals": 2
+    },
+    {
+      "season": "1999",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "1999",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 1
+    },
+    {
+      "season": "1999",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 12,
+      "goals": 4
+    },
+    {
+      "season": "1999",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2000",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 28,
+      "goals": 7
+    },
+    {
+      "season": "2000",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2000",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 12,
+      "goals": 2
+    },
+    {
+      "season": "2000",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 8,
+      "goals": 2
+    },
+    {
+      "season": "2000",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 12,
+      "goals": 0
+    },
+    {
+      "season": "2001",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2001-2002",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 29,
+      "goals": 5
+    },
+    {
+      "season": "2001-2002",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2001-2002",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 31,
+      "goals": 13
+    },
+    {
+      "season": "2002-2003",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 0
+    },
+    {
+      "season": "2002-2003",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2003-2004",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 32,
+      "goals": 10
+    },
+    {
+      "season": "2003-2004",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 2
+    },
+    {
+      "season": "2003-2004",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 10,
+      "goals": 5
+    },
+    {
+      "season": "2003-2004",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 32,
+      "goals": 13
+    },
+    {
+      "season": "2004-2005",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2004-2005",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2004-2005",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 9,
+      "goals": 2
+    },
+    {
+      "season": "2004-2005",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2005-2006",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 32,
+      "goals": 9
+    },
+    {
+      "season": "2005-2006",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 1
+    },
+    {
+      "season": "2005-2006",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 4
+    },
+    {
+      "season": "2006-2007",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 31,
+      "goals": 10
+    },
+    {
+      "season": "2006-2007",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 1
+    },
+    {
+      "season": "2006-2007",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2006-2007",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 1
+    },
+    {
+      "season": "2007-2008",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 32,
+      "goals": 8
+    },
+    {
+      "season": "2007-2008",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 4,
+      "goals": 2
+    },
+    {
+      "season": "2007-2008",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2007-2008",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 8,
+      "goals": 3
+    },
+    {
+      "season": "2008-2009",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Ligue 1",
+      "apps": 29,
+      "goals": 7
+    },
+    {
+      "season": "2008-2009",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "league_cup",
+      "competition": "League cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2008-2009",
+      "team": "Lyon",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 3
+    },
+    {
+      "season": "2009-2010",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Qatar Stars League",
+      "apps": 21,
+      "goals": 7
+    },
+    {
+      "season": "2009-2010",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2009-2010",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 6,
+      "goals": 3
+    },
+    {
+      "season": "2010-2011",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Qatar Stars League",
+      "apps": 19,
+      "goals": 8
+    },
+    {
+      "season": "2010-2011",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 3,
+      "goals": 1
+    },
+    {
+      "season": "2010-2011",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 0
+    },
+    {
+      "season": "2010-2011",
+      "team": "Al-Gharafa",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 5,
+      "goals": 3
+    },
+    {
+      "season": "2011",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 21,
+      "goals": 4
+    },
+    {
+      "season": "2011",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 5,
+      "goals": 1
+    },
+    {
+      "season": "2012",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 29,
+      "goals": 7
+    },
+    {
+      "season": "2012",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 7,
+      "goals": 2
+    },
+    {
+      "season": "2012",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "State league",
+      "apps": 13,
+      "goals": 4
+    },
+    {
+      "season": "2013",
+      "team": "New York Red Bulls",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "MLS",
+      "apps": 13,
+      "goals": 0
+    },
+    {
+      "season": "2013",
+      "team": "New York Red Bulls",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2013",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Série A",
+      "apps": 21,
+      "goals": 2
+    },
+    {
+      "season": "2013",
+      "team": "Vasco da Gama",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "1999",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2000",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 3,
+      "goals": 0
+    },
+    {
+      "season": "2001",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2003",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2004",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 0
+    },
+    {
+      "season": "2005",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 10,
+      "goals": 4
+    },
+    {
+      "season": "2006",
+      "team": "BR",
+      "teamType": "national",
+      "competitionType": "intl_mixed",
+      "competition": "Internationals (incl. friendlies)",
+      "apps": 5,
+      "goals": 2
+    }
+  ]
+}

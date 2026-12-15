@@ -1,0 +1,62 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PlayerGrid from '../../../components/PlayerGrid';
+import { packCards, type PlayerCard, type PosGroup } from '../../../lib/player-cards';
+import { getPlayers, getFeatured } from '../../../lib/data';
+import { DEFAULT_FILTER, aggregate, currentAge, filterRows, lifeSpan } from '../../../lib/stats';
+import { useTranslations, type Lang } from '../../../i18n';
+import { photoPath } from '../../../lib/photos';
+import { langPaths } from '../../../lib/i18n-paths';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const tr = useTranslations(lang);
+const { t } = tr;
+const players = await getPlayers();
+const [[fa, fb]] = getFeatured(players);
+const GROUP: Record<string, PosGroup> = { GK: 'gk', CB: 'df', FB: 'df', DM: 'mf', CM: 'mf', AM: 'mf', W: 'fw', FW: 'fw', ST: 'fw' };
+const startYear = (season: string) => Number(season.slice(0, 4));
+const endYear = (season: string) => Number(season.slice(-4));
+const cards: PlayerCard[] = players
+  .map((p) => {
+    const rows = filterRows(p, DEFAULT_FILTER);
+    const tot = aggregate(rows);
+    const club = rows.filter((r) => r.teamType === 'club');
+    const years = (club.length ? club : rows);
+    const from = Math.min(...years.map((r) => startYear(r.season)));
+    const to = Math.max(...years.map((r) => endYear(r.season)));
+    // Bàn theo năm bắt đầu mùa (cả CLB lẫn ĐTQG), năm trống = 0.
+    const byYear = new Map<number, number>();
+    for (const r of rows) byYear.set(startYear(r.season), (byYear.get(startYear(r.season)) ?? 0) + r.goals);
+    const last = Math.max(from, ...byYear.keys());
+    const trend = Array.from({ length: last - from + 1 }, (_, i) => byYear.get(from + i) ?? 0);
+    return {
+      slug: p.slug, name: p.name, team: p.currentTeam, country: tr.country(p.nationality), position: tr.position(p.position),
+      group: GROUP[p.position], goals: tot.goals, assists: tot.assists, apps: tot.apps,
+      national: aggregate(rows.filter((r) => r.teamType === 'national')).goals,
+      photo: photoPath(p.slug) ?? '', age: currentAge(p), life: lifeSpan(p) ?? '', trophies: p.honours?.trophies ?? null, from, to, trend,
+    };
+  })
+  .sort((x, y) => Number(y.slug === fa.slug) - Number(x.slug === fa.slug) || Number(y.slug === fb.slug) - Number(x.slug === fb.slug) || y.goals - x.goals);
+const summary = [
+  [tr.num(players.length), t('players.summary.total')],
+  [tr.num(cards.filter((c) => c.team).length), t('players.status.active')],
+  [tr.num(cards.filter((c) => !c.team).length), t('players.status.retired')],
+  [tr.num(new Set(players.map((p) => p.nationality)).size), t('players.summary.countries')],
+];
+---
+<Base lang={lang} title={t('seo.players.title')} description={t('seo.players.desc')}>
+  {players.some((p) => p.dataSource.type === 'demo') && <p class="banner">⚠ {t('data.demo')}</p>}
+  <PlayerGrid client:load data={packCards(cards)} lang={lang} preselect={[fa.slug, fb.slug]}>
+    <div class="row wrap-row between gap-md" style="align-items:flex-end">
+      <div class="col gap-xs">
+        <span class="t-label-sm upper c-live">{t('players.kicker')}</span>
+        <h1 id="players-heading" class="t-display">{t('nav.players')}</h1>
+        <p class="t-body-md muted">{t('players.intro')}</p>
+      </div>
+    </div>
+    <dl class="players-summary">
+      {summary.map(([v, l]) => <div><dt class="t-label-sm muted">{l}</dt><dd class="t-hl-md num">{v}</dd></div>)}
+    </dl>
+  </PlayerGrid>
+</Base>
