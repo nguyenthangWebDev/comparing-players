@@ -10,6 +10,8 @@ import { useTranslations, type Lang } from '../i18n';
 export default function StandingsTable({ league, table, lang }: { league: string; table: StandingTable; lang: Lang }) {
   const { t, num } = useTranslations(lang);
   const n = table.rows.length;
+  // Không hiện cột Phong độ khi cả bảng không có dữ liệu này (cột toàn dấu — chỉ gây nhiễu)
+  const hasForm = table.rows.some((r) => r.form);
   const zones: Zone[] = ['cl', 'el', 'rel'];
   const used = new Set(table.rows.map((r) => zoneOf(league, r.pos, n)));
   const signed = (v: number) => (v > 0 ? `+${num(v)}` : num(v));
@@ -29,11 +31,11 @@ export default function StandingsTable({ league, table, lang }: { league: string
               <th scope="col" class="st-opt" title={t('tbl.goals')}>{t('tbl.gf')}:{t('tbl.ga')}</th>
               <th scope="col" title={t('tbl.gdFull')}>{t('tbl.gd')}</th>
               <th scope="col" class="st-pts" title={t('tbl.ptsFull')}>{t('tbl.pts')}</th>
-              <th scope="col" class="st-opt st-formh">{t('tbl.form')}</th>
+              {hasForm && <th scope="col" class="st-opt st-formh">{t('tbl.form')}</th>}
             </tr>
           </thead>
           <tbody>
-            {table.rows.map((r) => <Row key={r.pos} r={r} zone={zoneOf(league, r.pos, n)} signed={signed} num={num} lang={lang} />)}
+            {table.rows.map((r) => <Row key={r.pos} r={r} zone={zoneOf(league, r.pos, n)} signed={signed} num={num} lang={lang} hasForm={hasForm} />)}
           </tbody>
         </table>
       </div>
@@ -46,7 +48,7 @@ export default function StandingsTable({ league, table, lang }: { league: string
   );
 }
 
-function Row({ r, zone, signed, num, lang }: { r: StandingRow; zone: Zone | null; signed: (v: number) => string; num: (v: number) => string; lang: Lang }) {
+function Row({ r, zone, signed, num, lang, hasForm }: { r: StandingRow; zone: Zone | null; signed: (v: number) => string; num: (v: number) => string; lang: Lang; hasForm: boolean }) {
   const { t } = useTranslations(lang);
   return (
     <tr class={zone ? `st-${zone}` : undefined}>
@@ -59,11 +61,11 @@ function Row({ r, zone, signed, num, lang }: { r: StandingRow; zone: Zone | null
       <td class="num st-opt">{num(r.gf)}:{num(r.ga)}</td>
       <td class="num">{signed(r.gd)}</td>
       <td class="num st-pts"><b>{num(r.points)}</b></td>
-      <td class="st-opt">
+      {hasForm && <td class="st-opt">
         {r.form
           ? <span class="st-form" role="img" aria-label={[...r.form].map((c) => t(`tbl.${c}`)).join(', ')}>{[...r.form].map((c, i) => <i key={i} class={`st-f st-f-${c}`} aria-hidden="true">{c === 'W' ? t('tbl.fW') : c === 'D' ? t('tbl.fD') : t('tbl.fL')}</i>)}</span>
           : <span class="muted">—</span>}
-      </td>
+      </td>}
     </tr>
   );
 }
