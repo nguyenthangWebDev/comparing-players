@@ -25,3 +25,9 @@ với trận từ API thì bản nhập tay thắng. Cần gõ lại sau mỗi v
 - Nhãn nguồn ở chân trang đổi theo `source` (`football-data.org` / `API-Football` / "Dữ liệu minh họa").
 - Script `npm run fixtures:fetch` (API-Football) vẫn còn cho gói trả phí; hai script cùng ghi `fixtures.json`, chỉ nên bật một.
 - Đã kiểm thử phần chuyển đổi/gộp dữ liệu và chạy thử script với API giả; **chưa chạy với API thật** vì chưa có khóa.
+
+## Bảng xếp hạng
+- Tab "Bảng xếp hạng" xuất hiện khi chọn một giải có dữ liệu trong `src/data/standings.json` (phục vụ ở `/data/standings.json`).
+- `npm run fixtures:fd` lấy thêm `/competitions/{mã}/standings` cho từng giải (thêm 1 request/giải, nên chạy lâu hơn: khoảng 2–3 phút với 10 giải).
+  Lỗi một giải chỉ bỏ qua bảng của giải đó. Vùng đi cúp/xuống hạng cấu hình trong `src/lib/standings.ts` (`ZONES`) cho 5 giải lớn.
+- Hiện file là dữ liệu minh họa (`scripts/demo-standings.mjs`) cho tới khi workflow chạy với khóa thật; **chưa chạy với API thật**.

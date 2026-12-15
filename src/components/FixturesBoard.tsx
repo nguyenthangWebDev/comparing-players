@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { crestHue, sourceInfo, phaseOf, rebaseDemo, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
 import { useTranslations, type Lang } from '../i18n';
+import StandingsTable from './StandingsTable';
+import type { StandingsFile } from '../lib/standings';
 import { flagUrl, leagueMeta, seasonLabel } from '../lib/league-meta';
 import { RELATIVE_LINKS } from '../lib/paths';
 
@@ -29,6 +31,8 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   const [active, setActive] = useState(todayKey);
   const [anchor, setAnchor] = useState(todayKey);
   const [liveOnly, setLiveOnly] = useState(false);
+  const [view, setView] = useState<'matches' | 'table'>('matches');
+  const [standings, setStandings] = useState<StandingsFile | null>(null);
   const lockUntil = useRef(0);
   const pending = useRef<string | null>(null);
   const barRef = useRef<HTMLDivElement>(null);
@@ -45,6 +49,13 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   useEffect(() => {
     fetch(fixturesUrl()).then((r) => (r.ok ? (r.json() as Promise<FixtureFile>).then((f) => rebaseDemo(f, new Date())) : null)).catch(() => null).then(setFile);
   }, []);
+
+  useEffect(() => {
+    const url = RELATIVE_LINKS ? new URL('data/standings.json', document.baseURI).toString() : '/data/standings.json';
+    fetch(url).then((r) => (r.ok ? (r.json() as Promise<StandingsFile>) : null)).catch(() => null).then(setStandings);
+  }, []);
+  const table = league ? standings?.tables[league] ?? null : null;
+  useEffect(() => { if (!table) setView('matches'); }, [table]);
 
   const all = file?.fixtures ?? [];
   const leagues = useMemo(() => {
@@ -168,6 +179,26 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
             )}
           </div>
         </header>
+        {table && (
+          <div class="fx-tabs" role="tablist" aria-label={league}>
+            {(['matches', 'table'] as const).map((v) => (
+              <button key={v} type="button" role="tab" class="fx-tab" aria-selected={view === v} onClick={() => setView(v)}>
+                {t(v === 'matches' ? 'fix.tabMatches' : 'fix.tabTable')}
+              </button>
+            ))}
+          </div>
+        )}
+
+        {view === 'table' && table ? (
+          <>
+            <StandingsTable league={league} table={table} lang={lang} />
+            <p class="t-label-sm muted fx-foot">
+              {t('tbl.source')}: <a href={sourceInfo(standings!.source).url} rel="noopener">{sourceInfo(standings!.source).name}</a>
+              {standings!.source === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(standings!.updatedAt) })}`}
+            </p>
+          </>
+        ) : (
+          <>
         <div class="fx-bar" ref={barRef}>
             <button type="button" class="fx-livebtn" aria-pressed={liveOnly} data-on={liveList.length ? '1' : undefined} onClick={() => setLiveOnly(!liveOnly)}>
               <i aria-hidden="true" />{t('fix.liveChip')}{liveList.length > 0 && <b class="num">{liveList.length}</b>}
@@ -230,6 +261,8 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
             {t('next.source')}: <a href={sourceInfo(file.source).url} rel="noopener">{sourceInfo(file.source).name}</a>
             {file.source === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(file.updatedAt) })}`}
           </p>
+        )}
+          </>
         )}
       </section>
     </div>

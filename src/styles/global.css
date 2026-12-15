@@ -960,3 +960,38 @@ section[aria-labelledby='players-heading'] .c-live { color: var(--muted); letter
 .fx-livebtn[aria-pressed="true"] { border-color: var(--live); background: color-mix(in srgb, var(--live) 16%, var(--surface-2)); color: var(--text); }
 @keyframes fx-pulse { 70% { box-shadow: 0 0 0 7px transparent; } }
 @media (prefers-reduced-motion: reduce) { .fx-livebtn[data-on] i { animation: none; } }
+
+/* Lịch: tab Lịch đấu / Bảng xếp hạng và bảng xếp hạng */
+.fx-tabs { display: flex; gap: 4px; padding: 8px var(--s-lg) 0; border-bottom: 1px solid var(--border); background: var(--surface); }
+.fx-tab { min-height: 44px; padding: 0 16px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--muted); font: 700 14px/1 var(--font-body); cursor: pointer; }
+.fx-tab:hover { color: var(--text); }
+.fx-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--primary); }
+.st { padding: 0 0 var(--s-md); }
+.st-scroll { overflow-x: auto; }
+.st-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.st-table th, .st-table td { padding: 10px 8px; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--border); }
+.st-table thead th { background: var(--surface); color: var(--muted); font-size: 12px; font-weight: 700; }
+.st-table tbody tr:hover { background: var(--surface-2); }
+.st-table .st-team { text-align: left; width: 100%; }
+.st-team { font-weight: 700; }
+.st-team > span:not(.st-logo), .st-team > img + span { margin-left: 10px; }
+.st-team { display: table-cell; }
+.st-team img, .st-team .st-logo { display: inline-block; vertical-align: middle; width: 24px; height: 24px; border-radius: 50%; object-fit: contain; font-size: 9px; line-height: 24px; text-align: center; }
+.st-team > span { vertical-align: middle; }
+.st-pos { position: relative; width: 44px; padding-left: 14px !important; color: var(--muted); font-weight: 700; }
+.st-zbar { position: absolute; left: 0; top: 6px; bottom: 6px; width: 4px; border-radius: 0 4px 4px 0; background: transparent; }
+.st-cl .st-zbar { background: #4ea1ff; } .st-el .st-zbar { background: #ffb44a; } .st-rel .st-zbar { background: #ff6b6b; }
+.st-pts { font-size: 15px; }
+.st-formh { text-align: center; }
+.st-form { display: inline-flex; gap: 3px; }
+.st-f { width: 20px; height: 20px; display: grid; place-items: center; border-radius: 50%; font: 800 10px/1 var(--font-body); font-style: normal; color: #06120d; }
+.st-f-W { background: var(--live); } .st-f-D { background: #9aa8bd; } .st-f-L { background: #ff6b6b; }
+.st-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: var(--s-md) var(--s-lg) 0; list-style: none; color: var(--muted); font-size: 13px; }
+.st-legend li { display: inline-flex; align-items: center; gap: 8px; }
+.st-z { width: 10px; height: 10px; border-radius: 3px; }
+.st-z-cl { background: #4ea1ff; } .st-z-el { background: #ffb44a; } .st-z-rel { background: #ff6b6b; }
+@media (max-width: 640px) {
+  .st-opt { display: none; }
+  .st-table th, .st-table td { padding: 10px 6px; }
+  .st-pos { width: 36px; }
+}

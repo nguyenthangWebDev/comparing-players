@@ -7,6 +7,8 @@
  * Khóa lấy miễn phí ở football-data.org; đặt vào GitHub Secrets với tên FOOTBALL_DATA_KEY. Không dán khóa vào chat/mã nguồn.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
+import { mapStandings, type FdStandings } from '../src/lib/standings';
+import type { StandingTable, StandingsFile } from '../src/lib/standings';
 import { mapMatch, mergeFixtures, type FdMatch, type ManualFixture } from '../src/lib/football-data';
 import type { Fixture, FixtureFile } from '../src/lib/fixtures';
 
@@ -23,6 +25,7 @@ const from = day(-cfg.pastDays);
 const to = day(cfg.days);
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+const tables: Record<string, StandingTable> = {};
 const api: Fixture[] = [];
 const competitions: Record<string, { emblem?: string }> = {};
 let ok = 0;
@@ -43,10 +46,22 @@ for (const [i, c] of cfg.competitions.entries()) {
   api.push(...rows);
   ok++;
   console.log(`${c.name}: ${rows.length} trận`);
+  // Bảng xếp hạng (best-effort: lỗi thì bỏ qua giải này, không làm hỏng lịch)
+  await sleep(7000);
+  const sr = await fetch(`https://api.football-data.org/v4/competitions/${c.code}/standings`, { headers: { 'X-Auth-Token': key } });
+  if (sr.ok) {
+    const tb = mapStandings((await sr.json()) as FdStandings);
+    if (tb) { tables[c.name] = tb; console.log(`${c.name}: bảng xếp hạng ${tb.rows.length} đội`); }
+  } else console.log(`${c.name}: bảng xếp hạng không lấy được (HTTP ${sr.status}), bỏ qua.`);
 }
 if (ok === 0) { console.log('Không giải nào lấy được: giữ nguyên lịch cũ.'); process.exit(0); }
 
 const fixtures = mergeFixtures(api, manual);
 const file: FixtureFile = { updatedAt: new Date().toISOString(), source: 'football-data', fixtures, competitions };
 writeFileSync('src/data/fixtures.json', JSON.stringify(file, null, 1) + '\n');
+if (Object.keys(tables).length) {
+  const sf: StandingsFile = { updatedAt: new Date().toISOString(), source: 'football-data', tables };
+  writeFileSync('src/data/standings.json', JSON.stringify(sf, null, 1) + '\n');
+  console.log(`Đã ghi bảng xếp hạng cho ${Object.keys(tables).length} giải.`);
+}
 console.log(`Đã ghi ${fixtures.length} trận (${api.length} từ API, ${manual.length} nhập tay).`);

@@ -1,0 +1,1471 @@
+{
+ "updatedAt": "2026-12-15T04:00:00Z",
+ "source": "demo",
+ "tables": {
+  "Premier League": {
+   "season": "2026/2027",
+   "rows": [
+    {
+     "pos": 1,
+     "team": {
+      "name": "Arsenal"
+     },
+     "played": 15,
+     "won": 11,
+     "draw": 3,
+     "lost": 1,
+     "gf": 29,
+     "ga": 9,
+     "gd": 20,
+     "points": 36,
+     "form": "WLLDW"
+    },
+    {
+     "pos": 2,
+     "team": {
+      "name": "Manchester City"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 5,
+     "lost": 0,
+     "gf": 30,
+     "ga": 8,
+     "gd": 22,
+     "points": 35,
+     "form": "WWWLL"
+    },
+    {
+     "pos": 3,
+     "team": {
+      "name": "Chelsea"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 4,
+     "lost": 1,
+     "gf": 27,
+     "ga": 7,
+     "gd": 20,
+     "points": 34,
+     "form": "WWLLD"
+    },
+    {
+     "pos": 4,
+     "team": {
+      "name": "Aston Villa"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 3,
+     "lost": 2,
+     "gf": 24,
+     "ga": 10,
+     "gd": 14,
+     "points": 33,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 5,
+     "team": {
+      "name": "Liverpool"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 4,
+     "lost": 2,
+     "gf": 24,
+     "ga": 11,
+     "gd": 13,
+     "points": 31,
+     "form": "WLDLW"
+    },
+    {
+     "pos": 6,
+     "team": {
+      "name": "Newcastle"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 3,
+     "lost": 3,
+     "gf": 21,
+     "ga": 11,
+     "gd": 10,
+     "points": 30,
+     "form": "WWWWD"
+    },
+    {
+     "pos": 7,
+     "team": {
+      "name": "Brighton"
+     },
+     "played": 15,
+     "won": 7,
+     "draw": 5,
+     "lost": 3,
+     "gf": 24,
+     "ga": 14,
+     "gd": 10,
+     "points": 26,
+     "form": "WWWLL"
+    },
+    {
+     "pos": 8,
+     "team": {
+      "name": "Tottenham"
+     },
+     "played": 15,
+     "won": 7,
+     "draw": 4,
+     "lost": 4,
+     "gf": 18,
+     "ga": 12,
+     "gd": 6,
+     "points": 25,
+     "form": "WWWLD"
+    },
+    {
+     "pos": 9,
+     "team": {
+      "name": "Fulham"
+     },
+     "played": 15,
+     "won": 7,
+     "draw": 3,
+     "lost": 5,
+     "gf": 18,
+     "ga": 17,
+     "gd": 1,
+     "points": 24,
+     "form": "DLLDW"
+    },
+    {
+     "pos": 10,
+     "team": {
+      "name": "Manchester United"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "gf": 20,
+     "ga": 14,
+     "gd": 6,
+     "points": 23,
+     "form": "LWWWD"
+    },
+    {
+     "pos": 11,
+     "team": {
+      "name": "West Ham"
+     },
+     "played": 15,
+     "won": 5,
+     "draw": 6,
+     "lost": 4,
+     "gf": 17,
+     "ga": 18,
+     "gd": -1,
+     "points": 21,
+     "form": "WLLDL"
+    },
+    {
+     "pos": 12,
+     "team": {
+      "name": "Brentford"
+     },
+     "played": 15,
+     "won": 5,
+     "draw": 4,
+     "lost": 6,
+     "gf": 14,
+     "ga": 16,
+     "gd": -2,
+     "points": 19,
+     "form": "WWLLD"
+    },
+    {
+     "pos": 13,
+     "team": {
+      "name": "Everton"
+     },
+     "played": 15,
+     "won": 4,
+     "draw": 6,
+     "lost": 5,
+     "gf": 17,
+     "ga": 17,
+     "gd": 0,
+     "points": 18,
+     "form": "LDWWW"
+    },
+    {
+     "pos": 14,
+     "team": {
+      "name": "Crystal Palace"
+     },
+     "played": 15,
+     "won": 5,
+     "draw": 3,
+     "lost": 7,
+     "gf": 17,
+     "ga": 19,
+     "gd": -2,
+     "points": 18,
+     "form": "WWWDL"
+    },
+    {
+     "pos": 15,
+     "team": {
+      "name": "Bournemouth"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 5,
+     "lost": 7,
+     "gf": 11,
+     "ga": 21,
+     "gd": -10,
+     "points": 14,
+     "form": "LDLWW"
+    },
+    {
+     "pos": 16,
+     "team": {
+      "name": "Wolverhampton"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 4,
+     "lost": 8,
+     "gf": 12,
+     "ga": 23,
+     "gd": -11,
+     "points": 13,
+     "form": "LLDWW"
+    },
+    {
+     "pos": 17,
+     "team": {
+      "name": "Leeds United"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 3,
+     "lost": 9,
+     "gf": 11,
+     "ga": 25,
+     "gd": -14,
+     "points": 12,
+     "form": "LLDWW"
+    },
+    {
+     "pos": 18,
+     "team": {
+      "name": "Burnley"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 6,
+     "lost": 8,
+     "gf": 11,
+     "ga": 26,
+     "gd": -15,
+     "points": 9,
+     "form": "LDWWD"
+    },
+    {
+     "pos": 19,
+     "team": {
+      "name": "Nottingham Forest"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 6,
+     "lost": 8,
+     "gf": 8,
+     "ga": 23,
+     "gd": -15,
+     "points": 9,
+     "form": "WWLLD"
+    },
+    {
+     "pos": 20,
+     "team": {
+      "name": "Sunderland"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 4,
+     "lost": 10,
+     "gf": 6,
+     "ga": 26,
+     "gd": -20,
+     "points": 7,
+     "form": "WDLLD"
+    }
+   ]
+  },
+  "La Liga": {
+   "season": "2026/2027",
+   "rows": [
+    {
+     "pos": 1,
+     "team": {
+      "name": "Barcelona"
+     },
+     "played": 15,
+     "won": 12,
+     "draw": 3,
+     "lost": 0,
+     "gf": 30,
+     "ga": 7,
+     "gd": 23,
+     "points": 39,
+     "form": "WDLLW"
+    },
+    {
+     "pos": 2,
+     "team": {
+      "name": "Real Madrid"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 5,
+     "lost": 0,
+     "gf": 26,
+     "ga": 7,
+     "gd": 19,
+     "points": 35,
+     "form": "WLLDW"
+    },
+    {
+     "pos": 3,
+     "team": {
+      "name": "Villarreal"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 3,
+     "lost": 2,
+     "gf": 27,
+     "ga": 7,
+     "gd": 20,
+     "points": 33,
+     "form": "WWWDL"
+    },
+    {
+     "pos": 4,
+     "team": {
+      "name": "Atlético Madrid"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 3,
+     "lost": 2,
+     "gf": 27,
+     "ga": 11,
+     "gd": 16,
+     "points": 33,
+     "form": "WWLDL"
+    },
+    {
+     "pos": 5,
+     "team": {
+      "name": "Sevilla"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 2,
+     "lost": 4,
+     "gf": 20,
+     "ga": 11,
+     "gd": 9,
+     "points": 29,
+     "form": "LWWWW"
+    },
+    {
+     "pos": 6,
+     "team": {
+      "name": "Athletic Club"
+     },
+     "played": 15,
+     "won": 8,
+     "draw": 4,
+     "lost": 3,
+     "gf": 22,
+     "ga": 11,
+     "gd": 11,
+     "points": 28,
+     "form": "WWWLL"
+    },
+    {
+     "pos": 7,
+     "team": {
+      "name": "Real Sociedad"
+     },
+     "played": 15,
+     "won": 8,
+     "draw": 4,
+     "lost": 3,
+     "gf": 20,
+     "ga": 14,
+     "gd": 6,
+     "points": 28,
+     "form": "LDLWW"
+    },
+    {
+     "pos": 8,
+     "team": {
+      "name": "Valencia"
+     },
+     "played": 15,
+     "won": 7,
+     "draw": 5,
+     "lost": 3,
+     "gf": 20,
+     "ga": 15,
+     "gd": 5,
+     "points": 26,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 9,
+     "team": {
+      "name": "Girona"
+     },
+     "played": 15,
+     "won": 7,
+     "draw": 3,
+     "lost": 5,
+     "gf": 21,
+     "ga": 15,
+     "gd": 6,
+     "points": 24,
+     "form": "WWWDL"
+    },
+    {
+     "pos": 10,
+     "team": {
+      "name": "Betis"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "gf": 20,
+     "ga": 14,
+     "gd": 6,
+     "points": 23,
+     "form": "LWWWD"
+    },
+    {
+     "pos": 11,
+     "team": {
+      "name": "Osasuna"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 3,
+     "lost": 6,
+     "gf": 15,
+     "ga": 19,
+     "gd": -4,
+     "points": 21,
+     "form": "WDLLD"
+    },
+    {
+     "pos": 12,
+     "team": {
+      "name": "Celta Vigo"
+     },
+     "played": 15,
+     "won": 5,
+     "draw": 4,
+     "lost": 6,
+     "gf": 14,
+     "ga": 19,
+     "gd": -5,
+     "points": 19,
+     "form": "WWLLD"
+    },
+    {
+     "pos": 13,
+     "team": {
+      "name": "Mallorca"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 6,
+     "lost": 6,
+     "gf": 17,
+     "ga": 22,
+     "gd": -5,
+     "points": 15,
+     "form": "LWWWL"
+    },
+    {
+     "pos": 14,
+     "team": {
+      "name": "Getafe"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 6,
+     "lost": 6,
+     "gf": 14,
+     "ga": 20,
+     "gd": -6,
+     "points": 15,
+     "form": "LLWWW"
+    },
+    {
+     "pos": 15,
+     "team": {
+      "name": "Espanyol"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 5,
+     "lost": 7,
+     "gf": 14,
+     "ga": 22,
+     "gd": -8,
+     "points": 14,
+     "form": "LDWWD"
+    },
+    {
+     "pos": 16,
+     "team": {
+      "name": "Alavés"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 4,
+     "lost": 8,
+     "gf": 14,
+     "ga": 21,
+     "gd": -7,
+     "points": 13,
+     "form": "WWLDL"
+    },
+    {
+     "pos": 17,
+     "team": {
+      "name": "Elche"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 4,
+     "lost": 8,
+     "gf": 15,
+     "ga": 24,
+     "gd": -9,
+     "points": 13,
+     "form": "WLDLL"
+    },
+    {
+     "pos": 18,
+     "team": {
+      "name": "Rayo Vallecano"
+     },
+     "played": 15,
+     "won": 2,
+     "draw": 6,
+     "lost": 7,
+     "gf": 10,
+     "ga": 20,
+     "gd": -10,
+     "points": 12,
+     "form": "LWWLD"
+    },
+    {
+     "pos": 19,
+     "team": {
+      "name": "Levante"
+     },
+     "played": 15,
+     "won": 2,
+     "draw": 5,
+     "lost": 8,
+     "gf": 14,
+     "ga": 21,
+     "gd": -7,
+     "points": 11,
+     "form": "LLWWL"
+    },
+    {
+     "pos": 20,
+     "team": {
+      "name": "Oviedo"
+     },
+     "played": 15,
+     "won": 2,
+     "draw": 3,
+     "lost": 10,
+     "gf": 7,
+     "ga": 25,
+     "gd": -18,
+     "points": 9,
+     "form": "LDLLD"
+    }
+   ]
+  },
+  "Serie A": {
+   "season": "2026/2027",
+   "rows": [
+    {
+     "pos": 1,
+     "team": {
+      "name": "Inter"
+     },
+     "played": 15,
+     "won": 12,
+     "draw": 2,
+     "lost": 1,
+     "gf": 28,
+     "ga": 6,
+     "gd": 22,
+     "points": 38,
+     "form": "WLDLW"
+    },
+    {
+     "pos": 2,
+     "team": {
+      "name": "Napoli"
+     },
+     "played": 15,
+     "won": 11,
+     "draw": 4,
+     "lost": 0,
+     "gf": 29,
+     "ga": 8,
+     "gd": 21,
+     "points": 37,
+     "form": "WDLLW"
+    },
+    {
+     "pos": 3,
+     "team": {
+      "name": "AC Milan"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 5,
+     "lost": 1,
+     "gf": 24,
+     "ga": 7,
+     "gd": 17,
+     "points": 32,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 4,
+     "team": {
+      "name": "Roma"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 4,
+     "lost": 2,
+     "gf": 27,
+     "ga": 11,
+     "gd": 16,
+     "points": 31,
+     "form": "LLDWW"
+    },
+    {
+     "pos": 5,
+     "team": {
+      "name": "Atalanta"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 3,
+     "lost": 3,
+     "gf": 25,
+     "ga": 11,
+     "gd": 14,
+     "points": 30,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 6,
+     "team": {
+      "name": "Lazio"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 3,
+     "lost": 3,
+     "gf": 26,
+     "ga": 13,
+     "gd": 13,
+     "points": 30,
+     "form": "WWWLL"
+    },
+    {
+     "pos": 7,
+     "team": {
+      "name": "Juventus"
+     },
+     "played": 15,
+     "won": 8,
+     "draw": 5,
+     "lost": 2,
+     "gf": 23,
+     "ga": 10,
+     "gd": 13,
+     "points": 29,
+     "form": "LLWWW"
+    },
+    {
+     "pos": 8,
+     "team": {
+      "name": "Torino"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "gf": 22,
+     "ga": 15,
+     "gd": 7,
+     "points": 23,
+     "form": "LWWWL"
+    },
+    {
+     "pos": 9,
+     "team": {
+      "name": "Fiorentina"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "gf": 18,
+     "ga": 17,
+     "gd": 1,
+     "points": 23,
+     "form": "WWWDL"
+    },
+    {
+     "pos": 10,
+     "team": {
+      "name": "Genoa"
+     },
+     "played": 15,
+     "won": 7,
+     "draw": 2,
+     "lost": 6,
+     "gf": 18,
+     "ga": 17,
+     "gd": 1,
+     "points": 23,
+     "form": "WLDLL"
+    },
+    {
+     "pos": 11,
+     "team": {
+      "name": "Bologna"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "gf": 17,
+     "ga": 17,
+     "gd": 0,
+     "points": 23,
+     "form": "LDWWW"
+    },
+    {
+     "pos": 12,
+     "team": {
+      "name": "Udinese"
+     },
+     "played": 15,
+     "won": 5,
+     "draw": 5,
+     "lost": 5,
+     "gf": 18,
+     "ga": 16,
+     "gd": 2,
+     "points": 20,
+     "form": "WWWLD"
+    },
+    {
+     "pos": 13,
+     "team": {
+      "name": "Cagliari"
+     },
+     "played": 15,
+     "won": 5,
+     "draw": 3,
+     "lost": 7,
+     "gf": 13,
+     "ga": 18,
+     "gd": -5,
+     "points": 18,
+     "form": "LDLLW"
+    },
+    {
+     "pos": 14,
+     "team": {
+      "name": "Como"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 6,
+     "lost": 6,
+     "gf": 16,
+     "ga": 20,
+     "gd": -4,
+     "points": 15,
+     "form": "WWWDL"
+    },
+    {
+     "pos": 15,
+     "team": {
+      "name": "Sassuolo"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 5,
+     "lost": 7,
+     "gf": 12,
+     "ga": 21,
+     "gd": -9,
+     "points": 14,
+     "form": "DLLDL"
+    },
+    {
+     "pos": 16,
+     "team": {
+      "name": "Parma"
+     },
+     "played": 15,
+     "won": 2,
+     "draw": 7,
+     "lost": 6,
+     "gf": 16,
+     "ga": 23,
+     "gd": -7,
+     "points": 13,
+     "form": "LLWWL"
+    },
+    {
+     "pos": 17,
+     "team": {
+      "name": "Cremonese"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 4,
+     "lost": 8,
+     "gf": 11,
+     "ga": 24,
+     "gd": -13,
+     "points": 13,
+     "form": "DLLDL"
+    },
+    {
+     "pos": 18,
+     "team": {
+      "name": "Lecce"
+     },
+     "played": 15,
+     "won": 2,
+     "draw": 5,
+     "lost": 8,
+     "gf": 9,
+     "ga": 25,
+     "gd": -16,
+     "points": 11,
+     "form": "LDWWD"
+    },
+    {
+     "pos": 19,
+     "team": {
+      "name": "Pisa"
+     },
+     "played": 15,
+     "won": 2,
+     "draw": 4,
+     "lost": 9,
+     "gf": 11,
+     "ga": 23,
+     "gd": -12,
+     "points": 10,
+     "form": "WWLLD"
+    },
+    {
+     "pos": 20,
+     "team": {
+      "name": "Verona"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 6,
+     "lost": 8,
+     "gf": 11,
+     "ga": 22,
+     "gd": -11,
+     "points": 9,
+     "form": "LDLWW"
+    }
+   ]
+  },
+  "Bundesliga": {
+   "season": "2026/2027",
+   "rows": [
+    {
+     "pos": 1,
+     "team": {
+      "name": "Bayern Munich"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 5,
+     "lost": 0,
+     "gf": 28,
+     "ga": 6,
+     "gd": 22,
+     "points": 35,
+     "form": "WWWWD"
+    },
+    {
+     "pos": 2,
+     "team": {
+      "name": "Eintracht Frankfurt"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 3,
+     "lost": 2,
+     "gf": 28,
+     "ga": 7,
+     "gd": 21,
+     "points": 33,
+     "form": "LLDWW"
+    },
+    {
+     "pos": 3,
+     "team": {
+      "name": "Borussia Dortmund"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 5,
+     "lost": 1,
+     "gf": 24,
+     "ga": 9,
+     "gd": 15,
+     "points": 32,
+     "form": "WWWWL"
+    },
+    {
+     "pos": 4,
+     "team": {
+      "name": "RB Leipzig"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 4,
+     "lost": 2,
+     "gf": 22,
+     "ga": 11,
+     "gd": 11,
+     "points": 31,
+     "form": "WWWLD"
+    },
+    {
+     "pos": 5,
+     "team": {
+      "name": "Bayer Leverkusen"
+     },
+     "played": 15,
+     "won": 8,
+     "draw": 5,
+     "lost": 2,
+     "gf": 26,
+     "ga": 13,
+     "gd": 13,
+     "points": 29,
+     "form": "WLDLW"
+    },
+    {
+     "pos": 6,
+     "team": {
+      "name": "Freiburg"
+     },
+     "played": 15,
+     "won": 8,
+     "draw": 3,
+     "lost": 4,
+     "gf": 21,
+     "ga": 13,
+     "gd": 8,
+     "points": 27,
+     "form": "LLDWW"
+    },
+    {
+     "pos": 7,
+     "team": {
+      "name": "VfB Stuttgart"
+     },
+     "played": 15,
+     "won": 8,
+     "draw": 3,
+     "lost": 4,
+     "gf": 21,
+     "ga": 14,
+     "gd": 7,
+     "points": 27,
+     "form": "WLDLW"
+    },
+    {
+     "pos": 8,
+     "team": {
+      "name": "Hoffenheim"
+     },
+     "played": 15,
+     "won": 7,
+     "draw": 4,
+     "lost": 4,
+     "gf": 19,
+     "ga": 13,
+     "gd": 6,
+     "points": 25,
+     "form": "WLLDL"
+    },
+    {
+     "pos": 9,
+     "team": {
+      "name": "Mainz"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 4,
+     "lost": 5,
+     "gf": 21,
+     "ga": 18,
+     "gd": 3,
+     "points": 22,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 10,
+     "team": {
+      "name": "Union Berlin"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 4,
+     "lost": 5,
+     "gf": 17,
+     "ga": 17,
+     "gd": 0,
+     "points": 22,
+     "form": "WWWDL"
+    },
+    {
+     "pos": 11,
+     "team": {
+      "name": "Werder Bremen"
+     },
+     "played": 15,
+     "won": 5,
+     "draw": 5,
+     "lost": 5,
+     "gf": 15,
+     "ga": 17,
+     "gd": -2,
+     "points": 20,
+     "form": "LDLLW"
+    },
+    {
+     "pos": 12,
+     "team": {
+      "name": "Wolfsburg"
+     },
+     "played": 15,
+     "won": 4,
+     "draw": 5,
+     "lost": 6,
+     "gf": 14,
+     "ga": 20,
+     "gd": -6,
+     "points": 17,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 13,
+     "team": {
+      "name": "Augsburg"
+     },
+     "played": 15,
+     "won": 4,
+     "draw": 4,
+     "lost": 7,
+     "gf": 14,
+     "ga": 19,
+     "gd": -5,
+     "points": 16,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 14,
+     "team": {
+      "name": "Köln"
+     },
+     "played": 15,
+     "won": 2,
+     "draw": 6,
+     "lost": 7,
+     "gf": 11,
+     "ga": 23,
+     "gd": -12,
+     "points": 12,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 15,
+     "team": {
+      "name": "Hamburger SV"
+     },
+     "played": 15,
+     "won": 2,
+     "draw": 5,
+     "lost": 8,
+     "gf": 13,
+     "ga": 23,
+     "gd": -10,
+     "points": 11,
+     "form": "WLLDL"
+    },
+    {
+     "pos": 16,
+     "team": {
+      "name": "St. Pauli"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 5,
+     "lost": 9,
+     "gf": 9,
+     "ga": 23,
+     "gd": -14,
+     "points": 8,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 17,
+     "team": {
+      "name": "Heidenheim"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 5,
+     "lost": 9,
+     "gf": 7,
+     "ga": 27,
+     "gd": -20,
+     "points": 8,
+     "form": "LDWWD"
+    },
+    {
+     "pos": 18,
+     "team": {
+      "name": "Gladbach"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 4,
+     "lost": 10,
+     "gf": 8,
+     "ga": 24,
+     "gd": -16,
+     "points": 7,
+     "form": "LLDLL"
+    }
+   ]
+  },
+  "Ligue 1": {
+   "season": "2026/2027",
+   "rows": [
+    {
+     "pos": 1,
+     "team": {
+      "name": "Paris Saint-Germain"
+     },
+     "played": 15,
+     "won": 11,
+     "draw": 3,
+     "lost": 1,
+     "gf": 27,
+     "ga": 5,
+     "gd": 22,
+     "points": 36,
+     "form": "WWWWL"
+    },
+    {
+     "pos": 2,
+     "team": {
+      "name": "Monaco"
+     },
+     "played": 15,
+     "won": 11,
+     "draw": 3,
+     "lost": 1,
+     "gf": 28,
+     "ga": 8,
+     "gd": 20,
+     "points": 36,
+     "form": "WWWLD"
+    },
+    {
+     "pos": 3,
+     "team": {
+      "name": "Marseille"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 3,
+     "lost": 2,
+     "gf": 25,
+     "ga": 10,
+     "gd": 15,
+     "points": 33,
+     "form": "WLDLW"
+    },
+    {
+     "pos": 4,
+     "team": {
+      "name": "Lyon"
+     },
+     "played": 15,
+     "won": 10,
+     "draw": 2,
+     "lost": 3,
+     "gf": 22,
+     "ga": 10,
+     "gd": 12,
+     "points": 32,
+     "form": "LWWWW"
+    },
+    {
+     "pos": 5,
+     "team": {
+      "name": "Lille"
+     },
+     "played": 15,
+     "won": 9,
+     "draw": 3,
+     "lost": 3,
+     "gf": 25,
+     "ga": 10,
+     "gd": 15,
+     "points": 30,
+     "form": "WWLDL"
+    },
+    {
+     "pos": 6,
+     "team": {
+      "name": "Nice"
+     },
+     "played": 15,
+     "won": 7,
+     "draw": 5,
+     "lost": 3,
+     "gf": 20,
+     "ga": 13,
+     "gd": 7,
+     "points": 26,
+     "form": "WWWWL"
+    },
+    {
+     "pos": 7,
+     "team": {
+      "name": "Lens"
+     },
+     "played": 15,
+     "won": 7,
+     "draw": 4,
+     "lost": 4,
+     "gf": 20,
+     "ga": 13,
+     "gd": 7,
+     "points": 25,
+     "form": "LLDWW"
+    },
+    {
+     "pos": 8,
+     "team": {
+      "name": "Rennes"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "gf": 18,
+     "ga": 14,
+     "gd": 4,
+     "points": 23,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 9,
+     "team": {
+      "name": "Nantes"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 4,
+     "lost": 5,
+     "gf": 19,
+     "ga": 14,
+     "gd": 5,
+     "points": 22,
+     "form": "LWWWD"
+    },
+    {
+     "pos": 10,
+     "team": {
+      "name": "Strasbourg"
+     },
+     "played": 15,
+     "won": 6,
+     "draw": 4,
+     "lost": 5,
+     "gf": 16,
+     "ga": 17,
+     "gd": -1,
+     "points": 22,
+     "form": "WWLLD"
+    },
+    {
+     "pos": 11,
+     "team": {
+      "name": "Toulouse"
+     },
+     "played": 15,
+     "won": 5,
+     "draw": 4,
+     "lost": 6,
+     "gf": 18,
+     "ga": 16,
+     "gd": 2,
+     "points": 19,
+     "form": "WWLDL"
+    },
+    {
+     "pos": 12,
+     "team": {
+      "name": "Angers"
+     },
+     "played": 15,
+     "won": 5,
+     "draw": 3,
+     "lost": 7,
+     "gf": 15,
+     "ga": 20,
+     "gd": -5,
+     "points": 18,
+     "form": "LLDLL"
+    },
+    {
+     "pos": 13,
+     "team": {
+      "name": "Lorient"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 5,
+     "lost": 7,
+     "gf": 16,
+     "ga": 21,
+     "gd": -5,
+     "points": 14,
+     "form": "LLWWL"
+    },
+    {
+     "pos": 14,
+     "team": {
+      "name": "Brest"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 5,
+     "lost": 7,
+     "gf": 11,
+     "ga": 19,
+     "gd": -8,
+     "points": 14,
+     "form": "LDWWW"
+    },
+    {
+     "pos": 15,
+     "team": {
+      "name": "Auxerre"
+     },
+     "played": 15,
+     "won": 3,
+     "draw": 3,
+     "lost": 9,
+     "gf": 13,
+     "ga": 21,
+     "gd": -8,
+     "points": 12,
+     "form": "WLLDL"
+    },
+    {
+     "pos": 16,
+     "team": {
+      "name": "Le Havre"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 7,
+     "lost": 7,
+     "gf": 10,
+     "ga": 24,
+     "gd": -14,
+     "points": 10,
+     "form": "WLLDL"
+    },
+    {
+     "pos": 17,
+     "team": {
+      "name": "Metz"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 5,
+     "lost": 9,
+     "gf": 11,
+     "ga": 23,
+     "gd": -12,
+     "points": 8,
+     "form": "DWWDL"
+    },
+    {
+     "pos": 18,
+     "team": {
+      "name": "Paris FC"
+     },
+     "played": 15,
+     "won": 1,
+     "draw": 4,
+     "lost": 10,
+     "gf": 6,
+     "ga": 25,
+     "gd": -19,
+     "points": 7,
+     "form": "WDLLD"
+    }
+   ]
+  }
+ }
+}
