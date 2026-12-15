@@ -1,2262 +1,4266 @@
 {
- "updatedAt": "2026-12-15T04:06:32.845Z",
- "source": "manual",
- "tables": {
-  "MLS": {
-   "season": "2026",
-   "rows": [
-    {
-     "pos": 1,
-     "team": {
-      "name": "Nashville SC"
-     },
-     "played": 34,
-     "won": 23,
-     "draw": 8,
-     "lost": 3,
-     "gf": 71,
-     "ga": 25,
-     "gd": 46,
-     "points": 77,
-     "form": ""
+  "updatedAt": "2026-12-15T04:06:32.845Z",
+  "source": "manual",
+  "tables": {
+    "MLS": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Nashville SC"
+          },
+          "played": 34,
+          "won": 23,
+          "draw": 8,
+          "lost": 3,
+          "gf": 71,
+          "ga": 25,
+          "gd": 46,
+          "points": 77,
+          "form": "DWDWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Vancouver Whitecaps FC"
+          },
+          "played": 34,
+          "won": 19,
+          "draw": 7,
+          "lost": 8,
+          "gf": 74,
+          "ga": 34,
+          "gd": 40,
+          "points": 64,
+          "form": "WLWWW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Inter Miami"
+          },
+          "played": 34,
+          "won": 16,
+          "draw": 12,
+          "lost": 6,
+          "gf": 80,
+          "ga": 59,
+          "gd": 21,
+          "points": 60,
+          "form": "WLDWD"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "New England Revolution"
+          },
+          "played": 34,
+          "won": 18,
+          "draw": 4,
+          "lost": 12,
+          "gf": 55,
+          "ga": 47,
+          "gd": 8,
+          "points": 58,
+          "form": "WWWLL"
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "FC Dallas"
+          },
+          "played": 34,
+          "won": 16,
+          "draw": 10,
+          "lost": 8,
+          "gf": 62,
+          "ga": 51,
+          "gd": 11,
+          "points": 58,
+          "form": "DWLDW"
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "Chicago Fire FC"
+          },
+          "played": 34,
+          "won": 16,
+          "draw": 7,
+          "lost": 11,
+          "gf": 64,
+          "ga": 54,
+          "gd": 10,
+          "points": 55,
+          "form": "LWDWL"
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Charlotte FC"
+          },
+          "played": 34,
+          "won": 15,
+          "draw": 9,
+          "lost": 10,
+          "gf": 66,
+          "ga": 51,
+          "gd": 15,
+          "points": 54,
+          "form": "DLWWD"
+        },
+        {
+          "pos": 8,
+          "team": {
+            "name": "St. Louis City SC"
+          },
+          "played": 34,
+          "won": 15,
+          "draw": 9,
+          "lost": 10,
+          "gf": 59,
+          "ga": 48,
+          "gd": 11,
+          "points": 54,
+          "form": "LLLLW"
+        },
+        {
+          "pos": 9,
+          "team": {
+            "name": "San Jose Earthquakes"
+          },
+          "played": 34,
+          "won": 14,
+          "draw": 10,
+          "lost": 10,
+          "gf": 57,
+          "ga": 51,
+          "gd": 6,
+          "points": 52,
+          "form": "DLDWL"
+        },
+        {
+          "pos": 10,
+          "team": {
+            "name": "Houston Dynamo FC"
+          },
+          "played": 34,
+          "won": 14,
+          "draw": 9,
+          "lost": 11,
+          "gf": 43,
+          "ga": 43,
+          "gd": 0,
+          "points": 51,
+          "form": "DDWLL"
+        },
+        {
+          "pos": 11,
+          "team": {
+            "name": "Philadelphia Union"
+          },
+          "played": 34,
+          "won": 14,
+          "draw": 8,
+          "lost": 12,
+          "gf": 66,
+          "ga": 52,
+          "gd": 14,
+          "points": 50,
+          "form": "DLDLW"
+        },
+        {
+          "pos": 12,
+          "team": {
+            "name": "Columbus Crew"
+          },
+          "played": 34,
+          "won": 14,
+          "draw": 5,
+          "lost": 15,
+          "gf": 59,
+          "ga": 52,
+          "gd": 7,
+          "points": 47,
+          "form": "WWWWW"
+        },
+        {
+          "pos": 13,
+          "team": {
+            "name": "Los Angeles FC"
+          },
+          "played": 34,
+          "won": 12,
+          "draw": 11,
+          "lost": 11,
+          "gf": 52,
+          "ga": 40,
+          "gd": 12,
+          "points": 47,
+          "form": "WDDLL"
+        },
+        {
+          "pos": 14,
+          "team": {
+            "name": "Portland Timbers"
+          },
+          "played": 34,
+          "won": 13,
+          "draw": 7,
+          "lost": 14,
+          "gf": 62,
+          "ga": 61,
+          "gd": 1,
+          "points": 46,
+          "form": "DWWWW"
+        },
+        {
+          "pos": 15,
+          "team": {
+            "name": "Orlando City SC"
+          },
+          "played": 34,
+          "won": 13,
+          "draw": 7,
+          "lost": 14,
+          "gf": 63,
+          "ga": 78,
+          "gd": -15,
+          "points": 46,
+          "form": "WDDLW"
+        },
+        {
+          "pos": 16,
+          "team": {
+            "name": "Seattle Sounders FC"
+          },
+          "played": 34,
+          "won": 12,
+          "draw": 10,
+          "lost": 12,
+          "gf": 44,
+          "ga": 46,
+          "gd": -2,
+          "points": 46,
+          "form": "DDLLW"
+        },
+        {
+          "pos": 17,
+          "team": {
+            "name": "FC Cincinnati"
+          },
+          "played": 34,
+          "won": 12,
+          "draw": 10,
+          "lost": 12,
+          "gf": 67,
+          "ga": 75,
+          "gd": -8,
+          "points": 46,
+          "form": "WWDWL"
+        },
+        {
+          "pos": 18,
+          "team": {
+            "name": "Real Salt Lake"
+          },
+          "played": 34,
+          "won": 13,
+          "draw": 6,
+          "lost": 15,
+          "gf": 53,
+          "ga": 52,
+          "gd": 1,
+          "points": 45,
+          "form": "WWWLW"
+        },
+        {
+          "pos": 19,
+          "team": {
+            "name": "Minnesota United FC"
+          },
+          "played": 34,
+          "won": 11,
+          "draw": 11,
+          "lost": 12,
+          "gf": 56,
+          "ga": 58,
+          "gd": -2,
+          "points": 44,
+          "form": "WDWWW"
+        },
+        {
+          "pos": 20,
+          "team": {
+            "name": "LA Galaxy"
+          },
+          "played": 34,
+          "won": 11,
+          "draw": 11,
+          "lost": 12,
+          "gf": 50,
+          "ga": 57,
+          "gd": -7,
+          "points": 44,
+          "form": "WDDWL"
+        },
+        {
+          "pos": 21,
+          "team": {
+            "name": "Colorado Rapids"
+          },
+          "played": 34,
+          "won": 12,
+          "draw": 7,
+          "lost": 15,
+          "gf": 47,
+          "ga": 50,
+          "gd": -3,
+          "points": 43,
+          "form": "DWDLL"
+        },
+        {
+          "pos": 22,
+          "team": {
+            "name": "New York Red Bulls"
+          },
+          "played": 34,
+          "won": 12,
+          "draw": 6,
+          "lost": 16,
+          "gf": 48,
+          "ga": 62,
+          "gd": -14,
+          "points": 42,
+          "form": "LWLLW"
+        },
+        {
+          "pos": 23,
+          "team": {
+            "name": "New York City FC"
+          },
+          "played": 34,
+          "won": 10,
+          "draw": 12,
+          "lost": 12,
+          "gf": 49,
+          "ga": 45,
+          "gd": 4,
+          "points": 42,
+          "form": "DDWDW"
+        },
+        {
+          "pos": 24,
+          "team": {
+            "name": "Toronto FC"
+          },
+          "played": 34,
+          "won": 9,
+          "draw": 12,
+          "lost": 13,
+          "gf": 52,
+          "ga": 67,
+          "gd": -15,
+          "points": 39,
+          "form": "WLWLL"
+        },
+        {
+          "pos": 25,
+          "team": {
+            "name": "San Diego FC"
+          },
+          "played": 34,
+          "won": 9,
+          "draw": 11,
+          "lost": 14,
+          "gf": 57,
+          "ga": 63,
+          "gd": -6,
+          "points": 38,
+          "form": "DDLWL"
+        },
+        {
+          "pos": 26,
+          "team": {
+            "name": "Austin FC"
+          },
+          "played": 34,
+          "won": 8,
+          "draw": 10,
+          "lost": 16,
+          "gf": 42,
+          "ga": 65,
+          "gd": -23,
+          "points": 34,
+          "form": "LWLLL"
+        },
+        {
+          "pos": 27,
+          "team": {
+            "name": "Atlanta United FC"
+          },
+          "played": 34,
+          "won": 9,
+          "draw": 6,
+          "lost": 19,
+          "gf": 43,
+          "ga": 60,
+          "gd": -17,
+          "points": 33,
+          "form": "LLLWL"
+        },
+        {
+          "pos": 28,
+          "team": {
+            "name": "D.C. United"
+          },
+          "played": 34,
+          "won": 7,
+          "draw": 12,
+          "lost": 15,
+          "gf": 39,
+          "ga": 61,
+          "gd": -22,
+          "points": 33,
+          "form": "LLLLL"
+        },
+        {
+          "pos": 29,
+          "team": {
+            "name": "Sporting Kansas City"
+          },
+          "played": 34,
+          "won": 7,
+          "draw": 5,
+          "lost": 22,
+          "gf": 40,
+          "ga": 81,
+          "gd": -41,
+          "points": 26,
+          "form": "LLLDW"
+        },
+        {
+          "pos": 30,
+          "team": {
+            "name": "CF Montréal"
+          },
+          "played": 34,
+          "won": 6,
+          "draw": 8,
+          "lost": 20,
+          "gf": 37,
+          "ga": 69,
+          "gd": -32,
+          "points": 26,
+          "form": "DLLDL"
+        }
+      ]
     },
-    {
-     "pos": 2,
-     "team": {
-      "name": "Vancouver Whitecaps FC"
-     },
-     "played": 34,
-     "won": 19,
-     "draw": 7,
-     "lost": 8,
-     "gf": 74,
-     "ga": 34,
-     "gd": 40,
-     "points": 64,
-     "form": ""
+    "Saudi Pro League": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Al Hilal"
+          },
+          "played": 14,
+          "won": 12,
+          "draw": 1,
+          "lost": 1,
+          "gf": 40,
+          "ga": 12,
+          "gd": 28,
+          "points": 37,
+          "form": "WWWWD"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Al Nassr"
+          },
+          "played": 15,
+          "won": 12,
+          "draw": 1,
+          "lost": 2,
+          "gf": 33,
+          "ga": 15,
+          "gd": 18,
+          "points": 37,
+          "form": "WLWWW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Al Qadsiah"
+          },
+          "played": 15,
+          "won": 11,
+          "draw": 1,
+          "lost": 3,
+          "gf": 36,
+          "ga": 14,
+          "gd": 22,
+          "points": 34,
+          "form": "LWWLW"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Al Ahli"
+          },
+          "played": 15,
+          "won": 10,
+          "draw": 1,
+          "lost": 4,
+          "gf": 37,
+          "ga": 23,
+          "gd": 14,
+          "points": 31,
+          "form": "LWWWD"
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "Al Ittihad"
+          },
+          "played": 14,
+          "won": 8,
+          "draw": 5,
+          "lost": 1,
+          "gf": 25,
+          "ga": 14,
+          "gd": 11,
+          "points": 29,
+          "form": "WDWDD"
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "Neom"
+          },
+          "played": 15,
+          "won": 7,
+          "draw": 2,
+          "lost": 6,
+          "gf": 19,
+          "ga": 14,
+          "gd": 5,
+          "points": 23,
+          "form": "WWLLD"
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Al Ettifaq"
+          },
+          "played": 15,
+          "won": 6,
+          "draw": 4,
+          "lost": 5,
+          "gf": 21,
+          "ga": 22,
+          "gd": -1,
+          "points": 22,
+          "form": "WDLLW"
+        },
+        {
+          "pos": 8,
+          "team": {
+            "name": "Al Shabab"
+          },
+          "played": 14,
+          "won": 5,
+          "draw": 5,
+          "lost": 4,
+          "gf": 23,
+          "ga": 17,
+          "gd": 6,
+          "points": 20,
+          "form": "WWWWL"
+        },
+        {
+          "pos": 9,
+          "team": {
+            "name": "Al Kholood"
+          },
+          "played": 15,
+          "won": 5,
+          "draw": 5,
+          "lost": 5,
+          "gf": 25,
+          "ga": 31,
+          "gd": -6,
+          "points": 20,
+          "form": "LWWDD"
+        },
+        {
+          "pos": 10,
+          "team": {
+            "name": "Diriyah"
+          },
+          "played": 15,
+          "won": 4,
+          "draw": 5,
+          "lost": 6,
+          "gf": 13,
+          "ga": 19,
+          "gd": -6,
+          "points": 17,
+          "form": "LLDLD"
+        },
+        {
+          "pos": 11,
+          "team": {
+            "name": "Al Khaleej"
+          },
+          "played": 15,
+          "won": 3,
+          "draw": 7,
+          "lost": 5,
+          "gf": 18,
+          "ga": 26,
+          "gd": -8,
+          "points": 16,
+          "form": "LWLDL"
+        },
+        {
+          "pos": 12,
+          "team": {
+            "name": "Al Fayha"
+          },
+          "played": 15,
+          "won": 3,
+          "draw": 6,
+          "lost": 6,
+          "gf": 20,
+          "ga": 24,
+          "gd": -4,
+          "points": 15,
+          "form": "DWLWD"
+        },
+        {
+          "pos": 13,
+          "team": {
+            "name": "Al Faisaly"
+          },
+          "played": 15,
+          "won": 3,
+          "draw": 5,
+          "lost": 7,
+          "gf": 19,
+          "ga": 29,
+          "gd": -10,
+          "points": 14,
+          "form": "WLDLW"
+        },
+        {
+          "pos": 14,
+          "team": {
+            "name": "Al Hazem"
+          },
+          "played": 15,
+          "won": 3,
+          "draw": 4,
+          "lost": 8,
+          "gf": 21,
+          "ga": 25,
+          "gd": -4,
+          "points": 13,
+          "form": "DLLWL"
+        },
+        {
+          "pos": 15,
+          "team": {
+            "name": "Al Riyadh"
+          },
+          "played": 14,
+          "won": 3,
+          "draw": 4,
+          "lost": 7,
+          "gf": 13,
+          "ga": 32,
+          "gd": -19,
+          "points": 13,
+          "form": "WLLLD"
+        },
+        {
+          "pos": 16,
+          "team": {
+            "name": "Al Taawoun"
+          },
+          "played": 15,
+          "won": 1,
+          "draw": 6,
+          "lost": 8,
+          "gf": 9,
+          "ga": 24,
+          "gd": -15,
+          "points": 9,
+          "form": "LDLWD"
+        },
+        {
+          "pos": 17,
+          "team": {
+            "name": "Al Fateh"
+          },
+          "played": 15,
+          "won": 2,
+          "draw": 3,
+          "lost": 10,
+          "gf": 13,
+          "ga": 30,
+          "gd": -17,
+          "points": 9,
+          "form": "LLWLL"
+        },
+        {
+          "pos": 18,
+          "team": {
+            "name": "Abha"
+          },
+          "played": 15,
+          "won": 0,
+          "draw": 5,
+          "lost": 10,
+          "gf": 9,
+          "ga": 23,
+          "gd": -14,
+          "points": 5,
+          "form": "DLLDD"
+        }
+      ]
     },
-    {
-     "pos": 3,
-     "team": {
-      "name": "Inter Miami"
-     },
-     "played": 34,
-     "won": 16,
-     "draw": 12,
-     "lost": 6,
-     "gf": 80,
-     "ga": 59,
-     "gd": 21,
-     "points": 60,
-     "form": ""
+    "V.League 1": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Thép Xanh Nam Định"
+          },
+          "played": 11,
+          "won": 7,
+          "draw": 3,
+          "lost": 1,
+          "gf": 21,
+          "ga": 8,
+          "gd": 13,
+          "points": 24,
+          "form": "WWDDW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Hà Nội FC"
+          },
+          "played": 11,
+          "won": 7,
+          "draw": 0,
+          "lost": 4,
+          "gf": 18,
+          "ga": 14,
+          "gd": 4,
+          "points": 21,
+          "form": "LWWWW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Công An Hà Nội"
+          },
+          "played": 10,
+          "won": 6,
+          "draw": 3,
+          "lost": 1,
+          "gf": 15,
+          "ga": 6,
+          "gd": 9,
+          "points": 21,
+          "form": "DWDWW"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Ninh Bình"
+          },
+          "played": 11,
+          "won": 6,
+          "draw": 1,
+          "lost": 4,
+          "gf": 18,
+          "ga": 14,
+          "gd": 4,
+          "points": 19,
+          "form": "WWLLW"
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "Sông Lam Nghệ An"
+          },
+          "played": 11,
+          "won": 4,
+          "draw": 6,
+          "lost": 1,
+          "gf": 14,
+          "ga": 9,
+          "gd": 5,
+          "points": 18,
+          "form": "DDWDL"
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "Hải Phòng"
+          },
+          "played": 11,
+          "won": 5,
+          "draw": 1,
+          "lost": 5,
+          "gf": 21,
+          "ga": 19,
+          "gd": 2,
+          "points": 16,
+          "form": "DLWLW"
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Thanh Hóa"
+          },
+          "played": 11,
+          "won": 4,
+          "draw": 4,
+          "lost": 3,
+          "gf": 12,
+          "ga": 15,
+          "gd": -3,
+          "points": 16,
+          "form": "DWWDL"
+        },
+        {
+          "pos": 8,
+          "team": {
+            "name": "Hồng Lĩnh Hà Tĩnh"
+          },
+          "played": 11,
+          "won": 4,
+          "draw": 3,
+          "lost": 4,
+          "gf": 15,
+          "ga": 16,
+          "gd": -1,
+          "points": 15,
+          "form": "LWLLD"
+        },
+        {
+          "pos": 9,
+          "team": {
+            "name": "Công An TP.HCM"
+          },
+          "played": 11,
+          "won": 4,
+          "draw": 2,
+          "lost": 5,
+          "gf": 15,
+          "ga": 13,
+          "gd": 2,
+          "points": 14,
+          "form": "LLLDW"
+        },
+        {
+          "pos": 10,
+          "team": {
+            "name": "SHB Đà Nẵng"
+          },
+          "played": 11,
+          "won": 3,
+          "draw": 3,
+          "lost": 5,
+          "gf": 10,
+          "ga": 15,
+          "gd": -5,
+          "points": 12,
+          "form": "LLDDD"
+        },
+        {
+          "pos": 11,
+          "team": {
+            "name": "Bắc Ninh"
+          },
+          "played": 10,
+          "won": 3,
+          "draw": 3,
+          "lost": 4,
+          "gf": 9,
+          "ga": 10,
+          "gd": -1,
+          "points": 12,
+          "form": "WLDWL"
+        },
+        {
+          "pos": 12,
+          "team": {
+            "name": "Hoàng Anh Gia Lai"
+          },
+          "played": 11,
+          "won": 3,
+          "draw": 0,
+          "lost": 8,
+          "gf": 15,
+          "ga": 24,
+          "gd": -9,
+          "points": 9,
+          "form": "WLWLL"
+        },
+        {
+          "pos": 13,
+          "team": {
+            "name": "Thể Công–Viettel"
+          },
+          "played": 11,
+          "won": 1,
+          "draw": 4,
+          "lost": 6,
+          "gf": 10,
+          "ga": 18,
+          "gd": -8,
+          "points": 7,
+          "form": "DDLDL"
+        },
+        {
+          "pos": 14,
+          "team": {
+            "name": "Đồng Nai City"
+          },
+          "played": 11,
+          "won": 2,
+          "draw": 1,
+          "lost": 8,
+          "gf": 6,
+          "ga": 18,
+          "gd": -12,
+          "points": 7,
+          "form": "WLLWL"
+        }
+      ]
     },
-    {
-     "pos": 4,
-     "team": {
-      "name": "New England Revolution"
-     },
-     "played": 34,
-     "won": 18,
-     "draw": 4,
-     "lost": 12,
-     "gf": 55,
-     "ga": 47,
-     "gd": 8,
-     "points": 58,
-     "form": ""
+    "V.League 2": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Hưng Yên"
+          },
+          "played": 12,
+          "won": 8,
+          "draw": 3,
+          "lost": 1,
+          "gf": 32,
+          "ga": 10,
+          "gd": 22,
+          "points": 27,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Becamex TP.HCM"
+          },
+          "played": 12,
+          "won": 8,
+          "draw": 3,
+          "lost": 1,
+          "gf": 26,
+          "ga": 10,
+          "gd": 16,
+          "points": 27,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Aurora Sài Gòn United"
+          },
+          "played": 12,
+          "won": 7,
+          "draw": 2,
+          "lost": 3,
+          "gf": 19,
+          "ga": 13,
+          "gd": 6,
+          "points": 23,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Công An Nhân Dân"
+          },
+          "played": 12,
+          "won": 7,
+          "draw": 2,
+          "lost": 3,
+          "gf": 19,
+          "ga": 13,
+          "gd": 6,
+          "points": 23,
+          "form": ""
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "Thái Nguyên"
+          },
+          "played": 12,
+          "won": 6,
+          "draw": 2,
+          "lost": 4,
+          "gf": 22,
+          "ga": 12,
+          "gd": 10,
+          "points": 20,
+          "form": ""
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "TP.HCM FC"
+          },
+          "played": 12,
+          "won": 6,
+          "draw": 2,
+          "lost": 4,
+          "gf": 17,
+          "ga": 14,
+          "gd": 3,
+          "points": 20,
+          "form": ""
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Xuân Thiện Phú Thọ"
+          },
+          "played": 12,
+          "won": 5,
+          "draw": 2,
+          "lost": 5,
+          "gf": 19,
+          "ga": 23,
+          "gd": -4,
+          "points": 17,
+          "form": ""
+        },
+        {
+          "pos": 8,
+          "team": {
+            "name": "Thép Cần Thơ"
+          },
+          "played": 12,
+          "won": 4,
+          "draw": 3,
+          "lost": 5,
+          "gf": 14,
+          "ga": 21,
+          "gd": -7,
+          "points": 15,
+          "form": ""
+        },
+        {
+          "pos": 9,
+          "team": {
+            "name": "Khatoco Khánh Hòa"
+          },
+          "played": 12,
+          "won": 3,
+          "draw": 5,
+          "lost": 4,
+          "gf": 15,
+          "ga": 18,
+          "gd": -3,
+          "points": 14,
+          "form": ""
+        },
+        {
+          "pos": 10,
+          "team": {
+            "name": "Đại học Văn Hiến"
+          },
+          "played": 12,
+          "won": 3,
+          "draw": 3,
+          "lost": 6,
+          "gf": 12,
+          "ga": 19,
+          "gd": -7,
+          "points": 12,
+          "form": ""
+        },
+        {
+          "pos": 11,
+          "team": {
+            "name": "Quy Nhơn United"
+          },
+          "played": 12,
+          "won": 2,
+          "draw": 4,
+          "lost": 6,
+          "gf": 12,
+          "ga": 16,
+          "gd": -4,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "pos": 12,
+          "team": {
+            "name": "Huế"
+          },
+          "played": 12,
+          "won": 2,
+          "draw": 3,
+          "lost": 7,
+          "gf": 10,
+          "ga": 30,
+          "gd": -20,
+          "points": 9,
+          "form": ""
+        },
+        {
+          "pos": 13,
+          "team": {
+            "name": "Long An"
+          },
+          "played": 12,
+          "won": 1,
+          "draw": 5,
+          "lost": 6,
+          "gf": 12,
+          "ga": 18,
+          "gd": -6,
+          "points": 8,
+          "form": ""
+        },
+        {
+          "pos": 14,
+          "team": {
+            "name": "Lâm Đồng"
+          },
+          "played": 12,
+          "won": 2,
+          "draw": 1,
+          "lost": 9,
+          "gf": 10,
+          "ga": 22,
+          "gd": -12,
+          "points": 7,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 5,
-     "team": {
-      "name": "FC Dallas"
-     },
-     "played": 34,
-     "won": 16,
-     "draw": 10,
-     "lost": 8,
-     "gf": 62,
-     "ga": 51,
-     "gd": 11,
-     "points": 58,
-     "form": ""
+    "UEFA Europa League": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Juventus"
+          },
+          "played": 6,
+          "won": 5,
+          "draw": 1,
+          "lost": 0,
+          "gf": 20,
+          "ga": 6,
+          "gd": 14,
+          "points": 16,
+          "form": "WDWWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Bayer Leverkusen"
+          },
+          "played": 6,
+          "won": 5,
+          "draw": 0,
+          "lost": 1,
+          "gf": 14,
+          "ga": 1,
+          "gd": 13,
+          "points": 15,
+          "form": "WWLWW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Benfica"
+          },
+          "played": 6,
+          "won": 5,
+          "draw": 0,
+          "lost": 1,
+          "gf": 19,
+          "ga": 8,
+          "gd": 11,
+          "points": 15,
+          "form": "WWWLW"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Bournemouth"
+          },
+          "played": 6,
+          "won": 5,
+          "draw": 0,
+          "lost": 1,
+          "gf": 15,
+          "ga": 6,
+          "gd": 9,
+          "points": 15,
+          "form": "WWWWL"
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "Ferencváros"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 12,
+          "ga": 5,
+          "gd": 7,
+          "points": 13,
+          "form": "WWWDL"
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "NEC"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 14,
+          "ga": 12,
+          "gd": 2,
+          "points": 13,
+          "form": "DWWWW"
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Union Saint-Gilloise"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 3,
+          "lost": 0,
+          "gf": 14,
+          "ga": 6,
+          "gd": 8,
+          "points": 12,
+          "form": "DWWDD"
+        },
+        {
+          "pos": 8,
+          "team": {
+            "name": "AZ"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "gf": 12,
+          "ga": 6,
+          "gd": 6,
+          "points": 12,
+          "form": "WWLWW"
+        },
+        {
+          "pos": 9,
+          "team": {
+            "name": "Olympiacos"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "gf": 7,
+          "ga": 6,
+          "gd": 1,
+          "points": 11,
+          "form": "WWDLD"
+        },
+        {
+          "pos": 10,
+          "team": {
+            "name": "TSG Hoffenheim"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 13,
+          "ga": 8,
+          "gd": 5,
+          "points": 10,
+          "form": "LWDWW"
+        },
+        {
+          "pos": 11,
+          "team": {
+            "name": "Beşiktaş"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 13,
+          "ga": 13,
+          "gd": 0,
+          "points": 10,
+          "form": "WDLWL"
+        },
+        {
+          "pos": 12,
+          "team": {
+            "name": "Red Bull Salzburg"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 6,
+          "ga": 8,
+          "gd": -2,
+          "points": 10,
+          "form": "LDLWW"
+        },
+        {
+          "pos": 13,
+          "team": {
+            "name": "Crystal Palace"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 3,
+          "lost": 1,
+          "gf": 13,
+          "ga": 9,
+          "gd": 4,
+          "points": 9,
+          "form": "LDDWD"
+        },
+        {
+          "pos": 14,
+          "team": {
+            "name": "Milan"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 11,
+          "ga": 9,
+          "gd": 2,
+          "points": 9,
+          "form": "WLLWW"
+        },
+        {
+          "pos": 15,
+          "team": {
+            "name": "Anderlecht"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 10,
+          "ga": 8,
+          "gd": 2,
+          "points": 9,
+          "form": "LWWWL"
+        },
+        {
+          "pos": 16,
+          "team": {
+            "name": "Viktoria Plzeň"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 10,
+          "ga": 9,
+          "gd": 1,
+          "points": 9,
+          "form": "LLWWW"
+        },
+        {
+          "pos": 17,
+          "team": {
+            "name": "Rennes"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 3,
+          "lost": 1,
+          "gf": 7,
+          "ga": 7,
+          "gd": 0,
+          "points": 9,
+          "form": "WDDLW"
+        },
+        {
+          "pos": 18,
+          "team": {
+            "name": "Lyon"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 3,
+          "lost": 1,
+          "gf": 8,
+          "ga": 9,
+          "gd": -1,
+          "points": 9,
+          "form": "WLDDD"
+        },
+        {
+          "pos": 19,
+          "team": {
+            "name": "Celtic"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 11,
+          "ga": 14,
+          "gd": -3,
+          "points": 9,
+          "form": "LLWWW"
+        },
+        {
+          "pos": 20,
+          "team": {
+            "name": "Real Sociedad"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 13,
+          "ga": 8,
+          "gd": 5,
+          "points": 8,
+          "form": "DWDLW"
+        },
+        {
+          "pos": 21,
+          "team": {
+            "name": "Levski Sofia"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 7,
+          "ga": 7,
+          "gd": 0,
+          "points": 8,
+          "form": "DWWLD"
+        },
+        {
+          "pos": 22,
+          "team": {
+            "name": "Sunderland"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 5,
+          "ga": 8,
+          "gd": -3,
+          "points": 8,
+          "form": "WDLDL"
+        },
+        {
+          "pos": 23,
+          "team": {
+            "name": "Dinamo Zagreb"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 6,
+          "ga": 8,
+          "gd": -2,
+          "points": 7,
+          "form": "WLWLL"
+        },
+        {
+          "pos": 24,
+          "team": {
+            "name": "Marseille"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 4,
+          "ga": 7,
+          "gd": -3,
+          "points": 7,
+          "form": "LLWWD"
+        },
+        {
+          "pos": 25,
+          "team": {
+            "name": "Torreense"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 0,
+          "lost": 4,
+          "gf": 10,
+          "ga": 14,
+          "gd": -4,
+          "points": 6,
+          "form": "LLWLL"
+        },
+        {
+          "pos": 26,
+          "team": {
+            "name": "Celje"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 3,
+          "lost": 2,
+          "gf": 6,
+          "ga": 10,
+          "gd": -4,
+          "points": 6,
+          "form": "LDWDD"
+        },
+        {
+          "pos": 27,
+          "team": {
+            "name": "Omonia"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 0,
+          "lost": 4,
+          "gf": 9,
+          "ga": 14,
+          "gd": -5,
+          "points": 6,
+          "form": "WLLLL"
+        },
+        {
+          "pos": 28,
+          "team": {
+            "name": "OFI"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 0,
+          "lost": 4,
+          "gf": 7,
+          "ga": 13,
+          "gd": -6,
+          "points": 6,
+          "form": "LLWLL"
+        },
+        {
+          "pos": 29,
+          "team": {
+            "name": "Jagiellonia Białystok"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "gf": 7,
+          "ga": 10,
+          "gd": -3,
+          "points": 5,
+          "form": "WLLDD"
+        },
+        {
+          "pos": 30,
+          "team": {
+            "name": "Lech Poznań"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "gf": 6,
+          "ga": 15,
+          "gd": -9,
+          "points": 5,
+          "form": "LDLDW"
+        },
+        {
+          "pos": 31,
+          "team": {
+            "name": "Sparta Prague"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "gf": 8,
+          "ga": 11,
+          "gd": -3,
+          "points": 4,
+          "form": "DLLLL"
+        },
+        {
+          "pos": 32,
+          "team": {
+            "name": "Celta Vigo"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "gf": 6,
+          "ga": 9,
+          "gd": -3,
+          "points": 4,
+          "form": "LWLLD"
+        },
+        {
+          "pos": 33,
+          "team": {
+            "name": "Sturm Graz"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "gf": 4,
+          "ga": 10,
+          "gd": -6,
+          "points": 4,
+          "form": "LWLLL"
+        },
+        {
+          "pos": 34,
+          "team": {
+            "name": "Lillestrøm"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 3,
+          "lost": 3,
+          "gf": 5,
+          "ga": 13,
+          "gd": -8,
+          "points": 3,
+          "form": "DLLDD"
+        },
+        {
+          "pos": 35,
+          "team": {
+            "name": "Hapoel Be'er Sheva"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 1,
+          "lost": 5,
+          "gf": 3,
+          "ga": 15,
+          "gd": -12,
+          "points": 1,
+          "form": "LLLLL"
+        },
+        {
+          "pos": 36,
+          "team": {
+            "name": "Ararat-Armenia"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 0,
+          "lost": 6,
+          "gf": 6,
+          "ga": 19,
+          "gd": -13,
+          "points": 0,
+          "form": "LLLLL"
+        }
+      ]
     },
-    {
-     "pos": 6,
-     "team": {
-      "name": "Chicago Fire FC"
-     },
-     "played": 34,
-     "won": 16,
-     "draw": 7,
-     "lost": 11,
-     "gf": 64,
-     "ga": 54,
-     "gd": 10,
-     "points": 55,
-     "form": ""
+    "UEFA Conference League": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Monaco"
+          },
+          "played": 5,
+          "won": 4,
+          "draw": 1,
+          "lost": 0,
+          "gf": 12,
+          "ga": 5,
+          "gd": 7,
+          "points": 13,
+          "form": "WWWWD"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Sint-Truiden"
+          },
+          "played": 5,
+          "won": 4,
+          "draw": 1,
+          "lost": 0,
+          "gf": 8,
+          "ga": 1,
+          "gd": 7,
+          "points": 13,
+          "form": "WWDWW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Trabzonspor"
+          },
+          "played": 5,
+          "won": 4,
+          "draw": 0,
+          "lost": 1,
+          "gf": 10,
+          "ga": 4,
+          "gd": 6,
+          "points": 12,
+          "form": "WWLWW"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "SC Freiburg"
+          },
+          "played": 5,
+          "won": 4,
+          "draw": 0,
+          "lost": 1,
+          "gf": 8,
+          "ga": 7,
+          "gd": 1,
+          "points": 12,
+          "form": "WLWWW"
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "Brighton & Hove Albion"
+          },
+          "played": 5,
+          "won": 3,
+          "draw": 2,
+          "lost": 0,
+          "gf": 11,
+          "ga": 2,
+          "gd": 9,
+          "points": 11,
+          "form": "WDWWD"
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "Atalanta"
+          },
+          "played": 5,
+          "won": 3,
+          "draw": 1,
+          "lost": 1,
+          "gf": 13,
+          "ga": 7,
+          "gd": 6,
+          "points": 10,
+          "form": "WLDWW"
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Lugano"
+          },
+          "played": 5,
+          "won": 3,
+          "draw": 1,
+          "lost": 1,
+          "gf": 12,
+          "ga": 7,
+          "gd": 5,
+          "points": 10,
+          "form": "WWWLD"
+        },
+        {
+          "pos": 8,
+          "team": {
+            "name": "Universitatea Craiova"
+          },
+          "played": 5,
+          "won": 3,
+          "draw": 1,
+          "lost": 1,
+          "gf": 9,
+          "ga": 6,
+          "gd": 3,
+          "points": 10,
+          "form": "DWWLW"
+        },
+        {
+          "pos": 9,
+          "team": {
+            "name": "Brann"
+          },
+          "played": 5,
+          "won": 3,
+          "draw": 1,
+          "lost": 1,
+          "gf": 9,
+          "ga": 7,
+          "gd": 2,
+          "points": 10,
+          "form": "WWDLW"
+        },
+        {
+          "pos": 10,
+          "team": {
+            "name": "Ajax"
+          },
+          "played": 5,
+          "won": 3,
+          "draw": 0,
+          "lost": 2,
+          "gf": 13,
+          "ga": 5,
+          "gd": 8,
+          "points": 9,
+          "form": "LWWWL"
+        },
+        {
+          "pos": 11,
+          "team": {
+            "name": "Panathinaikos"
+          },
+          "played": 5,
+          "won": 3,
+          "draw": 0,
+          "lost": 2,
+          "gf": 12,
+          "ga": 8,
+          "gd": 4,
+          "points": 9,
+          "form": "WWWLL"
+        },
+        {
+          "pos": 12,
+          "team": {
+            "name": "Twente"
+          },
+          "played": 5,
+          "won": 3,
+          "draw": 0,
+          "lost": 2,
+          "gf": 9,
+          "ga": 5,
+          "gd": 4,
+          "points": 9,
+          "form": "WWWLL"
+        },
+        {
+          "pos": 13,
+          "team": {
+            "name": "Nordsjælland"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 2,
+          "lost": 1,
+          "gf": 10,
+          "ga": 7,
+          "gd": 3,
+          "points": 8,
+          "form": "DDLWW"
+        },
+        {
+          "pos": 14,
+          "team": {
+            "name": "AGF"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 2,
+          "lost": 1,
+          "gf": 6,
+          "ga": 3,
+          "gd": 3,
+          "points": 8,
+          "form": "LDDWW"
+        },
+        {
+          "pos": 15,
+          "team": {
+            "name": "Copenhagen"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 2,
+          "lost": 1,
+          "gf": 8,
+          "ga": 6,
+          "gd": 2,
+          "points": 8,
+          "form": "WDWLD"
+        },
+        {
+          "pos": 16,
+          "team": {
+            "name": "Red Star Belgrade"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 2,
+          "lost": 1,
+          "gf": 8,
+          "ga": 7,
+          "gd": 1,
+          "points": 8,
+          "form": "LDWDW"
+        },
+        {
+          "pos": 17,
+          "team": {
+            "name": "Egnatia"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 2,
+          "lost": 1,
+          "gf": 7,
+          "ga": 6,
+          "gd": 1,
+          "points": 8,
+          "form": "DDLWW"
+        },
+        {
+          "pos": 18,
+          "team": {
+            "name": "Gent"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 2,
+          "lost": 1,
+          "gf": 5,
+          "ga": 5,
+          "gd": 0,
+          "points": 8,
+          "form": "WLDDW"
+        },
+        {
+          "pos": 19,
+          "team": {
+            "name": "Braga"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 1,
+          "lost": 2,
+          "gf": 6,
+          "ga": 4,
+          "gd": 2,
+          "points": 7,
+          "form": "LWDWL"
+        },
+        {
+          "pos": 20,
+          "team": {
+            "name": "Mjällby AIF"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 1,
+          "lost": 2,
+          "gf": 5,
+          "ga": 3,
+          "gd": 2,
+          "points": 7,
+          "form": "WDWLL"
+        },
+        {
+          "pos": 21,
+          "team": {
+            "name": "Midtjylland"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 1,
+          "lost": 2,
+          "gf": 8,
+          "ga": 8,
+          "gd": 0,
+          "points": 7,
+          "form": "DLLWW"
+        },
+        {
+          "pos": 22,
+          "team": {
+            "name": "Hajduk Split"
+          },
+          "played": 5,
+          "won": 2,
+          "draw": 0,
+          "lost": 3,
+          "gf": 3,
+          "ga": 8,
+          "gd": -5,
+          "points": 6,
+          "form": "WWLLL"
+        },
+        {
+          "pos": 23,
+          "team": {
+            "name": "Jablonec"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 2,
+          "lost": 2,
+          "gf": 5,
+          "ga": 6,
+          "gd": -1,
+          "points": 5,
+          "form": "LDDWL"
+        },
+        {
+          "pos": 24,
+          "team": {
+            "name": "Kairat"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 2,
+          "lost": 2,
+          "gf": 4,
+          "ga": 10,
+          "gd": -6,
+          "points": 5,
+          "form": "DLDWL"
+        },
+        {
+          "pos": 25,
+          "team": {
+            "name": "Getafe"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 1,
+          "lost": 3,
+          "gf": 7,
+          "ga": 9,
+          "gd": -2,
+          "points": 4,
+          "form": "DLLLW"
+        },
+        {
+          "pos": 26,
+          "team": {
+            "name": "CSKA Sofia"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 1,
+          "lost": 3,
+          "gf": 6,
+          "ga": 8,
+          "gd": -2,
+          "points": 4,
+          "form": "LDLLW"
+        },
+        {
+          "pos": 27,
+          "team": {
+            "name": "Iberia 1999"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 1,
+          "lost": 3,
+          "gf": 3,
+          "ga": 6,
+          "gd": -3,
+          "points": 4,
+          "form": "LDLWL"
+        },
+        {
+          "pos": 28,
+          "team": {
+            "name": "Heart of Midlothian"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 1,
+          "lost": 3,
+          "gf": 5,
+          "ga": 9,
+          "gd": -4,
+          "points": 4,
+          "form": "DLLLW"
+        },
+        {
+          "pos": 29,
+          "team": {
+            "name": "Pafos"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 1,
+          "lost": 3,
+          "gf": 4,
+          "ga": 9,
+          "gd": -5,
+          "points": 4,
+          "form": "LDLLW"
+        },
+        {
+          "pos": 30,
+          "team": {
+            "name": "Borac Banja Luka"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 0,
+          "lost": 4,
+          "gf": 5,
+          "ga": 8,
+          "gd": -3,
+          "points": 3,
+          "form": "LWLLL"
+        },
+        {
+          "pos": 31,
+          "team": {
+            "name": "Thun"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 0,
+          "lost": 4,
+          "gf": 5,
+          "ga": 10,
+          "gd": -5,
+          "points": 3,
+          "form": "LLWLL"
+        },
+        {
+          "pos": 32,
+          "team": {
+            "name": "Inter Club d'Escaldes"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 0,
+          "lost": 4,
+          "gf": 5,
+          "ga": 11,
+          "gd": -6,
+          "points": 3,
+          "form": "LLLWL"
+        },
+        {
+          "pos": 33,
+          "team": {
+            "name": "Riga"
+          },
+          "played": 5,
+          "won": 0,
+          "draw": 3,
+          "lost": 2,
+          "gf": 4,
+          "ga": 11,
+          "gd": -7,
+          "points": 3,
+          "form": "DDDLL"
+        },
+        {
+          "pos": 34,
+          "team": {
+            "name": "Lincoln Red Imps"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 0,
+          "lost": 4,
+          "gf": 4,
+          "ga": 12,
+          "gd": -8,
+          "points": 3,
+          "form": "LLWLL"
+        },
+        {
+          "pos": 35,
+          "team": {
+            "name": "Kauno Žalgiris"
+          },
+          "played": 5,
+          "won": 1,
+          "draw": 0,
+          "lost": 4,
+          "gf": 4,
+          "ga": 14,
+          "gd": -10,
+          "points": 3,
+          "form": "LLLWL"
+        },
+        {
+          "pos": 36,
+          "team": {
+            "name": "KuPS"
+          },
+          "played": 5,
+          "won": 0,
+          "draw": 1,
+          "lost": 4,
+          "gf": 2,
+          "ga": 11,
+          "gd": -9,
+          "points": 1,
+          "form": "LLDLL"
+        }
+      ]
     },
-    {
-     "pos": 7,
-     "team": {
-      "name": "Charlotte FC"
-     },
-     "played": 34,
-     "won": 15,
-     "draw": 9,
-     "lost": 10,
-     "gf": 66,
-     "ga": 51,
-     "gd": 15,
-     "points": 54,
-     "form": ""
+    "Shopee Cup - Group B": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Johor Darul Ta'zim"
+          },
+          "played": 3,
+          "won": 3,
+          "draw": 0,
+          "lost": 0,
+          "gf": 14,
+          "ga": 1,
+          "gd": 13,
+          "points": 9,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Persib"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 9,
+          "ga": 4,
+          "gd": 5,
+          "points": 6,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Công An Hà Nội"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 3,
+          "ga": 4,
+          "gd": -1,
+          "points": 4,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "PKR Svay Rieng"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 5,
+          "ga": 8,
+          "gd": -3,
+          "points": 4,
+          "form": ""
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "Lion City Sailors"
+          },
+          "played": 2,
+          "won": 1,
+          "draw": 0,
+          "lost": 1,
+          "gf": 3,
+          "ga": 1,
+          "gd": 2,
+          "points": 3,
+          "form": ""
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "Port"
+          },
+          "played": 2,
+          "won": 0,
+          "draw": 0,
+          "lost": 2,
+          "gf": 2,
+          "ga": 7,
+          "gd": -5,
+          "points": 0,
+          "form": ""
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Shan United"
+          },
+          "played": 2,
+          "won": 0,
+          "draw": 0,
+          "lost": 2,
+          "gf": 0,
+          "ga": 11,
+          "gd": -11,
+          "points": 0,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 8,
-     "team": {
-      "name": "St. Louis City SC"
-     },
-     "played": 34,
-     "won": 15,
-     "draw": 9,
-     "lost": 10,
-     "gf": 59,
-     "ga": 48,
-     "gd": 11,
-     "points": 54,
-     "form": ""
+    "AFC Champions League Elite - East": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Vissel Kobe"
+          },
+          "played": 6,
+          "won": 5,
+          "draw": 0,
+          "lost": 1,
+          "gf": 10,
+          "ga": 6,
+          "gd": 4,
+          "points": 15,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Kashima Antlers"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 2,
+          "lost": 0,
+          "gf": 15,
+          "ga": 2,
+          "gd": 13,
+          "points": 14,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Kashiwa Reysol"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 15,
+          "ga": 4,
+          "gd": 11,
+          "points": 13,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Gamba Osaka"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "gf": 13,
+          "ga": 7,
+          "gd": 6,
+          "points": 11,
+          "form": ""
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "Johor Darul Ta'zim"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "gf": 10,
+          "ga": 5,
+          "gd": 5,
+          "points": 11,
+          "form": ""
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "Shanghai Port"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 17,
+          "ga": 13,
+          "gd": 4,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Kyoto Sanga"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 7,
+          "ga": 4,
+          "gd": 3,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "pos": 8,
+          "team": {
+            "name": "Jeonbuk Hyundai Motors"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 7,
+          "ga": 8,
+          "gd": -1,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "pos": 9,
+          "team": {
+            "name": "Beijing Guoan"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 12,
+          "ga": 14,
+          "gd": -2,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "pos": 10,
+          "team": {
+            "name": "Daejeon Hana Citizen"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 6,
+          "ga": 9,
+          "gd": -3,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "pos": 11,
+          "team": {
+            "name": "Công An Hà Nội"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 7,
+          "ga": 13,
+          "gd": -6,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "pos": 12,
+          "team": {
+            "name": "Buriram United"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 3,
+          "lost": 2,
+          "gf": 4,
+          "ga": 6,
+          "gd": -2,
+          "points": 6,
+          "form": ""
+        },
+        {
+          "pos": 13,
+          "team": {
+            "name": "Ratchaburi"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "gf": 8,
+          "ga": 11,
+          "gd": -3,
+          "points": 5,
+          "form": ""
+        },
+        {
+          "pos": 14,
+          "team": {
+            "name": "Port"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "gf": 10,
+          "ga": 17,
+          "gd": -7,
+          "points": 4,
+          "form": ""
+        },
+        {
+          "pos": 15,
+          "team": {
+            "name": "Pohang Steelers"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "gf": 6,
+          "ga": 13,
+          "gd": -7,
+          "points": 4,
+          "form": ""
+        },
+        {
+          "pos": 16,
+          "team": {
+            "name": "Newcastle Jets"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 0,
+          "lost": 6,
+          "gf": 7,
+          "ga": 22,
+          "gd": -15,
+          "points": 0,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 9,
-     "team": {
-      "name": "San Jose Earthquakes"
-     },
-     "played": 34,
-     "won": 14,
-     "draw": 10,
-     "lost": 10,
-     "gf": 57,
-     "ga": 51,
-     "gd": 6,
-     "points": 52,
-     "form": ""
+    "AFC Champions League Elite - West": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Al Qadsiah"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 2,
+          "lost": 0,
+          "gf": 17,
+          "ga": 6,
+          "gd": 11,
+          "points": 14,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Al Ain"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 15,
+          "ga": 5,
+          "gd": 10,
+          "points": 13,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Al Hilal"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 10,
+          "ga": 6,
+          "gd": 4,
+          "points": 13,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Al Nassr"
+          },
+          "played": 5,
+          "won": 4,
+          "draw": 0,
+          "lost": 1,
+          "gf": 14,
+          "ga": 9,
+          "gd": 5,
+          "points": 12,
+          "form": ""
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "Al Ahli"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "gf": 12,
+          "ga": 6,
+          "gd": 6,
+          "points": 11,
+          "form": ""
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "Esteghlal"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "gf": 8,
+          "ga": 5,
+          "gd": 3,
+          "points": 11,
+          "form": ""
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Al Wasl"
+          },
+          "played": 5,
+          "won": 3,
+          "draw": 0,
+          "lost": 2,
+          "gf": 15,
+          "ga": 11,
+          "gd": 4,
+          "points": 9,
+          "form": ""
+        },
+        {
+          "pos": 8,
+          "team": {
+            "name": "Shabab Al Ahli"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 6,
+          "ga": 12,
+          "gd": -6,
+          "points": 9,
+          "form": ""
+        },
+        {
+          "pos": 9,
+          "team": {
+            "name": "Al Shamal"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 9,
+          "ga": 8,
+          "gd": 1,
+          "points": 8,
+          "form": ""
+        },
+        {
+          "pos": 10,
+          "team": {
+            "name": "Al Ittihad"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 9,
+          "ga": 12,
+          "gd": -3,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "pos": 11,
+          "team": {
+            "name": "Neftchi"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 3,
+          "lost": 2,
+          "gf": 8,
+          "ga": 10,
+          "gd": -2,
+          "points": 6,
+          "form": ""
+        },
+        {
+          "pos": 12,
+          "team": {
+            "name": "Al Quwa Al-Jawiya"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 0,
+          "lost": 4,
+          "gf": 8,
+          "ga": 16,
+          "gd": -8,
+          "points": 6,
+          "form": ""
+        },
+        {
+          "pos": 13,
+          "team": {
+            "name": "Al Sadd"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "gf": 8,
+          "ga": 9,
+          "gd": -1,
+          "points": 5,
+          "form": ""
+        },
+        {
+          "pos": 14,
+          "team": {
+            "name": "Pakhtakor"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "gf": 7,
+          "ga": 13,
+          "gd": -6,
+          "points": 5,
+          "form": ""
+        },
+        {
+          "pos": 15,
+          "team": {
+            "name": "Tractor"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 2,
+          "lost": 4,
+          "gf": 6,
+          "ga": 13,
+          "gd": -7,
+          "points": 2,
+          "form": ""
+        },
+        {
+          "pos": 16,
+          "team": {
+            "name": "Al Gharafa"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 0,
+          "lost": 6,
+          "gf": 5,
+          "ga": 16,
+          "gd": -11,
+          "points": 0,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 10,
-     "team": {
-      "name": "Houston Dynamo FC"
-     },
-     "played": 34,
-     "won": 14,
-     "draw": 9,
-     "lost": 11,
-     "gf": 43,
-     "ga": 43,
-     "gd": 0,
-     "points": 51,
-     "form": ""
+    "AFC Champions League Two - Group A": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Al Wahda"
+          },
+          "played": 6,
+          "won": 5,
+          "draw": 0,
+          "lost": 1,
+          "gf": 12,
+          "ga": 8,
+          "gd": 4,
+          "points": 15,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Al Kuwait"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 9,
+          "ga": 9,
+          "gd": 0,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Nasaf"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 6,
+          "ga": 7,
+          "gd": -1,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Al Khaldiya"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "gf": 4,
+          "ga": 7,
+          "gd": -3,
+          "points": 5,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 11,
-     "team": {
-      "name": "Philadelphia Union"
-     },
-     "played": 34,
-     "won": 14,
-     "draw": 8,
-     "lost": 12,
-     "gf": 66,
-     "ga": 52,
-     "gd": 14,
-     "points": 50,
-     "form": ""
+    "AFC Champions League Two - Group B": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Al Jazira"
+          },
+          "played": 6,
+          "won": 5,
+          "draw": 1,
+          "lost": 0,
+          "gf": 12,
+          "ga": 4,
+          "gd": 8,
+          "points": 16,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Arkadag"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 8,
+          "ga": 6,
+          "gd": 2,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Al Muharraq"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "gf": 6,
+          "ga": 12,
+          "gd": -6,
+          "points": 4,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Gol Gohar"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 3,
+          "lost": 3,
+          "gf": 0,
+          "ga": 4,
+          "gd": -4,
+          "points": 3,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 12,
-     "team": {
-      "name": "Columbus Crew"
-     },
-     "played": 34,
-     "won": 14,
-     "draw": 5,
-     "lost": 15,
-     "gf": 59,
-     "ga": 52,
-     "gd": 7,
-     "points": 47,
-     "form": ""
+    "AFC Champions League Two - Group C": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Al Taawoun"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 2,
+          "lost": 0,
+          "gf": 11,
+          "ga": 4,
+          "gd": 7,
+          "points": 14,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Al Rayyan"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "gf": 13,
+          "ga": 9,
+          "gd": 4,
+          "points": 12,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Al Nahda"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "gf": 5,
+          "ga": 11,
+          "gd": -6,
+          "points": 5,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Al Faisaly"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 0,
+          "lost": 5,
+          "gf": 8,
+          "ga": 13,
+          "gd": -5,
+          "points": 3,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 13,
-     "team": {
-      "name": "Los Angeles FC"
-     },
-     "played": 34,
-     "won": 12,
-     "draw": 11,
-     "lost": 11,
-     "gf": 52,
-     "ga": 40,
-     "gd": 12,
-     "points": 47,
-     "form": ""
+    "AFC Champions League Two - Group D": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Al Shorta"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 11,
+          "ga": 5,
+          "gd": 6,
+          "points": 13,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Al Hussein"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 8,
+          "ga": 7,
+          "gd": 1,
+          "points": 8,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Al Seeb"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 4,
+          "ga": 6,
+          "gd": -2,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "East Bengal"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "gf": 5,
+          "ga": 10,
+          "gd": -5,
+          "points": 5,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 14,
-     "team": {
-      "name": "Portland Timbers"
-     },
-     "played": 34,
-     "won": 13,
-     "draw": 7,
-     "lost": 14,
-     "gf": 62,
-     "ga": 61,
-     "gd": 1,
-     "points": 46,
-     "form": ""
+    "AFC Champions League Two - Group E": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Persib"
+          },
+          "played": 6,
+          "won": 6,
+          "draw": 0,
+          "lost": 0,
+          "gf": 10,
+          "ga": 2,
+          "gd": 8,
+          "points": 18,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "FC Seoul"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 11,
+          "ga": 9,
+          "gd": 2,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Melbourne Victory"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 3,
+          "lost": 2,
+          "gf": 7,
+          "ga": 7,
+          "gd": 0,
+          "points": 6,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Thể Công–Viettel"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 2,
+          "lost": 4,
+          "gf": 1,
+          "ga": 11,
+          "gd": -10,
+          "points": 2,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 15,
-     "team": {
-      "name": "Orlando City SC"
-     },
-     "played": 34,
-     "won": 13,
-     "draw": 7,
-     "lost": 14,
-     "gf": 63,
-     "ga": 78,
-     "gd": -15,
-     "points": 46,
-     "form": ""
+    "AFC Champions League Two - Group F": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Lion City Sailors"
+          },
+          "played": 6,
+          "won": 5,
+          "draw": 1,
+          "lost": 0,
+          "gf": 15,
+          "ga": 1,
+          "gd": 14,
+          "points": 16,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "BG Pathum United"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 11,
+          "ga": 8,
+          "gd": 3,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Adelaide United"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 13,
+          "ga": 11,
+          "gd": 2,
+          "points": 9,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Tai Po"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 0,
+          "lost": 6,
+          "gf": 2,
+          "ga": 21,
+          "gd": -19,
+          "points": 0,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 16,
-     "team": {
-      "name": "Seattle Sounders FC"
-     },
-     "played": 34,
-     "won": 12,
-     "draw": 10,
-     "lost": 12,
-     "gf": 44,
-     "ga": 46,
-     "gd": -2,
-     "points": 46,
-     "form": ""
+    "AFC Champions League Two - Group G": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Machida Zelvia"
+          },
+          "played": 6,
+          "won": 5,
+          "draw": 0,
+          "lost": 1,
+          "gf": 8,
+          "ga": 4,
+          "gd": 4,
+          "points": 15,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Shanghai Shenhua"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 11,
+          "ga": 5,
+          "gd": 6,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "PKR Svay Rieng"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 9,
+          "ga": 4,
+          "gd": 5,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Tampines Rovers"
+          },
+          "played": 6,
+          "won": 0,
+          "draw": 0,
+          "lost": 6,
+          "gf": 4,
+          "ga": 19,
+          "gd": -15,
+          "points": 0,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 17,
-     "team": {
-      "name": "FC Cincinnati"
-     },
-     "played": 34,
-     "won": 12,
-     "draw": 10,
-     "lost": 12,
-     "gf": 67,
-     "ga": 75,
-     "gd": -8,
-     "points": 46,
-     "form": ""
+    "AFC Champions League Two - Group H": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Gangwon FC"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 7,
+          "ga": 6,
+          "gd": 1,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Phnom Penh Crown"
+          },
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 7,
+          "ga": 9,
+          "gd": -2,
+          "points": 9,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Kitchee"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 7,
+          "ga": 7,
+          "gd": 0,
+          "points": 8,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Kuching City"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 7,
+          "ga": 6,
+          "gd": 1,
+          "points": 7,
+          "form": ""
+        }
+      ]
     },
-    {
-     "pos": 18,
-     "team": {
-      "name": "Real Salt Lake"
-     },
-     "played": 34,
-     "won": 13,
-     "draw": 6,
-     "lost": 15,
-     "gf": 53,
-     "ga": 52,
-     "gd": 1,
-     "points": 45,
-     "form": ""
+    "FIFA U17 World Cup - Group A": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Greece"
+          },
+          "played": 3,
+          "won": 3,
+          "draw": 0,
+          "lost": 0,
+          "gf": 8,
+          "ga": 3,
+          "gd": 5,
+          "points": 9,
+          "form": "WWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Egypt"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 7,
+          "ga": 3,
+          "gd": 4,
+          "points": 6,
+          "form": "LWW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Qatar"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 0,
+          "lost": 2,
+          "gf": 3,
+          "ga": 6,
+          "gd": -3,
+          "points": 3,
+          "form": "WLL"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Panama"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 0,
+          "lost": 3,
+          "gf": 2,
+          "ga": 8,
+          "gd": -6,
+          "points": 0,
+          "form": "LLL"
+        }
+      ]
     },
-    {
-     "pos": 19,
-     "team": {
-      "name": "Minnesota United FC"
-     },
-     "played": 34,
-     "won": 11,
-     "draw": 11,
-     "lost": 12,
-     "gf": 56,
-     "ga": 58,
-     "gd": -2,
-     "points": 44,
-     "form": ""
+    "FIFA U17 World Cup - Group B": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "South Korea"
+          },
+          "played": 3,
+          "won": 3,
+          "draw": 0,
+          "lost": 0,
+          "gf": 12,
+          "ga": 2,
+          "gd": 10,
+          "points": 9,
+          "form": "WWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Uganda"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 6,
+          "ga": 3,
+          "gd": 3,
+          "points": 4,
+          "form": "LDW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Ecuador"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 3,
+          "ga": 3,
+          "gd": 0,
+          "points": 4,
+          "form": "WDL"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "New Caledonia"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 0,
+          "lost": 3,
+          "gf": 0,
+          "ga": 13,
+          "gd": -13,
+          "points": 0,
+          "form": "LLL"
+        }
+      ]
     },
-    {
-     "pos": 20,
-     "team": {
-      "name": "LA Galaxy"
-     },
-     "played": 34,
-     "won": 11,
-     "draw": 11,
-     "lost": 12,
-     "gf": 50,
-     "ga": 57,
-     "gd": -7,
-     "points": 44,
-     "form": ""
+    "FIFA U17 World Cup - Group C": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Australia"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 2,
+          "lost": 0,
+          "gf": 4,
+          "ga": 2,
+          "gd": 2,
+          "points": 5,
+          "form": "WDD"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Mozambique"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 7,
+          "ga": 4,
+          "gd": 3,
+          "points": 4,
+          "form": "WLD"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Argentina"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 5,
+          "ga": 6,
+          "gd": -1,
+          "points": 4,
+          "form": "LWD"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Denmark"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 2,
+          "lost": 1,
+          "gf": 3,
+          "ga": 7,
+          "gd": -4,
+          "points": 2,
+          "form": "LDD"
+        }
+      ]
     },
-    {
-     "pos": 21,
-     "team": {
-      "name": "Colorado Rapids"
-     },
-     "played": 34,
-     "won": 12,
-     "draw": 7,
-     "lost": 15,
-     "gf": 47,
-     "ga": 50,
-     "gd": -3,
-     "points": 43,
-     "form": ""
+    "FIFA U17 World Cup - Group D": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "France"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 6,
+          "ga": 2,
+          "gd": 4,
+          "points": 6,
+          "form": "WLW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Saudi Arabia"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 5,
+          "ga": 4,
+          "gd": 1,
+          "points": 6,
+          "form": "WWL"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Uruguay"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 7,
+          "ga": 6,
+          "gd": 1,
+          "points": 6,
+          "form": "LWW"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Haiti"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 0,
+          "lost": 3,
+          "gf": 3,
+          "ga": 9,
+          "gd": -6,
+          "points": 0,
+          "form": "LLL"
+        }
+      ]
     },
-    {
-     "pos": 22,
-     "team": {
-      "name": "New York Red Bulls"
-     },
-     "played": 34,
-     "won": 12,
-     "draw": 6,
-     "lost": 16,
-     "gf": 48,
-     "ga": 62,
-     "gd": -14,
-     "points": 42,
-     "form": ""
+    "FIFA U17 World Cup - Group E": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Italy"
+          },
+          "played": 3,
+          "won": 3,
+          "draw": 0,
+          "lost": 0,
+          "gf": 11,
+          "ga": 2,
+          "gd": 9,
+          "points": 9,
+          "form": "WWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Ivory Coast"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 6,
+          "ga": 4,
+          "gd": 2,
+          "points": 6,
+          "form": "WLW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Uzbekistan"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 0,
+          "lost": 2,
+          "gf": 8,
+          "ga": 7,
+          "gd": 1,
+          "points": 3,
+          "form": "LWL"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Jamaica"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 0,
+          "lost": 3,
+          "gf": 3,
+          "ga": 15,
+          "gd": -12,
+          "points": 0,
+          "form": "LLL"
+        }
+      ]
     },
-    {
-     "pos": 23,
-     "team": {
-      "name": "New York City FC"
-     },
-     "played": 34,
-     "won": 10,
-     "draw": 12,
-     "lost": 12,
-     "gf": 49,
-     "ga": 45,
-     "gd": 4,
-     "points": 42,
-     "form": ""
+    "FIFA U17 World Cup - Group F": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Croatia"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 1,
+          "lost": 0,
+          "gf": 12,
+          "ga": 1,
+          "gd": 11,
+          "points": 7,
+          "form": "DWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Senegal"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 2,
+          "lost": 0,
+          "gf": 11,
+          "ga": 2,
+          "gd": 9,
+          "points": 5,
+          "form": "DWD"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Tajikistan"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 6,
+          "ga": 8,
+          "gd": -2,
+          "points": 4,
+          "form": "WLD"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Cuba"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 0,
+          "lost": 3,
+          "gf": 3,
+          "ga": 21,
+          "gd": -18,
+          "points": 0,
+          "form": "LLL"
+        }
+      ]
     },
-    {
-     "pos": 24,
-     "team": {
-      "name": "Toronto FC"
-     },
-     "played": 34,
-     "won": 9,
-     "draw": 12,
-     "lost": 13,
-     "gf": 52,
-     "ga": 67,
-     "gd": -15,
-     "points": 39,
-     "form": ""
+    "FIFA U17 World Cup - Group G": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Mali"
+          },
+          "played": 3,
+          "won": 3,
+          "draw": 0,
+          "lost": 0,
+          "gf": 7,
+          "ga": 1,
+          "gd": 6,
+          "points": 9,
+          "form": "WWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Belgium"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 10,
+          "ga": 4,
+          "gd": 6,
+          "points": 6,
+          "form": "WLW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Vietnam"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 1,
+          "lost": 2,
+          "gf": 5,
+          "ga": 8,
+          "gd": -3,
+          "points": 1,
+          "form": "LDL"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "New Zealand"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 1,
+          "lost": 2,
+          "gf": 3,
+          "ga": 12,
+          "gd": -9,
+          "points": 1,
+          "form": "LDL"
+        }
+      ]
     },
-    {
-     "pos": 25,
-     "team": {
-      "name": "San Diego FC"
-     },
-     "played": 34,
-     "won": 9,
-     "draw": 11,
-     "lost": 14,
-     "gf": 57,
-     "ga": 63,
-     "gd": -6,
-     "points": 38,
-     "form": ""
+    "FIFA U17 World Cup - Group H": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Spain"
+          },
+          "played": 3,
+          "won": 3,
+          "draw": 0,
+          "lost": 0,
+          "gf": 22,
+          "ga": 0,
+          "gd": 22,
+          "points": 9,
+          "form": "WWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Morocco"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 8,
+          "ga": 4,
+          "gd": 4,
+          "points": 4,
+          "form": "WDL"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "China"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 10,
+          "ga": 7,
+          "gd": 3,
+          "points": 4,
+          "form": "LDW"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Fiji"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 0,
+          "lost": 3,
+          "gf": 0,
+          "ga": 29,
+          "gd": -29,
+          "points": 0,
+          "form": "LLL"
+        }
+      ]
     },
-    {
-     "pos": 26,
-     "team": {
-      "name": "Austin FC"
-     },
-     "played": 34,
-     "won": 8,
-     "draw": 10,
-     "lost": 16,
-     "gf": 42,
-     "ga": 65,
-     "gd": -23,
-     "points": 34,
-     "form": ""
+    "FIFA U17 World Cup - Group I": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Brazil"
+          },
+          "played": 3,
+          "won": 3,
+          "draw": 0,
+          "lost": 0,
+          "gf": 6,
+          "ga": 1,
+          "gd": 5,
+          "points": 9,
+          "form": "WWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Republic of Ireland"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 6,
+          "ga": 3,
+          "gd": 3,
+          "points": 6,
+          "form": "LWW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Tanzania"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 1,
+          "lost": 2,
+          "gf": 3,
+          "ga": 6,
+          "gd": -3,
+          "points": 1,
+          "form": "DLL"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Costa Rica"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 1,
+          "lost": 2,
+          "gf": 2,
+          "ga": 7,
+          "gd": -5,
+          "points": 1,
+          "form": "DLL"
+        }
+      ]
     },
-    {
-     "pos": 27,
-     "team": {
-      "name": "Atlanta United FC"
-     },
-     "played": 34,
-     "won": 9,
-     "draw": 6,
-     "lost": 19,
-     "gf": 43,
-     "ga": 60,
-     "gd": -17,
-     "points": 33,
-     "form": ""
+    "FIFA U17 World Cup - Group J": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Chile"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 6,
+          "ga": 4,
+          "gd": 2,
+          "points": 6,
+          "form": "WLW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Algeria"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 5,
+          "ga": 5,
+          "gd": 0,
+          "points": 6,
+          "form": "LWW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Dominican Republic"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 3,
+          "ga": 3,
+          "gd": 0,
+          "points": 4,
+          "form": "DWL"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Montenegro"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 1,
+          "lost": 2,
+          "gf": 2,
+          "ga": 4,
+          "gd": -2,
+          "points": 1,
+          "form": "DLL"
+        }
+      ]
     },
-    {
-     "pos": 28,
-     "team": {
-      "name": "D.C. United"
-     },
-     "played": 34,
-     "won": 7,
-     "draw": 12,
-     "lost": 15,
-     "gf": 39,
-     "ga": 61,
-     "gd": -22,
-     "points": 33,
-     "form": ""
+    "FIFA U17 World Cup - Group K": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Mexico"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 1,
+          "lost": 0,
+          "gf": 5,
+          "ga": 0,
+          "gd": 5,
+          "points": 7,
+          "form": "WWD"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Venezuela"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 1,
+          "lost": 0,
+          "gf": 3,
+          "ga": 1,
+          "gd": 2,
+          "points": 7,
+          "form": "WWD"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Romania"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 0,
+          "lost": 2,
+          "gf": 3,
+          "ga": 3,
+          "gd": 0,
+          "points": 3,
+          "form": "LLW"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Cameroon"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 0,
+          "lost": 3,
+          "gf": 2,
+          "ga": 9,
+          "gd": -7,
+          "points": 0,
+          "form": "LLL"
+        }
+      ]
     },
-    {
-     "pos": 29,
-     "team": {
-      "name": "Sporting Kansas City"
-     },
-     "played": 34,
-     "won": 7,
-     "draw": 5,
-     "lost": 22,
-     "gf": 40,
-     "ga": 81,
-     "gd": -41,
-     "points": 26,
-     "form": ""
+    "FIFA U17 World Cup - Group L": {
+      "season": "2026",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Serbia"
+          },
+          "played": 3,
+          "won": 3,
+          "draw": 0,
+          "lost": 0,
+          "gf": 4,
+          "ga": 0,
+          "gd": 4,
+          "points": 9,
+          "form": "WWW"
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Colombia"
+          },
+          "played": 3,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "gf": 4,
+          "ga": 2,
+          "gd": 2,
+          "points": 6,
+          "form": "WWL"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Japan"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 0,
+          "lost": 2,
+          "gf": 8,
+          "ga": 3,
+          "gd": 5,
+          "points": 3,
+          "form": "LLW"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Honduras"
+          },
+          "played": 3,
+          "won": 0,
+          "draw": 0,
+          "lost": 3,
+          "gf": 0,
+          "ga": 11,
+          "gd": -11,
+          "points": 0,
+          "form": "LLL"
+        }
+      ]
     },
-    {
-     "pos": 30,
-     "team": {
-      "name": "CF Montréal"
-     },
-     "played": 34,
-     "won": 6,
-     "draw": 8,
-     "lost": 20,
-     "gf": 37,
-     "ga": 69,
-     "gd": -32,
-     "points": 26,
-     "form": ""
+    "Shopee Cup - Group A": {
+      "season": "2026/2027",
+      "rows": [
+        {
+          "pos": 1,
+          "team": {
+            "name": "Tampines Rovers"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 2,
+          "lost": 0,
+          "gf": 6,
+          "ga": 5,
+          "gd": 1,
+          "points": 5,
+          "form": ""
+        },
+        {
+          "pos": 2,
+          "team": {
+            "name": "Công An TP.HCM"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 2,
+          "lost": 0,
+          "gf": 3,
+          "ga": 2,
+          "gd": 1,
+          "points": 5,
+          "form": ""
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Kuching City"
+          },
+          "played": 2,
+          "won": 1,
+          "draw": 1,
+          "lost": 0,
+          "gf": 6,
+          "ga": 2,
+          "gd": 4,
+          "points": 4,
+          "form": ""
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Ratchaburi"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 5,
+          "ga": 4,
+          "gd": 1,
+          "points": 4,
+          "form": ""
+        },
+        {
+          "pos": 5,
+          "team": {
+            "name": "Borneo"
+          },
+          "played": 3,
+          "won": 1,
+          "draw": 1,
+          "lost": 1,
+          "gf": 1,
+          "ga": 4,
+          "gd": -3,
+          "points": 4,
+          "form": ""
+        },
+        {
+          "pos": 6,
+          "team": {
+            "name": "Buriram United"
+          },
+          "played": 2,
+          "won": 0,
+          "draw": 1,
+          "lost": 1,
+          "gf": 0,
+          "ga": 1,
+          "gd": -1,
+          "points": 1,
+          "form": ""
+        },
+        {
+          "pos": 7,
+          "team": {
+            "name": "Manila Digger"
+          },
+          "played": 2,
+          "won": 0,
+          "draw": 0,
+          "lost": 2,
+          "gf": 0,
+          "ga": 3,
+          "gd": -3,
+          "points": 0,
+          "form": ""
+        }
+      ]
     }
-   ],
-   "source": "manual"
-  },
-  "Saudi Pro League": {
-   "season": "2026/2027",
-   "rows": [
-    {
-     "pos": 1,
-     "team": {
-      "name": "Al Hilal"
-     },
-     "played": 14,
-     "won": 12,
-     "draw": 1,
-     "lost": 1,
-     "gf": 40,
-     "ga": 12,
-     "gd": 28,
-     "points": 37,
-     "form": ""
-    },
-    {
-     "pos": 2,
-     "team": {
-      "name": "Al Nassr"
-     },
-     "played": 15,
-     "won": 12,
-     "draw": 1,
-     "lost": 2,
-     "gf": 33,
-     "ga": 15,
-     "gd": 18,
-     "points": 37,
-     "form": ""
-    },
-    {
-     "pos": 3,
-     "team": {
-      "name": "Al Qadsiah"
-     },
-     "played": 15,
-     "won": 11,
-     "draw": 1,
-     "lost": 3,
-     "gf": 36,
-     "ga": 14,
-     "gd": 22,
-     "points": 34,
-     "form": ""
-    },
-    {
-     "pos": 4,
-     "team": {
-      "name": "Al Ahli"
-     },
-     "played": 15,
-     "won": 10,
-     "draw": 1,
-     "lost": 4,
-     "gf": 37,
-     "ga": 23,
-     "gd": 14,
-     "points": 31,
-     "form": ""
-    },
-    {
-     "pos": 5,
-     "team": {
-      "name": "Al Ittihad"
-     },
-     "played": 14,
-     "won": 8,
-     "draw": 5,
-     "lost": 1,
-     "gf": 25,
-     "ga": 14,
-     "gd": 11,
-     "points": 29,
-     "form": ""
-    },
-    {
-     "pos": 6,
-     "team": {
-      "name": "Neom"
-     },
-     "played": 15,
-     "won": 7,
-     "draw": 2,
-     "lost": 6,
-     "gf": 19,
-     "ga": 14,
-     "gd": 5,
-     "points": 23,
-     "form": ""
-    },
-    {
-     "pos": 7,
-     "team": {
-      "name": "Al Ettifaq"
-     },
-     "played": 15,
-     "won": 6,
-     "draw": 4,
-     "lost": 5,
-     "gf": 21,
-     "ga": 22,
-     "gd": -1,
-     "points": 22,
-     "form": ""
-    },
-    {
-     "pos": 8,
-     "team": {
-      "name": "Al Shabab"
-     },
-     "played": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "gf": 23,
-     "ga": 17,
-     "gd": 6,
-     "points": 20,
-     "form": ""
-    },
-    {
-     "pos": 9,
-     "team": {
-      "name": "Al Kholood"
-     },
-     "played": 15,
-     "won": 5,
-     "draw": 5,
-     "lost": 5,
-     "gf": 25,
-     "ga": 31,
-     "gd": -6,
-     "points": 20,
-     "form": ""
-    },
-    {
-     "pos": 10,
-     "team": {
-      "name": "Diriyah"
-     },
-     "played": 15,
-     "won": 4,
-     "draw": 5,
-     "lost": 6,
-     "gf": 13,
-     "ga": 19,
-     "gd": -6,
-     "points": 17,
-     "form": ""
-    },
-    {
-     "pos": 11,
-     "team": {
-      "name": "Al Khaleej"
-     },
-     "played": 15,
-     "won": 3,
-     "draw": 7,
-     "lost": 5,
-     "gf": 18,
-     "ga": 26,
-     "gd": -8,
-     "points": 16,
-     "form": ""
-    },
-    {
-     "pos": 12,
-     "team": {
-      "name": "Al Fayha"
-     },
-     "played": 15,
-     "won": 3,
-     "draw": 6,
-     "lost": 6,
-     "gf": 20,
-     "ga": 24,
-     "gd": -4,
-     "points": 15,
-     "form": ""
-    },
-    {
-     "pos": 13,
-     "team": {
-      "name": "Al Faisaly"
-     },
-     "played": 15,
-     "won": 3,
-     "draw": 5,
-     "lost": 7,
-     "gf": 19,
-     "ga": 29,
-     "gd": -10,
-     "points": 14,
-     "form": ""
-    },
-    {
-     "pos": 14,
-     "team": {
-      "name": "Al Hazem"
-     },
-     "played": 15,
-     "won": 3,
-     "draw": 4,
-     "lost": 8,
-     "gf": 21,
-     "ga": 25,
-     "gd": -4,
-     "points": 13,
-     "form": ""
-    },
-    {
-     "pos": 15,
-     "team": {
-      "name": "Al Riyadh"
-     },
-     "played": 14,
-     "won": 3,
-     "draw": 4,
-     "lost": 7,
-     "gf": 13,
-     "ga": 32,
-     "gd": -19,
-     "points": 13,
-     "form": ""
-    },
-    {
-     "pos": 16,
-     "team": {
-      "name": "Al Fateh"
-     },
-     "played": 15,
-     "won": 2,
-     "draw": 3,
-     "lost": 10,
-     "gf": 13,
-     "ga": 30,
-     "gd": -17,
-     "points": 9,
-     "form": ""
-    },
-    {
-     "pos": 17,
-     "team": {
-      "name": "Al Taawoun"
-     },
-     "played": 15,
-     "won": 1,
-     "draw": 6,
-     "lost": 8,
-     "gf": 9,
-     "ga": 24,
-     "gd": -15,
-     "points": 9,
-     "form": ""
-    },
-    {
-     "pos": 18,
-     "team": {
-      "name": "Abha"
-     },
-     "played": 15,
-     "won": 0,
-     "draw": 5,
-     "lost": 10,
-     "gf": 9,
-     "ga": 23,
-     "gd": -14,
-     "points": 5,
-     "form": ""
-    }
-   ],
-   "source": "manual"
-  },
-  "V.League 1": {
-   "season": "2026/2027",
-   "rows": [
-    {
-     "pos": 1,
-     "team": {
-      "name": "Thép Xanh Nam Định"
-     },
-     "played": 11,
-     "won": 7,
-     "draw": 3,
-     "lost": 1,
-     "gf": 21,
-     "ga": 8,
-     "gd": 13,
-     "points": 24,
-     "form": "WWDDW"
-    },
-    {
-     "pos": 2,
-     "team": {
-      "name": "Hà Nội FC"
-     },
-     "played": 11,
-     "won": 7,
-     "draw": 0,
-     "lost": 4,
-     "gf": 18,
-     "ga": 14,
-     "gd": 4,
-     "points": 21,
-     "form": "LWWWW"
-    },
-    {
-     "pos": 3,
-     "team": {
-      "name": "Công An Hà Nội"
-     },
-     "played": 10,
-     "won": 6,
-     "draw": 3,
-     "lost": 1,
-     "gf": 15,
-     "ga": 6,
-     "gd": 9,
-     "points": 21,
-     "form": "DWDWW"
-    },
-    {
-     "pos": 4,
-     "team": {
-      "name": "Ninh Bình"
-     },
-     "played": 11,
-     "won": 6,
-     "draw": 1,
-     "lost": 4,
-     "gf": 18,
-     "ga": 14,
-     "gd": 4,
-     "points": 19,
-     "form": "WWLLW"
-    },
-    {
-     "pos": 5,
-     "team": {
-      "name": "Sông Lam Nghệ An"
-     },
-     "played": 11,
-     "won": 4,
-     "draw": 6,
-     "lost": 1,
-     "gf": 14,
-     "ga": 9,
-     "gd": 5,
-     "points": 18,
-     "form": "DDWDL"
-    },
-    {
-     "pos": 6,
-     "team": {
-      "name": "Hải Phòng"
-     },
-     "played": 11,
-     "won": 5,
-     "draw": 1,
-     "lost": 5,
-     "gf": 21,
-     "ga": 19,
-     "gd": 2,
-     "points": 16,
-     "form": "DLWLW"
-    },
-    {
-     "pos": 7,
-     "team": {
-      "name": "Thanh Hóa"
-     },
-     "played": 11,
-     "won": 4,
-     "draw": 4,
-     "lost": 3,
-     "gf": 12,
-     "ga": 15,
-     "gd": -3,
-     "points": 16,
-     "form": "DWWDL"
-    },
-    {
-     "pos": 8,
-     "team": {
-      "name": "Hồng Lĩnh Hà Tĩnh"
-     },
-     "played": 11,
-     "won": 4,
-     "draw": 3,
-     "lost": 4,
-     "gf": 15,
-     "ga": 16,
-     "gd": -1,
-     "points": 15,
-     "form": "LWLLD"
-    },
-    {
-     "pos": 9,
-     "team": {
-      "name": "Công An TP.HCM"
-     },
-     "played": 11,
-     "won": 4,
-     "draw": 2,
-     "lost": 5,
-     "gf": 15,
-     "ga": 13,
-     "gd": 2,
-     "points": 14,
-     "form": "LLLDW"
-    },
-    {
-     "pos": 10,
-     "team": {
-      "name": "SHB Đà Nẵng"
-     },
-     "played": 11,
-     "won": 3,
-     "draw": 3,
-     "lost": 5,
-     "gf": 10,
-     "ga": 15,
-     "gd": -5,
-     "points": 12,
-     "form": "LLDDD"
-    },
-    {
-     "pos": 11,
-     "team": {
-      "name": "Bắc Ninh"
-     },
-     "played": 10,
-     "won": 3,
-     "draw": 3,
-     "lost": 4,
-     "gf": 9,
-     "ga": 10,
-     "gd": -1,
-     "points": 12,
-     "form": "WLDWL"
-    },
-    {
-     "pos": 12,
-     "team": {
-      "name": "Hoàng Anh Gia Lai"
-     },
-     "played": 11,
-     "won": 3,
-     "draw": 0,
-     "lost": 8,
-     "gf": 15,
-     "ga": 24,
-     "gd": -9,
-     "points": 9,
-     "form": "WLWLL"
-    },
-    {
-     "pos": 13,
-     "team": {
-      "name": "Thể Công–Viettel"
-     },
-     "played": 11,
-     "won": 1,
-     "draw": 4,
-     "lost": 6,
-     "gf": 10,
-     "ga": 18,
-     "gd": -8,
-     "points": 7,
-     "form": "DDLDL"
-    },
-    {
-     "pos": 14,
-     "team": {
-      "name": "Đồng Nai City"
-     },
-     "played": 11,
-     "won": 2,
-     "draw": 1,
-     "lost": 8,
-     "gf": 6,
-     "ga": 18,
-     "gd": -12,
-     "points": 7,
-     "form": "WLLWL"
-    }
-   ],
-   "source": "manual"
-  },
-  "V.League 2": {
-   "season": "2026/2027",
-   "rows": [
-    {
-     "pos": 1,
-     "team": {
-      "name": "Hưng Yên"
-     },
-     "played": 12,
-     "won": 8,
-     "draw": 3,
-     "lost": 1,
-     "gf": 32,
-     "ga": 10,
-     "gd": 22,
-     "points": 27,
-     "form": ""
-    },
-    {
-     "pos": 2,
-     "team": {
-      "name": "Becamex TP.HCM"
-     },
-     "played": 12,
-     "won": 8,
-     "draw": 3,
-     "lost": 1,
-     "gf": 26,
-     "ga": 10,
-     "gd": 16,
-     "points": 27,
-     "form": ""
-    },
-    {
-     "pos": 3,
-     "team": {
-      "name": "Aurora Sài Gòn United"
-     },
-     "played": 12,
-     "won": 7,
-     "draw": 2,
-     "lost": 3,
-     "gf": 19,
-     "ga": 13,
-     "gd": 6,
-     "points": 23,
-     "form": ""
-    },
-    {
-     "pos": 4,
-     "team": {
-      "name": "Công An Nhân Dân"
-     },
-     "played": 12,
-     "won": 7,
-     "draw": 2,
-     "lost": 3,
-     "gf": 19,
-     "ga": 13,
-     "gd": 6,
-     "points": 23,
-     "form": ""
-    },
-    {
-     "pos": 5,
-     "team": {
-      "name": "Thái Nguyên"
-     },
-     "played": 12,
-     "won": 6,
-     "draw": 2,
-     "lost": 4,
-     "gf": 22,
-     "ga": 12,
-     "gd": 10,
-     "points": 20,
-     "form": ""
-    },
-    {
-     "pos": 6,
-     "team": {
-      "name": "TP.HCM FC"
-     },
-     "played": 12,
-     "won": 6,
-     "draw": 2,
-     "lost": 4,
-     "gf": 17,
-     "ga": 14,
-     "gd": 3,
-     "points": 20,
-     "form": ""
-    },
-    {
-     "pos": 7,
-     "team": {
-      "name": "Xuân Thiện Phú Thọ"
-     },
-     "played": 12,
-     "won": 5,
-     "draw": 2,
-     "lost": 5,
-     "gf": 19,
-     "ga": 23,
-     "gd": -4,
-     "points": 17,
-     "form": ""
-    },
-    {
-     "pos": 8,
-     "team": {
-      "name": "Thép Cần Thơ"
-     },
-     "played": 12,
-     "won": 4,
-     "draw": 3,
-     "lost": 5,
-     "gf": 14,
-     "ga": 21,
-     "gd": -7,
-     "points": 15,
-     "form": ""
-    },
-    {
-     "pos": 9,
-     "team": {
-      "name": "Khatoco Khánh Hòa"
-     },
-     "played": 12,
-     "won": 3,
-     "draw": 5,
-     "lost": 4,
-     "gf": 15,
-     "ga": 18,
-     "gd": -3,
-     "points": 14,
-     "form": ""
-    },
-    {
-     "pos": 10,
-     "team": {
-      "name": "Đại học Văn Hiến"
-     },
-     "played": 12,
-     "won": 3,
-     "draw": 3,
-     "lost": 6,
-     "gf": 12,
-     "ga": 19,
-     "gd": -7,
-     "points": 12,
-     "form": ""
-    },
-    {
-     "pos": 11,
-     "team": {
-      "name": "Quy Nhơn United"
-     },
-     "played": 12,
-     "won": 2,
-     "draw": 4,
-     "lost": 6,
-     "gf": 12,
-     "ga": 16,
-     "gd": -4,
-     "points": 10,
-     "form": ""
-    },
-    {
-     "pos": 12,
-     "team": {
-      "name": "Huế"
-     },
-     "played": 12,
-     "won": 2,
-     "draw": 3,
-     "lost": 7,
-     "gf": 10,
-     "ga": 30,
-     "gd": -20,
-     "points": 9,
-     "form": ""
-    },
-    {
-     "pos": 13,
-     "team": {
-      "name": "Long An"
-     },
-     "played": 12,
-     "won": 1,
-     "draw": 5,
-     "lost": 6,
-     "gf": 12,
-     "ga": 18,
-     "gd": -6,
-     "points": 8,
-     "form": ""
-    },
-    {
-     "pos": 14,
-     "team": {
-      "name": "Lâm Đồng"
-     },
-     "played": 12,
-     "won": 2,
-     "draw": 1,
-     "lost": 9,
-     "gf": 10,
-     "ga": 22,
-     "gd": -12,
-     "points": 7,
-     "form": ""
-    }
-   ],
-   "source": "manual"
-  },
-  "UEFA Europa League": {
-   "season": "2026/2027",
-   "rows": [
-    {
-     "pos": 1,
-     "team": {
-      "name": "Juventus"
-     },
-     "played": 6,
-     "won": 5,
-     "draw": 1,
-     "lost": 0,
-     "gf": 20,
-     "ga": 6,
-     "gd": 14,
-     "points": 16,
-     "form": "WDWWW"
-    },
-    {
-     "pos": 2,
-     "team": {
-      "name": "Bayer Leverkusen"
-     },
-     "played": 6,
-     "won": 5,
-     "draw": 0,
-     "lost": 1,
-     "gf": 14,
-     "ga": 1,
-     "gd": 13,
-     "points": 15,
-     "form": "WWLWW"
-    },
-    {
-     "pos": 3,
-     "team": {
-      "name": "Benfica"
-     },
-     "played": 6,
-     "won": 5,
-     "draw": 0,
-     "lost": 1,
-     "gf": 19,
-     "ga": 8,
-     "gd": 11,
-     "points": 15,
-     "form": "WWWLW"
-    },
-    {
-     "pos": 4,
-     "team": {
-      "name": "Bournemouth"
-     },
-     "played": 6,
-     "won": 5,
-     "draw": 0,
-     "lost": 1,
-     "gf": 15,
-     "ga": 6,
-     "gd": 9,
-     "points": 15,
-     "form": "WWWWL"
-    },
-    {
-     "pos": 5,
-     "team": {
-      "name": "Ferencváros"
-     },
-     "played": 6,
-     "won": 4,
-     "draw": 1,
-     "lost": 1,
-     "gf": 12,
-     "ga": 5,
-     "gd": 7,
-     "points": 13,
-     "form": "WWWDL"
-    },
-    {
-     "pos": 6,
-     "team": {
-      "name": "NEC"
-     },
-     "played": 6,
-     "won": 4,
-     "draw": 1,
-     "lost": 1,
-     "gf": 14,
-     "ga": 12,
-     "gd": 2,
-     "points": 13,
-     "form": "DWWWW"
-    },
-    {
-     "pos": 7,
-     "team": {
-      "name": "Union Saint-Gilloise"
-     },
-     "played": 6,
-     "won": 3,
-     "draw": 3,
-     "lost": 0,
-     "gf": 14,
-     "ga": 6,
-     "gd": 8,
-     "points": 12,
-     "form": "DWWDD"
-    },
-    {
-     "pos": 8,
-     "team": {
-      "name": "AZ"
-     },
-     "played": 6,
-     "won": 4,
-     "draw": 0,
-     "lost": 2,
-     "gf": 12,
-     "ga": 6,
-     "gd": 6,
-     "points": 12,
-     "form": "WWLWW"
-    },
-    {
-     "pos": 9,
-     "team": {
-      "name": "Olympiacos"
-     },
-     "played": 6,
-     "won": 3,
-     "draw": 2,
-     "lost": 1,
-     "gf": 7,
-     "ga": 6,
-     "gd": 1,
-     "points": 11,
-     "form": "WWDLD"
-    },
-    {
-     "pos": 10,
-     "team": {
-      "name": "TSG Hoffenheim"
-     },
-     "played": 6,
-     "won": 3,
-     "draw": 1,
-     "lost": 2,
-     "gf": 13,
-     "ga": 8,
-     "gd": 5,
-     "points": 10,
-     "form": "LWDWW"
-    },
-    {
-     "pos": 11,
-     "team": {
-      "name": "Beşiktaş"
-     },
-     "played": 6,
-     "won": 3,
-     "draw": 1,
-     "lost": 2,
-     "gf": 13,
-     "ga": 13,
-     "gd": 0,
-     "points": 10,
-     "form": "WDLWL"
-    },
-    {
-     "pos": 12,
-     "team": {
-      "name": "Red Bull Salzburg"
-     },
-     "played": 6,
-     "won": 3,
-     "draw": 1,
-     "lost": 2,
-     "gf": 6,
-     "ga": 8,
-     "gd": -2,
-     "points": 10,
-     "form": "LDLWW"
-    },
-    {
-     "pos": 13,
-     "team": {
-      "name": "Crystal Palace"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 3,
-     "lost": 1,
-     "gf": 13,
-     "ga": 9,
-     "gd": 4,
-     "points": 9,
-     "form": "LDDWD"
-    },
-    {
-     "pos": 14,
-     "team": {
-      "name": "Milan"
-     },
-     "played": 6,
-     "won": 3,
-     "draw": 0,
-     "lost": 3,
-     "gf": 11,
-     "ga": 9,
-     "gd": 2,
-     "points": 9,
-     "form": "WLLWW"
-    },
-    {
-     "pos": 15,
-     "team": {
-      "name": "Anderlecht"
-     },
-     "played": 6,
-     "won": 3,
-     "draw": 0,
-     "lost": 3,
-     "gf": 10,
-     "ga": 8,
-     "gd": 2,
-     "points": 9,
-     "form": "LWWWL"
-    },
-    {
-     "pos": 16,
-     "team": {
-      "name": "Viktoria Plzeň"
-     },
-     "played": 6,
-     "won": 3,
-     "draw": 0,
-     "lost": 3,
-     "gf": 10,
-     "ga": 9,
-     "gd": 1,
-     "points": 9,
-     "form": "LLWWW"
-    },
-    {
-     "pos": 17,
-     "team": {
-      "name": "Rennes"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 3,
-     "lost": 1,
-     "gf": 7,
-     "ga": 7,
-     "gd": 0,
-     "points": 9,
-     "form": "WDDLW"
-    },
-    {
-     "pos": 18,
-     "team": {
-      "name": "Lyon"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 3,
-     "lost": 1,
-     "gf": 8,
-     "ga": 9,
-     "gd": -1,
-     "points": 9,
-     "form": "WLDDD"
-    },
-    {
-     "pos": 19,
-     "team": {
-      "name": "Celtic"
-     },
-     "played": 6,
-     "won": 3,
-     "draw": 0,
-     "lost": 3,
-     "gf": 11,
-     "ga": 14,
-     "gd": -3,
-     "points": 9,
-     "form": "LLWWW"
-    },
-    {
-     "pos": 20,
-     "team": {
-      "name": "Real Sociedad"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 2,
-     "lost": 2,
-     "gf": 13,
-     "ga": 8,
-     "gd": 5,
-     "points": 8,
-     "form": "DWDLW"
-    },
-    {
-     "pos": 21,
-     "team": {
-      "name": "Levski Sofia"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 2,
-     "lost": 2,
-     "gf": 7,
-     "ga": 7,
-     "gd": 0,
-     "points": 8,
-     "form": "DWWLD"
-    },
-    {
-     "pos": 22,
-     "team": {
-      "name": "Sunderland"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 2,
-     "lost": 2,
-     "gf": 5,
-     "ga": 8,
-     "gd": -3,
-     "points": 8,
-     "form": "WDLDL"
-    },
-    {
-     "pos": 23,
-     "team": {
-      "name": "Dinamo Zagreb"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 1,
-     "lost": 3,
-     "gf": 6,
-     "ga": 8,
-     "gd": -2,
-     "points": 7,
-     "form": "WLWLL"
-    },
-    {
-     "pos": 24,
-     "team": {
-      "name": "Marseille"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 1,
-     "lost": 3,
-     "gf": 4,
-     "ga": 7,
-     "gd": -3,
-     "points": 7,
-     "form": "LLWWD"
-    },
-    {
-     "pos": 25,
-     "team": {
-      "name": "Torreense"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 0,
-     "lost": 4,
-     "gf": 10,
-     "ga": 14,
-     "gd": -4,
-     "points": 6,
-     "form": "LLWLL"
-    },
-    {
-     "pos": 26,
-     "team": {
-      "name": "Celje"
-     },
-     "played": 6,
-     "won": 1,
-     "draw": 3,
-     "lost": 2,
-     "gf": 6,
-     "ga": 10,
-     "gd": -4,
-     "points": 6,
-     "form": "LDWDD"
-    },
-    {
-     "pos": 27,
-     "team": {
-      "name": "Omonia"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 0,
-     "lost": 4,
-     "gf": 9,
-     "ga": 14,
-     "gd": -5,
-     "points": 6,
-     "form": "WLLLL"
-    },
-    {
-     "pos": 28,
-     "team": {
-      "name": "OFI"
-     },
-     "played": 6,
-     "won": 2,
-     "draw": 0,
-     "lost": 4,
-     "gf": 7,
-     "ga": 13,
-     "gd": -6,
-     "points": 6,
-     "form": "LLWLL"
-    },
-    {
-     "pos": 29,
-     "team": {
-      "name": "Jagiellonia Białystok"
-     },
-     "played": 6,
-     "won": 1,
-     "draw": 2,
-     "lost": 3,
-     "gf": 7,
-     "ga": 10,
-     "gd": -3,
-     "points": 5,
-     "form": "WLLDD"
-    },
-    {
-     "pos": 30,
-     "team": {
-      "name": "Lech Poznań"
-     },
-     "played": 6,
-     "won": 1,
-     "draw": 2,
-     "lost": 3,
-     "gf": 6,
-     "ga": 15,
-     "gd": -9,
-     "points": 5,
-     "form": "LDLDW"
-    },
-    {
-     "pos": 31,
-     "team": {
-      "name": "Sparta Prague"
-     },
-     "played": 6,
-     "won": 1,
-     "draw": 1,
-     "lost": 4,
-     "gf": 8,
-     "ga": 11,
-     "gd": -3,
-     "points": 4,
-     "form": "DLLLL"
-    },
-    {
-     "pos": 32,
-     "team": {
-      "name": "Celta Vigo"
-     },
-     "played": 6,
-     "won": 1,
-     "draw": 1,
-     "lost": 4,
-     "gf": 6,
-     "ga": 9,
-     "gd": -3,
-     "points": 4,
-     "form": "LWLLD"
-    },
-    {
-     "pos": 33,
-     "team": {
-      "name": "Sturm Graz"
-     },
-     "played": 6,
-     "won": 1,
-     "draw": 1,
-     "lost": 4,
-     "gf": 4,
-     "ga": 10,
-     "gd": -6,
-     "points": 4,
-     "form": "LWLLL"
-    },
-    {
-     "pos": 34,
-     "team": {
-      "name": "Lillestrøm"
-     },
-     "played": 6,
-     "won": 0,
-     "draw": 3,
-     "lost": 3,
-     "gf": 5,
-     "ga": 13,
-     "gd": -8,
-     "points": 3,
-     "form": "DLLDD"
-    },
-    {
-     "pos": 35,
-     "team": {
-      "name": "Hapoel Be'er Sheva"
-     },
-     "played": 6,
-     "won": 0,
-     "draw": 1,
-     "lost": 5,
-     "gf": 3,
-     "ga": 15,
-     "gd": -12,
-     "points": 1,
-     "form": "LLLLL"
-    },
-    {
-     "pos": 36,
-     "team": {
-      "name": "Ararat-Armenia"
-     },
-     "played": 6,
-     "won": 0,
-     "draw": 0,
-     "lost": 6,
-     "gf": 6,
-     "ga": 19,
-     "gd": -13,
-     "points": 0,
-     "form": "LLLLL"
-    }
-   ],
-   "source": "manual"
-  },
-  "UEFA Conference League": {
-   "season": "2026/2027",
-   "rows": [
-    {
-     "pos": 1,
-     "team": {
-      "name": "Monaco"
-     },
-     "played": 5,
-     "won": 4,
-     "draw": 1,
-     "lost": 0,
-     "gf": 12,
-     "ga": 5,
-     "gd": 7,
-     "points": 13,
-     "form": "WWWWD"
-    },
-    {
-     "pos": 2,
-     "team": {
-      "name": "Sint-Truiden"
-     },
-     "played": 5,
-     "won": 4,
-     "draw": 1,
-     "lost": 0,
-     "gf": 8,
-     "ga": 1,
-     "gd": 7,
-     "points": 13,
-     "form": "WWDWW"
-    },
-    {
-     "pos": 3,
-     "team": {
-      "name": "Trabzonspor"
-     },
-     "played": 5,
-     "won": 4,
-     "draw": 0,
-     "lost": 1,
-     "gf": 10,
-     "ga": 4,
-     "gd": 6,
-     "points": 12,
-     "form": "WWLWW"
-    },
-    {
-     "pos": 4,
-     "team": {
-      "name": "SC Freiburg"
-     },
-     "played": 5,
-     "won": 4,
-     "draw": 0,
-     "lost": 1,
-     "gf": 8,
-     "ga": 7,
-     "gd": 1,
-     "points": 12,
-     "form": "WLWWW"
-    },
-    {
-     "pos": 5,
-     "team": {
-      "name": "Brighton & Hove Albion"
-     },
-     "played": 5,
-     "won": 3,
-     "draw": 2,
-     "lost": 0,
-     "gf": 11,
-     "ga": 2,
-     "gd": 9,
-     "points": 11,
-     "form": "WDWWD"
-    },
-    {
-     "pos": 6,
-     "team": {
-      "name": "Atalanta"
-     },
-     "played": 5,
-     "won": 3,
-     "draw": 1,
-     "lost": 1,
-     "gf": 13,
-     "ga": 7,
-     "gd": 6,
-     "points": 10,
-     "form": "WLDWW"
-    },
-    {
-     "pos": 7,
-     "team": {
-      "name": "Lugano"
-     },
-     "played": 5,
-     "won": 3,
-     "draw": 1,
-     "lost": 1,
-     "gf": 12,
-     "ga": 7,
-     "gd": 5,
-     "points": 10,
-     "form": "WWWLD"
-    },
-    {
-     "pos": 8,
-     "team": {
-      "name": "Universitatea Craiova"
-     },
-     "played": 5,
-     "won": 3,
-     "draw": 1,
-     "lost": 1,
-     "gf": 9,
-     "ga": 6,
-     "gd": 3,
-     "points": 10,
-     "form": "DWWLW"
-    },
-    {
-     "pos": 9,
-     "team": {
-      "name": "Brann"
-     },
-     "played": 5,
-     "won": 3,
-     "draw": 1,
-     "lost": 1,
-     "gf": 9,
-     "ga": 7,
-     "gd": 2,
-     "points": 10,
-     "form": "WWDLW"
-    },
-    {
-     "pos": 10,
-     "team": {
-      "name": "Ajax"
-     },
-     "played": 5,
-     "won": 3,
-     "draw": 0,
-     "lost": 2,
-     "gf": 13,
-     "ga": 5,
-     "gd": 8,
-     "points": 9,
-     "form": "LWWWL"
-    },
-    {
-     "pos": 11,
-     "team": {
-      "name": "Panathinaikos"
-     },
-     "played": 5,
-     "won": 3,
-     "draw": 0,
-     "lost": 2,
-     "gf": 12,
-     "ga": 8,
-     "gd": 4,
-     "points": 9,
-     "form": "WWWLL"
-    },
-    {
-     "pos": 12,
-     "team": {
-      "name": "Twente"
-     },
-     "played": 5,
-     "won": 3,
-     "draw": 0,
-     "lost": 2,
-     "gf": 9,
-     "ga": 5,
-     "gd": 4,
-     "points": 9,
-     "form": "WWWLL"
-    },
-    {
-     "pos": 13,
-     "team": {
-      "name": "Nordsjælland"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 2,
-     "lost": 1,
-     "gf": 10,
-     "ga": 7,
-     "gd": 3,
-     "points": 8,
-     "form": "DDLWW"
-    },
-    {
-     "pos": 14,
-     "team": {
-      "name": "AGF"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 2,
-     "lost": 1,
-     "gf": 6,
-     "ga": 3,
-     "gd": 3,
-     "points": 8,
-     "form": "LDDWW"
-    },
-    {
-     "pos": 15,
-     "team": {
-      "name": "Copenhagen"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 2,
-     "lost": 1,
-     "gf": 8,
-     "ga": 6,
-     "gd": 2,
-     "points": 8,
-     "form": "WDWLD"
-    },
-    {
-     "pos": 16,
-     "team": {
-      "name": "Red Star Belgrade"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 2,
-     "lost": 1,
-     "gf": 8,
-     "ga": 7,
-     "gd": 1,
-     "points": 8,
-     "form": "LDWDW"
-    },
-    {
-     "pos": 17,
-     "team": {
-      "name": "Egnatia"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 2,
-     "lost": 1,
-     "gf": 7,
-     "ga": 6,
-     "gd": 1,
-     "points": 8,
-     "form": "DDLWW"
-    },
-    {
-     "pos": 18,
-     "team": {
-      "name": "Gent"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 2,
-     "lost": 1,
-     "gf": 5,
-     "ga": 5,
-     "gd": 0,
-     "points": 8,
-     "form": "WLDDW"
-    },
-    {
-     "pos": 19,
-     "team": {
-      "name": "Braga"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 1,
-     "lost": 2,
-     "gf": 6,
-     "ga": 4,
-     "gd": 2,
-     "points": 7,
-     "form": "LWDWL"
-    },
-    {
-     "pos": 20,
-     "team": {
-      "name": "Mjällby AIF"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 1,
-     "lost": 2,
-     "gf": 5,
-     "ga": 3,
-     "gd": 2,
-     "points": 7,
-     "form": "WDWLL"
-    },
-    {
-     "pos": 21,
-     "team": {
-      "name": "Midtjylland"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 1,
-     "lost": 2,
-     "gf": 8,
-     "ga": 8,
-     "gd": 0,
-     "points": 7,
-     "form": "DLLWW"
-    },
-    {
-     "pos": 22,
-     "team": {
-      "name": "Hajduk Split"
-     },
-     "played": 5,
-     "won": 2,
-     "draw": 0,
-     "lost": 3,
-     "gf": 3,
-     "ga": 8,
-     "gd": -5,
-     "points": 6,
-     "form": "WWLLL"
-    },
-    {
-     "pos": 23,
-     "team": {
-      "name": "Jablonec"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 2,
-     "lost": 2,
-     "gf": 5,
-     "ga": 6,
-     "gd": -1,
-     "points": 5,
-     "form": "LDDWL"
-    },
-    {
-     "pos": 24,
-     "team": {
-      "name": "Kairat"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 2,
-     "lost": 2,
-     "gf": 4,
-     "ga": 10,
-     "gd": -6,
-     "points": 5,
-     "form": "DLDWL"
-    },
-    {
-     "pos": 25,
-     "team": {
-      "name": "Getafe"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 1,
-     "lost": 3,
-     "gf": 7,
-     "ga": 9,
-     "gd": -2,
-     "points": 4,
-     "form": "DLLLW"
-    },
-    {
-     "pos": 26,
-     "team": {
-      "name": "CSKA Sofia"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 1,
-     "lost": 3,
-     "gf": 6,
-     "ga": 8,
-     "gd": -2,
-     "points": 4,
-     "form": "LDLLW"
-    },
-    {
-     "pos": 27,
-     "team": {
-      "name": "Iberia 1999"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 1,
-     "lost": 3,
-     "gf": 3,
-     "ga": 6,
-     "gd": -3,
-     "points": 4,
-     "form": "LDLWL"
-    },
-    {
-     "pos": 28,
-     "team": {
-      "name": "Heart of Midlothian"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 1,
-     "lost": 3,
-     "gf": 5,
-     "ga": 9,
-     "gd": -4,
-     "points": 4,
-     "form": "DLLLW"
-    },
-    {
-     "pos": 29,
-     "team": {
-      "name": "Pafos"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 1,
-     "lost": 3,
-     "gf": 4,
-     "ga": 9,
-     "gd": -5,
-     "points": 4,
-     "form": "LDLLW"
-    },
-    {
-     "pos": 30,
-     "team": {
-      "name": "Borac Banja Luka"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 0,
-     "lost": 4,
-     "gf": 5,
-     "ga": 8,
-     "gd": -3,
-     "points": 3,
-     "form": "LWLLL"
-    },
-    {
-     "pos": 31,
-     "team": {
-      "name": "Thun"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 0,
-     "lost": 4,
-     "gf": 5,
-     "ga": 10,
-     "gd": -5,
-     "points": 3,
-     "form": "LLWLL"
-    },
-    {
-     "pos": 32,
-     "team": {
-      "name": "Inter Club d'Escaldes"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 0,
-     "lost": 4,
-     "gf": 5,
-     "ga": 11,
-     "gd": -6,
-     "points": 3,
-     "form": "LLLWL"
-    },
-    {
-     "pos": 33,
-     "team": {
-      "name": "Riga"
-     },
-     "played": 5,
-     "won": 0,
-     "draw": 3,
-     "lost": 2,
-     "gf": 4,
-     "ga": 11,
-     "gd": -7,
-     "points": 3,
-     "form": "DDDLL"
-    },
-    {
-     "pos": 34,
-     "team": {
-      "name": "Lincoln Red Imps"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 0,
-     "lost": 4,
-     "gf": 4,
-     "ga": 12,
-     "gd": -8,
-     "points": 3,
-     "form": "LLWLL"
-    },
-    {
-     "pos": 35,
-     "team": {
-      "name": "Kauno Žalgiris"
-     },
-     "played": 5,
-     "won": 1,
-     "draw": 0,
-     "lost": 4,
-     "gf": 4,
-     "ga": 14,
-     "gd": -10,
-     "points": 3,
-     "form": "LLLWL"
-    },
-    {
-     "pos": 36,
-     "team": {
-      "name": "KuPS"
-     },
-     "played": 5,
-     "won": 0,
-     "draw": 1,
-     "lost": 4,
-     "gf": 2,
-     "ga": 11,
-     "gd": -9,
-     "points": 1,
-     "form": "LLDLL"
-    }
-   ],
-   "source": "manual"
   }
- }
 }
