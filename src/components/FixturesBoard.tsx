@@ -28,6 +28,7 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   /** Ngày đang "active" (theo vị trí cuộn hoặc do người dùng chọn) và ngày bắt đầu của danh sách. */
   const [active, setActive] = useState(todayKey);
   const [anchor, setAnchor] = useState(todayKey);
+  const [liveOnly, setLiveOnly] = useState(false);
   const lockUntil = useRef(0);
   const pending = useRef<string | null>(null);
   const barRef = useRef<HTMLDivElement>(null);
@@ -60,7 +61,7 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
     for (const list of m.values()) list.sort((a, b) => a.date.localeCompare(b.date));
     return m;
   }, [shown]);
-  const hasLive = shown.some((f) => phaseOf(f.status) === 'live');
+  const liveList = useMemo(() => shown.filter((f) => phaseOf(f.status) === 'live').sort((a, b) => a.date.localeCompare(b.date)), [shown]);
   const nearest = useMemo(() => {
     const keys = [...byDay.keys()].sort();
     return keys.find((k) => k >= todayKey) ?? keys[keys.length - 1] ?? null;
@@ -86,15 +87,16 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   /** Chọn một ngày: cuộn tới nhóm ngày đó, hoặc dựng lại danh sách từ ngày đó nếu nằm ngoài khoảng đang hiển thị. */
   const goTo = (k: string) => {
     setActive(k);
+    if (liveOnly) { setLiveOnly(false); pending.current = k; setAnchor(k); return; } // đang xem "Live": quay lại lịch rồi cuộn tới ngày
     if (k >= anchor && k < addDays(anchor, RANGE)) scrollToDay(k);
     else { pending.current = k; setAnchor(k); }
   };
   useEffect(() => {
     const k = pending.current;
-    if (!k) return;
+    if (!k || liveOnly) return;
     pending.current = null;
     requestAnimationFrame(() => scrollToDay(k));
-  }, [anchor]);
+  }, [anchor, liveOnly]);
 
   /** Scroll-spy: ngày nào đang ở ngay dưới thanh dính thì là ngày active. */
   function spy() {
@@ -113,6 +115,12 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
     window.addEventListener('scroll', on, { passive: true });
     return () => { window.removeEventListener('scroll', on); cancelAnimationFrame(raf); };
   }, [file, anchor]);
+  /** Dải ngày cuộn ngang được (mobile): giữ ngày active ở giữa dải. */
+  useEffect(() => {
+    const ul = barRef.current?.querySelector<HTMLElement>('.fx-strip');
+    const on = ul?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (ul && on) ul.scrollLeft = on.offsetLeft - (ul.clientWidth - on.offsetWidth) / 2;
+  }, [active, liveOnly, file]);
   /** Chiều cao thanh header của site (dính ở desktop, tĩnh ở mobile) để thanh ngày dính ngay dưới nó. */
   useEffect(() => {
     const set = () => {
@@ -153,7 +161,6 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
             </p>
           </div>
           <div class="fx-hside">
-            {hasLive && <span class="fx-livechip"><i aria-hidden="true" />{t('fix.live')}</span>}
             {league && (
               <button type="button" class="fx-fav" aria-pressed={favs.includes(league)} onClick={() => toggleFav(league)}>
                 <span aria-hidden="true">{favs.includes(league) ? '★' : '☆'}</span> {t('fix.fav')}
@@ -162,6 +169,9 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
           </div>
         </header>
         <div class="fx-bar" ref={barRef}>
+            <button type="button" class="fx-livebtn" aria-pressed={liveOnly} data-on={liveList.length ? '1' : undefined} onClick={() => setLiveOnly(!liveOnly)}>
+              <i aria-hidden="true" />{t('fix.liveChip')}{liveList.length > 0 && <b class="num">{liveList.length}</b>}
+            </button>
             <button type="button" class="fx-arrow" aria-label={t('fix.prev')} onClick={() => goTo(addDays(active, -1))}>‹</button>
             <ul class="fx-strip">
               {strip.map((k) => (
@@ -185,6 +195,16 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
           <div class="fx-skel" aria-hidden="true"><i /><i /><i /></div>
         ) : file === null || all.length === 0 ? (
           <p class="fx-empty">{t('next.none')}</p>
+        ) : liveOnly ? (
+          <div class="fx-list" ref={listRef}>
+            <section class="fx-group" aria-label={t('fix.liveTitle')}>
+              <h3 class="fx-gh">{t('fix.liveTitle')}</h3>
+              {liveList.length === 0
+                ? <p class="fx-none">{t('fix.liveEmpty')}</p>
+                : liveList.map((f) => <Row key={f.id} f={f} lang={lang} showLeague={!league} />)}
+            </section>
+            <p class="t-label-sm muted">{t('fix.liveNote')}</p>
+          </div>
         ) : (
           <div class="fx-list" ref={listRef}>
             {nearest && !list.some((k) => byDay.has(k)) && (

@@ -950,3 +950,13 @@ section[aria-labelledby='players-heading'] .c-live { color: var(--muted); letter
   .fx-emblem { width: 56px; height: 56px; }
   .fx-hside { grid-column: 1 / -1; justify-content: flex-start; }
 }
+
+/* Lịch: nút Live (lọc các trận đang diễn ra) */
+.fx-livebtn { flex: none; display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-2); color: var(--muted); font: 700 13px/1 var(--font-body); cursor: pointer; }
+.fx-livebtn i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); }
+.fx-livebtn b { min-width: 18px; padding: 2px 5px; border-radius: 999px; background: var(--live); color: #04140d; font-size: 11px; text-align: center; }
+.fx-livebtn[data-on] { color: var(--text); }
+.fx-livebtn[data-on] i { background: var(--live); box-shadow: 0 0 0 0 color-mix(in srgb, var(--live) 60%, transparent); animation: fx-pulse 1.6s ease-out infinite; }
+.fx-livebtn[aria-pressed="true"] { border-color: var(--live); background: color-mix(in srgb, var(--live) 16%, var(--surface-2)); color: var(--text); }
+@keyframes fx-pulse { 70% { box-shadow: 0 0 0 7px transparent; } }
+@media (prefers-reduced-motion: reduce) { .fx-livebtn[data-on] i { animation: none; } }
