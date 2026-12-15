@@ -919,3 +919,9 @@ section[aria-labelledby='players-heading'] .c-live { color: var(--muted); letter
   .fx-sc { min-width: 40px; font-size: 18px; }
   .fx-arrow { display: none; }
 }
+
+/* Lịch: thanh ngày dính khi cuộn, ngày active theo vị trí cuộn */
+.fx-head { border-bottom: 0; padding-bottom: 0; }
+.fx-bar { position: sticky; top: var(--fx-top, 0px); z-index: 25; padding: 8px var(--s-lg) 10px; border-bottom: 1px solid var(--border); background: var(--surface); }
+.fx-side { top: calc(var(--fx-top, 0px) + 16px); max-height: calc(100vh - var(--fx-top, 0px) - 32px); }
+.fx-group { scroll-margin-top: 140px; }

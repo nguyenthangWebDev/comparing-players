@@ -10,6 +10,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
 /** Khóa ngày theo múi giờ người xem: YYYY-MM-DD. */
 const dayKey = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 const fromKey = (k: string) => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d); };
+const RANGE = 28; // số ngày dựng sẵn trong danh sách
 const dm = (k: string) => `${k.slice(8)}/${k.slice(5, 7)}`;
 const addDays = (k: string, n: number) => { const d = fromKey(k); d.setDate(d.getDate() + n); return dayKey(d); };
 
@@ -23,7 +24,13 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   const [file, setFile] = useState<FixtureFile | null | undefined>(undefined);
   const todayKey = dayKey(new Date());
   const [league, setLeague] = useState('');
-  const [sel, setSel] = useState(todayKey);
+  /** Ngày đang "active" (theo vị trí cuộn hoặc do người dùng chọn) và ngày bắt đầu của danh sách. */
+  const [active, setActive] = useState(todayKey);
+  const [anchor, setAnchor] = useState(todayKey);
+  const lockUntil = useRef(0);
+  const pending = useRef<string | null>(null);
+  const barRef = useRef<HTMLDivElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
   const [cal, setCal] = useState(false);
   const [favs, setFavs] = useState<string[]>([]);
   useEffect(() => { try { setFavs(JSON.parse(localStorage.getItem('fx-fav') ?? '[]')); } catch { /* bỏ qua */ } }, []);
@@ -59,10 +66,62 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   }, [byDay, todayKey]);
 
   const fmt = (k: string, o: Intl.DateTimeFormatOptions) => fromKey(k).toLocaleDateString(tr.tag, o);
-  const strip = Array.from({ length: 7 }, (_, i) => addDays(sel, i - 3));
-  const list = Array.from({ length: 7 }, (_, i) => addDays(sel, i));
+  const strip = Array.from({ length: 7 }, (_, i) => addDays(active, i - 3));
+  const list = Array.from({ length: RANGE }, (_, i) => addDays(anchor, i));
   const dayTitle = (k: string) =>
     `${k === todayKey ? t('fix.today') : fmt(k, { weekday: 'long' })}, ${fmt(k, { day: '2-digit', month: '2-digit', year: 'numeric' })}`;
+
+  /** Mép dưới của thanh ngày đang dính: phần danh sách phải nằm dưới mép này. */
+  const stickyBottom = () => (barRef.current?.getBoundingClientRect().bottom ?? 0) + 8;
+  const scrollToDay = (k: string) => {
+    const el = document.getElementById(`fx-d-${k}`);
+    if (!el) return;
+    lockUntil.current = Date.now() + 900; // đang cuộn có chủ đích: đừng để scroll-spy đổi ngày giữa chừng
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - stickyBottom(), behavior: reduce ? 'auto' : 'smooth' });
+    setTimeout(spy, 950);
+  };
+  /** Chọn một ngày: cuộn tới nhóm ngày đó, hoặc dựng lại danh sách từ ngày đó nếu nằm ngoài khoảng đang hiển thị. */
+  const goTo = (k: string) => {
+    setActive(k);
+    if (k >= anchor && k < addDays(anchor, RANGE)) scrollToDay(k);
+    else { pending.current = k; setAnchor(k); }
+  };
+  useEffect(() => {
+    const k = pending.current;
+    if (!k) return;
+    pending.current = null;
+    requestAnimationFrame(() => scrollToDay(k));
+  }, [anchor]);
+
+  /** Scroll-spy: ngày nào đang ở ngay dưới thanh dính thì là ngày active. */
+  function spy() {
+    if (Date.now() < lockUntil.current) return;
+    const groups = listRef.current?.querySelectorAll<HTMLElement>('.fx-group');
+    if (!groups?.length) return;
+    const line = stickyBottom() + 4;
+    let cur = groups[0];
+    for (const g of groups) { if (g.getBoundingClientRect().top <= line) cur = g; else break; }
+    const k = cur.dataset.day;
+    if (k) setActive((a) => (a === k ? a : k));
+  }
+  useEffect(() => {
+    let raf = 0;
+    const on = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(spy); };
+    window.addEventListener('scroll', on, { passive: true });
+    return () => { window.removeEventListener('scroll', on); cancelAnimationFrame(raf); };
+  }, [file, anchor]);
+  /** Chiều cao thanh header của site (dính ở desktop, tĩnh ở mobile) để thanh ngày dính ngay dưới nó. */
+  useEffect(() => {
+    const set = () => {
+      const h = document.querySelector<HTMLElement>('.site-header');
+      const top = h && getComputedStyle(h).position === 'sticky' ? h.offsetHeight : 0;
+      document.documentElement.style.setProperty('--fx-top', `${top}px`);
+    };
+    set();
+    window.addEventListener('resize', set);
+    return () => window.removeEventListener('resize', set);
+  }, []);
 
   return (
     <div class="fx">
@@ -88,12 +147,13 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
               </button>
             )}
           </div>
-          <div class="fx-bar">
-            <button type="button" class="fx-arrow" aria-label={t('fix.prev')} onClick={() => setSel(addDays(sel, -1))}>‹</button>
+        </header>
+        <div class="fx-bar" ref={barRef}>
+            <button type="button" class="fx-arrow" aria-label={t('fix.prev')} onClick={() => goTo(addDays(active, -1))}>‹</button>
             <ul class="fx-strip">
               {strip.map((k) => (
                 <li key={k}>
-                  <button type="button" class="fx-day" aria-pressed={k === sel} aria-current={k === todayKey ? 'date' : undefined} onClick={() => setSel(k)}>
+                  <button type="button" class="fx-day" aria-pressed={k === active} aria-current={k === todayKey ? 'date' : undefined} onClick={() => goTo(k)}>
                     <span class="fx-dow">{k === todayKey ? t('fix.today') : fmt(k, { weekday: 'short' })}</span>
                     <span class="fx-dm num">{dm(k)}</span>
                     <i class="fx-dot" data-on={byDay.has(k) ? '1' : undefined} aria-hidden="true" />
@@ -101,30 +161,29 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
                 </li>
               ))}
             </ul>
-            <button type="button" class="fx-arrow" aria-label={t('fix.next')} onClick={() => setSel(addDays(sel, 1))}>›</button>
+            <button type="button" class="fx-arrow" aria-label={t('fix.next')} onClick={() => goTo(addDays(active, 1))}>›</button>
             <div class="fx-calwrap">
               <button type="button" class="fx-calbtn" aria-label={t('fix.pickDate')} aria-expanded={cal} aria-haspopup="dialog" onClick={() => setCal(!cal)}>▦</button>
-              {cal && <Calendar sel={sel} todayKey={todayKey} marked={byDay} lang={lang} onPick={(k) => { setSel(k); setCal(false); }} onClose={() => setCal(false)} />}
+              {cal && <Calendar sel={active} todayKey={todayKey} marked={byDay} lang={lang} onPick={(k) => { goTo(k); setCal(false); }} onClose={() => setCal(false)} />}
             </div>
-          </div>
-        </header>
+        </div>
 
         {file === undefined ? (
           <div class="fx-skel" aria-hidden="true"><i /><i /><i /></div>
         ) : file === null || all.length === 0 ? (
           <p class="fx-empty">{t('next.none')}</p>
         ) : (
-          <div class="fx-list">
+          <div class="fx-list" ref={listRef}>
             {nearest && !list.some((k) => byDay.has(k)) && (
               <p class="fx-jump">
                 {t('fix.noneWeek')}{' '}
-                <button type="button" class="fx-link" onClick={() => setSel(nearest)}>{t('fix.jump', { date: dm(nearest) })}</button>
+                <button type="button" class="fx-link" onClick={() => goTo(nearest)}>{t('fix.jump', { date: dm(nearest) })}</button>
               </p>
             )}
             {list.map((k) => {
               const items = byDay.get(k) ?? [];
               return (
-                <section key={k} class="fx-group" aria-label={dayTitle(k)}>
+                <section key={k} id={`fx-d-${k}`} data-day={k} class="fx-group" aria-label={dayTitle(k)}>
                   <h3 class="fx-gh">{dayTitle(k)}</h3>
                   {items.length === 0 ? <p class="fx-none">{t('fix.none')}</p> : items.map((f) => <Row key={f.id} f={f} lang={lang} showLeague={!league} />)}
                 </section>
@@ -144,6 +203,14 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   );
 }
 
+/** Logo đội; tải lỗi (hoặc không có) thì dùng huy hiệu chữ viết tắt thay vì hiện ảnh hỏng. */
+function Crest({ x }: { x: Fixture['home'] }) {
+  const [bad, setBad] = useState(false);
+  return x.logo && !bad
+    ? <img src={x.logo} alt="" width="28" height="28" loading="lazy" referrerpolicy="no-referrer" onError={() => setBad(true)} />
+    : <span class="fx-logo" style={{ '--h': crestHue(x.name) }} aria-hidden="true">{x.name.slice(0, 2).toUpperCase()}</span>;
+}
+
 function Row({ f, lang, showLeague }: { f: Fixture; lang: Lang; showLeague: boolean }) {
   const tr = useTranslations(lang);
   const { t } = tr;
@@ -151,10 +218,7 @@ function Row({ f, lang, showLeague }: { f: Fixture; lang: Lang; showLeague: bool
   const r = roundNumber(f.round);
   const time = new Date(f.date).toLocaleTimeString(tr.tag, { hour: '2-digit', minute: '2-digit', hour12: false });
   const g = f.goals && f.goals.home !== null && f.goals.away !== null ? f.goals : null;
-  const team = (x: Fixture['home']) => (
-    x.logo ? <img src={x.logo} alt="" width="28" height="28" loading="lazy" referrerpolicy="no-referrer" />
-      : <span class="fx-logo" style={{ '--h': crestHue(x.name) }} aria-hidden="true">{x.name.slice(0, 2).toUpperCase()}</span>
-  );
+  const team = (x: Fixture['home']) => <Crest x={x} />;
   return (
     <article class={`fx-row fx-${ph}`}>
       <div class="fx-st">
