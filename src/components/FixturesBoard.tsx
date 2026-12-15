@@ -2,6 +2,10 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { crestHue, sourceInfo, phaseOf, rebaseDemo, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
 import { useTranslations, type Lang } from '../i18n';
 import StandingsTable from './StandingsTable';
+import leagueLogos from '../data/league-logos.json';
+
+type WikiLogo = { src: string; file: string; license: string; author: string; page: string };
+const wikiLogo = (l: string): WikiLogo | undefined => (l && l !== '$comment' ? (leagueLogos as unknown as Record<string, WikiLogo>)[l] : undefined);
 import { baseLeague, tablesOf, type StandingsFile } from '../lib/standings';
 import { flagUrl, leagueMeta, seasonLabel } from '../lib/league-meta';
 import { RELATIVE_LINKS } from '../lib/paths';
@@ -165,7 +169,7 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
 
       <section class="fx-main" aria-labelledby="fx-h">
         <header class="fx-head" style={{ '--h': crestHue(league || 'all') }}>
-          <Emblem league={league} src={league ? file?.competitions?.[league]?.emblem : undefined} />
+          <Emblem league={league} src={league ? file?.competitions?.[league]?.emblem ?? wikiLogo(league)?.src : undefined} plate={!!league && !file?.competitions?.[league]?.emblem && !!wikiLogo(league)} />
           <div class="fx-hmeta">
             <h2 id="fx-h" class="t-hl-lg">{league || t('fix.all')}</h2>
             <p class="fx-sub">
@@ -276,16 +280,24 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
         )}
           </>
         )}
+        {(() => {
+          const w = league && !file?.competitions?.[league]?.emblem ? wikiLogo(league) : undefined;
+          return w ? (
+            <p class="t-label-sm muted fx-foot">
+              {t('fix.logoCredit')}: <a href={w.page} rel="noopener">{w.file}</a> · {w.author} · {w.license} · Wikimedia Commons
+            </p>
+          ) : null;
+        })()}
       </section>
     </div>
   );
 }
 
 /** Biểu tượng giải lớn ở đầu trang; không có ảnh thì dùng huy hiệu chữ viết tắt cùng tông màu. */
-function Emblem({ league, src }: { league: string; src?: string }) {
+function Emblem({ league, src, plate }: { league: string; src?: string; plate?: boolean }) {
   const [bad, setBad] = useState(false);
   useEffect(() => setBad(false), [src]);
-  if (src && !bad) return <span class="fx-emblem"><img src={src} alt="" width="64" height="64" referrerpolicy="no-referrer" onError={() => setBad(true)} /></span>;
+  if (src && !bad) return <span class={plate ? 'fx-emblem fx-emblem-plate' : 'fx-emblem'}><img src={src} alt="" width="64" height="64" referrerpolicy="no-referrer" onError={() => setBad(true)} /></span>;
   const txt = league ? league.replace(/^(UEFA|Major League)\s+/, '').split(' ').map((w) => w[0]).join('').slice(0, 3).toUpperCase() : '★';
   return <span class="fx-emblem fx-emblem-fb" aria-hidden="true">{txt}</span>;
 }

@@ -998,3 +998,6 @@ section[aria-labelledby='players-heading'] .c-live { color: var(--muted); letter
 
 .fx-group + .fx-group { margin-top: var(--sp-6, 1.5rem); }
 .fx-group-h { margin: 0 0 var(--sp-2, .5rem); }
+/* Logo Wikimedia (thường chữ tối trên nền trong suốt) → đặt trên nền sáng để đọc được ở giao diện tối */
+.fx-emblem-plate { background: #fff; border-radius: 16px; padding: 8px; box-sizing: border-box; }
+.fx-emblem-plate img { filter: none; }

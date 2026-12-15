@@ -236,6 +236,7 @@ export const es: Dict = {
   'fix.world': 'Mundo',
   'data.manual': 'Introducido a mano',
   'data.manualSome': 'parte introducida a mano',
+  'fix.logoCredit': 'Logo de la competición',
   'next.title': "Próximo partido",
   'next.none': "Sin partido programado",
   'next.retired': "Retirado — sin partidos",

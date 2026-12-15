@@ -236,6 +236,7 @@ export const en: Dict = {
   'fix.world': 'World',
   'data.manual': 'Entered manually',
   'data.manualSome': 'partly entered manually',
+  'fix.logoCredit': 'League logo',
   'next.title': "Next match",
   'next.none': "No fixture scheduled",
   'next.retired': "Retired — no fixtures",
