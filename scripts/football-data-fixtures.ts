@@ -24,6 +24,7 @@ const to = day(cfg.days);
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 const api: Fixture[] = [];
+const competitions: Record<string, { emblem?: string }> = {};
 let ok = 0;
 for (const [i, c] of cfg.competitions.entries()) {
   if (i > 0) await sleep(7000); // gói Free: 10 request/phút
@@ -36,7 +37,8 @@ for (const [i, c] of cfg.competitions.entries()) {
     process.exit(0);
   }
   if (!res.ok) throw new Error(`${c.name}: HTTP ${res.status}`);
-  const body = (await res.json()) as { matches?: FdMatch[] };
+  const body = (await res.json()) as { matches?: FdMatch[]; competition?: { emblem?: string } };
+  if (body.competition?.emblem) competitions[c.name] = { emblem: body.competition.emblem };
   const rows = (body.matches ?? []).map((m) => mapMatch(m, c.name)).filter((f): f is Fixture => f !== null);
   api.push(...rows);
   ok++;
@@ -45,6 +47,6 @@ for (const [i, c] of cfg.competitions.entries()) {
 if (ok === 0) { console.log('Không giải nào lấy được: giữ nguyên lịch cũ.'); process.exit(0); }
 
 const fixtures = mergeFixtures(api, manual);
-const file: FixtureFile = { updatedAt: new Date().toISOString(), source: 'football-data', fixtures };
+const file: FixtureFile = { updatedAt: new Date().toISOString(), source: 'football-data', fixtures, competitions };
 writeFileSync('src/data/fixtures.json', JSON.stringify(file, null, 1) + '\n');
 console.log(`Đã ghi ${fixtures.length} trận (${api.length} từ API, ${manual.length} nhập tay).`);

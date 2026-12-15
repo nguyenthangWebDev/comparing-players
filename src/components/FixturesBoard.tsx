@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { crestHue, sourceInfo, phaseOf, rebaseDemo, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
 import { useTranslations, type Lang } from '../i18n';
+import { flagUrl, leagueMeta, seasonLabel } from '../lib/league-meta';
 import { RELATIVE_LINKS } from '../lib/paths';
 
 const fixturesUrl = () =>
@@ -66,6 +67,7 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   }, [byDay, todayKey]);
 
   const fmt = (k: string, o: Intl.DateTimeFormatOptions) => fromKey(k).toLocaleDateString(tr.tag, o);
+  const meta = league ? leagueMeta(league) : null;
   const strip = Array.from({ length: 7 }, (_, i) => addDays(active, i - 3));
   const list = Array.from({ length: RANGE }, (_, i) => addDays(anchor, i));
   const dayTitle = (k: string) =>
@@ -137,9 +139,20 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
       </nav>
 
       <section class="fx-main" aria-labelledby="fx-h">
-        <header class="fx-head">
-          <div class="fx-title-row">
+        <header class="fx-head" style={{ '--h': crestHue(league || 'all') }}>
+          <Emblem league={league} src={league ? file?.competitions?.[league]?.emblem : undefined} />
+          <div class="fx-hmeta">
             <h2 id="fx-h" class="t-hl-lg">{league || t('fix.all')}</h2>
+            <p class="fx-sub">
+              {league ? (
+                <>
+                  {meta && <><Flag cc={meta.cc} /><span>{meta.cc === 'EU' ? t('fix.europe') : tr.country(meta.cc)}</span></>}
+                  <span class="fx-season">{seasonLabel(league, active)}</span>
+                </>
+              ) : <span>{t('fix.count', { n: leagues.length })}</span>}
+            </p>
+          </div>
+          <div class="fx-hside">
             {hasLive && <span class="fx-livechip"><i aria-hidden="true" />{t('fix.live')}</span>}
             {league && (
               <button type="button" class="fx-fav" aria-pressed={favs.includes(league)} onClick={() => toggleFav(league)}>
@@ -201,6 +214,22 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
       </section>
     </div>
   );
+}
+
+/** Biểu tượng giải lớn ở đầu trang; không có ảnh thì dùng huy hiệu chữ viết tắt cùng tông màu. */
+function Emblem({ league, src }: { league: string; src?: string }) {
+  const [bad, setBad] = useState(false);
+  useEffect(() => setBad(false), [src]);
+  if (src && !bad) return <span class="fx-emblem"><img src={src} alt="" width="64" height="64" referrerpolicy="no-referrer" onError={() => setBad(true)} /></span>;
+  const txt = league ? league.replace(/^(UEFA|Major League)\s+/, '').split(' ').map((w) => w[0]).join('').slice(0, 3).toUpperCase() : '★';
+  return <span class="fx-emblem fx-emblem-fb" aria-hidden="true">{txt}</span>;
+}
+
+function Flag({ cc }: { cc: string }) {
+  const [bad, setBad] = useState(false);
+  const url = flagUrl(cc);
+  if (!url || bad) return null;
+  return <img class="fx-flag" src={url} alt="" width="20" height="20" loading="lazy" referrerpolicy="no-referrer" onError={() => setBad(true)} />;
 }
 
 /** Logo đội; tải lỗi (hoặc không có) thì dùng huy hiệu chữ viết tắt thay vì hiện ảnh hỏng. */

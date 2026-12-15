@@ -22,6 +22,8 @@ export interface FixtureFile {
   /** 'demo' = dữ liệu minh họa (chưa có khóa API hoặc gói không cho xem mùa hiện tại) */
   source: 'demo' | 'api-football' | 'football-data';
   fixtures: Fixture[];
+  /** Tuỳ chọn: biểu tượng giải theo tên giải (football-data.org cung cấp `emblem`). */
+  competitions?: Record<string, { emblem?: string }>;
 }
 
 const NOISE = new Set(['fc', 'cf', 'sc', 'ac', 'afc', 'club', 'cd']);
