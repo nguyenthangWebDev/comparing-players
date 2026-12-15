@@ -1,0 +1,44 @@
+name: Playercompare 12 competitions
+on:
+  schedule:
+    - cron: '0 17 * * *' # 00:00 Vietnam
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: playercompare-midnight
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install 'lxml>=5.3,<7'
+      - name: Read schedules, scores and standings
+        run: |
+          mkdir -p .cache
+          if test -f src/data/fixtures-manual.json; then cp src/data/fixtures-manual.json .cache/previous-manual.json; fi
+          python scripts/football.py
+      - name: Validate and merge
+        run: |
+          node scripts/check-football.mjs
+          if test -f src/data/fixtures.json && test -f src/data/standings.json; then
+            node scripts/check-football.mjs --merge
+          fi
+      - name: Commit changed data
+        run: |
+          set -euo pipefail
+          git add -- src/data/fixtures-manual.json src/data/standings-manual.json
+          git add -u -- src/data/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "data: midnight football update"
+          git push
