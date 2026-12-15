@@ -20,6 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+          cache: npm
       - run: python -m pip install 'lxml>=5.3,<7'
       - name: Read schedules, scores and standings
         run: |
@@ -32,6 +33,11 @@ jobs:
           if test -f src/data/fixtures.json && test -f src/data/standings.json; then
             node scripts/check-football.mjs --merge
           fi
+      # Không đẩy dữ liệu lên nếu build (kiểm tra schema toàn site) thất bại
+      - name: Cài gói và dựng thử site
+        run: |
+          npm ci
+          npm run build
       - name: Commit changed data
         run: |
           set -euo pipefail
@@ -42,3 +48,4 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "data: midnight football update"
           git push
+        # Hosting nối với repo (Cloudflare Pages / Vercel / Netlify) tự deploy khi có commit mới trên nhánh mặc định.
