@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { crestHue, sourceInfo, phaseOf, rebaseDemo, roundNumber, type Fixture, type FixtureFile } from '../lib/fixtures';
 import { useTranslations, type Lang } from '../i18n';
 import StandingsTable from './StandingsTable';
-import type { StandingsFile } from '../lib/standings';
+import { baseLeague, tablesOf, type StandingsFile } from '../lib/standings';
 import { flagUrl, leagueMeta, seasonLabel } from '../lib/league-meta';
 import { RELATIVE_LINKS } from '../lib/paths';
 
@@ -54,7 +54,8 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
     const url = RELATIVE_LINKS ? new URL('data/standings.json', document.baseURI).toString() : '/data/standings.json';
     fetch(url).then((r) => (r.ok ? (r.json() as Promise<StandingsFile>) : null)).catch(() => null).then(setStandings);
   }, []);
-  const table = league ? standings?.tables[league] ?? null : null;
+  const groups = useMemo(() => (league ? tablesOf(standings?.tables, league) : []), [league, standings]);
+  const table = groups[0]?.table ?? null;
   useEffect(() => {
     // Đổi giải: mở tab Lịch đấu; giải chỉ có bảng xếp hạng (chưa có trận nào) thì mở thẳng tab bảng
     if (table && file && !file.fixtures.some((f) => f.league === league)) setView('table');
@@ -64,7 +65,7 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
   const all = file?.fixtures ?? [];
   const leagues = useMemo(() => {
     // Giải có lịch hoặc có bảng xếp hạng (giải chỉ có bảng vẫn được chọn)
-    const ls = [...new Set([...all.map((f) => f.league), ...Object.keys(standings?.tables ?? {})])].sort((a, b) => a.localeCompare(b));
+    const ls = [...new Set([...all.map((f) => f.league), ...Object.keys(standings?.tables ?? {}).map(baseLeague)])].sort((a, b) => a.localeCompare(b));
     return [...ls.filter((l) => favs.includes(l)), ...ls.filter((l) => !favs.includes(l))]; // yêu thích lên đầu
   }, [all, favs, standings]);
   const shown = useMemo(() => all.filter((f) => !league || f.league === league), [all, league]);
@@ -196,7 +197,12 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
 
         {view === 'table' && table ? (
           <>
-            <StandingsTable league={league} table={table} lang={lang} />
+            {groups.map((g) => (
+              <section key={g.key} class="fx-group">
+                {g.label && <h3 class="t-title-sm fx-group-h">{g.label}</h3>}
+                <StandingsTable league={league} table={g.table} lang={lang} />
+              </section>
+            ))}
             <p class="t-label-sm muted fx-foot">
               {t('tbl.source')}: {(table.source ?? standings!.source) === 'manual' ? t('data.manual') : <a href={sourceInfo(standings!.source).url} rel="noopener">{sourceInfo(standings!.source).name}</a>}
               {(table.source ?? standings!.source) === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(standings!.updatedAt) })}`}

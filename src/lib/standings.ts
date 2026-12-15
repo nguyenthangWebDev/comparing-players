@@ -75,3 +75,13 @@ export function zoneOf(league: string, pos: number, total: number): Zone | null 
   return null;
 }
 export const hasZones = (league: string): boolean => league in ZONES;
+
+/** Khóa bảng dạng "Giải - Nhóm A" thuộc giải gốc "Giải". */
+export const baseLeague = (key: string): string => key.split(' - ')[0].trim();
+
+/** Các bảng của một giải: bảng chung (khóa = tên giải) hoặc nhiều bảng theo nhóm/khu vực, giữ thứ tự khóa. */
+export function tablesOf(tables: StandingsFile['tables'] | undefined, league: string): { key: string; label: string; table: StandingTable }[] {
+  return Object.entries(tables ?? {})
+    .filter(([k]) => baseLeague(k) === league)
+    .map(([key, table]) => ({ key, label: key === league ? '' : key.slice(league.length + 3), table }));
+}

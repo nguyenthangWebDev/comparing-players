@@ -28,3 +28,14 @@ describe('standings', () => {
     expect(hasZones('Serie A')).toBe(true);
   });
 });
+
+import { baseLeague as _bl, tablesOf as _to } from './standings';
+describe('nhóm bảng', () => {
+  const t = (n: number) => ({ rows: Array.from({ length: n }, () => ({}) as never) });
+  it('gom theo giải gốc', () => {
+    const tables = { 'Shopee Cup - Group A': t(1), 'Shopee Cup - Group B': t(2), MLS: t(3) } as never;
+    expect(_bl('Shopee Cup - Group A')).toBe('Shopee Cup');
+    expect(_to(tables, 'Shopee Cup').map((g) => g.label)).toEqual(['Group A', 'Group B']);
+    expect(_to(tables, 'MLS')[0].label).toBe('');
+  });
+});

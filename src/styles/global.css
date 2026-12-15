@@ -995,3 +995,6 @@ section[aria-labelledby='players-heading'] .c-live { color: var(--muted); letter
   .st-table th, .st-table td { padding: 10px 6px; }
   .st-pos { width: 36px; }
 }
+
+.fx-group + .fx-group { margin-top: var(--sp-6, 1.5rem); }
+.fx-group-h { margin: 0 0 var(--sp-2, .5rem); }

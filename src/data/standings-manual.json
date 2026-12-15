@@ -746,25 +746,10 @@
           "ga": 8,
           "gd": 13,
           "points": 24,
-          "form": ""
+          "form": "WWDDW"
         },
         {
           "pos": 2,
-          "team": {
-            "name": "Công An Hà Nội"
-          },
-          "played": 10,
-          "won": 6,
-          "draw": 3,
-          "lost": 1,
-          "gf": 15,
-          "ga": 6,
-          "gd": 9,
-          "points": 21,
-          "form": ""
-        },
-        {
-          "pos": 3,
           "team": {
             "name": "Hà Nội FC"
           },
@@ -776,7 +761,22 @@
           "ga": 14,
           "gd": 4,
           "points": 21,
-          "form": ""
+          "form": "LWWWW"
+        },
+        {
+          "pos": 3,
+          "team": {
+            "name": "Công An Hà Nội"
+          },
+          "played": 10,
+          "won": 6,
+          "draw": 3,
+          "lost": 1,
+          "gf": 15,
+          "ga": 6,
+          "gd": 9,
+          "points": 21,
+          "form": "DWDWW"
         },
         {
           "pos": 4,
@@ -791,7 +791,7 @@
           "ga": 14,
           "gd": 4,
           "points": 19,
-          "form": ""
+          "form": "WWLLW"
         },
         {
           "pos": 5,
@@ -806,7 +806,7 @@
           "ga": 9,
           "gd": 5,
           "points": 18,
-          "form": ""
+          "form": "DDWDL"
         },
         {
           "pos": 6,
@@ -821,7 +821,7 @@
           "ga": 19,
           "gd": 2,
           "points": 16,
-          "form": ""
+          "form": "DLWLW"
         },
         {
           "pos": 7,
@@ -836,7 +836,7 @@
           "ga": 15,
           "gd": -3,
           "points": 16,
-          "form": ""
+          "form": "DWWDL"
         },
         {
           "pos": 8,
@@ -851,7 +851,7 @@
           "ga": 16,
           "gd": -1,
           "points": 15,
-          "form": ""
+          "form": "LWLLD"
         },
         {
           "pos": 9,
@@ -866,25 +866,10 @@
           "ga": 13,
           "gd": 2,
           "points": 14,
-          "form": ""
+          "form": "LLLDW"
         },
         {
           "pos": 10,
-          "team": {
-            "name": "Bắc Ninh"
-          },
-          "played": 10,
-          "won": 3,
-          "draw": 3,
-          "lost": 4,
-          "gf": 9,
-          "ga": 10,
-          "gd": -1,
-          "points": 12,
-          "form": ""
-        },
-        {
-          "pos": 11,
           "team": {
             "name": "SHB Đà Nẵng"
           },
@@ -896,7 +881,22 @@
           "ga": 15,
           "gd": -5,
           "points": 12,
-          "form": ""
+          "form": "LLDDD"
+        },
+        {
+          "pos": 11,
+          "team": {
+            "name": "Bắc Ninh"
+          },
+          "played": 10,
+          "won": 3,
+          "draw": 3,
+          "lost": 4,
+          "gf": 9,
+          "ga": 10,
+          "gd": -1,
+          "points": 12,
+          "form": "WLDWL"
         },
         {
           "pos": 12,
@@ -911,7 +911,7 @@
           "ga": 24,
           "gd": -9,
           "points": 9,
-          "form": ""
+          "form": "WLWLL"
         },
         {
           "pos": 13,
@@ -926,7 +926,7 @@
           "ga": 18,
           "gd": -8,
           "points": 7,
-          "form": ""
+          "form": "DDLDL"
         },
         {
           "pos": 14,
@@ -941,7 +941,7 @@
           "ga": 18,
           "gd": -12,
           "points": 7,
-          "form": ""
+          "form": "WLLWL"
         }
       ]
     },

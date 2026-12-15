@@ -60,7 +60,8 @@ export function validateStandings(json: unknown): Report {
   if (!isObj(tables)) { err('tables', 'phải là object (khóa = tên giải)'); return r; }
   for (const [league, tb] of Object.entries(tables)) {
     const lp = `tables[${JSON.stringify(league)}]`;
-    if (!LEAGUES.has(league)) err(lp, 'tên giải không thuộc danh sách chuẩn');
+    const [base, ...rest] = league.split(' - ');
+    if (!LEAGUES.has(base) || (rest.length && (rest.length > 1 || !rest[0].trim() || rest[0] !== rest[0].trim()))) err(lp, 'tên giải không thuộc danh sách chuẩn (dạng nhóm: "Giải - Nhóm A")');
     const rows = isObj(tb) ? tb.rows : null;
     if (!Array.isArray(rows) || !rows.length) { err(`${lp}.rows`, 'phải là mảng không rỗng'); continue; }
     const names = new Set<string>();
