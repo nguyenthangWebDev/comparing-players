@@ -19,7 +19,7 @@ export interface StandingRow {
 export interface StandingTable { season?: string; rows: StandingRow[] }
 export interface StandingsFile {
   updatedAt: string;
-  source: 'demo' | 'football-data';
+  source: 'demo' | 'football-data' | 'manual';
   tables: Record<string, StandingTable>;
 }
 

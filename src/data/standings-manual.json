@@ -1,0 +1,4 @@
+{
+  "$comment": "Bảng xếp hạng nhập tay / từ crawler. Định dạng và quy tắc: docs/DATA-REQUEST.md. Kiểm tra: npm run data:check-manual",
+  "tables": {}
+}

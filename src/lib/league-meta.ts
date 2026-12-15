@@ -26,13 +26,33 @@ const META: Record<string, LeagueMeta> = {
   'Saudi Pro League': { cc: 'SA' },
   'UEFA Champions League': { cc: 'EU' },
   'UEFA Europa League': { cc: 'EU' },
+  'UEFA Conference League': { cc: 'EU' },
+  'FA Cup': { cc: 'GB-ENG' },
+  'V.League 1': { cc: 'VN', calendarYear: false },
+  'V.League 2': { cc: 'VN' },
+  'Vietnamese National Cup': { cc: 'VN' },
+  'Shopee Cup': { cc: 'VN' },
+  'AFC Champions League Elite': { cc: 'AS' },
+  'AFC Champions League Two': { cc: 'AS' },
+  'FIFA U17 World Cup': { cc: 'WORLD', calendarYear: true },
 };
+
+/** Tên giải chuẩn dùng trong dữ liệu nhập tay / crawler (đúng chính tả, phân biệt hoa thường). */
+export const CANONICAL_LEAGUES = [
+  'Premier League', 'Championship', 'FA Cup', 'La Liga', 'Serie A', 'Bundesliga', 'Ligue 1', 'Eredivisie', 'Primeira Liga',
+  'Campeonato Brasileiro Série A', 'MLS', 'Saudi Pro League', 'V.League 1', 'V.League 2', 'Vietnamese National Cup', 'Shopee Cup',
+  'UEFA Champions League', 'UEFA Europa League', 'UEFA Conference League', 'AFC Champions League Elite', 'AFC Champions League Two',
+  'FIFA U17 World Cup',
+] as const;
+
+/** Mã không phải quốc gia: giải liên châu lục, không có cờ. */
+export const CONTINENTAL = new Set(['EU', 'AS', 'WORLD']);
 
 export const leagueMeta = (name: string): LeagueMeta | null => META[name] ?? null;
 
 /** Ảnh cờ tròn nhỏ (flagcdn.com, cờ là tài sản công cộng); mã dạng "GB-ENG" → "gb-eng". EU không có cờ. */
 export const flagUrl = (cc: string): string | null =>
-  cc === 'EU' ? null : `https://flagcdn.com/w40/${cc.toLowerCase()}.png`;
+  cc === 'EU' || cc === 'AS' || cc === 'WORLD' ? null : `https://flagcdn.com/w40/${cc.toLowerCase()}.png`;
 
 /** "2026/2027" cho mùa châu Âu (bắt đầu từ tháng 7), "2026" cho giải theo năm. `day` là YYYY-MM-DD. */
 export function seasonLabel(name: string, day: string): string {

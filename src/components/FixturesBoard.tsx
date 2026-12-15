@@ -165,7 +165,7 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
             <p class="fx-sub">
               {league ? (
                 <>
-                  {meta && <><Flag cc={meta.cc} /><span>{meta.cc === 'EU' ? t('fix.europe') : tr.country(meta.cc)}</span></>}
+                  {meta && <><Flag cc={meta.cc} /><span>{meta.cc === 'EU' ? t('fix.europe') : meta.cc === 'AS' ? t('fix.asia') : meta.cc === 'WORLD' ? t('fix.world') : tr.country(meta.cc)}</span></>}
                   <span class="fx-season">{seasonLabel(league, active)}</span>
                 </>
               ) : <span>{t('fix.count', { n: leagues.length })}</span>}
@@ -193,7 +193,7 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
           <>
             <StandingsTable league={league} table={table} lang={lang} />
             <p class="t-label-sm muted fx-foot">
-              {t('tbl.source')}: <a href={sourceInfo(standings!.source).url} rel="noopener">{sourceInfo(standings!.source).name}</a>
+              {t('tbl.source')}: {standings!.source === 'manual' ? t('data.manual') : <a href={sourceInfo(standings!.source).url} rel="noopener">{sourceInfo(standings!.source).name}</a>}
               {standings!.source === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(standings!.updatedAt) })}`}
             </p>
           </>
@@ -258,7 +258,7 @@ export default function FixturesBoard({ lang }: { lang: Lang }) {
 
         {file && (
           <p class="t-label-sm muted fx-foot">
-            {t('next.source')}: <a href={sourceInfo(file.source).url} rel="noopener">{sourceInfo(file.source).name}</a>
+            {t('next.source')}: {file.source === 'manual' ? t('data.manual') : <a href={sourceInfo(file.source).url} rel="noopener">{sourceInfo(file.source).name}</a>}
             {file.source === 'demo' ? ` · ${t('data.demo.short')}` : ` · ${t('next.updated', { date: tr.date(file.updatedAt) })}`}
           </p>
         )}
