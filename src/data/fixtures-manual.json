@@ -1,156 +1,36 @@
 {
   "fixtures": [
     {
-      "date": "2026-12-13T10:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Thanh Hóa"
-      },
-      "away": {
-        "name": "Công An TP.HCM"
-      },
-      "round": "Regular Season - 11",
-      "goals": {
-        "home": 0,
-        "away": 4
-      }
-    },
-    {
-      "date": "2026-12-13T10:00:00Z",
-      "league": "V.League 2",
-      "status": "FT",
-      "home": {
-        "name": "TP.HCM FC"
-      },
-      "away": {
-        "name": "Long An"
-      },
-      "round": "Regular Season - 12",
-      "goals": {
-        "home": 2,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-13T11:00:00Z",
-      "league": "V.League 2",
-      "status": "FT",
-      "home": {
-        "name": "Thái Nguyên"
-      },
-      "away": {
-        "name": "Khatoco Khánh Hòa"
-      },
-      "round": "Regular Season - 12",
-      "goals": {
-        "home": 5,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-13T11:00:00Z",
-      "league": "V.League 2",
-      "status": "FT",
-      "home": {
-        "name": "Becamex TP.HCM"
-      },
-      "away": {
-        "name": "Hưng Yên"
-      },
-      "round": "Regular Season - 12",
-      "goals": {
-        "home": 2,
-        "away": 2
-      }
-    },
-    {
-      "date": "2026-12-13T11:00:00Z",
-      "league": "V.League 2",
-      "status": "FT",
-      "home": {
-        "name": "Công An Nhân Dân"
-      },
-      "away": {
-        "name": "Quy Nhơn United"
-      },
-      "round": "Regular Season - 12",
-      "goals": {
-        "home": 2,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-13T12:15:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Công An Hà Nội"
-      },
-      "away": {
-        "name": "Hoàng Anh Gia Lai"
-      },
-      "round": "Regular Season - 11",
-      "goals": {
-        "home": 3,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-13T12:30:00Z",
-      "league": "FIFA U17 World Cup",
-      "status": "FT",
-      "home": {
-        "name": "Senegal"
-      },
-      "away": {
-        "name": "France"
-      },
-      "round": "Bronze final",
-      "goals": {
-        "home": 1,
-        "away": 0
-      }
-    },
-    {
-      "date": "2026-12-13T16:00:00Z",
-      "league": "FIFA U17 World Cup",
-      "status": "FT",
-      "home": {
-        "name": "Spain"
-      },
-      "away": {
-        "name": "Italy"
-      },
-      "round": "Final",
-      "goals": {
-        "home": 1,
-        "away": 3
-      }
-    },
-    {
       "date": "2026-12-15T14:50:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Hazem"
       },
       "away": {
         "name": "Al Qadsiah"
       },
-      "round": "Regular Season - 16"
+      "round": "Regular Season - 16",
+      "goals": {
+        "home": 1,
+        "away": 6
+      }
     },
     {
       "date": "2026-12-15T17:00:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Ahli"
       },
       "away": {
         "name": "Al Ettifaq"
       },
-      "round": "Regular Season - 16"
+      "round": "Regular Season - 16",
+      "goals": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-16T11:00:00Z",
@@ -573,7 +453,7 @@
       "round": "Regular Season - 13"
     },
     {
-      "date": "2026-12-18T09:00:00Z",
+      "date": "2026-12-18T10:00:00Z",
       "league": "V.League 2",
       "status": "NS",
       "home": {

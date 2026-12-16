@@ -476,6 +476,21 @@
         {
           "pos": 2,
           "team": {
+            "name": "Al Qadsiah"
+          },
+          "played": 16,
+          "won": 12,
+          "draw": 1,
+          "lost": 3,
+          "gf": 42,
+          "ga": 15,
+          "gd": 27,
+          "points": 37,
+          "form": "WWLWW"
+        },
+        {
+          "pos": 3,
+          "team": {
             "name": "Al Nassr"
           },
           "played": 15,
@@ -489,34 +504,19 @@
           "form": "WLWWW"
         },
         {
-          "pos": 3,
-          "team": {
-            "name": "Al Qadsiah"
-          },
-          "played": 15,
-          "won": 11,
-          "draw": 1,
-          "lost": 3,
-          "gf": 36,
-          "ga": 14,
-          "gd": 22,
-          "points": 34,
-          "form": "LWWLW"
-        },
-        {
           "pos": 4,
           "team": {
             "name": "Al Ahli"
           },
-          "played": 15,
-          "won": 10,
+          "played": 16,
+          "won": 11,
           "draw": 1,
           "lost": 4,
-          "gf": 37,
-          "ga": 23,
-          "gd": 14,
-          "points": 31,
-          "form": "LWWWD"
+          "gf": 40,
+          "ga": 24,
+          "gd": 16,
+          "points": 34,
+          "form": "WWWDW"
         },
         {
           "pos": 5,
@@ -553,15 +553,15 @@
           "team": {
             "name": "Al Ettifaq"
           },
-          "played": 15,
+          "played": 16,
           "won": 6,
           "draw": 4,
-          "lost": 5,
-          "gf": 21,
-          "ga": 22,
-          "gd": -1,
+          "lost": 6,
+          "gf": 22,
+          "ga": 25,
+          "gd": -3,
           "points": 22,
-          "form": "WDLLW"
+          "form": "DLLWL"
         },
         {
           "pos": 8,
@@ -658,15 +658,15 @@
           "team": {
             "name": "Al Hazem"
           },
-          "played": 15,
+          "played": 16,
           "won": 3,
           "draw": 4,
-          "lost": 8,
-          "gf": 21,
-          "ga": 25,
-          "gd": -4,
+          "lost": 9,
+          "gf": 22,
+          "ga": 31,
+          "gd": -9,
           "points": 13,
-          "form": "DLLWL"
+          "form": "LLWLL"
         },
         {
           "pos": 15,
