@@ -35,98 +35,130 @@
     {
       "date": "2026-12-16T11:00:00Z",
       "league": "Shopee Cup",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Công An TP.HCM"
       },
       "away": {
         "name": "Kuching City"
       },
-      "round": "Group A - Matchday 4"
+      "round": "Group A - Matchday 4",
+      "goals": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-16T11:00:00Z",
       "league": "Shopee Cup",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Manila Digger"
       },
       "away": {
         "name": "Buriram United"
       },
-      "round": "Group A - Matchday 4"
+      "round": "Group A - Matchday 4",
+      "goals": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-16T11:00:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Thép Xanh Nam Định"
       },
       "away": {
         "name": "Bắc Ninh"
       },
-      "round": "Regular Season - 12"
+      "round": "Regular Season - 12",
+      "goals": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-16T11:00:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Sông Lam Nghệ An"
       },
       "away": {
         "name": "SHB Đà Nẵng"
       },
-      "round": "Regular Season - 12"
+      "round": "Regular Season - 12",
+      "goals": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-16T12:00:00Z",
       "league": "Shopee Cup",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Borneo"
       },
       "away": {
         "name": "Ratchaburi"
       },
-      "round": "Group A - Matchday 4"
+      "round": "Group A - Matchday 4",
+      "goals": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-12-16T14:30:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Fateh"
       },
       "away": {
         "name": "Al Kholood"
       },
-      "round": "Regular Season - 16"
+      "round": "Regular Season - 16",
+      "goals": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-12-16T14:45:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Shabab"
       },
       "away": {
         "name": "Neom"
       },
-      "round": "Regular Season - 16"
+      "round": "Regular Season - 16",
+      "goals": {
+        "home": 4,
+        "away": 2
+      }
     },
     {
       "date": "2026-12-16T16:00:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Fayha"
       },
       "away": {
         "name": "Al Nassr"
       },
-      "round": "Regular Season - 16"
+      "round": "Regular Season - 16",
+      "goals": {
+        "home": 2,
+        "away": 4
+      }
     },
     {
       "date": "2026-12-17T10:00:00Z",
@@ -715,6 +747,30 @@
         "name": "Al Wasl"
       },
       "round": "Miền Tây"
+    },
+    {
+      "date": "2026-12-31T13:10:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Ettifaq"
+      },
+      "away": {
+        "name": "Al Fayha"
+      },
+      "round": "Regular Season - 17"
+    },
+    {
+      "date": "2026-12-31T15:10:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Kholood"
+      },
+      "away": {
+        "name": "Al Hazem"
+      },
+      "round": "Regular Season - 17"
     }
   ]
 }
