@@ -11,7 +11,7 @@
     "wikipedia": "Ferran_Torres"
   },
   "honours": {
-    "trophies": 12,
+    "trophies": 13,
     "league": 4,
     "continental": 0,
     "worldCup": 1,
@@ -24,7 +24,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Ferran_Torres",
-    "updatedAt": "2026-12-12"
+    "updatedAt": "2026-12-16"
   },
   "seasons": [
     {
@@ -395,6 +395,15 @@
       "competition": "Continental",
       "apps": 6,
       "goals": 3
+    },
+    {
+      "season": "2026-2027",
+      "team": "Paris Saint-Germain",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 1
     },
     {
       "season": "2020",
