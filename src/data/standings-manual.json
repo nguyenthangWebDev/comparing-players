@@ -461,6 +461,21 @@
         {
           "pos": 1,
           "team": {
+            "name": "Al Hilal"
+          },
+          "played": 15,
+          "won": 13,
+          "draw": 1,
+          "lost": 1,
+          "gf": 41,
+          "ga": 12,
+          "gd": 29,
+          "points": 40,
+          "form": "WWWDW"
+        },
+        {
+          "pos": 2,
+          "team": {
             "name": "Al Nassr"
           },
           "played": 16,
@@ -472,21 +487,6 @@
           "gd": 20,
           "points": 40,
           "form": "LWWWW"
-        },
-        {
-          "pos": 2,
-          "team": {
-            "name": "Al Hilal"
-          },
-          "played": 14,
-          "won": 12,
-          "draw": 1,
-          "lost": 1,
-          "gf": 40,
-          "ga": 12,
-          "gd": 28,
-          "points": 37,
-          "form": "WWWWD"
         },
         {
           "pos": 3,
@@ -523,15 +523,15 @@
           "team": {
             "name": "Al Ittihad"
           },
-          "played": 14,
-          "won": 8,
+          "played": 15,
+          "won": 9,
           "draw": 5,
           "lost": 1,
-          "gf": 25,
+          "gf": 27,
           "ga": 14,
-          "gd": 11,
-          "points": 29,
-          "form": "WDWDD"
+          "gd": 13,
+          "points": 32,
+          "form": "DWDDW"
         },
         {
           "pos": 6,
@@ -673,15 +673,15 @@
           "team": {
             "name": "Al Riyadh"
           },
-          "played": 14,
+          "played": 15,
           "won": 3,
           "draw": 4,
-          "lost": 7,
+          "lost": 8,
           "gf": 13,
-          "ga": 32,
-          "gd": -19,
+          "ga": 34,
+          "gd": -21,
           "points": 13,
-          "form": "WLLLD"
+          "form": "LLLDL"
         },
         {
           "pos": 16,
@@ -718,15 +718,15 @@
           "team": {
             "name": "Abha"
           },
-          "played": 15,
+          "played": 16,
           "won": 0,
           "draw": 5,
-          "lost": 10,
+          "lost": 11,
           "gf": 9,
-          "ga": 23,
-          "gd": -14,
+          "ga": 24,
+          "gd": -15,
           "points": 5,
-          "form": "DLLDD"
+          "form": "LLDDL"
         }
       ]
     },
@@ -753,18 +753,48 @@
           "team": {
             "name": "Hà Nội FC"
           },
-          "played": 11,
-          "won": 7,
+          "played": 12,
+          "won": 8,
           "draw": 0,
           "lost": 4,
-          "gf": 18,
-          "ga": 14,
-          "gd": 4,
-          "points": 21,
-          "form": "LWWWW"
+          "gf": 22,
+          "ga": 16,
+          "gd": 6,
+          "points": 24,
+          "form": "WWWWW"
         },
         {
           "pos": 3,
+          "team": {
+            "name": "Công An Hà Nội"
+          },
+          "played": 11,
+          "won": 7,
+          "draw": 3,
+          "lost": 1,
+          "gf": 18,
+          "ga": 7,
+          "gd": 11,
+          "points": 24,
+          "form": "WDWWW"
+        },
+        {
+          "pos": 4,
+          "team": {
+            "name": "Ninh Bình"
+          },
+          "played": 12,
+          "won": 7,
+          "draw": 1,
+          "lost": 4,
+          "gf": 19,
+          "ga": 14,
+          "gd": 5,
+          "points": 22,
+          "form": "WLLWW"
+        },
+        {
+          "pos": 5,
           "team": {
             "name": "Sông Lam Nghệ An"
           },
@@ -779,79 +809,49 @@
           "form": "DWDLW"
         },
         {
-          "pos": 4,
-          "team": {
-            "name": "Công An Hà Nội"
-          },
-          "played": 10,
-          "won": 6,
-          "draw": 3,
-          "lost": 1,
-          "gf": 15,
-          "ga": 6,
-          "gd": 9,
-          "points": 21,
-          "form": "DWDWW"
-        },
-        {
-          "pos": 5,
-          "team": {
-            "name": "Ninh Bình"
-          },
-          "played": 11,
-          "won": 6,
-          "draw": 1,
-          "lost": 4,
-          "gf": 18,
-          "ga": 14,
-          "gd": 4,
-          "points": 19,
-          "form": "WWLLW"
-        },
-        {
           "pos": 6,
           "team": {
             "name": "Hải Phòng"
           },
-          "played": 11,
+          "played": 12,
           "won": 5,
           "draw": 1,
-          "lost": 5,
-          "gf": 21,
-          "ga": 19,
-          "gd": 2,
+          "lost": 6,
+          "gf": 22,
+          "ga": 22,
+          "gd": 0,
           "points": 16,
-          "form": "DLWLW"
+          "form": "LWLWL"
         },
         {
           "pos": 7,
           "team": {
             "name": "Thanh Hóa"
           },
-          "played": 11,
+          "played": 12,
           "won": 4,
           "draw": 4,
-          "lost": 3,
-          "gf": 12,
-          "ga": 15,
-          "gd": -3,
+          "lost": 4,
+          "gf": 14,
+          "ga": 19,
+          "gd": -5,
           "points": 16,
-          "form": "DWWDL"
+          "form": "WWDLL"
         },
         {
           "pos": 8,
           "team": {
             "name": "Hồng Lĩnh Hà Tĩnh"
           },
-          "played": 11,
+          "played": 12,
           "won": 4,
           "draw": 3,
-          "lost": 4,
+          "lost": 5,
           "gf": 15,
-          "ga": 16,
-          "gd": -1,
+          "ga": 17,
+          "gd": -2,
           "points": 15,
-          "form": "LWLLD"
+          "form": "WLLDL"
         },
         {
           "pos": 9,

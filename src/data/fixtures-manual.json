@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "date": "2026-12-15T14:50:00Z",
-      "league": "Saudi Pro League",
-      "status": "FT",
-      "home": {
-        "name": "Al Hazem"
-      },
-      "away": {
-        "name": "Al Qadsiah"
-      },
-      "round": "Regular Season - 16",
-      "goals": {
-        "home": 1,
-        "away": 6
-      }
-    },
-    {
       "date": "2026-12-15T17:00:00Z",
       "league": "Saudi Pro League",
       "status": "FT",
@@ -163,314 +147,418 @@
     {
       "date": "2026-12-17T10:00:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Thanh Hóa"
       },
       "away": {
         "name": "Hà Nội FC"
       },
-      "round": "Regular Season - 12"
+      "round": "Regular Season - 12",
+      "goals": {
+        "home": 2,
+        "away": 4
+      }
     },
     {
       "date": "2026-12-17T11:00:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Hồng Lĩnh Hà Tĩnh"
       },
       "away": {
         "name": "Ninh Bình"
       },
-      "round": "Regular Season - 12"
+      "round": "Regular Season - 12",
+      "goals": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-17T11:30:00Z",
       "league": "Shopee Cup",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Shan United"
       },
       "away": {
         "name": "Port"
       },
-      "round": "Group B - Matchday 4"
+      "round": "Group B - Matchday 4",
+      "goals": {
+        "home": 1,
+        "away": 3
+      }
     },
     {
       "date": "2026-12-17T12:00:00Z",
       "league": "Shopee Cup",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "PKR Svay Rieng"
       },
       "away": {
         "name": "Lion City Sailors"
       },
-      "round": "Group B - Matchday 4"
+      "round": "Group B - Matchday 4",
+      "goals": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "date": "2026-12-17T12:00:00Z",
       "league": "Shopee Cup",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Persib"
       },
       "away": {
         "name": "Johor Darul Ta'zim"
       },
-      "round": "Group B - Matchday 4"
+      "round": "Group B - Matchday 4",
+      "goals": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T12:15:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Công An Hà Nội"
       },
       "away": {
         "name": "Hải Phòng"
       },
-      "round": "Regular Season - 12"
+      "round": "Regular Season - 12",
+      "goals": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-17T14:45:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Riyadh"
       },
       "away": {
         "name": "Al Ittihad"
       },
-      "round": "Regular Season - 16"
+      "round": "Regular Season - 16",
+      "goals": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "date": "2026-12-17T16:00:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Hilal"
       },
       "away": {
         "name": "Abha"
       },
-      "round": "Regular Season - 16"
+      "round": "Regular Season - 16",
+      "goals": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Ajax"
       },
       "away": {
         "name": "Getafe"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Monaco"
       },
       "away": {
         "name": "Lincoln Red Imps"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 5,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Atalanta"
       },
       "away": {
         "name": "Mjällby AIF"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 3,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Lugano"
       },
       "away": {
         "name": "Sint-Truiden"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Midtjylland"
       },
       "away": {
         "name": "Hajduk Split"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Nordsjælland"
       },
       "away": {
         "name": "KuPS"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Twente"
       },
       "away": {
         "name": "Kairat"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Borac Banja Luka"
       },
       "away": {
         "name": "Riga"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Red Star Belgrade"
       },
       "away": {
         "name": "Trabzonspor"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Jablonec"
       },
       "away": {
         "name": "Iberia 1999"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Kauno Žalgiris"
       },
       "away": {
         "name": "SC Freiburg"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Inter Club d'Escaldes"
       },
       "away": {
         "name": "AGF"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Gent"
       },
       "away": {
         "name": "Brann"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Pafos"
       },
       "away": {
         "name": "Heart of Midlothian"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Panathinaikos"
       },
       "away": {
         "name": "Brighton & Hove Albion"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "CSKA Sofia"
       },
       "away": {
         "name": "Thun"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Braga"
       },
       "away": {
         "name": "Egnatia"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "NS",
+      "status": "HT",
       "home": {
         "name": "Universitatea Craiova"
       },
       "away": {
         "name": "Copenhagen"
       },
-      "round": "Matchday 6"
+      "round": "Matchday 6",
+      "goals": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-18T08:30:00Z",
@@ -769,6 +857,54 @@
       },
       "away": {
         "name": "Al Hazem"
+      },
+      "round": "Regular Season - 17"
+    },
+    {
+      "date": "2026-12-31T17:00:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Ittihad"
+      },
+      "away": {
+        "name": "Al Taawoun"
+      },
+      "round": "Regular Season - 17"
+    },
+    {
+      "date": "2027-01-01T12:50:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Abha"
+      },
+      "away": {
+        "name": "Al Fateh"
+      },
+      "round": "Regular Season - 17"
+    },
+    {
+      "date": "2027-01-01T14:00:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Neom"
+      },
+      "away": {
+        "name": "Al Ahli"
+      },
+      "round": "Regular Season - 17"
+    },
+    {
+      "date": "2027-01-01T16:30:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Nassr"
+      },
+      "away": {
+        "name": "Al Hilal"
       },
       "round": "Regular Season - 17"
     }
