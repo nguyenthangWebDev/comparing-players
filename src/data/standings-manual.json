@@ -598,30 +598,30 @@
           "team": {
             "name": "Diriyah"
           },
-          "played": 15,
-          "won": 4,
+          "played": 16,
+          "won": 5,
           "draw": 5,
           "lost": 6,
-          "gf": 13,
-          "ga": 19,
-          "gd": -6,
-          "points": 17,
-          "form": "LLDLD"
+          "gf": 18,
+          "ga": 20,
+          "gd": -2,
+          "points": 20,
+          "form": "LDLDW"
         },
         {
           "pos": 11,
           "team": {
             "name": "Al Khaleej"
           },
-          "played": 15,
+          "played": 16,
           "won": 3,
           "draw": 7,
-          "lost": 5,
-          "gf": 18,
-          "ga": 26,
-          "gd": -8,
+          "lost": 6,
+          "gf": 19,
+          "ga": 31,
+          "gd": -12,
           "points": 16,
-          "form": "LWLDL"
+          "form": "WLDLL"
         },
         {
           "pos": 12,
@@ -643,15 +643,15 @@
           "team": {
             "name": "Al Faisaly"
           },
-          "played": 15,
+          "played": 16,
           "won": 3,
           "draw": 5,
-          "lost": 7,
+          "lost": 8,
           "gf": 19,
-          "ga": 29,
-          "gd": -10,
+          "ga": 31,
+          "gd": -12,
           "points": 14,
-          "form": "WLDLW"
+          "form": "LDLWL"
         },
         {
           "pos": 14,
@@ -688,15 +688,15 @@
           "team": {
             "name": "Al Taawoun"
           },
-          "played": 15,
-          "won": 1,
+          "played": 16,
+          "won": 2,
           "draw": 6,
           "lost": 8,
-          "gf": 9,
+          "gf": 11,
           "ga": 24,
-          "gd": -15,
-          "points": 9,
-          "form": "LDLWD"
+          "gd": -13,
+          "points": 12,
+          "form": "DLWDW"
         },
         {
           "pos": 17,
@@ -903,30 +903,30 @@
           "team": {
             "name": "Hoàng Anh Gia Lai"
           },
-          "played": 11,
+          "played": 12,
           "won": 3,
-          "draw": 0,
+          "draw": 1,
           "lost": 8,
-          "gf": 15,
-          "ga": 24,
+          "gf": 16,
+          "ga": 25,
           "gd": -9,
-          "points": 9,
-          "form": "WLWLL"
+          "points": 10,
+          "form": "LWLLD"
         },
         {
           "pos": 13,
           "team": {
             "name": "Thể Công–Viettel"
           },
-          "played": 11,
+          "played": 12,
           "won": 1,
-          "draw": 4,
+          "draw": 5,
           "lost": 6,
-          "gf": 10,
-          "ga": 18,
+          "gf": 11,
+          "ga": 19,
           "gd": -8,
-          "points": 7,
-          "form": "DDLDL"
+          "points": 8,
+          "form": "DLDLD"
         },
         {
           "pos": 14,
@@ -1713,540 +1713,540 @@
           "team": {
             "name": "Monaco"
           },
-          "played": 5,
-          "won": 4,
+          "played": 6,
+          "won": 5,
           "draw": 1,
           "lost": 0,
-          "gf": 12,
+          "gf": 18,
           "ga": 5,
-          "gd": 7,
-          "points": 13,
-          "form": "WWWWD"
+          "gd": 13,
+          "points": 16,
+          "form": "WWWDW"
         },
         {
           "pos": 2,
           "team": {
-            "name": "Sint-Truiden"
+            "name": "SC Freiburg"
           },
-          "played": 5,
-          "won": 4,
-          "draw": 1,
-          "lost": 0,
-          "gf": 8,
-          "ga": 1,
-          "gd": 7,
-          "points": 13,
-          "form": "WWDWW"
+          "played": 6,
+          "won": 5,
+          "draw": 0,
+          "lost": 1,
+          "gf": 11,
+          "ga": 7,
+          "gd": 4,
+          "points": 15,
+          "form": "LWWWW"
         },
         {
           "pos": 3,
           "team": {
-            "name": "Trabzonspor"
+            "name": "Atalanta"
           },
-          "played": 5,
+          "played": 6,
           "won": 4,
-          "draw": 0,
+          "draw": 1,
           "lost": 1,
-          "gf": 10,
-          "ga": 4,
-          "gd": 6,
-          "points": 12,
-          "form": "WWLWW"
+          "gf": 17,
+          "ga": 7,
+          "gd": 10,
+          "points": 13,
+          "form": "LDWWW"
         },
         {
           "pos": 4,
           "team": {
-            "name": "SC Freiburg"
+            "name": "Lugano"
           },
-          "played": 5,
+          "played": 6,
           "won": 4,
-          "draw": 0,
+          "draw": 1,
           "lost": 1,
-          "gf": 8,
+          "gf": 14,
           "ga": 7,
-          "gd": 1,
-          "points": 12,
-          "form": "WLWWW"
+          "gd": 7,
+          "points": 13,
+          "form": "WWLDW"
         },
         {
           "pos": 5,
           "team": {
-            "name": "Brighton & Hove Albion"
+            "name": "Sint-Truiden"
           },
-          "played": 5,
-          "won": 3,
-          "draw": 2,
-          "lost": 0,
-          "gf": 11,
-          "ga": 2,
-          "gd": 9,
-          "points": 11,
-          "form": "WDWWD"
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 8,
+          "ga": 3,
+          "gd": 5,
+          "points": 13,
+          "form": "WDWWL"
         },
         {
           "pos": 6,
           "team": {
-            "name": "Atalanta"
+            "name": "Brighton & Hove Albion"
           },
-          "played": 5,
+          "played": 6,
           "won": 3,
-          "draw": 1,
-          "lost": 1,
-          "gf": 13,
-          "ga": 7,
-          "gd": 6,
-          "points": 10,
-          "form": "WLDWW"
+          "draw": 3,
+          "lost": 0,
+          "gf": 12,
+          "ga": 3,
+          "gd": 9,
+          "points": 12,
+          "form": "DWWDD"
         },
         {
           "pos": 7,
           "team": {
-            "name": "Lugano"
+            "name": "Trabzonspor"
           },
-          "played": 5,
-          "won": 3,
-          "draw": 1,
-          "lost": 1,
-          "gf": 12,
-          "ga": 7,
+          "played": 6,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "gf": 11,
+          "ga": 6,
           "gd": 5,
-          "points": 10,
-          "form": "WWWLD"
+          "points": 12,
+          "form": "WLWWL"
         },
         {
           "pos": 8,
           "team": {
-            "name": "Universitatea Craiova"
+            "name": "Twente"
           },
-          "played": 5,
-          "won": 3,
-          "draw": 1,
-          "lost": 1,
-          "gf": 9,
-          "ga": 6,
-          "gd": 3,
-          "points": 10,
-          "form": "DWWLW"
+          "played": 6,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "gf": 10,
+          "ga": 5,
+          "gd": 5,
+          "points": 12,
+          "form": "WWLLW"
         },
         {
           "pos": 9,
           "team": {
-            "name": "Brann"
+            "name": "Nordsjælland"
           },
-          "played": 5,
+          "played": 6,
           "won": 3,
-          "draw": 1,
+          "draw": 2,
           "lost": 1,
-          "gf": 9,
-          "ga": 7,
-          "gd": 2,
-          "points": 10,
-          "form": "WWDLW"
+          "gf": 15,
+          "ga": 8,
+          "gd": 7,
+          "points": 11,
+          "form": "DLWWW"
         },
         {
           "pos": 10,
           "team": {
-            "name": "Ajax"
+            "name": "Copenhagen"
           },
-          "played": 5,
+          "played": 6,
           "won": 3,
-          "draw": 0,
-          "lost": 2,
-          "gf": 13,
-          "ga": 5,
-          "gd": 8,
-          "points": 9,
-          "form": "LWWWL"
+          "draw": 2,
+          "lost": 1,
+          "gf": 11,
+          "ga": 6,
+          "gd": 5,
+          "points": 11,
+          "form": "DWLDW"
         },
         {
           "pos": 11,
           "team": {
-            "name": "Panathinaikos"
+            "name": "Red Star Belgrade"
           },
-          "played": 5,
+          "played": 6,
           "won": 3,
-          "draw": 0,
-          "lost": 2,
-          "gf": 12,
+          "draw": 2,
+          "lost": 1,
+          "gf": 10,
           "ga": 8,
-          "gd": 4,
-          "points": 9,
-          "form": "WWWLL"
+          "gd": 2,
+          "points": 11,
+          "form": "DWDWW"
         },
         {
           "pos": 12,
           "team": {
-            "name": "Twente"
+            "name": "Gent"
           },
-          "played": 5,
+          "played": 6,
           "won": 3,
-          "draw": 0,
-          "lost": 2,
-          "gf": 9,
+          "draw": 2,
+          "lost": 1,
+          "gf": 7,
           "ga": 5,
-          "gd": 4,
-          "points": 9,
-          "form": "WWWLL"
+          "gd": 2,
+          "points": 11,
+          "form": "LDDWW"
         },
         {
           "pos": 13,
           "team": {
-            "name": "Nordsjælland"
+            "name": "Panathinaikos"
           },
-          "played": 5,
-          "won": 2,
-          "draw": 2,
-          "lost": 1,
-          "gf": 10,
-          "ga": 7,
-          "gd": 3,
-          "points": 8,
-          "form": "DDLWW"
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 13,
+          "ga": 9,
+          "gd": 4,
+          "points": 10,
+          "form": "WWLLD"
         },
         {
           "pos": 14,
           "team": {
-            "name": "AGF"
+            "name": "Braga"
           },
-          "played": 5,
-          "won": 2,
-          "draw": 2,
-          "lost": 1,
-          "gf": 6,
-          "ga": 3,
-          "gd": 3,
-          "points": 8,
-          "form": "LDDWW"
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 10,
+          "ga": 6,
+          "gd": 4,
+          "points": 10,
+          "form": "WDWLW"
         },
         {
           "pos": 15,
           "team": {
-            "name": "Copenhagen"
+            "name": "Universitatea Craiova"
           },
-          "played": 5,
-          "won": 2,
-          "draw": 2,
-          "lost": 1,
-          "gf": 8,
-          "ga": 6,
-          "gd": 2,
-          "points": 8,
-          "form": "WDWLD"
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 9,
+          "ga": 9,
+          "gd": 0,
+          "points": 10,
+          "form": "WWLWL"
         },
         {
           "pos": 16,
           "team": {
-            "name": "Red Star Belgrade"
+            "name": "Brann"
           },
-          "played": 5,
-          "won": 2,
-          "draw": 2,
-          "lost": 1,
-          "gf": 8,
-          "ga": 7,
-          "gd": 1,
-          "points": 8,
-          "form": "LDWDW"
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 9,
+          "ga": 9,
+          "gd": 0,
+          "points": 10,
+          "form": "WDLWL"
         },
         {
           "pos": 17,
           "team": {
-            "name": "Egnatia"
+            "name": "Ajax"
           },
-          "played": 5,
-          "won": 2,
-          "draw": 2,
-          "lost": 1,
-          "gf": 7,
-          "ga": 6,
-          "gd": 1,
-          "points": 8,
-          "form": "DDLWW"
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 14,
+          "ga": 7,
+          "gd": 7,
+          "points": 9,
+          "form": "WWWLL"
         },
         {
           "pos": 18,
           "team": {
-            "name": "Gent"
+            "name": "AGF"
           },
-          "played": 5,
+          "played": 6,
           "won": 2,
-          "draw": 2,
+          "draw": 3,
           "lost": 1,
-          "gf": 5,
-          "ga": 5,
-          "gd": 0,
-          "points": 8,
-          "form": "WLDDW"
+          "gf": 6,
+          "ga": 3,
+          "gd": 3,
+          "points": 9,
+          "form": "DDWWD"
         },
         {
           "pos": 19,
           "team": {
-            "name": "Braga"
-          },
-          "played": 5,
-          "won": 2,
-          "draw": 1,
-          "lost": 2,
-          "gf": 6,
-          "ga": 4,
-          "gd": 2,
-          "points": 7,
-          "form": "LWDWL"
-        },
-        {
-          "pos": 20,
-          "team": {
-            "name": "Mjällby AIF"
-          },
-          "played": 5,
-          "won": 2,
-          "draw": 1,
-          "lost": 2,
-          "gf": 5,
-          "ga": 3,
-          "gd": 2,
-          "points": 7,
-          "form": "WDWLL"
-        },
-        {
-          "pos": 21,
-          "team": {
             "name": "Midtjylland"
           },
-          "played": 5,
+          "played": 6,
           "won": 2,
-          "draw": 1,
+          "draw": 2,
           "lost": 2,
           "gf": 8,
           "ga": 8,
           "gd": 0,
-          "points": 7,
-          "form": "DLLWW"
+          "points": 8,
+          "form": "LLWWD"
+        },
+        {
+          "pos": 20,
+          "team": {
+            "name": "Jablonec"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 6,
+          "ga": 6,
+          "gd": 0,
+          "points": 8,
+          "form": "DDWLW"
+        },
+        {
+          "pos": 21,
+          "team": {
+            "name": "Egnatia"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 9,
+          "ga": 10,
+          "gd": -1,
+          "points": 8,
+          "form": "DLWWL"
         },
         {
           "pos": 22,
           "team": {
-            "name": "Hajduk Split"
+            "name": "CSKA Sofia"
           },
-          "played": 5,
+          "played": 6,
           "won": 2,
-          "draw": 0,
+          "draw": 1,
           "lost": 3,
-          "gf": 3,
-          "ga": 8,
-          "gd": -5,
-          "points": 6,
-          "form": "WWLLL"
+          "gf": 10,
+          "ga": 9,
+          "gd": 1,
+          "points": 7,
+          "form": "DLLWW"
         },
         {
           "pos": 23,
           "team": {
-            "name": "Jablonec"
+            "name": "Getafe"
           },
-          "played": 5,
-          "won": 1,
-          "draw": 2,
-          "lost": 2,
-          "gf": 5,
-          "ga": 6,
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 9,
+          "ga": 10,
           "gd": -1,
-          "points": 5,
-          "form": "LDDWL"
+          "points": 7,
+          "form": "LLLWW"
         },
         {
           "pos": 24,
           "team": {
-            "name": "Kairat"
+            "name": "Heart of Midlothian"
           },
-          "played": 5,
-          "won": 1,
-          "draw": 2,
-          "lost": 2,
-          "gf": 4,
-          "ga": 10,
-          "gd": -6,
-          "points": 5,
-          "form": "DLDWL"
-        },
-        {
-          "pos": 25,
-          "team": {
-            "name": "Getafe"
-          },
-          "played": 5,
-          "won": 1,
+          "played": 6,
+          "won": 2,
           "draw": 1,
           "lost": 3,
           "gf": 7,
           "ga": 9,
           "gd": -2,
-          "points": 4,
-          "form": "DLLLW"
+          "points": 7,
+          "form": "LLLWW"
+        },
+        {
+          "pos": 25,
+          "team": {
+            "name": "Mjällby AIF"
+          },
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 5,
+          "ga": 7,
+          "gd": -2,
+          "points": 7,
+          "form": "DWLLL"
         },
         {
           "pos": 26,
           "team": {
-            "name": "CSKA Sofia"
+            "name": "Hajduk Split"
           },
-          "played": 5,
-          "won": 1,
+          "played": 6,
+          "won": 2,
           "draw": 1,
           "lost": 3,
-          "gf": 6,
+          "gf": 3,
           "ga": 8,
-          "gd": -2,
-          "points": 4,
-          "form": "LDLLW"
+          "gd": -5,
+          "points": 7,
+          "form": "WLLLD"
         },
         {
           "pos": 27,
           "team": {
-            "name": "Iberia 1999"
+            "name": "Riga"
           },
-          "played": 5,
+          "played": 6,
           "won": 1,
-          "draw": 1,
-          "lost": 3,
-          "gf": 3,
-          "ga": 6,
-          "gd": -3,
-          "points": 4,
-          "form": "LDLWL"
+          "draw": 3,
+          "lost": 2,
+          "gf": 10,
+          "ga": 11,
+          "gd": -1,
+          "points": 6,
+          "form": "DDLLW"
         },
         {
           "pos": 28,
           "team": {
-            "name": "Heart of Midlothian"
+            "name": "Kairat"
           },
-          "played": 5,
+          "played": 6,
           "won": 1,
-          "draw": 1,
+          "draw": 2,
           "lost": 3,
-          "gf": 5,
-          "ga": 9,
-          "gd": -4,
-          "points": 4,
-          "form": "DLLLW"
+          "gf": 4,
+          "ga": 11,
+          "gd": -7,
+          "points": 5,
+          "form": "LDWLL"
         },
         {
           "pos": 29,
           "team": {
-            "name": "Pafos"
+            "name": "Iberia 1999"
           },
-          "played": 5,
+          "played": 6,
           "won": 1,
           "draw": 1,
-          "lost": 3,
-          "gf": 4,
-          "ga": 9,
-          "gd": -5,
+          "lost": 4,
+          "gf": 3,
+          "ga": 7,
+          "gd": -4,
           "points": 4,
-          "form": "LDLLW"
+          "form": "DLWLL"
         },
         {
           "pos": 30,
           "team": {
-            "name": "Borac Banja Luka"
-          },
-          "played": 5,
-          "won": 1,
-          "draw": 0,
-          "lost": 4,
-          "gf": 5,
-          "ga": 8,
-          "gd": -3,
-          "points": 3,
-          "form": "LWLLL"
-        },
-        {
-          "pos": 31,
-          "team": {
-            "name": "Thun"
-          },
-          "played": 5,
-          "won": 1,
-          "draw": 0,
-          "lost": 4,
-          "gf": 5,
-          "ga": 10,
-          "gd": -5,
-          "points": 3,
-          "form": "LLWLL"
-        },
-        {
-          "pos": 32,
-          "team": {
             "name": "Inter Club d'Escaldes"
           },
-          "played": 5,
+          "played": 6,
           "won": 1,
-          "draw": 0,
+          "draw": 1,
           "lost": 4,
           "gf": 5,
           "ga": 11,
           "gd": -6,
+          "points": 4,
+          "form": "LLWLD"
+        },
+        {
+          "pos": 31,
+          "team": {
+            "name": "Pafos"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "gf": 4,
+          "ga": 11,
+          "gd": -7,
+          "points": 4,
+          "form": "DLLWL"
+        },
+        {
+          "pos": 32,
+          "team": {
+            "name": "Thun"
+          },
+          "played": 6,
+          "won": 1,
+          "draw": 0,
+          "lost": 5,
+          "gf": 6,
+          "ga": 14,
+          "gd": -8,
           "points": 3,
-          "form": "LLLWL"
+          "form": "LWLLL"
         },
         {
           "pos": 33,
           "team": {
-            "name": "Riga"
+            "name": "Borac Banja Luka"
           },
-          "played": 5,
-          "won": 0,
-          "draw": 3,
-          "lost": 2,
-          "gf": 4,
-          "ga": 11,
-          "gd": -7,
+          "played": 6,
+          "won": 1,
+          "draw": 0,
+          "lost": 5,
+          "gf": 5,
+          "ga": 14,
+          "gd": -9,
           "points": 3,
-          "form": "DDDLL"
+          "form": "WLLLL"
         },
         {
           "pos": 34,
           "team": {
-            "name": "Lincoln Red Imps"
+            "name": "Kauno Žalgiris"
           },
-          "played": 5,
+          "played": 6,
           "won": 1,
           "draw": 0,
-          "lost": 4,
+          "lost": 5,
           "gf": 4,
-          "ga": 12,
-          "gd": -8,
+          "ga": 17,
+          "gd": -13,
           "points": 3,
           "form": "LLWLL"
         },
         {
           "pos": 35,
           "team": {
-            "name": "Kauno Žalgiris"
+            "name": "Lincoln Red Imps"
           },
-          "played": 5,
+          "played": 6,
           "won": 1,
           "draw": 0,
-          "lost": 4,
+          "lost": 5,
           "gf": 4,
-          "ga": 14,
-          "gd": -10,
+          "ga": 18,
+          "gd": -14,
           "points": 3,
-          "form": "LLLWL"
+          "form": "LWLLL"
         },
         {
           "pos": 36,
           "team": {
             "name": "KuPS"
           },
-          "played": 5,
+          "played": 6,
           "won": 0,
           "draw": 1,
-          "lost": 4,
-          "gf": 2,
-          "ga": 11,
-          "gd": -9,
+          "lost": 5,
+          "gf": 3,
+          "ga": 16,
+          "gd": -13,
           "points": 1,
-          "form": "LLDLL"
+          "form": "LDLLL"
         }
       ]
     },

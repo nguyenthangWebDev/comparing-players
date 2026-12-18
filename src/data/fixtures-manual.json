@@ -1,150 +1,6 @@
 {
   "fixtures": [
     {
-      "date": "2026-12-15T17:00:00Z",
-      "league": "Saudi Pro League",
-      "status": "FT",
-      "home": {
-        "name": "Al Ahli"
-      },
-      "away": {
-        "name": "Al Ettifaq"
-      },
-      "round": "Regular Season - 16",
-      "goals": {
-        "home": 3,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-16T11:00:00Z",
-      "league": "Shopee Cup",
-      "status": "FT",
-      "home": {
-        "name": "Công An TP.HCM"
-      },
-      "away": {
-        "name": "Kuching City"
-      },
-      "round": "Group A - Matchday 4",
-      "goals": {
-        "home": 1,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-16T11:00:00Z",
-      "league": "Shopee Cup",
-      "status": "FT",
-      "home": {
-        "name": "Manila Digger"
-      },
-      "away": {
-        "name": "Buriram United"
-      },
-      "round": "Group A - Matchday 4",
-      "goals": {
-        "home": 0,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-16T11:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Thép Xanh Nam Định"
-      },
-      "away": {
-        "name": "Bắc Ninh"
-      },
-      "round": "Regular Season - 12",
-      "goals": {
-        "home": 1,
-        "away": 0
-      }
-    },
-    {
-      "date": "2026-12-16T11:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Sông Lam Nghệ An"
-      },
-      "away": {
-        "name": "SHB Đà Nẵng"
-      },
-      "round": "Regular Season - 12",
-      "goals": {
-        "home": 3,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-16T12:00:00Z",
-      "league": "Shopee Cup",
-      "status": "FT",
-      "home": {
-        "name": "Borneo"
-      },
-      "away": {
-        "name": "Ratchaburi"
-      },
-      "round": "Group A - Matchday 4",
-      "goals": {
-        "home": 1,
-        "away": 2
-      }
-    },
-    {
-      "date": "2026-12-16T14:30:00Z",
-      "league": "Saudi Pro League",
-      "status": "FT",
-      "home": {
-        "name": "Al Fateh"
-      },
-      "away": {
-        "name": "Al Kholood"
-      },
-      "round": "Regular Season - 16",
-      "goals": {
-        "home": 1,
-        "away": 2
-      }
-    },
-    {
-      "date": "2026-12-16T14:45:00Z",
-      "league": "Saudi Pro League",
-      "status": "FT",
-      "home": {
-        "name": "Al Shabab"
-      },
-      "away": {
-        "name": "Neom"
-      },
-      "round": "Regular Season - 16",
-      "goals": {
-        "home": 4,
-        "away": 2
-      }
-    },
-    {
-      "date": "2026-12-16T16:00:00Z",
-      "league": "Saudi Pro League",
-      "status": "FT",
-      "home": {
-        "name": "Al Fayha"
-      },
-      "away": {
-        "name": "Al Nassr"
-      },
-      "round": "Regular Season - 16",
-      "goals": {
-        "home": 2,
-        "away": 4
-      }
-    },
-    {
       "date": "2026-12-17T10:00:00Z",
       "league": "V.League 1",
       "status": "FT",
@@ -275,7 +131,7 @@
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Ajax"
       },
@@ -285,13 +141,13 @@
       "round": "Matchday 6",
       "goals": {
         "home": 1,
-        "away": 0
+        "away": 2
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Monaco"
       },
@@ -300,14 +156,14 @@
       },
       "round": "Matchday 6",
       "goals": {
-        "home": 5,
+        "home": 6,
         "away": 0
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Atalanta"
       },
@@ -316,14 +172,14 @@
       },
       "round": "Matchday 6",
       "goals": {
-        "home": 3,
+        "home": 4,
         "away": 0
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Lugano"
       },
@@ -339,7 +195,7 @@
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Midtjylland"
       },
@@ -355,7 +211,7 @@
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Nordsjælland"
       },
@@ -364,14 +220,14 @@
       },
       "round": "Matchday 6",
       "goals": {
-        "home": 2,
-        "away": 0
+        "home": 5,
+        "away": 1
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Twente"
       },
@@ -387,7 +243,7 @@
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Borac Banja Luka"
       },
@@ -397,13 +253,13 @@
       "round": "Matchday 6",
       "goals": {
         "home": 0,
-        "away": 1
+        "away": 6
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Red Star Belgrade"
       },
@@ -412,14 +268,14 @@
       },
       "round": "Matchday 6",
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 1
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Jablonec"
       },
@@ -428,14 +284,14 @@
       },
       "round": "Matchday 6",
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Kauno Žalgiris"
       },
@@ -445,13 +301,13 @@
       "round": "Matchday 6",
       "goals": {
         "home": 0,
-        "away": 2
+        "away": 3
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Inter Club d'Escaldes"
       },
@@ -467,7 +323,7 @@
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Gent"
       },
@@ -476,14 +332,14 @@
       },
       "round": "Matchday 6",
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 0
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Pafos"
       },
@@ -493,13 +349,13 @@
       "round": "Matchday 6",
       "goals": {
         "home": 0,
-        "away": 1
+        "away": 2
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Panathinaikos"
       },
@@ -508,14 +364,14 @@
       },
       "round": "Matchday 6",
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 1
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "CSKA Sofia"
       },
@@ -524,14 +380,14 @@
       },
       "round": "Matchday 6",
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": 4,
+        "away": 1
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Braga"
       },
@@ -540,14 +396,14 @@
       },
       "round": "Matchday 6",
       "goals": {
-        "home": 2,
+        "home": 4,
         "away": 2
       }
     },
     {
       "date": "2026-12-17T20:00:00Z",
       "league": "UEFA Conference League",
-      "status": "HT",
+      "status": "FT",
       "home": {
         "name": "Universitatea Craiova"
       },
@@ -557,80 +413,104 @@
       "round": "Matchday 6",
       "goals": {
         "home": 0,
-        "away": 1
+        "away": 3
       }
     },
     {
       "date": "2026-12-18T08:30:00Z",
       "league": "V.League 2",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Lâm Đồng"
       },
       "away": {
         "name": "Thái Nguyên"
       },
-      "round": "Regular Season - 13"
+      "round": "Regular Season - 13",
+      "goals": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-18T10:00:00Z",
       "league": "V.League 2",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Aurora Sài Gòn United"
       },
       "away": {
         "name": "Công An Nhân Dân"
       },
-      "round": "Regular Season - 13"
+      "round": "Regular Season - 13",
+      "goals": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-18T11:00:00Z",
       "league": "V.League 2",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Quy Nhơn United"
       },
       "away": {
         "name": "Xuân Thiện Phú Thọ"
       },
-      "round": "Regular Season - 13"
+      "round": "Regular Season - 13",
+      "goals": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-18T12:15:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Thể Công–Viettel"
       },
       "away": {
         "name": "Hoàng Anh Gia Lai"
       },
-      "round": "Regular Season - 12"
+      "round": "Regular Season - 12",
+      "goals": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-18T13:00:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Khaleej"
       },
       "away": {
         "name": "Diriyah"
       },
-      "round": "Regular Season - 16"
+      "round": "Regular Season - 16",
+      "goals": {
+        "home": 1,
+        "away": 5
+      }
     },
     {
       "date": "2026-12-18T14:45:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Taawoun"
       },
       "away": {
         "name": "Al Faisaly"
       },
-      "round": "Regular Season - 16"
+      "round": "Regular Season - 16",
+      "goals": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-19T02:00:00Z",
@@ -905,6 +785,78 @@
       },
       "away": {
         "name": "Al Hilal"
+      },
+      "round": "Regular Season - 17"
+    },
+    {
+      "date": "2027-01-02T11:00:00Z",
+      "league": "Vietnamese National Cup",
+      "status": "NS",
+      "home": {
+        "name": "Bắc Ninh"
+      },
+      "away": {
+        "name": "Đại học Văn Hiến"
+      },
+      "round": "1/8"
+    },
+    {
+      "date": "2027-01-02T11:00:00Z",
+      "league": "Vietnamese National Cup",
+      "status": "NS",
+      "home": {
+        "name": "Thép Xanh Nam Định"
+      },
+      "away": {
+        "name": "Xuân Thiện Phú Thọ"
+      },
+      "round": "1/8"
+    },
+    {
+      "date": "2027-01-02T11:00:00Z",
+      "league": "Vietnamese National Cup",
+      "status": "NS",
+      "home": {
+        "name": "Sông Lam Nghệ An"
+      },
+      "away": {
+        "name": "Công An Nhân Dân"
+      },
+      "round": "1/8"
+    },
+    {
+      "date": "2027-01-02T13:30:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Faisaly"
+      },
+      "away": {
+        "name": "Al Riyadh"
+      },
+      "round": "Regular Season - 17"
+    },
+    {
+      "date": "2027-01-02T14:55:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Diriyah"
+      },
+      "away": {
+        "name": "Al Shabab"
+      },
+      "round": "Regular Season - 17"
+    },
+    {
+      "date": "2027-01-02T16:30:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Qadsiah"
+      },
+      "away": {
+        "name": "Al Khaleej"
       },
       "round": "Regular Season - 17"
     }
