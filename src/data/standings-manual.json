@@ -953,14 +953,14 @@
           "team": {
             "name": "Hưng Yên"
           },
-          "played": 12,
-          "won": 8,
+          "played": 13,
+          "won": 9,
           "draw": 3,
           "lost": 1,
-          "gf": 32,
+          "gf": 34,
           "ga": 10,
-          "gd": 22,
-          "points": 27,
+          "gd": 24,
+          "points": 30,
           "form": ""
         },
         {
@@ -968,14 +968,14 @@
           "team": {
             "name": "Becamex TP.HCM"
           },
-          "played": 12,
-          "won": 8,
+          "played": 13,
+          "won": 9,
           "draw": 3,
           "lost": 1,
-          "gf": 26,
+          "gf": 30,
           "ga": 10,
-          "gd": 16,
-          "points": 27,
+          "gd": 20,
+          "points": 30,
           "form": ""
         },
         {
@@ -983,14 +983,14 @@
           "team": {
             "name": "Aurora Sài Gòn United"
           },
-          "played": 12,
+          "played": 13,
           "won": 7,
-          "draw": 2,
+          "draw": 3,
           "lost": 3,
-          "gf": 19,
-          "ga": 13,
+          "gf": 20,
+          "ga": 14,
           "gd": 6,
-          "points": 23,
+          "points": 24,
           "form": ""
         },
         {
@@ -998,14 +998,14 @@
           "team": {
             "name": "Công An Nhân Dân"
           },
-          "played": 12,
+          "played": 13,
           "won": 7,
-          "draw": 2,
+          "draw": 3,
           "lost": 3,
-          "gf": 19,
-          "ga": 13,
+          "gf": 20,
+          "ga": 14,
           "gd": 6,
-          "points": 23,
+          "points": 24,
           "form": ""
         },
         {
@@ -1013,14 +1013,14 @@
           "team": {
             "name": "Thái Nguyên"
           },
-          "played": 12,
+          "played": 13,
           "won": 6,
-          "draw": 2,
+          "draw": 3,
           "lost": 4,
           "gf": 22,
           "ga": 12,
           "gd": 10,
-          "points": 20,
+          "points": 21,
           "form": ""
         },
         {
@@ -1028,13 +1028,13 @@
           "team": {
             "name": "TP.HCM FC"
           },
-          "played": 12,
+          "played": 13,
           "won": 6,
           "draw": 2,
-          "lost": 4,
+          "lost": 5,
           "gf": 17,
-          "ga": 14,
-          "gd": 3,
+          "ga": 16,
+          "gd": 1,
           "points": 20,
           "form": ""
         },
@@ -1043,14 +1043,14 @@
           "team": {
             "name": "Xuân Thiện Phú Thọ"
           },
-          "played": 12,
-          "won": 5,
+          "played": 13,
+          "won": 6,
           "draw": 2,
           "lost": 5,
-          "gf": 19,
+          "gf": 20,
           "ga": 23,
-          "gd": -4,
-          "points": 17,
+          "gd": -3,
+          "points": 20,
           "form": ""
         },
         {
@@ -1058,14 +1058,14 @@
           "team": {
             "name": "Thép Cần Thơ"
           },
-          "played": 12,
+          "played": 13,
           "won": 4,
-          "draw": 3,
+          "draw": 4,
           "lost": 5,
-          "gf": 14,
-          "ga": 21,
+          "gf": 16,
+          "ga": 23,
           "gd": -7,
-          "points": 15,
+          "points": 16,
           "form": ""
         },
         {
@@ -1073,14 +1073,14 @@
           "team": {
             "name": "Khatoco Khánh Hòa"
           },
-          "played": 12,
+          "played": 13,
           "won": 3,
-          "draw": 5,
+          "draw": 6,
           "lost": 4,
           "gf": 15,
           "ga": 18,
           "gd": -3,
-          "points": 14,
+          "points": 15,
           "form": ""
         },
         {
@@ -1088,14 +1088,14 @@
           "team": {
             "name": "Đại học Văn Hiến"
           },
-          "played": 12,
+          "played": 13,
           "won": 3,
-          "draw": 3,
+          "draw": 4,
           "lost": 6,
           "gf": 12,
           "ga": 19,
           "gd": -7,
-          "points": 12,
+          "points": 13,
           "form": ""
         },
         {
@@ -1103,13 +1103,13 @@
           "team": {
             "name": "Quy Nhơn United"
           },
-          "played": 12,
+          "played": 13,
           "won": 2,
           "draw": 4,
-          "lost": 6,
+          "lost": 7,
           "gf": 12,
-          "ga": 16,
-          "gd": -4,
+          "ga": 17,
+          "gd": -5,
           "points": 10,
           "form": ""
         },
@@ -1118,14 +1118,14 @@
           "team": {
             "name": "Huế"
           },
-          "played": 12,
+          "played": 13,
           "won": 2,
-          "draw": 3,
+          "draw": 4,
           "lost": 7,
-          "gf": 10,
-          "ga": 30,
+          "gf": 12,
+          "ga": 32,
           "gd": -20,
-          "points": 9,
+          "points": 10,
           "form": ""
         },
         {
@@ -1133,13 +1133,13 @@
           "team": {
             "name": "Long An"
           },
-          "played": 12,
+          "played": 13,
           "won": 1,
           "draw": 5,
-          "lost": 6,
+          "lost": 7,
           "gf": 12,
-          "ga": 18,
-          "gd": -6,
+          "ga": 22,
+          "gd": -10,
           "points": 8,
           "form": ""
         },
@@ -1148,14 +1148,14 @@
           "team": {
             "name": "Lâm Đồng"
           },
-          "played": 12,
+          "played": 13,
           "won": 2,
-          "draw": 1,
+          "draw": 2,
           "lost": 9,
           "gf": 10,
           "ga": 22,
           "gd": -12,
-          "points": 7,
+          "points": 8,
           "form": ""
         }
       ]
