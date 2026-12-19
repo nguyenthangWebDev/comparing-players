@@ -11,7 +11,7 @@
     "wikipedia": "Thomas_Müller"
   },
   "honours": {
-    "trophies": 35,
+    "trophies": 38,
     "league": 13,
     "continental": 2,
     "worldCup": 1,
@@ -616,7 +616,7 @@
     },
     {
       "season": "2025",
-      "team": "Vancouver Whitecaps FC",
+      "team": "Vancouver Whitecaps",
       "teamType": "club",
       "competitionType": "league",
       "competition": "MLS",
@@ -625,7 +625,7 @@
     },
     {
       "season": "2025",
-      "team": "Vancouver Whitecaps FC",
+      "team": "Vancouver Whitecaps",
       "teamType": "club",
       "competitionType": "domestic_cup",
       "competition": "National cup",
@@ -634,7 +634,7 @@
     },
     {
       "season": "2025",
-      "team": "Vancouver Whitecaps FC",
+      "team": "Vancouver Whitecaps",
       "teamType": "club",
       "competitionType": "super_cup",
       "competition": "Other (super cups, Club World Cup, …)",
@@ -643,7 +643,7 @@
     },
     {
       "season": "2026",
-      "team": "Vancouver Whitecaps FC",
+      "team": "Vancouver Whitecaps",
       "teamType": "club",
       "competitionType": "league",
       "competition": "MLS",
@@ -652,7 +652,7 @@
     },
     {
       "season": "2026",
-      "team": "Vancouver Whitecaps FC",
+      "team": "Vancouver Whitecaps",
       "teamType": "club",
       "competitionType": "domestic_cup",
       "competition": "National cup",
@@ -661,7 +661,7 @@
     },
     {
       "season": "2026",
-      "team": "Vancouver Whitecaps FC",
+      "team": "Vancouver Whitecaps",
       "teamType": "club",
       "competitionType": "continental",
       "competition": "Continental",
@@ -670,7 +670,7 @@
     },
     {
       "season": "2026",
-      "team": "Vancouver Whitecaps FC",
+      "team": "Vancouver Whitecaps",
       "teamType": "club",
       "competitionType": "super_cup",
       "competition": "Other (super cups, Club World Cup, …)",
