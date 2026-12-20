@@ -798,15 +798,15 @@
           "team": {
             "name": "Sông Lam Nghệ An"
           },
-          "played": 12,
+          "played": 13,
           "won": 5,
-          "draw": 6,
+          "draw": 7,
           "lost": 1,
-          "gf": 17,
-          "ga": 10,
+          "gf": 18,
+          "ga": 11,
           "gd": 7,
-          "points": 21,
-          "form": "DWDLW"
+          "points": 22,
+          "form": "WDLWD"
         },
         {
           "pos": 6,
@@ -933,15 +933,15 @@
           "team": {
             "name": "Đồng Nai City"
           },
-          "played": 11,
+          "played": 12,
           "won": 2,
-          "draw": 1,
+          "draw": 2,
           "lost": 8,
-          "gf": 6,
-          "ga": 18,
+          "gf": 7,
+          "ga": 19,
           "gd": -12,
-          "points": 7,
-          "form": "WLLWL"
+          "points": 8,
+          "form": "LLWLD"
         }
       ]
     },
