@@ -463,15 +463,15 @@
           "team": {
             "name": "Al Hilal"
           },
-          "played": 15,
-          "won": 13,
+          "played": 16,
+          "won": 14,
           "draw": 1,
           "lost": 1,
-          "gf": 41,
+          "gf": 45,
           "ga": 12,
-          "gd": 29,
-          "points": 40,
-          "form": "WWWDW"
+          "gd": 33,
+          "points": 43,
+          "form": "WWDWW"
         },
         {
           "pos": 2,
@@ -523,30 +523,30 @@
           "team": {
             "name": "Al Ittihad"
           },
-          "played": 15,
+          "played": 16,
           "won": 9,
-          "draw": 5,
+          "draw": 6,
           "lost": 1,
-          "gf": 27,
-          "ga": 14,
+          "gf": 31,
+          "ga": 18,
           "gd": 13,
-          "points": 32,
-          "form": "DWDDW"
+          "points": 33,
+          "form": "WDDWD"
         },
         {
           "pos": 6,
           "team": {
             "name": "Al Shabab"
           },
-          "played": 15,
+          "played": 16,
           "won": 6,
-          "draw": 5,
+          "draw": 6,
           "lost": 4,
-          "gf": 27,
-          "ga": 19,
+          "gf": 31,
+          "ga": 23,
           "gd": 8,
-          "points": 23,
-          "form": "WWWLW"
+          "points": 24,
+          "form": "WWLWD"
         },
         {
           "pos": 7,
@@ -673,15 +673,15 @@
           "team": {
             "name": "Al Riyadh"
           },
-          "played": 15,
+          "played": 16,
           "won": 3,
           "draw": 4,
-          "lost": 8,
+          "lost": 9,
           "gf": 13,
-          "ga": 34,
-          "gd": -21,
+          "ga": 38,
+          "gd": -25,
           "points": 13,
-          "form": "LLLDL"
+          "form": "LLDLL"
         },
         {
           "pos": 16,
@@ -738,45 +738,45 @@
           "team": {
             "name": "Thép Xanh Nam Định"
           },
-          "played": 12,
-          "won": 8,
+          "played": 13,
+          "won": 9,
           "draw": 3,
           "lost": 1,
-          "gf": 22,
-          "ga": 8,
-          "gd": 14,
-          "points": 27,
-          "form": "WDDWW"
+          "gf": 25,
+          "ga": 9,
+          "gd": 16,
+          "points": 30,
+          "form": "DDWWW"
         },
         {
           "pos": 2,
           "team": {
-            "name": "Hà Nội FC"
+            "name": "Công An Hà Nội"
           },
           "played": 12,
           "won": 8,
-          "draw": 0,
-          "lost": 4,
-          "gf": 22,
-          "ga": 16,
-          "gd": 6,
-          "points": 24,
-          "form": "WWWWW"
+          "draw": 3,
+          "lost": 1,
+          "gf": 21,
+          "ga": 9,
+          "gd": 12,
+          "points": 27,
+          "form": "DWWWW"
         },
         {
           "pos": 3,
           "team": {
-            "name": "Công An Hà Nội"
+            "name": "Hà Nội FC"
           },
-          "played": 11,
-          "won": 7,
-          "draw": 3,
-          "lost": 1,
-          "gf": 18,
-          "ga": 7,
-          "gd": 11,
+          "played": 13,
+          "won": 8,
+          "draw": 0,
+          "lost": 5,
+          "gf": 23,
+          "ga": 19,
+          "gd": 4,
           "points": 24,
-          "form": "WDWWW"
+          "form": "WWWWL"
         },
         {
           "pos": 4,
@@ -811,35 +811,50 @@
         {
           "pos": 6,
           "team": {
-            "name": "Hải Phòng"
+            "name": "Thanh Hóa"
           },
-          "played": 12,
+          "played": 13,
           "won": 5,
-          "draw": 1,
-          "lost": 6,
-          "gf": 22,
-          "ga": 22,
-          "gd": 0,
-          "points": 16,
-          "form": "LWLWL"
+          "draw": 4,
+          "lost": 4,
+          "gf": 15,
+          "ga": 19,
+          "gd": -4,
+          "points": 19,
+          "form": "WDLLW"
         },
         {
           "pos": 7,
           "team": {
-            "name": "Thanh Hóa"
+            "name": "Công An TP.HCM"
           },
           "played": 12,
-          "won": 4,
-          "draw": 4,
-          "lost": 4,
-          "gf": 14,
-          "ga": 19,
-          "gd": -5,
-          "points": 16,
-          "form": "WWDLL"
+          "won": 5,
+          "draw": 2,
+          "lost": 5,
+          "gf": 18,
+          "ga": 14,
+          "gd": 4,
+          "points": 17,
+          "form": "LLDWW"
         },
         {
           "pos": 8,
+          "team": {
+            "name": "Hải Phòng"
+          },
+          "played": 13,
+          "won": 5,
+          "draw": 1,
+          "lost": 7,
+          "gf": 23,
+          "ga": 25,
+          "gd": -2,
+          "points": 16,
+          "form": "WLWLL"
+        },
+        {
+          "pos": 9,
           "team": {
             "name": "Hồng Lĩnh Hà Tĩnh"
           },
@@ -854,49 +869,34 @@
           "form": "WLLDL"
         },
         {
-          "pos": 9,
-          "team": {
-            "name": "Công An TP.HCM"
-          },
-          "played": 11,
-          "won": 4,
-          "draw": 2,
-          "lost": 5,
-          "gf": 15,
-          "ga": 13,
-          "gd": 2,
-          "points": 14,
-          "form": "LLLDW"
-        },
-        {
           "pos": 10,
           "team": {
             "name": "SHB Đà Nẵng"
           },
-          "played": 12,
+          "played": 13,
           "won": 3,
           "draw": 3,
-          "lost": 6,
-          "gf": 11,
-          "ga": 18,
-          "gd": -7,
+          "lost": 7,
+          "gf": 13,
+          "ga": 21,
+          "gd": -8,
           "points": 12,
-          "form": "LDDDL"
+          "form": "DDDLL"
         },
         {
           "pos": 11,
           "team": {
             "name": "Bắc Ninh"
           },
-          "played": 11,
+          "played": 12,
           "won": 3,
           "draw": 3,
-          "lost": 5,
+          "lost": 6,
           "gf": 9,
-          "ga": 11,
-          "gd": -2,
+          "ga": 12,
+          "gd": -3,
           "points": 12,
-          "form": "LDWLL"
+          "form": "DWLLL"
         },
         {
           "pos": 12,

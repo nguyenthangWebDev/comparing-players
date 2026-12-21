@@ -1,86 +1,6 @@
 {
   "fixtures": [
     {
-      "date": "2026-12-19T02:00:00Z",
-      "league": "MLS",
-      "status": "FT",
-      "home": {
-        "name": "Vancouver Whitecaps FC"
-      },
-      "away": {
-        "name": "New England Revolution"
-      },
-      "round": "MLS Cup Final",
-      "goals": {
-        "home": 1,
-        "away": 0
-      }
-    },
-    {
-      "date": "2026-12-19T08:30:00Z",
-      "league": "V.League 2",
-      "status": "FT",
-      "home": {
-        "name": "Long An"
-      },
-      "away": {
-        "name": "Becamex TP.HCM"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 0,
-        "away": 4
-      }
-    },
-    {
-      "date": "2026-12-19T10:00:00Z",
-      "league": "V.League 2",
-      "status": "FT",
-      "home": {
-        "name": "Khatoco Khánh Hòa"
-      },
-      "away": {
-        "name": "Đại học Văn Hiến"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "date": "2026-12-19T11:00:00Z",
-      "league": "V.League 2",
-      "status": "FT",
-      "home": {
-        "name": "Thép Cần Thơ"
-      },
-      "away": {
-        "name": "Huế"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 2,
-        "away": 2
-      }
-    },
-    {
-      "date": "2026-12-19T11:00:00Z",
-      "league": "V.League 2",
-      "status": "FT",
-      "home": {
-        "name": "Hưng Yên"
-      },
-      "away": {
-        "name": "TP.HCM FC"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 2,
-        "away": 0
-      }
-    },
-    {
       "date": "2026-12-20T11:00:00Z",
       "league": "V.League 1",
       "status": "FT",
@@ -99,74 +19,98 @@
     {
       "date": "2026-12-21T11:00:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "SHB Đà Nẵng"
       },
       "away": {
         "name": "Công An Hà Nội"
       },
-      "round": "Regular Season - 13"
+      "round": "Regular Season - 13",
+      "goals": {
+        "home": 2,
+        "away": 3
+      }
     },
     {
       "date": "2026-12-21T11:00:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Hải Phòng"
       },
       "away": {
         "name": "Công An TP.HCM"
       },
-      "round": "Regular Season - 13"
+      "round": "Regular Season - 13",
+      "goals": {
+        "home": 1,
+        "away": 3
+      }
     },
     {
       "date": "2026-12-21T11:00:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Bắc Ninh"
       },
       "away": {
         "name": "Thanh Hóa"
       },
-      "round": "Regular Season - 13"
+      "round": "Regular Season - 13",
+      "goals": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-21T12:15:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Hà Nội FC"
       },
       "away": {
         "name": "Thép Xanh Nam Định"
       },
-      "round": "Regular Season - 13"
+      "round": "Regular Season - 13",
+      "goals": {
+        "home": 1,
+        "away": 3
+      }
     },
     {
       "date": "2026-12-21T14:45:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Riyadh"
       },
       "away": {
         "name": "Al Hilal"
       },
-      "round": "Regular Season - 9"
+      "round": "Regular Season - 9",
+      "goals": {
+        "home": 0,
+        "away": 4
+      }
     },
     {
       "date": "2026-12-21T17:00:00Z",
       "league": "Saudi Pro League",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Al Ittihad"
       },
       "away": {
         "name": "Al Shabab"
       },
-      "round": "Regular Season - 9"
+      "round": "Regular Season - 9",
+      "goals": {
+        "home": 4,
+        "away": 4
+      }
     },
     {
       "date": "2026-12-22T10:00:00Z",
