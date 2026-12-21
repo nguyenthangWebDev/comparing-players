@@ -24,7 +24,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Bryan_Mbeumo",
-    "updatedAt": "2026-12-13"
+    "updatedAt": "2026-12-20"
   },
   "seasons": [
     {
@@ -278,7 +278,7 @@
       "teamType": "club",
       "competitionType": "league",
       "competition": "Premier League",
-      "apps": 15,
+      "apps": 16,
       "goals": 5
     },
     {
