@@ -766,6 +766,21 @@
         {
           "pos": 3,
           "team": {
+            "name": "Ninh Bình"
+          },
+          "played": 13,
+          "won": 8,
+          "draw": 1,
+          "lost": 4,
+          "gf": 20,
+          "ga": 14,
+          "gd": 6,
+          "points": 25,
+          "form": "LLWWW"
+        },
+        {
+          "pos": 4,
+          "team": {
             "name": "Hà Nội FC"
           },
           "played": 13,
@@ -777,21 +792,6 @@
           "gd": 4,
           "points": 24,
           "form": "WWWWL"
-        },
-        {
-          "pos": 4,
-          "team": {
-            "name": "Ninh Bình"
-          },
-          "played": 12,
-          "won": 7,
-          "draw": 1,
-          "lost": 4,
-          "gf": 19,
-          "ga": 14,
-          "gd": 5,
-          "points": 22,
-          "form": "WLLWW"
         },
         {
           "pos": 5,
@@ -858,18 +858,33 @@
           "team": {
             "name": "Hồng Lĩnh Hà Tĩnh"
           },
-          "played": 12,
+          "played": 13,
           "won": 4,
           "draw": 3,
-          "lost": 5,
+          "lost": 6,
           "gf": 15,
-          "ga": 17,
-          "gd": -2,
+          "ga": 18,
+          "gd": -3,
           "points": 15,
-          "form": "WLLDL"
+          "form": "LLDLL"
         },
         {
           "pos": 10,
+          "team": {
+            "name": "Hoàng Anh Gia Lai"
+          },
+          "played": 13,
+          "won": 4,
+          "draw": 1,
+          "lost": 8,
+          "gf": 17,
+          "ga": 25,
+          "gd": -8,
+          "points": 13,
+          "form": "WLLDW"
+        },
+        {
+          "pos": 11,
           "team": {
             "name": "SHB Đà Nẵng"
           },
@@ -884,7 +899,7 @@
           "form": "DDDLL"
         },
         {
-          "pos": 11,
+          "pos": 12,
           "team": {
             "name": "Bắc Ninh"
           },
@@ -899,34 +914,19 @@
           "form": "DWLLL"
         },
         {
-          "pos": 12,
-          "team": {
-            "name": "Hoàng Anh Gia Lai"
-          },
-          "played": 12,
-          "won": 3,
-          "draw": 1,
-          "lost": 8,
-          "gf": 16,
-          "ga": 25,
-          "gd": -9,
-          "points": 10,
-          "form": "LWLLD"
-        },
-        {
           "pos": 13,
           "team": {
             "name": "Thể Công–Viettel"
           },
-          "played": 12,
+          "played": 13,
           "won": 1,
           "draw": 5,
-          "lost": 6,
+          "lost": 7,
           "gf": 11,
-          "ga": 19,
-          "gd": -8,
+          "ga": 20,
+          "gd": -9,
           "points": 8,
-          "form": "DLDLD"
+          "form": "LDLDL"
         },
         {
           "pos": 14,

@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "date": "2026-12-20T11:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Đồng Nai City"
-      },
-      "away": {
-        "name": "Sông Lam Nghệ An"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 1,
-        "away": 1
-      }
-    },
-    {
       "date": "2026-12-21T11:00:00Z",
       "league": "V.League 1",
       "status": "FT",
@@ -115,26 +99,34 @@
     {
       "date": "2026-12-22T10:00:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Hoàng Anh Gia Lai"
       },
       "away": {
         "name": "Hồng Lĩnh Hà Tĩnh"
       },
-      "round": "Regular Season - 13"
+      "round": "Regular Season - 13",
+      "goals": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-22T11:00:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Ninh Bình"
       },
       "away": {
         "name": "Thể Công–Viettel"
       },
-      "round": "Regular Season - 13"
+      "round": "Regular Season - 13",
+      "goals": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-12-25T12:15:00Z",
