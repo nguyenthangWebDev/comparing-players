@@ -24,7 +24,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Gabriel_Martinelli",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-21"
   },
   "seasons": [
     {
@@ -322,8 +322,8 @@
       "teamType": "club",
       "competitionType": "league",
       "competition": "Saudi Pro League",
-      "apps": 10,
-      "goals": 8
+      "apps": 11,
+      "goals": 9
     },
     {
       "season": "2026-2027",

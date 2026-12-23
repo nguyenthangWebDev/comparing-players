@@ -24,7 +24,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Federico_Dimarco",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   },
   "seasons": [
     {
@@ -314,6 +314,15 @@
       "competition": "Continental",
       "apps": 5,
       "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Inter Milan",
+      "teamType": "club",
+      "competitionType": "super_cup",
+      "competition": "Other (super cups, Club World Cup, …)",
+      "apps": 1,
+      "goals": 0
     },
     {
       "season": "2019-2020",

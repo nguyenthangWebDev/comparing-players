@@ -24,7 +24,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Romelu_Lukaku",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   },
   "seasons": [
     {
@@ -574,6 +574,15 @@
       "competitionType": "league",
       "competition": "Süper Lig",
       "apps": 14,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Fenerbahçe",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
       "goals": 1
     },
     {

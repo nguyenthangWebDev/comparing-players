@@ -24,7 +24,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Edin_Vi%C5%A1%C4%87a",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-22"
   },
   "seasons": [
     {
@@ -440,6 +440,15 @@
       "competition": "Süper Lig",
       "apps": 8,
       "goals": 2
+    },
+    {
+      "season": "2026-2027",
+      "team": "İstanbul Başakşehir",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
     },
     {
       "season": "2010",
