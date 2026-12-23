@@ -1,86 +1,6 @@
 {
   "fixtures": [
     {
-      "date": "2026-12-21T11:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "SHB Đà Nẵng"
-      },
-      "away": {
-        "name": "Công An Hà Nội"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 2,
-        "away": 3
-      }
-    },
-    {
-      "date": "2026-12-21T11:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Hải Phòng"
-      },
-      "away": {
-        "name": "Công An TP.HCM"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 1,
-        "away": 3
-      }
-    },
-    {
-      "date": "2026-12-21T11:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Bắc Ninh"
-      },
-      "away": {
-        "name": "Thanh Hóa"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 0,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-21T12:15:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Hà Nội FC"
-      },
-      "away": {
-        "name": "Thép Xanh Nam Định"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 1,
-        "away": 3
-      }
-    },
-    {
-      "date": "2026-12-21T14:45:00Z",
-      "league": "Saudi Pro League",
-      "status": "FT",
-      "home": {
-        "name": "Al Riyadh"
-      },
-      "away": {
-        "name": "Al Hilal"
-      },
-      "round": "Regular Season - 9",
-      "goals": {
-        "home": 0,
-        "away": 4
-      }
-    },
-    {
       "date": "2026-12-21T17:00:00Z",
       "league": "Saudi Pro League",
       "status": "FT",
@@ -355,6 +275,42 @@
         "name": "TP.HCM FC"
       },
       "round": "1/8"
+    },
+    {
+      "date": "2027-01-07T13:35:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Fayha"
+      },
+      "away": {
+        "name": "Neom"
+      },
+      "round": "Regular Season - 18"
+    },
+    {
+      "date": "2027-01-07T15:10:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Kholood"
+      },
+      "away": {
+        "name": "Al Ittihad"
+      },
+      "round": "Regular Season - 18"
+    },
+    {
+      "date": "2027-01-07T16:30:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Fateh"
+      },
+      "away": {
+        "name": "Al Nassr"
+      },
+      "round": "Regular Season - 18"
     }
   ]
 }
