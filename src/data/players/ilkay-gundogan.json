@@ -24,7 +24,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/%C4%B0lkay_G%C3%BCndo%C4%9Fan",
-    "updatedAt": "2026-05-17"
+    "updatedAt": "2026-12-23"
   },
   "seasons": [
     {
@@ -639,6 +639,33 @@
       "competitionType": "super_cup",
       "competition": "Other (super cups, Club World Cup, …)",
       "apps": 2,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Süper Lig",
+      "apps": 6,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 1
+    },
+    {
+      "season": "2026-2027",
+      "team": "Galatasaray",
+      "teamType": "club",
+      "competitionType": "continental",
+      "competition": "Continental",
+      "apps": 3,
       "goals": 0
     },
     {
