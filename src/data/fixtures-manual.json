@@ -1,54 +1,6 @@
 {
   "fixtures": [
     {
-      "date": "2026-12-21T17:00:00Z",
-      "league": "Saudi Pro League",
-      "status": "FT",
-      "home": {
-        "name": "Al Ittihad"
-      },
-      "away": {
-        "name": "Al Shabab"
-      },
-      "round": "Regular Season - 9",
-      "goals": {
-        "home": 4,
-        "away": 4
-      }
-    },
-    {
-      "date": "2026-12-22T10:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Hoàng Anh Gia Lai"
-      },
-      "away": {
-        "name": "Hồng Lĩnh Hà Tĩnh"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 1,
-        "away": 0
-      }
-    },
-    {
-      "date": "2026-12-22T11:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Ninh Bình"
-      },
-      "away": {
-        "name": "Thể Công–Viettel"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 1,
-        "away": 0
-      }
-    },
-    {
       "date": "2026-12-25T12:15:00Z",
       "league": "V.League 1",
       "status": "NS",
@@ -61,7 +13,7 @@
       "round": "Regular Season - 8"
     },
     {
-      "date": "2026-12-26T11:00:00Z",
+      "date": "2026-12-26T12:15:00Z",
       "league": "V.League 1",
       "status": "NS",
       "home": {
@@ -309,6 +261,66 @@
       },
       "away": {
         "name": "Al Nassr"
+      },
+      "round": "Regular Season - 18"
+    },
+    {
+      "date": "2027-01-08T08:30:00Z",
+      "league": "V.League 2",
+      "status": "NS",
+      "home": {
+        "name": "Long An"
+      },
+      "away": {
+        "name": "Hưng Yên"
+      },
+      "round": "Regular Season - 14"
+    },
+    {
+      "date": "2027-01-08T10:00:00Z",
+      "league": "V.League 2",
+      "status": "NS",
+      "home": {
+        "name": "Aurora Sài Gòn United"
+      },
+      "away": {
+        "name": "Đại học Văn Hiến"
+      },
+      "round": "Regular Season - 14"
+    },
+    {
+      "date": "2027-01-08T12:15:00Z",
+      "league": "V.League 1",
+      "status": "NS",
+      "home": {
+        "name": "Thể Công–Viettel"
+      },
+      "away": {
+        "name": "Công An TP.HCM"
+      },
+      "round": "Regular Season - 14"
+    },
+    {
+      "date": "2027-01-08T13:35:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Faisaly"
+      },
+      "away": {
+        "name": "Al Hilal"
+      },
+      "round": "Regular Season - 18"
+    },
+    {
+      "date": "2027-01-08T14:45:00Z",
+      "league": "Saudi Pro League",
+      "status": "NS",
+      "home": {
+        "name": "Al Khaleej"
+      },
+      "away": {
+        "name": "Al Taawoun"
       },
       "round": "Regular Season - 18"
     }
