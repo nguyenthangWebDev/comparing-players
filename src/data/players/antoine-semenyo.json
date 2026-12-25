@@ -29,6 +29,15 @@
   "seasons": [
     {
       "season": "2017-2018",
+      "team": "Highworth Town",
+      "teamType": "club",
+      "competitionType": "domestic_cup",
+      "competition": "National cup",
+      "apps": 1,
+      "goals": 0
+    },
+    {
+      "season": "2017-2018",
       "team": "Bristol City",
       "teamType": "club",
       "competitionType": "league",

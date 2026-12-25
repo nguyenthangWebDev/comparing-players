@@ -1,2341 +1,2324 @@
 {
-  "updatedAt": "2026-12-24T11:49:57.050Z",
-  "source": "football-data",
-  "fixtures": [
-    {
-      "date": "2026-12-21T17:00:00Z",
-      "league": "Saudi Pro League",
-      "status": "FT",
-      "home": {
-        "name": "Al Ittihad"
-      },
-      "away": {
-        "name": "Al Shabab"
-      },
-      "round": "Regular Season - 9",
-      "goals": {
-        "home": 4,
-        "away": 4
-      },
-      "id": -1
-    },
-    {
-      "date": "2026-12-22T10:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Hoàng Anh Gia Lai"
-      },
-      "away": {
-        "name": "Hồng Lĩnh Hà Tĩnh"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 1,
-        "away": 0
-      },
-      "id": -2
-    },
-    {
-      "date": "2026-12-22T11:00:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Ninh Bình"
-      },
-      "away": {
-        "name": "Thể Công–Viettel"
-      },
-      "round": "Regular Season - 13",
-      "goals": {
-        "home": 1,
-        "away": 0
-      },
-      "id": -3
-    },
-    {
-      "id": 567384,
-      "date": "2026-12-22T18:45:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 15",
-      "status": "FT",
-      "home": {
-        "name": "Sporting Clube de Braga",
-        "logo": "https://crests.football-data.org/5613.png"
-      },
-      "away": {
-        "name": "Académico de Viseu FC",
-        "logo": "https://crests.football-data.org/5527.png"
-      },
-      "goals": {
-        "home": 3,
-        "away": 2
-      }
-    },
-    {
-      "id": 567385,
-      "date": "2026-12-22T20:45:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 15",
-      "status": "FT",
-      "home": {
-        "name": "Sporting Clube de Portugal",
-        "logo": "https://crests.football-data.org/498.png"
-      },
-      "away": {
-        "name": "GD Estoril Praia",
-        "logo": "https://crests.football-data.org/582.png"
-      },
-      "goals": {
-        "home": 3,
-        "away": 1
-      }
-    },
-    {
-      "date": "2026-12-25T12:15:00Z",
-      "league": "V.League 1",
-      "status": "NS",
-      "home": {
-        "name": "Công An Hà Nội"
-      },
-      "away": {
-        "name": "Bắc Ninh"
-      },
-      "round": "Regular Season - 8"
-    },
-    {
-      "date": "2026-12-26T12:15:00Z",
-      "league": "V.League 1",
-      "status": "NS",
-      "home": {
-        "name": "Công An TP.HCM"
-      },
-      "away": {
-        "name": "Đồng Nai City"
-      },
-      "round": "Regular Season - 12"
-    },
-    {
-      "id": 560702,
-      "date": "2026-12-26T12:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Aston Villa FC",
-        "logo": "https://crests.football-data.org/58.png"
-      },
-      "away": {
-        "name": "Leeds United FC",
-        "logo": "https://crests.football-data.org/341.png"
-      }
-    },
-    {
-      "id": 562025,
-      "date": "2026-12-26T12:30:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Bolton Wanderers FC",
-        "logo": "https://crests.football-data.org/60.png"
-      },
-      "away": {
-        "name": "Burnley FC",
-        "logo": "https://crests.football-data.org/328.png"
-      }
-    },
-    {
-      "id": 562026,
-      "date": "2026-12-26T12:30:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Sheffield United FC",
-        "logo": "https://crests.football-data.org/356.png"
-      },
-      "away": {
-        "name": "Middlesbrough FC",
-        "logo": "https://crests.football-data.org/343.png"
-      }
-    },
-    {
-      "id": 560705,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Everton FC",
-        "logo": "https://crests.football-data.org/62.png"
-      },
-      "away": {
-        "name": "Sunderland AFC",
-        "logo": "https://crests.football-data.org/71.png"
-      }
-    },
-    {
-      "id": 560708,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Fulham FC",
-        "logo": "https://crests.football-data.org/63.png"
-      },
-      "away": {
-        "name": "Brighton & Hove Albion FC",
-        "logo": "https://crests.football-data.org/397.png"
-      }
-    },
-    {
-      "id": 560709,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Tottenham Hotspur FC",
-        "logo": "https://crests.football-data.org/73.png"
-      },
-      "away": {
-        "name": "AFC Bournemouth",
-        "logo": "https://crests.football-data.org/bournemouth.png"
-      }
-    },
-    {
-      "id": 560711,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Ipswich Town FC",
-        "logo": "https://crests.football-data.org/349.png"
-      },
-      "away": {
-        "name": "Brentford FC",
-        "logo": "https://crests.football-data.org/402.png"
-      }
-    },
-    {
-      "id": 562027,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Portsmouth FC",
-        "logo": "https://crests.football-data.org/325.png"
-      },
-      "away": {
-        "name": "Watford FC",
-        "logo": "https://crests.football-data.org/346.png"
-      }
-    },
-    {
-      "id": 562028,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Blackburn Rovers FC",
-        "logo": "https://crests.football-data.org/59.png"
-      },
-      "away": {
-        "name": "Birmingham City FC",
-        "logo": "https://crests.football-data.org/332.png"
-      }
-    },
-    {
-      "id": 562029,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "West Ham United FC",
-        "logo": "https://crests.football-data.org/563.png"
-      },
-      "away": {
-        "name": "Norwich City FC",
-        "logo": "https://crests.football-data.org/68.png"
-      }
-    },
-    {
-      "id": 562030,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Wolverhampton Wanderers FC",
-        "logo": "https://crests.football-data.org/76.png"
-      },
-      "away": {
-        "name": "Swansea City AFC",
-        "logo": "https://crests.football-data.org/72.png"
-      }
-    },
-    {
-      "id": 562031,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Queens Park Rangers FC",
-        "logo": "https://crests.football-data.org/69.png"
-      },
-      "away": {
-        "name": "Bristol City FC",
-        "logo": "https://crests.football-data.org/387.png"
-      }
-    },
-    {
-      "id": 562032,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Stoke City FC",
-        "logo": "https://crests.football-data.org/70.png"
-      },
-      "away": {
-        "name": "Wrexham AFC",
-        "logo": "https://crests.football-data.org/404.png"
-      }
-    },
-    {
-      "id": 562033,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Cardiff City FC",
-        "logo": "https://crests.football-data.org/715.png"
-      },
-      "away": {
-        "name": "Millwall FC",
-        "logo": "https://crests.football-data.org/384.png"
-      }
-    },
-    {
-      "id": 562034,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Lincoln City FC",
-        "logo": "https://crests.football-data.org/1126.png"
-      },
-      "away": {
-        "name": "West Bromwich Albion FC",
-        "logo": "https://crests.football-data.org/74.png"
-      }
-    },
-    {
-      "id": 562035,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Preston North End FC",
-        "logo": "https://crests.football-data.org/1081.png"
-      },
-      "away": {
-        "name": "Derby County FC",
-        "logo": "https://crests.football-data.org/342.png"
-      }
-    },
-    {
-      "id": 562036,
-      "date": "2026-12-26T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 23",
-      "status": "NS",
-      "home": {
-        "name": "Charlton Athletic FC",
-        "logo": "https://crests.football-data.org/348.png"
-      },
-      "away": {
-        "name": "Southampton FC",
-        "logo": "https://crests.football-data.org/340.png"
-      }
-    },
-    {
-      "id": 560710,
-      "date": "2026-12-26T17:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Hull City AFC",
-        "logo": "https://crests.football-data.org/322.png"
-      },
-      "away": {
-        "name": "Liverpool FC",
-        "logo": "https://crests.football-data.org/64.png"
-      }
-    },
-    {
-      "id": 560707,
-      "date": "2026-12-26T20:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Newcastle United FC",
-        "logo": "https://crests.football-data.org/67.png"
-      },
-      "away": {
-        "name": "Manchester City FC",
-        "logo": "https://crests.football-data.org/65.png"
-      }
-    },
-    {
-      "id": 560706,
-      "date": "2026-12-27T14:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Coventry City FC",
-        "logo": "https://crests.football-data.org/1076.png"
-      },
-      "away": {
-        "name": "Chelsea FC",
-        "logo": "https://crests.football-data.org/61.png"
-      }
-    },
-    {
-      "id": 567395,
-      "date": "2026-12-27T15:30:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 16",
-      "status": "NS",
-      "home": {
-        "name": "CD Santa Clara",
-        "logo": "https://crests.football-data.org/5530.png"
-      },
-      "away": {
-        "name": "CF Estrela da Amadora",
-        "logo": "https://crests.football-data.org/9136.png"
-      }
-    },
-    {
-      "date": "2026-12-27T16:00:00Z",
-      "league": "AFC Champions League Elite",
-      "status": "NS",
-      "home": {
-        "name": "Al Nassr"
-      },
-      "away": {
-        "name": "Al Wasl"
-      },
-      "round": "Miền Tây"
-    },
-    {
-      "id": 560703,
-      "date": "2026-12-27T16:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Manchester United FC",
-        "logo": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "name": "Nottingham Forest FC",
-        "logo": "https://crests.football-data.org/351.png"
-      }
-    },
-    {
-      "id": 560704,
-      "date": "2026-12-27T19:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Crystal Palace FC",
-        "logo": "https://crests.football-data.org/354.png"
-      },
-      "away": {
-        "name": "Arsenal FC",
-        "logo": "https://crests.football-data.org/57.png"
-      }
-    },
-    {
-      "id": 567399,
-      "date": "2026-12-28T18:00:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 16",
-      "status": "NS",
-      "home": {
-        "name": "CS Marítimo",
-        "logo": "https://crests.football-data.org/5575.png"
-      },
-      "away": {
-        "name": "Sporting Clube de Braga",
-        "logo": "https://crests.football-data.org/5613.png"
-      }
-    },
-    {
-      "id": 567398,
-      "date": "2026-12-28T18:45:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 16",
-      "status": "NS",
-      "home": {
-        "name": "Gil Vicente FC",
-        "logo": "https://crests.football-data.org/5533.png"
-      },
-      "away": {
-        "name": "FC Arouca",
-        "logo": "https://crests.football-data.org/712.png"
-      }
-    },
-    {
-      "id": 567394,
-      "date": "2026-12-28T20:45:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 16",
-      "status": "NS",
-      "home": {
-        "name": "FC Porto",
-        "logo": "https://crests.football-data.org/503.png"
-      },
-      "away": {
-        "name": "CD Nacional",
-        "logo": "https://crests.football-data.org/5529.png"
-      }
-    },
-    {
-      "id": 562044,
-      "date": "2026-12-29T18:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Wrexham AFC",
-        "logo": "https://crests.football-data.org/404.png"
-      },
-      "away": {
-        "name": "Blackburn Rovers FC",
-        "logo": "https://crests.football-data.org/59.png"
-      }
-    },
-    {
-      "id": 567393,
-      "date": "2026-12-29T18:45:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 16",
-      "status": "NS",
-      "home": {
-        "name": "Casa Pia AC",
-        "logo": "https://crests.football-data.org/6618.png"
-      },
-      "away": {
-        "name": "FC Famalicão",
-        "logo": "https://crests.football-data.org/5531.png"
-      }
-    },
-    {
-      "id": 560716,
-      "date": "2026-12-29T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Hull City AFC",
-        "logo": "https://crests.football-data.org/322.png"
-      },
-      "away": {
-        "name": "Leeds United FC",
-        "logo": "https://crests.football-data.org/341.png"
-      }
-    },
-    {
-      "id": 560719,
-      "date": "2026-12-29T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Tottenham Hotspur FC",
-        "logo": "https://crests.football-data.org/73.png"
-      },
-      "away": {
-        "name": "Brighton & Hove Albion FC",
-        "logo": "https://crests.football-data.org/397.png"
-      }
-    },
-    {
-      "id": 562037,
-      "date": "2026-12-29T19:45:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "West Bromwich Albion FC",
-        "logo": "https://crests.football-data.org/74.png"
-      },
-      "away": {
-        "name": "Preston North End FC",
-        "logo": "https://crests.football-data.org/1081.png"
-      }
-    },
-    {
-      "id": 562038,
-      "date": "2026-12-29T19:45:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Derby County FC",
-        "logo": "https://crests.football-data.org/342.png"
-      },
-      "away": {
-        "name": "Sheffield United FC",
-        "logo": "https://crests.football-data.org/356.png"
-      }
-    },
-    {
-      "id": 562039,
-      "date": "2026-12-29T19:45:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Swansea City AFC",
-        "logo": "https://crests.football-data.org/72.png"
-      },
-      "away": {
-        "name": "Queens Park Rangers FC",
-        "logo": "https://crests.football-data.org/69.png"
-      }
-    },
-    {
-      "id": 562040,
-      "date": "2026-12-29T19:45:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Watford FC",
-        "logo": "https://crests.football-data.org/346.png"
-      },
-      "away": {
-        "name": "Wolverhampton Wanderers FC",
-        "logo": "https://crests.football-data.org/76.png"
-      }
-    },
-    {
-      "id": 562042,
-      "date": "2026-12-29T19:45:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Norwich City FC",
-        "logo": "https://crests.football-data.org/68.png"
-      },
-      "away": {
-        "name": "Charlton Athletic FC",
-        "logo": "https://crests.football-data.org/348.png"
-      }
-    },
-    {
-      "id": 562043,
-      "date": "2026-12-29T19:45:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Burnley FC",
-        "logo": "https://crests.football-data.org/328.png"
-      },
-      "away": {
-        "name": "Lincoln City FC",
-        "logo": "https://crests.football-data.org/1126.png"
-      }
-    },
-    {
-      "id": 562046,
-      "date": "2026-12-29T19:45:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Middlesbrough FC",
-        "logo": "https://crests.football-data.org/343.png"
-      },
-      "away": {
-        "name": "Bolton Wanderers FC",
-        "logo": "https://crests.football-data.org/60.png"
-      }
-    },
-    {
-      "id": 562047,
-      "date": "2026-12-29T19:45:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Bristol City FC",
-        "logo": "https://crests.football-data.org/387.png"
-      },
-      "away": {
-        "name": "Stoke City FC",
-        "logo": "https://crests.football-data.org/70.png"
-      }
-    },
-    {
-      "id": 562048,
-      "date": "2026-12-29T19:45:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Millwall FC",
-        "logo": "https://crests.football-data.org/384.png"
-      },
-      "away": {
-        "name": "Portsmouth FC",
-        "logo": "https://crests.football-data.org/325.png"
-      }
-    },
-    {
-      "id": 562045,
-      "date": "2026-12-29T20:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Birmingham City FC",
-        "logo": "https://crests.football-data.org/332.png"
-      },
-      "away": {
-        "name": "Cardiff City FC",
-        "logo": "https://crests.football-data.org/715.png"
-      }
-    },
-    {
-      "id": 560720,
-      "date": "2026-12-29T20:15:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Everton FC",
-        "logo": "https://crests.football-data.org/62.png"
-      },
-      "away": {
-        "name": "Manchester City FC",
-        "logo": "https://crests.football-data.org/65.png"
-      }
-    },
-    {
-      "id": 562041,
-      "date": "2026-12-29T20:15:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 24",
-      "status": "NS",
-      "home": {
-        "name": "Southampton FC",
-        "logo": "https://crests.football-data.org/340.png"
-      },
-      "away": {
-        "name": "West Ham United FC",
-        "logo": "https://crests.football-data.org/563.png"
-      }
-    },
-    {
-      "id": 567397,
-      "date": "2026-12-29T20:45:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 16",
-      "status": "NS",
-      "home": {
-        "name": "Sport Lisboa e Benfica",
-        "logo": "https://crests.football-data.org/1903.png"
-      },
-      "away": {
-        "name": "Sporting Clube de Portugal",
-        "logo": "https://crests.football-data.org/498.png"
-      }
-    },
-    {
-      "id": 560712,
-      "date": "2026-12-30T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Fulham FC",
-        "logo": "https://crests.football-data.org/63.png"
-      },
-      "away": {
-        "name": "Arsenal FC",
-        "logo": "https://crests.football-data.org/57.png"
-      }
-    },
-    {
-      "id": 560713,
-      "date": "2026-12-30T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Coventry City FC",
-        "logo": "https://crests.football-data.org/1076.png"
-      },
-      "away": {
-        "name": "Brentford FC",
-        "logo": "https://crests.football-data.org/402.png"
-      }
-    },
-    {
-      "id": 560715,
-      "date": "2026-12-30T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Newcastle United FC",
-        "logo": "https://crests.football-data.org/67.png"
-      },
-      "away": {
-        "name": "Nottingham Forest FC",
-        "logo": "https://crests.football-data.org/351.png"
-      }
-    },
-    {
-      "id": 560717,
-      "date": "2026-12-30T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Manchester United FC",
-        "logo": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "name": "Sunderland AFC",
-        "logo": "https://crests.football-data.org/71.png"
-      }
-    },
-    {
-      "id": 560721,
-      "date": "2026-12-30T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Crystal Palace FC",
-        "logo": "https://crests.football-data.org/354.png"
-      },
-      "away": {
-        "name": "AFC Bournemouth",
-        "logo": "https://crests.football-data.org/bournemouth.png"
-      }
-    },
-    {
-      "id": 560714,
-      "date": "2026-12-30T20:15:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Aston Villa FC",
-        "logo": "https://crests.football-data.org/58.png"
-      },
-      "away": {
-        "name": "Liverpool FC",
-        "logo": "https://crests.football-data.org/64.png"
-      }
-    },
-    {
-      "id": 560718,
-      "date": "2026-12-30T20:15:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Ipswich Town FC",
-        "logo": "https://crests.football-data.org/349.png"
-      },
-      "away": {
-        "name": "Chelsea FC",
-        "logo": "https://crests.football-data.org/61.png"
-      }
-    },
-    {
-      "id": 567400,
-      "date": "2026-12-30T20:15:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 16",
-      "status": "NS",
-      "home": {
-        "name": "GD Estoril Praia",
-        "logo": "https://crests.football-data.org/582.png"
-      },
-      "away": {
-        "name": "FC Alverca",
-        "logo": "https://crests.football-data.org/7822.png"
-      }
-    },
-    {
-      "date": "2026-12-31T13:10:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Ettifaq"
-      },
-      "away": {
-        "name": "Al Fayha"
-      },
-      "round": "Regular Season - 17"
-    },
-    {
-      "date": "2026-12-31T15:10:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Kholood"
-      },
-      "away": {
-        "name": "Al Hazem"
-      },
-      "round": "Regular Season - 17"
-    },
-    {
-      "date": "2026-12-31T17:00:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Ittihad"
-      },
-      "away": {
-        "name": "Al Taawoun"
-      },
-      "round": "Regular Season - 17"
-    },
-    {
-      "id": 562059,
-      "date": "2027-01-01T12:30:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Millwall FC",
-        "logo": "https://crests.football-data.org/384.png"
-      },
-      "away": {
-        "name": "Wolverhampton Wanderers FC",
-        "logo": "https://crests.football-data.org/76.png"
-      }
-    },
-    {
-      "date": "2027-01-01T12:50:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Abha"
-      },
-      "away": {
-        "name": "Al Fateh"
-      },
-      "round": "Regular Season - 17"
-    },
-    {
-      "date": "2027-01-01T14:00:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Neom"
-      },
-      "away": {
-        "name": "Al Ahli"
-      },
-      "round": "Regular Season - 17"
-    },
-    {
-      "id": 562049,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Middlesbrough FC",
-        "logo": "https://crests.football-data.org/343.png"
-      },
-      "away": {
-        "name": "Preston North End FC",
-        "logo": "https://crests.football-data.org/1081.png"
-      }
-    },
-    {
-      "id": 562050,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Southampton FC",
-        "logo": "https://crests.football-data.org/340.png"
-      },
-      "away": {
-        "name": "Cardiff City FC",
-        "logo": "https://crests.football-data.org/715.png"
-      }
-    },
-    {
-      "id": 562051,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Watford FC",
-        "logo": "https://crests.football-data.org/346.png"
-      },
-      "away": {
-        "name": "Queens Park Rangers FC",
-        "logo": "https://crests.football-data.org/69.png"
-      }
-    },
-    {
-      "id": 562053,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Derby County FC",
-        "logo": "https://crests.football-data.org/342.png"
-      },
-      "away": {
-        "name": "Blackburn Rovers FC",
-        "logo": "https://crests.football-data.org/59.png"
-      }
-    },
-    {
-      "id": 562054,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Birmingham City FC",
-        "logo": "https://crests.football-data.org/332.png"
-      },
-      "away": {
-        "name": "Portsmouth FC",
-        "logo": "https://crests.football-data.org/325.png"
-      }
-    },
-    {
-      "id": 562055,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "West Bromwich Albion FC",
-        "logo": "https://crests.football-data.org/74.png"
-      },
-      "away": {
-        "name": "Stoke City FC",
-        "logo": "https://crests.football-data.org/70.png"
-      }
-    },
-    {
-      "id": 562056,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Norwich City FC",
-        "logo": "https://crests.football-data.org/68.png"
-      },
-      "away": {
-        "name": "Lincoln City FC",
-        "logo": "https://crests.football-data.org/1126.png"
-      }
-    },
-    {
-      "id": 562057,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Swansea City AFC",
-        "logo": "https://crests.football-data.org/72.png"
-      },
-      "away": {
-        "name": "Charlton Athletic FC",
-        "logo": "https://crests.football-data.org/348.png"
-      }
-    },
-    {
-      "id": 562058,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Wrexham AFC",
-        "logo": "https://crests.football-data.org/404.png"
-      },
-      "away": {
-        "name": "Bolton Wanderers FC",
-        "logo": "https://crests.football-data.org/60.png"
-      }
-    },
-    {
-      "id": 562060,
-      "date": "2027-01-01T15:00:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Bristol City FC",
-        "logo": "https://crests.football-data.org/387.png"
-      },
-      "away": {
-        "name": "West Ham United FC",
-        "logo": "https://crests.football-data.org/563.png"
-      }
-    },
-    {
-      "date": "2027-01-01T16:30:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Nassr"
-      },
-      "away": {
-        "name": "Al Hilal"
-      },
-      "round": "Regular Season - 17"
-    },
-    {
-      "id": 562052,
-      "date": "2027-01-01T17:30:00Z",
-      "league": "Championship",
-      "round": "Regular Season - 25",
-      "status": "NS",
-      "home": {
-        "name": "Burnley FC",
-        "logo": "https://crests.football-data.org/328.png"
-      },
-      "away": {
-        "name": "Sheffield United FC",
-        "logo": "https://crests.football-data.org/356.png"
-      }
-    },
-    {
-      "id": 560724,
-      "date": "2027-01-01T20:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "Leeds United FC",
-        "logo": "https://crests.football-data.org/341.png"
-      },
-      "away": {
-        "name": "Everton FC",
-        "logo": "https://crests.football-data.org/62.png"
-      }
-    },
-    {
-      "date": "2027-01-02T11:00:00Z",
-      "league": "Vietnamese National Cup",
-      "status": "NS",
-      "home": {
-        "name": "Bắc Ninh"
-      },
-      "away": {
-        "name": "Đại học Văn Hiến"
-      },
-      "round": "1/8"
-    },
-    {
-      "date": "2027-01-02T11:00:00Z",
-      "league": "Vietnamese National Cup",
-      "status": "NS",
-      "home": {
-        "name": "Thép Xanh Nam Định"
-      },
-      "away": {
-        "name": "Xuân Thiện Phú Thọ"
-      },
-      "round": "1/8"
-    },
-    {
-      "date": "2027-01-02T11:00:00Z",
-      "league": "Vietnamese National Cup",
-      "status": "NS",
-      "home": {
-        "name": "Sông Lam Nghệ An"
-      },
-      "away": {
-        "name": "Công An Nhân Dân"
-      },
-      "round": "1/8"
-    },
-    {
-      "id": 558473,
-      "date": "2027-01-02T11:30:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Cagliari Calcio",
-        "logo": "https://crests.football-data.org/104.png"
-      },
-      "away": {
-        "name": "Genoa CFC",
-        "logo": "https://crests.football-data.org/107.png"
-      }
-    },
-    {
-      "id": 560730,
-      "date": "2027-01-02T12:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "Brighton & Hove Albion FC",
-        "logo": "https://crests.football-data.org/397.png"
-      },
-      "away": {
-        "name": "Manchester United FC",
-        "logo": "https://crests.football-data.org/66.png"
-      }
-    },
-    {
-      "id": 564807,
-      "date": "2027-01-02T13:00:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Rayo Vallecano de Madrid",
-        "logo": "https://crests.football-data.org/87.png"
-      },
-      "away": {
-        "name": "Club Atlético de Madrid",
-        "logo": "https://crests.football-data.org/78.png"
-      }
-    },
-    {
-      "date": "2027-01-02T13:30:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Faisaly"
-      },
-      "away": {
-        "name": "Al Riyadh"
-      },
-      "round": "Regular Season - 17"
-    },
-    {
-      "id": 558474,
-      "date": "2027-01-02T14:00:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Torino FC",
-        "logo": "https://crests.football-data.org/586.png"
-      },
-      "away": {
-        "name": "Venezia FC",
-        "logo": "https://crests.football-data.org/454.png"
-      }
-    },
-    {
-      "id": 558478,
-      "date": "2027-01-02T14:00:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "ACF Fiorentina",
-        "logo": "https://crests.football-data.org/99.png"
-      },
-      "away": {
-        "name": "SS Lazio",
-        "logo": "https://crests.football-data.org/110.png"
-      }
-    },
-    {
-      "date": "2027-01-02T14:55:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Diriyah"
-      },
-      "away": {
-        "name": "Al Shabab"
-      },
-      "round": "Regular Season - 17"
-    },
-    {
-      "id": 560723,
-      "date": "2027-01-02T15:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "Brentford FC",
-        "logo": "https://crests.football-data.org/402.png"
-      },
-      "away": {
-        "name": "Crystal Palace FC",
-        "logo": "https://crests.football-data.org/354.png"
-      }
-    },
-    {
-      "id": 560725,
-      "date": "2027-01-02T15:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "Arsenal FC",
-        "logo": "https://crests.football-data.org/57.png"
-      },
-      "away": {
-        "name": "Ipswich Town FC",
-        "logo": "https://crests.football-data.org/349.png"
-      }
-    },
-    {
-      "id": 560726,
-      "date": "2027-01-02T15:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "Sunderland AFC",
-        "logo": "https://crests.football-data.org/71.png"
-      },
-      "away": {
-        "name": "Hull City AFC",
-        "logo": "https://crests.football-data.org/322.png"
-      }
-    },
-    {
-      "id": 560727,
-      "date": "2027-01-02T15:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "Liverpool FC",
-        "logo": "https://crests.football-data.org/64.png"
-      },
-      "away": {
-        "name": "Coventry City FC",
-        "logo": "https://crests.football-data.org/1076.png"
-      }
-    },
-    {
-      "id": 560729,
-      "date": "2027-01-02T15:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "Nottingham Forest FC",
-        "logo": "https://crests.football-data.org/351.png"
-      },
-      "away": {
-        "name": "Fulham FC",
-        "logo": "https://crests.football-data.org/63.png"
-      }
-    },
-    {
-      "id": 564800,
-      "date": "2027-01-02T15:15:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Levante UD",
-        "logo": "https://crests.football-data.org/88.png"
-      },
-      "away": {
-        "name": "Valencia CF",
-        "logo": "https://crests.football-data.org/95.png"
-      }
-    },
-    {
-      "id": 559587,
-      "date": "2027-01-02T16:00:00Z",
-      "league": "Ligue 1",
-      "round": "Regular Season - 15",
-      "status": "NS",
-      "home": {
-        "name": "Stade Brestois 29",
-        "logo": "https://crests.football-data.org/512.png"
-      },
-      "away": {
-        "name": "Olympique de Marseille",
-        "logo": "https://crests.football-data.org/516.png"
-      }
-    },
-    {
-      "date": "2027-01-02T16:30:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Qadsiah"
-      },
-      "away": {
-        "name": "Al Khaleej"
-      },
-      "round": "Regular Season - 17"
-    },
-    {
-      "id": 558471,
-      "date": "2027-01-02T17:00:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "AS Roma",
-        "logo": "https://crests.football-data.org/100.png"
-      },
-      "away": {
-        "name": "Frosinone Calcio",
-        "logo": "https://crests.football-data.org/470.png"
-      }
-    },
-    {
-      "id": 560722,
-      "date": "2027-01-02T17:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "AFC Bournemouth",
-        "logo": "https://crests.football-data.org/bournemouth.png"
-      },
-      "away": {
-        "name": "Aston Villa FC",
-        "logo": "https://crests.football-data.org/58.png"
-      }
-    },
-    {
-      "id": 564799,
-      "date": "2027-01-02T17:30:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Real Sociedad de Fútbol",
-        "logo": "https://crests.football-data.org/92.png"
-      },
-      "away": {
-        "name": "CA Osasuna",
-        "logo": "https://crests.football-data.org/79.png"
-      }
-    },
-    {
-      "id": 558475,
-      "date": "2027-01-02T19:45:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "AC Monza",
-        "logo": "https://crests.football-data.org/5911.png"
-      },
-      "away": {
-        "name": "AC Milan",
-        "logo": "https://crests.football-data.org/98.png"
-      }
-    },
-    {
-      "id": 559588,
-      "date": "2027-01-02T20:00:00Z",
-      "league": "Ligue 1",
-      "round": "Regular Season - 15",
-      "status": "NS",
-      "home": {
-        "name": "ES Troyes AC",
-        "logo": "https://crests.football-data.org/531.png"
-      },
-      "away": {
-        "name": "Stade Rennais FC 1901",
-        "logo": "https://crests.football-data.org/529.png"
-      }
-    },
-    {
-      "id": 559589,
-      "date": "2027-01-02T20:00:00Z",
-      "league": "Ligue 1",
-      "round": "Regular Season - 15",
-      "status": "NS",
-      "home": {
-        "name": "Toulouse FC",
-        "logo": "https://crests.football-data.org/511.png"
-      },
-      "away": {
-        "name": "Angers SCO",
-        "logo": "https://crests.football-data.org/532.png"
-      }
-    },
-    {
-      "id": 559590,
-      "date": "2027-01-02T20:00:00Z",
-      "league": "Ligue 1",
-      "round": "Regular Season - 15",
-      "status": "NS",
-      "home": {
-        "name": "AS Monaco FC",
-        "logo": "https://crests.football-data.org/548.png"
-      },
-      "away": {
-        "name": "OGC Nice",
-        "logo": "https://crests.football-data.org/522.png"
-      }
-    },
-    {
-      "id": 559592,
-      "date": "2027-01-02T20:00:00Z",
-      "league": "Ligue 1",
-      "round": "Regular Season - 15",
-      "status": "NS",
-      "home": {
-        "name": "FC Lorient",
-        "logo": "https://crests.football-data.org/525.png"
-      },
-      "away": {
-        "name": "AJ Auxerre",
-        "logo": "https://crests.football-data.org/519.png"
-      }
-    },
-    {
-      "id": 564805,
-      "date": "2027-01-02T20:00:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "RCD Espanyol de Barcelona",
-        "logo": "https://crests.football-data.org/80.png"
-      },
-      "away": {
-        "name": "FC Barcelona",
-        "logo": "https://crests.football-data.org/81.png"
-      }
-    },
-    {
-      "id": 567409,
-      "date": "2027-01-02T20:30:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Sporting Clube de Portugal",
-        "logo": "https://crests.football-data.org/498.png"
-      },
-      "away": {
-        "name": "CD Santa Clara",
-        "logo": "https://crests.football-data.org/5530.png"
-      }
-    },
-    {
-      "date": "2027-01-03T11:00:00Z",
-      "league": "Vietnamese National Cup",
-      "status": "NS",
-      "home": {
-        "name": "SHB Đà Nẵng"
-      },
-      "away": {
-        "name": "Thép Cần Thơ"
-      },
-      "round": "1/8"
-    },
-    {
-      "date": "2027-01-03T11:00:00Z",
-      "league": "Vietnamese National Cup",
-      "status": "NS",
-      "home": {
-        "name": "Công An TP.HCM"
-      },
-      "away": {
-        "name": "Becamex TP.HCM"
-      },
-      "round": "1/8"
-    },
-    {
-      "date": "2027-01-03T11:00:00Z",
-      "league": "Vietnamese National Cup",
-      "status": "NS",
-      "home": {
-        "name": "Ninh Bình"
-      },
-      "away": {
-        "name": "Hưng Yên"
-      },
-      "round": "1/8"
-    },
-    {
-      "id": 558476,
-      "date": "2027-01-03T11:30:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "FC Internazionale Milano",
-        "logo": "https://crests.football-data.org/108.png"
-      },
-      "away": {
-        "name": "US Sassuolo Calcio",
-        "logo": "https://crests.football-data.org/471.png"
-      }
-    },
-    {
-      "date": "2027-01-03T12:15:00Z",
-      "league": "Vietnamese National Cup",
-      "status": "NS",
-      "home": {
-        "name": "Thể Công–Viettel"
-      },
-      "away": {
-        "name": "TP.HCM FC"
-      },
-      "round": "1/8"
-    },
-    {
-      "id": 564806,
-      "date": "2027-01-03T13:00:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Villarreal CF",
-        "logo": "https://crests.football-data.org/94.png"
-      },
-      "away": {
-        "name": "Sevilla FC",
-        "logo": "https://crests.football-data.org/559.png"
-      }
-    },
-    {
-      "id": 558469,
-      "date": "2027-01-03T14:00:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Udinese Calcio",
-        "logo": "https://crests.football-data.org/115.png"
-      },
-      "away": {
-        "name": "Atalanta BC",
-        "logo": "https://crests.football-data.org/102.png"
-      }
-    },
-    {
-      "id": 558470,
-      "date": "2027-01-03T14:00:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Como 1907",
-        "logo": "https://crests.football-data.org/7397.png"
-      },
-      "away": {
-        "name": "US Lecce",
-        "logo": "https://crests.football-data.org/5890.png"
-      }
-    },
-    {
-      "id": 559586,
-      "date": "2027-01-03T14:00:00Z",
-      "league": "Ligue 1",
-      "round": "Regular Season - 15",
-      "status": "NS",
-      "home": {
-        "name": "Le Mans FC",
-        "logo": "https://crests.football-data.org/535.png"
-      },
-      "away": {
-        "name": "Olympique Lyonnais",
-        "logo": "https://crests.football-data.org/523.png"
-      }
-    },
-    {
-      "id": 560728,
-      "date": "2027-01-03T14:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "Chelsea FC",
-        "logo": "https://crests.football-data.org/61.png"
-      },
-      "away": {
-        "name": "Newcastle United FC",
-        "logo": "https://crests.football-data.org/67.png"
-      }
-    },
-    {
-      "id": 564798,
-      "date": "2027-01-03T15:15:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Real Madrid CF",
-        "logo": "https://crests.football-data.org/86.png"
-      },
-      "away": {
-        "name": "Getafe CF",
-        "logo": "https://crests.football-data.org/82.png"
-      }
-    },
-    {
-      "id": 567396,
-      "date": "2027-01-03T15:30:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 16",
-      "status": "NS",
-      "home": {
-        "name": "Moreirense FC",
-        "logo": "https://crests.football-data.org/583.png"
-      },
-      "away": {
-        "name": "Académico de Viseu FC",
-        "logo": "https://crests.football-data.org/5527.png"
-      }
-    },
-    {
-      "id": 559591,
-      "date": "2027-01-03T16:15:00Z",
-      "league": "Ligue 1",
-      "round": "Regular Season - 15",
-      "status": "NS",
-      "home": {
-        "name": "Paris FC",
-        "logo": "https://crests.football-data.org/1045.png"
-      },
-      "away": {
-        "name": "Le Havre AC",
-        "logo": "https://crests.football-data.org/533.png"
-      }
-    },
-    {
-      "id": 559593,
-      "date": "2027-01-03T16:15:00Z",
-      "league": "Ligue 1",
-      "round": "Regular Season - 15",
-      "status": "NS",
-      "home": {
-        "name": "Lille OSC",
-        "logo": "https://crests.football-data.org/521.png"
-      },
-      "away": {
-        "name": "RC Strasbourg Alsace",
-        "logo": "https://crests.football-data.org/576.png"
-      }
-    },
-    {
-      "id": 560731,
-      "date": "2027-01-03T16:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 19",
-      "status": "NS",
-      "home": {
-        "name": "Manchester City FC",
-        "logo": "https://crests.football-data.org/65.png"
-      },
-      "away": {
-        "name": "Tottenham Hotspur FC",
-        "logo": "https://crests.football-data.org/73.png"
-      }
-    },
-    {
-      "id": 558472,
-      "date": "2027-01-03T17:00:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Parma Calcio 1913",
-        "logo": "https://crests.football-data.org/112.png"
-      },
-      "away": {
-        "name": "SSC Napoli",
-        "logo": "https://crests.football-data.org/113.png"
-      }
-    },
-    {
-      "id": 564801,
-      "date": "2027-01-03T17:30:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Real Racing Club de Santander",
-        "logo": "https://crests.football-data.org/5335.png"
-      },
-      "away": {
-        "name": "Athletic Club",
-        "logo": "https://crests.football-data.org/77.png"
-      }
-    },
-    {
-      "id": 564802,
-      "date": "2027-01-03T17:30:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Málaga CF",
-        "logo": "https://crests.football-data.org/84.png"
-      },
-      "away": {
-        "name": "Elche CF",
-        "logo": "https://crests.football-data.org/285.png"
-      }
-    },
-    {
-      "id": 558477,
-      "date": "2027-01-03T19:45:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home": {
-        "name": "Bologna FC 1909",
-        "logo": "https://crests.football-data.org/103.png"
-      },
-      "away": {
-        "name": "Juventus FC",
-        "logo": "https://crests.football-data.org/109.png"
-      }
-    },
-    {
-      "id": 559585,
-      "date": "2027-01-03T19:45:00Z",
-      "league": "Ligue 1",
-      "round": "Regular Season - 15",
-      "status": "NS",
-      "home": {
-        "name": "Racing Club de Lens",
-        "logo": "https://crests.football-data.org/546.png"
-      },
-      "away": {
-        "name": "Paris Saint-Germain FC",
-        "logo": "https://crests.football-data.org/524.png"
-      }
-    },
-    {
-      "id": 564804,
-      "date": "2027-01-03T20:00:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "RC Celta de Vigo",
-        "logo": "https://crests.football-data.org/558.png"
-      },
-      "away": {
-        "name": "RC Deportivo La Coruña",
-        "logo": "https://crests.football-data.org/560.png"
-      }
-    },
-    {
-      "id": 567392,
-      "date": "2027-01-03T20:30:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 16",
-      "status": "NS",
-      "home": {
-        "name": "Vitória SC",
-        "logo": "https://crests.football-data.org/5543.png"
-      },
-      "away": {
-        "name": "Rio Ave FC",
-        "logo": "https://crests.football-data.org/496.png"
-      }
-    },
-    {
-      "id": 564803,
-      "date": "2027-01-04T20:00:00Z",
-      "league": "La Liga",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Real Betis Balompié",
-        "logo": "https://crests.football-data.org/90.png"
-      },
-      "away": {
-        "name": "Deportivo Alavés",
-        "logo": "https://crests.football-data.org/263.png"
-      }
-    },
-    {
-      "id": 567348,
-      "date": "2027-01-04T20:15:00Z",
-      "league": "Primeira Liga",
-      "round": "Regular Season - 11",
-      "status": "NS",
-      "home": {
-        "name": "GD Estoril Praia",
-        "logo": "https://crests.football-data.org/582.png"
-      },
-      "away": {
-        "name": "CS Marítimo",
-        "logo": "https://crests.football-data.org/5575.png"
-      }
-    },
-    {
-      "id": 558461,
-      "date": "2027-01-05T17:30:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Genoa CFC",
-        "logo": "https://crests.football-data.org/107.png"
-      },
-      "away": {
-        "name": "AC Monza",
-        "logo": "https://crests.football-data.org/5911.png"
-      }
-    },
-    {
-      "id": 558462,
-      "date": "2027-01-05T17:30:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Venezia FC",
-        "logo": "https://crests.football-data.org/454.png"
-      },
-      "away": {
-        "name": "AS Roma",
-        "logo": "https://crests.football-data.org/100.png"
-      }
-    },
-    {
-      "id": 560732,
-      "date": "2027-01-05T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Arsenal FC",
-        "logo": "https://crests.football-data.org/57.png"
-      },
-      "away": {
-        "name": "Brentford FC",
-        "logo": "https://crests.football-data.org/402.png"
-      }
-    },
-    {
-      "id": 560735,
-      "date": "2027-01-05T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Brighton & Hove Albion FC",
-        "logo": "https://crests.football-data.org/397.png"
-      },
-      "away": {
-        "name": "AFC Bournemouth",
-        "logo": "https://crests.football-data.org/bournemouth.png"
-      }
-    },
-    {
-      "id": 560736,
-      "date": "2027-01-05T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Nottingham Forest FC",
-        "logo": "https://crests.football-data.org/351.png"
-      },
-      "away": {
-        "name": "Hull City AFC",
-        "logo": "https://crests.football-data.org/322.png"
-      }
-    },
-    {
-      "id": 560738,
-      "date": "2027-01-05T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Everton FC",
-        "logo": "https://crests.football-data.org/62.png"
-      },
-      "away": {
-        "name": "Aston Villa FC",
-        "logo": "https://crests.football-data.org/58.png"
-      }
-    },
-    {
-      "id": 558464,
-      "date": "2027-01-05T19:45:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "AC Milan",
-        "logo": "https://crests.football-data.org/98.png"
-      },
-      "away": {
-        "name": "ACF Fiorentina",
-        "logo": "https://crests.football-data.org/99.png"
-      }
-    },
-    {
-      "id": 560739,
-      "date": "2027-01-05T20:15:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Sunderland AFC",
-        "logo": "https://crests.football-data.org/71.png"
-      },
-      "away": {
-        "name": "Liverpool FC",
-        "logo": "https://crests.football-data.org/64.png"
-      }
-    },
-    {
-      "id": 558465,
-      "date": "2027-01-06T11:30:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Juventus FC",
-        "logo": "https://crests.football-data.org/109.png"
-      },
-      "away": {
-        "name": "Torino FC",
-        "logo": "https://crests.football-data.org/586.png"
-      }
-    },
-    {
-      "id": 558459,
-      "date": "2027-01-06T14:00:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Frosinone Calcio",
-        "logo": "https://crests.football-data.org/470.png"
-      },
-      "away": {
-        "name": "Bologna FC 1909",
-        "logo": "https://crests.football-data.org/103.png"
-      }
-    },
-    {
-      "id": 558468,
-      "date": "2027-01-06T14:00:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "US Lecce",
-        "logo": "https://crests.football-data.org/5890.png"
-      },
-      "away": {
-        "name": "Parma Calcio 1913",
-        "logo": "https://crests.football-data.org/112.png"
-      }
-    },
-    {
-      "id": 558466,
-      "date": "2027-01-06T17:00:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "Atalanta BC",
-        "logo": "https://crests.football-data.org/102.png"
-      },
-      "away": {
-        "name": "Como 1907",
-        "logo": "https://crests.football-data.org/7397.png"
-      }
-    },
-    {
-      "id": 560737,
-      "date": "2027-01-06T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Fulham FC",
-        "logo": "https://crests.football-data.org/63.png"
-      },
-      "away": {
-        "name": "Tottenham Hotspur FC",
-        "logo": "https://crests.football-data.org/73.png"
-      }
-    },
-    {
-      "id": 560740,
-      "date": "2027-01-06T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Crystal Palace FC",
-        "logo": "https://crests.football-data.org/354.png"
-      },
-      "away": {
-        "name": "Chelsea FC",
-        "logo": "https://crests.football-data.org/61.png"
-      }
-    },
-    {
-      "id": 560741,
-      "date": "2027-01-06T19:30:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Ipswich Town FC",
-        "logo": "https://crests.football-data.org/349.png"
-      },
-      "away": {
-        "name": "Coventry City FC",
-        "logo": "https://crests.football-data.org/1076.png"
-      }
-    },
-    {
-      "id": 558467,
-      "date": "2027-01-06T19:45:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "SS Lazio",
-        "logo": "https://crests.football-data.org/110.png"
-      },
-      "away": {
-        "name": "FC Internazionale Milano",
-        "logo": "https://crests.football-data.org/108.png"
-      }
-    },
-    {
-      "id": 560733,
-      "date": "2027-01-06T20:15:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Leeds United FC",
-        "logo": "https://crests.football-data.org/341.png"
-      },
-      "away": {
-        "name": "Manchester City FC",
-        "logo": "https://crests.football-data.org/65.png"
-      }
-    },
-    {
-      "date": "2027-01-07T13:35:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Fayha"
-      },
-      "away": {
-        "name": "Neom"
-      },
-      "round": "Regular Season - 18"
-    },
-    {
-      "date": "2027-01-07T15:10:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Kholood"
-      },
-      "away": {
-        "name": "Al Ittihad"
-      },
-      "round": "Regular Season - 18"
-    },
-    {
-      "date": "2027-01-07T16:30:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Fateh"
-      },
-      "away": {
-        "name": "Al Nassr"
-      },
-      "round": "Regular Season - 18"
-    },
-    {
-      "id": 558460,
-      "date": "2027-01-07T17:30:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "US Sassuolo Calcio",
-        "logo": "https://crests.football-data.org/471.png"
-      },
-      "away": {
-        "name": "Udinese Calcio",
-        "logo": "https://crests.football-data.org/115.png"
-      }
-    },
-    {
-      "id": 558463,
-      "date": "2027-01-07T19:45:00Z",
-      "league": "Serie A",
-      "round": "Regular Season - 18",
-      "status": "NS",
-      "home": {
-        "name": "SSC Napoli",
-        "logo": "https://crests.football-data.org/113.png"
-      },
-      "away": {
-        "name": "Cagliari Calcio",
-        "logo": "https://crests.football-data.org/104.png"
-      }
-    },
-    {
-      "id": 560734,
-      "date": "2027-01-07T20:00:00Z",
-      "league": "Premier League",
-      "round": "Regular Season - 20",
-      "status": "NS",
-      "home": {
-        "name": "Manchester United FC",
-        "logo": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "name": "Newcastle United FC",
-        "logo": "https://crests.football-data.org/67.png"
-      }
-    },
-    {
-      "date": "2027-01-08T08:30:00Z",
-      "league": "V.League 2",
-      "status": "NS",
-      "home": {
-        "name": "Long An"
-      },
-      "away": {
-        "name": "Hưng Yên"
-      },
-      "round": "Regular Season - 14"
-    },
-    {
-      "date": "2027-01-08T10:00:00Z",
-      "league": "V.League 2",
-      "status": "NS",
-      "home": {
-        "name": "Aurora Sài Gòn United"
-      },
-      "away": {
-        "name": "Đại học Văn Hiến"
-      },
-      "round": "Regular Season - 14"
-    },
-    {
-      "date": "2027-01-08T12:15:00Z",
-      "league": "V.League 1",
-      "status": "NS",
-      "home": {
-        "name": "Thể Công–Viettel"
-      },
-      "away": {
-        "name": "Công An TP.HCM"
-      },
-      "round": "Regular Season - 14"
-    },
-    {
-      "date": "2027-01-08T13:35:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Faisaly"
-      },
-      "away": {
-        "name": "Al Hilal"
-      },
-      "round": "Regular Season - 18"
-    },
-    {
-      "date": "2027-01-08T14:45:00Z",
-      "league": "Saudi Pro League",
-      "status": "NS",
-      "home": {
-        "name": "Al Khaleej"
-      },
-      "away": {
-        "name": "Al Taawoun"
-      },
-      "round": "Regular Season - 18"
-    }
-  ],
-  "competitions": {
-    "Premier League": {
-      "emblem": "https://crests.football-data.org/PL.png"
-    },
-    "La Liga": {
-      "emblem": "https://crests.football-data.org/laliga.png"
-    },
-    "Serie A": {
-      "emblem": "https://crests.football-data.org/c111.png"
-    },
-    "Bundesliga": {
-      "emblem": "https://crests.football-data.org/BL1.png"
-    },
-    "Ligue 1": {
-      "emblem": "https://crests.football-data.org/FL1.png"
-    },
-    "UEFA Champions League": {
-      "emblem": "https://crests.football-data.org/CL.png"
-    },
-    "Championship": {
-      "emblem": "https://crests.football-data.org/ELC.png"
-    },
-    "Eredivisie": {
-      "emblem": "https://crests.football-data.org/ED.png"
-    },
-    "Primeira Liga": {
-      "emblem": "https://crests.football-data.org/PPL.png"
-    },
-    "Campeonato Brasileiro Série A": {
-      "emblem": "https://crests.football-data.org/bsa.png"
-    }
+ "updatedAt": "2026-12-25T11:49:07.663Z",
+ "source": "football-data",
+ "fixtures": [
+  {
+   "date": "2026-12-25T12:15:00Z",
+   "league": "V.League 1",
+   "status": "NS",
+   "home": {
+    "name": "Công An Hà Nội"
+   },
+   "away": {
+    "name": "Bắc Ninh"
+   },
+   "round": "Regular Season - 8",
+   "id": -1
+  },
+  {
+   "date": "2026-12-26T12:15:00Z",
+   "league": "V.League 1",
+   "status": "NS",
+   "home": {
+    "name": "Công An TP.HCM"
+   },
+   "away": {
+    "name": "Đồng Nai City"
+   },
+   "round": "Regular Season - 12",
+   "id": -2
+  },
+  {
+   "id": 560702,
+   "date": "2026-12-26T12:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Aston Villa FC",
+    "logo": "https://crests.football-data.org/58.png"
+   },
+   "away": {
+    "name": "Leeds United FC",
+    "logo": "https://crests.football-data.org/341.png"
+   }
+  },
+  {
+   "id": 562025,
+   "date": "2026-12-26T12:30:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Bolton Wanderers FC",
+    "logo": "https://crests.football-data.org/60.png"
+   },
+   "away": {
+    "name": "Burnley FC",
+    "logo": "https://crests.football-data.org/328.png"
+   }
+  },
+  {
+   "id": 562026,
+   "date": "2026-12-26T12:30:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Sheffield United FC",
+    "logo": "https://crests.football-data.org/356.png"
+   },
+   "away": {
+    "name": "Middlesbrough FC",
+    "logo": "https://crests.football-data.org/343.png"
+   }
+  },
+  {
+   "id": 560705,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Everton FC",
+    "logo": "https://crests.football-data.org/62.png"
+   },
+   "away": {
+    "name": "Sunderland AFC",
+    "logo": "https://crests.football-data.org/71.png"
+   }
+  },
+  {
+   "id": 560708,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Fulham FC",
+    "logo": "https://crests.football-data.org/63.png"
+   },
+   "away": {
+    "name": "Brighton & Hove Albion FC",
+    "logo": "https://crests.football-data.org/397.png"
+   }
+  },
+  {
+   "id": 560709,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Tottenham Hotspur FC",
+    "logo": "https://crests.football-data.org/73.png"
+   },
+   "away": {
+    "name": "AFC Bournemouth",
+    "logo": "https://crests.football-data.org/bournemouth.png"
+   }
+  },
+  {
+   "id": 560711,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Ipswich Town FC",
+    "logo": "https://crests.football-data.org/349.png"
+   },
+   "away": {
+    "name": "Brentford FC",
+    "logo": "https://crests.football-data.org/402.png"
+   }
+  },
+  {
+   "id": 562027,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Portsmouth FC",
+    "logo": "https://crests.football-data.org/325.png"
+   },
+   "away": {
+    "name": "Watford FC",
+    "logo": "https://crests.football-data.org/346.png"
+   }
+  },
+  {
+   "id": 562028,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Blackburn Rovers FC",
+    "logo": "https://crests.football-data.org/59.png"
+   },
+   "away": {
+    "name": "Birmingham City FC",
+    "logo": "https://crests.football-data.org/332.png"
+   }
+  },
+  {
+   "id": 562029,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "West Ham United FC",
+    "logo": "https://crests.football-data.org/563.png"
+   },
+   "away": {
+    "name": "Norwich City FC",
+    "logo": "https://crests.football-data.org/68.png"
+   }
+  },
+  {
+   "id": 562030,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Wolverhampton Wanderers FC",
+    "logo": "https://crests.football-data.org/76.png"
+   },
+   "away": {
+    "name": "Swansea City AFC",
+    "logo": "https://crests.football-data.org/72.png"
+   }
+  },
+  {
+   "id": 562031,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Queens Park Rangers FC",
+    "logo": "https://crests.football-data.org/69.png"
+   },
+   "away": {
+    "name": "Bristol City FC",
+    "logo": "https://crests.football-data.org/387.png"
+   }
+  },
+  {
+   "id": 562032,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Stoke City FC",
+    "logo": "https://crests.football-data.org/70.png"
+   },
+   "away": {
+    "name": "Wrexham AFC",
+    "logo": "https://crests.football-data.org/404.png"
+   }
+  },
+  {
+   "id": 562033,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Cardiff City FC",
+    "logo": "https://crests.football-data.org/715.png"
+   },
+   "away": {
+    "name": "Millwall FC",
+    "logo": "https://crests.football-data.org/384.png"
+   }
+  },
+  {
+   "id": 562034,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Lincoln City FC",
+    "logo": "https://crests.football-data.org/1126.png"
+   },
+   "away": {
+    "name": "West Bromwich Albion FC",
+    "logo": "https://crests.football-data.org/74.png"
+   }
+  },
+  {
+   "id": 562035,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Preston North End FC",
+    "logo": "https://crests.football-data.org/1081.png"
+   },
+   "away": {
+    "name": "Derby County FC",
+    "logo": "https://crests.football-data.org/342.png"
+   }
+  },
+  {
+   "id": 562036,
+   "date": "2026-12-26T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 23",
+   "status": "NS",
+   "home": {
+    "name": "Charlton Athletic FC",
+    "logo": "https://crests.football-data.org/348.png"
+   },
+   "away": {
+    "name": "Southampton FC",
+    "logo": "https://crests.football-data.org/340.png"
+   }
+  },
+  {
+   "id": 560710,
+   "date": "2026-12-26T17:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Hull City AFC",
+    "logo": "https://crests.football-data.org/322.png"
+   },
+   "away": {
+    "name": "Liverpool FC",
+    "logo": "https://crests.football-data.org/64.png"
+   }
+  },
+  {
+   "id": 560707,
+   "date": "2026-12-26T20:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Newcastle United FC",
+    "logo": "https://crests.football-data.org/67.png"
+   },
+   "away": {
+    "name": "Manchester City FC",
+    "logo": "https://crests.football-data.org/65.png"
+   }
+  },
+  {
+   "id": 560706,
+   "date": "2026-12-27T14:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Coventry City FC",
+    "logo": "https://crests.football-data.org/1076.png"
+   },
+   "away": {
+    "name": "Chelsea FC",
+    "logo": "https://crests.football-data.org/61.png"
+   }
+  },
+  {
+   "id": 567395,
+   "date": "2026-12-27T15:30:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "home": {
+    "name": "CD Santa Clara",
+    "logo": "https://crests.football-data.org/5530.png"
+   },
+   "away": {
+    "name": "CF Estrela da Amadora",
+    "logo": "https://crests.football-data.org/9136.png"
+   }
+  },
+  {
+   "date": "2026-12-27T16:00:00Z",
+   "league": "AFC Champions League Elite",
+   "status": "NS",
+   "home": {
+    "name": "Al Nassr"
+   },
+   "away": {
+    "name": "Al Wasl"
+   },
+   "round": "Miền Tây",
+   "id": -3
+  },
+  {
+   "id": 560703,
+   "date": "2026-12-27T16:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Manchester United FC",
+    "logo": "https://crests.football-data.org/66.png"
+   },
+   "away": {
+    "name": "Nottingham Forest FC",
+    "logo": "https://crests.football-data.org/351.png"
+   }
+  },
+  {
+   "id": 560704,
+   "date": "2026-12-27T19:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Crystal Palace FC",
+    "logo": "https://crests.football-data.org/354.png"
+   },
+   "away": {
+    "name": "Arsenal FC",
+    "logo": "https://crests.football-data.org/57.png"
+   }
+  },
+  {
+   "id": 567399,
+   "date": "2026-12-28T18:00:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "home": {
+    "name": "CS Marítimo",
+    "logo": "https://crests.football-data.org/5575.png"
+   },
+   "away": {
+    "name": "Sporting Clube de Braga",
+    "logo": "https://crests.football-data.org/5613.png"
+   }
+  },
+  {
+   "id": 567398,
+   "date": "2026-12-28T18:45:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "home": {
+    "name": "Gil Vicente FC",
+    "logo": "https://crests.football-data.org/5533.png"
+   },
+   "away": {
+    "name": "FC Arouca",
+    "logo": "https://crests.football-data.org/712.png"
+   }
+  },
+  {
+   "id": 567394,
+   "date": "2026-12-28T20:45:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "home": {
+    "name": "FC Porto",
+    "logo": "https://crests.football-data.org/503.png"
+   },
+   "away": {
+    "name": "CD Nacional",
+    "logo": "https://crests.football-data.org/5529.png"
+   }
+  },
+  {
+   "id": 562044,
+   "date": "2026-12-29T18:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Wrexham AFC",
+    "logo": "https://crests.football-data.org/404.png"
+   },
+   "away": {
+    "name": "Blackburn Rovers FC",
+    "logo": "https://crests.football-data.org/59.png"
+   }
+  },
+  {
+   "id": 567393,
+   "date": "2026-12-29T18:45:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "home": {
+    "name": "Casa Pia AC",
+    "logo": "https://crests.football-data.org/6618.png"
+   },
+   "away": {
+    "name": "FC Famalicão",
+    "logo": "https://crests.football-data.org/5531.png"
+   }
+  },
+  {
+   "id": 560716,
+   "date": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Hull City AFC",
+    "logo": "https://crests.football-data.org/322.png"
+   },
+   "away": {
+    "name": "Leeds United FC",
+    "logo": "https://crests.football-data.org/341.png"
+   }
+  },
+  {
+   "id": 560719,
+   "date": "2026-12-29T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Tottenham Hotspur FC",
+    "logo": "https://crests.football-data.org/73.png"
+   },
+   "away": {
+    "name": "Brighton & Hove Albion FC",
+    "logo": "https://crests.football-data.org/397.png"
+   }
+  },
+  {
+   "id": 562037,
+   "date": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "West Bromwich Albion FC",
+    "logo": "https://crests.football-data.org/74.png"
+   },
+   "away": {
+    "name": "Preston North End FC",
+    "logo": "https://crests.football-data.org/1081.png"
+   }
+  },
+  {
+   "id": 562038,
+   "date": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Derby County FC",
+    "logo": "https://crests.football-data.org/342.png"
+   },
+   "away": {
+    "name": "Sheffield United FC",
+    "logo": "https://crests.football-data.org/356.png"
+   }
+  },
+  {
+   "id": 562039,
+   "date": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Swansea City AFC",
+    "logo": "https://crests.football-data.org/72.png"
+   },
+   "away": {
+    "name": "Queens Park Rangers FC",
+    "logo": "https://crests.football-data.org/69.png"
+   }
+  },
+  {
+   "id": 562040,
+   "date": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Watford FC",
+    "logo": "https://crests.football-data.org/346.png"
+   },
+   "away": {
+    "name": "Wolverhampton Wanderers FC",
+    "logo": "https://crests.football-data.org/76.png"
+   }
+  },
+  {
+   "id": 562042,
+   "date": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Norwich City FC",
+    "logo": "https://crests.football-data.org/68.png"
+   },
+   "away": {
+    "name": "Charlton Athletic FC",
+    "logo": "https://crests.football-data.org/348.png"
+   }
+  },
+  {
+   "id": 562043,
+   "date": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Burnley FC",
+    "logo": "https://crests.football-data.org/328.png"
+   },
+   "away": {
+    "name": "Lincoln City FC",
+    "logo": "https://crests.football-data.org/1126.png"
+   }
+  },
+  {
+   "id": 562046,
+   "date": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Middlesbrough FC",
+    "logo": "https://crests.football-data.org/343.png"
+   },
+   "away": {
+    "name": "Bolton Wanderers FC",
+    "logo": "https://crests.football-data.org/60.png"
+   }
+  },
+  {
+   "id": 562047,
+   "date": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Bristol City FC",
+    "logo": "https://crests.football-data.org/387.png"
+   },
+   "away": {
+    "name": "Stoke City FC",
+    "logo": "https://crests.football-data.org/70.png"
+   }
+  },
+  {
+   "id": 562048,
+   "date": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Millwall FC",
+    "logo": "https://crests.football-data.org/384.png"
+   },
+   "away": {
+    "name": "Portsmouth FC",
+    "logo": "https://crests.football-data.org/325.png"
+   }
+  },
+  {
+   "id": 562045,
+   "date": "2026-12-29T20:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Birmingham City FC",
+    "logo": "https://crests.football-data.org/332.png"
+   },
+   "away": {
+    "name": "Cardiff City FC",
+    "logo": "https://crests.football-data.org/715.png"
+   }
+  },
+  {
+   "id": 560720,
+   "date": "2026-12-29T20:15:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Everton FC",
+    "logo": "https://crests.football-data.org/62.png"
+   },
+   "away": {
+    "name": "Manchester City FC",
+    "logo": "https://crests.football-data.org/65.png"
+   }
+  },
+  {
+   "id": 562041,
+   "date": "2026-12-29T20:15:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 24",
+   "status": "NS",
+   "home": {
+    "name": "Southampton FC",
+    "logo": "https://crests.football-data.org/340.png"
+   },
+   "away": {
+    "name": "West Ham United FC",
+    "logo": "https://crests.football-data.org/563.png"
+   }
+  },
+  {
+   "id": 567397,
+   "date": "2026-12-29T20:45:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "home": {
+    "name": "Sport Lisboa e Benfica",
+    "logo": "https://crests.football-data.org/1903.png"
+   },
+   "away": {
+    "name": "Sporting Clube de Portugal",
+    "logo": "https://crests.football-data.org/498.png"
+   }
+  },
+  {
+   "id": 560712,
+   "date": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Fulham FC",
+    "logo": "https://crests.football-data.org/63.png"
+   },
+   "away": {
+    "name": "Arsenal FC",
+    "logo": "https://crests.football-data.org/57.png"
+   }
+  },
+  {
+   "id": 560713,
+   "date": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Coventry City FC",
+    "logo": "https://crests.football-data.org/1076.png"
+   },
+   "away": {
+    "name": "Brentford FC",
+    "logo": "https://crests.football-data.org/402.png"
+   }
+  },
+  {
+   "id": 560715,
+   "date": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Newcastle United FC",
+    "logo": "https://crests.football-data.org/67.png"
+   },
+   "away": {
+    "name": "Nottingham Forest FC",
+    "logo": "https://crests.football-data.org/351.png"
+   }
+  },
+  {
+   "id": 560717,
+   "date": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Manchester United FC",
+    "logo": "https://crests.football-data.org/66.png"
+   },
+   "away": {
+    "name": "Sunderland AFC",
+    "logo": "https://crests.football-data.org/71.png"
+   }
+  },
+  {
+   "id": 560721,
+   "date": "2026-12-30T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Crystal Palace FC",
+    "logo": "https://crests.football-data.org/354.png"
+   },
+   "away": {
+    "name": "AFC Bournemouth",
+    "logo": "https://crests.football-data.org/bournemouth.png"
+   }
+  },
+  {
+   "id": 560714,
+   "date": "2026-12-30T20:15:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Aston Villa FC",
+    "logo": "https://crests.football-data.org/58.png"
+   },
+   "away": {
+    "name": "Liverpool FC",
+    "logo": "https://crests.football-data.org/64.png"
+   }
+  },
+  {
+   "id": 560718,
+   "date": "2026-12-30T20:15:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Ipswich Town FC",
+    "logo": "https://crests.football-data.org/349.png"
+   },
+   "away": {
+    "name": "Chelsea FC",
+    "logo": "https://crests.football-data.org/61.png"
+   }
+  },
+  {
+   "id": 567400,
+   "date": "2026-12-30T20:15:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "home": {
+    "name": "GD Estoril Praia",
+    "logo": "https://crests.football-data.org/582.png"
+   },
+   "away": {
+    "name": "FC Alverca",
+    "logo": "https://crests.football-data.org/7822.png"
+   }
+  },
+  {
+   "date": "2026-12-31T13:10:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Ettifaq"
+   },
+   "away": {
+    "name": "Al Fayha"
+   },
+   "round": "Regular Season - 17",
+   "id": -4
+  },
+  {
+   "date": "2026-12-31T15:10:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Kholood"
+   },
+   "away": {
+    "name": "Al Hazem"
+   },
+   "round": "Regular Season - 17",
+   "id": -5
+  },
+  {
+   "date": "2026-12-31T17:00:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Ittihad"
+   },
+   "away": {
+    "name": "Al Taawoun"
+   },
+   "round": "Regular Season - 17",
+   "id": -6
+  },
+  {
+   "id": 562059,
+   "date": "2027-01-01T12:30:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Millwall FC",
+    "logo": "https://crests.football-data.org/384.png"
+   },
+   "away": {
+    "name": "Wolverhampton Wanderers FC",
+    "logo": "https://crests.football-data.org/76.png"
+   }
+  },
+  {
+   "date": "2027-01-01T12:50:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Abha"
+   },
+   "away": {
+    "name": "Al Fateh"
+   },
+   "round": "Regular Season - 17",
+   "id": -7
+  },
+  {
+   "date": "2027-01-01T14:00:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Neom"
+   },
+   "away": {
+    "name": "Al Ahli"
+   },
+   "round": "Regular Season - 17",
+   "id": -8
+  },
+  {
+   "id": 562049,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Middlesbrough FC",
+    "logo": "https://crests.football-data.org/343.png"
+   },
+   "away": {
+    "name": "Preston North End FC",
+    "logo": "https://crests.football-data.org/1081.png"
+   }
+  },
+  {
+   "id": 562050,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Southampton FC",
+    "logo": "https://crests.football-data.org/340.png"
+   },
+   "away": {
+    "name": "Cardiff City FC",
+    "logo": "https://crests.football-data.org/715.png"
+   }
+  },
+  {
+   "id": 562051,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Watford FC",
+    "logo": "https://crests.football-data.org/346.png"
+   },
+   "away": {
+    "name": "Queens Park Rangers FC",
+    "logo": "https://crests.football-data.org/69.png"
+   }
+  },
+  {
+   "id": 562053,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Derby County FC",
+    "logo": "https://crests.football-data.org/342.png"
+   },
+   "away": {
+    "name": "Blackburn Rovers FC",
+    "logo": "https://crests.football-data.org/59.png"
+   }
+  },
+  {
+   "id": 562054,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Birmingham City FC",
+    "logo": "https://crests.football-data.org/332.png"
+   },
+   "away": {
+    "name": "Portsmouth FC",
+    "logo": "https://crests.football-data.org/325.png"
+   }
+  },
+  {
+   "id": 562055,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "West Bromwich Albion FC",
+    "logo": "https://crests.football-data.org/74.png"
+   },
+   "away": {
+    "name": "Stoke City FC",
+    "logo": "https://crests.football-data.org/70.png"
+   }
+  },
+  {
+   "id": 562056,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Norwich City FC",
+    "logo": "https://crests.football-data.org/68.png"
+   },
+   "away": {
+    "name": "Lincoln City FC",
+    "logo": "https://crests.football-data.org/1126.png"
+   }
+  },
+  {
+   "id": 562057,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Swansea City AFC",
+    "logo": "https://crests.football-data.org/72.png"
+   },
+   "away": {
+    "name": "Charlton Athletic FC",
+    "logo": "https://crests.football-data.org/348.png"
+   }
+  },
+  {
+   "id": 562058,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Wrexham AFC",
+    "logo": "https://crests.football-data.org/404.png"
+   },
+   "away": {
+    "name": "Bolton Wanderers FC",
+    "logo": "https://crests.football-data.org/60.png"
+   }
+  },
+  {
+   "id": 562060,
+   "date": "2027-01-01T15:00:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Bristol City FC",
+    "logo": "https://crests.football-data.org/387.png"
+   },
+   "away": {
+    "name": "West Ham United FC",
+    "logo": "https://crests.football-data.org/563.png"
+   }
+  },
+  {
+   "date": "2027-01-01T16:30:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Nassr"
+   },
+   "away": {
+    "name": "Al Hilal"
+   },
+   "round": "Regular Season - 17",
+   "id": -9
+  },
+  {
+   "id": 562052,
+   "date": "2027-01-01T17:30:00Z",
+   "league": "Championship",
+   "round": "Regular Season - 25",
+   "status": "NS",
+   "home": {
+    "name": "Burnley FC",
+    "logo": "https://crests.football-data.org/328.png"
+   },
+   "away": {
+    "name": "Sheffield United FC",
+    "logo": "https://crests.football-data.org/356.png"
+   }
+  },
+  {
+   "id": 560724,
+   "date": "2027-01-01T20:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Leeds United FC",
+    "logo": "https://crests.football-data.org/341.png"
+   },
+   "away": {
+    "name": "Everton FC",
+    "logo": "https://crests.football-data.org/62.png"
+   }
+  },
+  {
+   "date": "2027-01-02T11:00:00Z",
+   "league": "Vietnamese National Cup",
+   "status": "NS",
+   "home": {
+    "name": "Sông Lam Nghệ An"
+   },
+   "away": {
+    "name": "Công An Nhân Dân"
+   },
+   "round": "1/8",
+   "id": -12
+  },
+  {
+   "date": "2027-01-02T11:00:00Z",
+   "league": "Vietnamese National Cup",
+   "status": "NS",
+   "home": {
+    "name": "Thép Xanh Nam Định"
+   },
+   "away": {
+    "name": "Xuân Thiện Phú Thọ"
+   },
+   "round": "1/8",
+   "id": -11
+  },
+  {
+   "date": "2027-01-02T11:00:00Z",
+   "league": "Vietnamese National Cup",
+   "status": "NS",
+   "home": {
+    "name": "Bắc Ninh"
+   },
+   "away": {
+    "name": "Đại học Văn Hiến"
+   },
+   "round": "1/8",
+   "id": -10
+  },
+  {
+   "id": 558473,
+   "date": "2027-01-02T11:30:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Cagliari Calcio",
+    "logo": "https://crests.football-data.org/104.png"
+   },
+   "away": {
+    "name": "Genoa CFC",
+    "logo": "https://crests.football-data.org/107.png"
+   }
+  },
+  {
+   "id": 560730,
+   "date": "2027-01-02T12:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Brighton & Hove Albion FC",
+    "logo": "https://crests.football-data.org/397.png"
+   },
+   "away": {
+    "name": "Manchester United FC",
+    "logo": "https://crests.football-data.org/66.png"
+   }
+  },
+  {
+   "id": 564807,
+   "date": "2027-01-02T13:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Rayo Vallecano de Madrid",
+    "logo": "https://crests.football-data.org/87.png"
+   },
+   "away": {
+    "name": "Club Atlético de Madrid",
+    "logo": "https://crests.football-data.org/78.png"
+   }
+  },
+  {
+   "date": "2027-01-02T13:30:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Faisaly"
+   },
+   "away": {
+    "name": "Al Riyadh"
+   },
+   "round": "Regular Season - 17",
+   "id": -13
+  },
+  {
+   "id": 558474,
+   "date": "2027-01-02T14:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Torino FC",
+    "logo": "https://crests.football-data.org/586.png"
+   },
+   "away": {
+    "name": "Venezia FC",
+    "logo": "https://crests.football-data.org/454.png"
+   }
+  },
+  {
+   "id": 558478,
+   "date": "2027-01-02T14:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "ACF Fiorentina",
+    "logo": "https://crests.football-data.org/99.png"
+   },
+   "away": {
+    "name": "SS Lazio",
+    "logo": "https://crests.football-data.org/110.png"
+   }
+  },
+  {
+   "date": "2027-01-02T14:55:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Diriyah"
+   },
+   "away": {
+    "name": "Al Shabab"
+   },
+   "round": "Regular Season - 17",
+   "id": -14
+  },
+  {
+   "id": 560723,
+   "date": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Brentford FC",
+    "logo": "https://crests.football-data.org/402.png"
+   },
+   "away": {
+    "name": "Crystal Palace FC",
+    "logo": "https://crests.football-data.org/354.png"
+   }
+  },
+  {
+   "id": 560725,
+   "date": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Arsenal FC",
+    "logo": "https://crests.football-data.org/57.png"
+   },
+   "away": {
+    "name": "Ipswich Town FC",
+    "logo": "https://crests.football-data.org/349.png"
+   }
+  },
+  {
+   "id": 560726,
+   "date": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Sunderland AFC",
+    "logo": "https://crests.football-data.org/71.png"
+   },
+   "away": {
+    "name": "Hull City AFC",
+    "logo": "https://crests.football-data.org/322.png"
+   }
+  },
+  {
+   "id": 560727,
+   "date": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Liverpool FC",
+    "logo": "https://crests.football-data.org/64.png"
+   },
+   "away": {
+    "name": "Coventry City FC",
+    "logo": "https://crests.football-data.org/1076.png"
+   }
+  },
+  {
+   "id": 560729,
+   "date": "2027-01-02T15:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Nottingham Forest FC",
+    "logo": "https://crests.football-data.org/351.png"
+   },
+   "away": {
+    "name": "Fulham FC",
+    "logo": "https://crests.football-data.org/63.png"
+   }
+  },
+  {
+   "id": 564800,
+   "date": "2027-01-02T15:15:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Levante UD",
+    "logo": "https://crests.football-data.org/88.png"
+   },
+   "away": {
+    "name": "Valencia CF",
+    "logo": "https://crests.football-data.org/95.png"
+   }
+  },
+  {
+   "id": 559587,
+   "date": "2027-01-02T16:00:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "Stade Brestois 29",
+    "logo": "https://crests.football-data.org/512.png"
+   },
+   "away": {
+    "name": "Olympique de Marseille",
+    "logo": "https://crests.football-data.org/516.png"
+   }
+  },
+  {
+   "date": "2027-01-02T16:30:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Qadsiah"
+   },
+   "away": {
+    "name": "Al Khaleej"
+   },
+   "round": "Regular Season - 17",
+   "id": -15
+  },
+  {
+   "id": 558471,
+   "date": "2027-01-02T17:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "AS Roma",
+    "logo": "https://crests.football-data.org/100.png"
+   },
+   "away": {
+    "name": "Frosinone Calcio",
+    "logo": "https://crests.football-data.org/470.png"
+   }
+  },
+  {
+   "id": 560722,
+   "date": "2027-01-02T17:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "AFC Bournemouth",
+    "logo": "https://crests.football-data.org/bournemouth.png"
+   },
+   "away": {
+    "name": "Aston Villa FC",
+    "logo": "https://crests.football-data.org/58.png"
+   }
+  },
+  {
+   "id": 564799,
+   "date": "2027-01-02T17:30:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Real Sociedad de Fútbol",
+    "logo": "https://crests.football-data.org/92.png"
+   },
+   "away": {
+    "name": "CA Osasuna",
+    "logo": "https://crests.football-data.org/79.png"
+   }
+  },
+  {
+   "id": 558475,
+   "date": "2027-01-02T19:45:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "AC Monza",
+    "logo": "https://crests.football-data.org/5911.png"
+   },
+   "away": {
+    "name": "AC Milan",
+    "logo": "https://crests.football-data.org/98.png"
+   }
+  },
+  {
+   "id": 559588,
+   "date": "2027-01-02T20:00:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "ES Troyes AC",
+    "logo": "https://crests.football-data.org/531.png"
+   },
+   "away": {
+    "name": "Stade Rennais FC 1901",
+    "logo": "https://crests.football-data.org/529.png"
+   }
+  },
+  {
+   "id": 559589,
+   "date": "2027-01-02T20:00:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "Toulouse FC",
+    "logo": "https://crests.football-data.org/511.png"
+   },
+   "away": {
+    "name": "Angers SCO",
+    "logo": "https://crests.football-data.org/532.png"
+   }
+  },
+  {
+   "id": 559590,
+   "date": "2027-01-02T20:00:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "AS Monaco FC",
+    "logo": "https://crests.football-data.org/548.png"
+   },
+   "away": {
+    "name": "OGC Nice",
+    "logo": "https://crests.football-data.org/522.png"
+   }
+  },
+  {
+   "id": 559592,
+   "date": "2027-01-02T20:00:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "FC Lorient",
+    "logo": "https://crests.football-data.org/525.png"
+   },
+   "away": {
+    "name": "AJ Auxerre",
+    "logo": "https://crests.football-data.org/519.png"
+   }
+  },
+  {
+   "id": 564805,
+   "date": "2027-01-02T20:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "RCD Espanyol de Barcelona",
+    "logo": "https://crests.football-data.org/80.png"
+   },
+   "away": {
+    "name": "FC Barcelona",
+    "logo": "https://crests.football-data.org/81.png"
+   }
+  },
+  {
+   "id": 567409,
+   "date": "2027-01-02T20:30:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Sporting Clube de Portugal",
+    "logo": "https://crests.football-data.org/498.png"
+   },
+   "away": {
+    "name": "CD Santa Clara",
+    "logo": "https://crests.football-data.org/5530.png"
+   }
+  },
+  {
+   "date": "2027-01-03T11:00:00Z",
+   "league": "Vietnamese National Cup",
+   "status": "NS",
+   "home": {
+    "name": "Ninh Bình"
+   },
+   "away": {
+    "name": "Hưng Yên"
+   },
+   "round": "1/8",
+   "id": -18
+  },
+  {
+   "date": "2027-01-03T11:00:00Z",
+   "league": "Vietnamese National Cup",
+   "status": "NS",
+   "home": {
+    "name": "Công An TP.HCM"
+   },
+   "away": {
+    "name": "Becamex TP.HCM"
+   },
+   "round": "1/8",
+   "id": -17
+  },
+  {
+   "date": "2027-01-03T11:00:00Z",
+   "league": "Vietnamese National Cup",
+   "status": "NS",
+   "home": {
+    "name": "SHB Đà Nẵng"
+   },
+   "away": {
+    "name": "Thép Cần Thơ"
+   },
+   "round": "1/8",
+   "id": -16
+  },
+  {
+   "id": 558476,
+   "date": "2027-01-03T11:30:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "FC Internazionale Milano",
+    "logo": "https://crests.football-data.org/108.png"
+   },
+   "away": {
+    "name": "US Sassuolo Calcio",
+    "logo": "https://crests.football-data.org/471.png"
+   }
+  },
+  {
+   "date": "2027-01-03T12:15:00Z",
+   "league": "Vietnamese National Cup",
+   "status": "NS",
+   "home": {
+    "name": "Thể Công–Viettel"
+   },
+   "away": {
+    "name": "TP.HCM FC"
+   },
+   "round": "1/8",
+   "id": -19
+  },
+  {
+   "id": 564806,
+   "date": "2027-01-03T13:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Villarreal CF",
+    "logo": "https://crests.football-data.org/94.png"
+   },
+   "away": {
+    "name": "Sevilla FC",
+    "logo": "https://crests.football-data.org/559.png"
+   }
+  },
+  {
+   "id": 558469,
+   "date": "2027-01-03T14:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Udinese Calcio",
+    "logo": "https://crests.football-data.org/115.png"
+   },
+   "away": {
+    "name": "Atalanta BC",
+    "logo": "https://crests.football-data.org/102.png"
+   }
+  },
+  {
+   "id": 558470,
+   "date": "2027-01-03T14:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Como 1907",
+    "logo": "https://crests.football-data.org/7397.png"
+   },
+   "away": {
+    "name": "US Lecce",
+    "logo": "https://crests.football-data.org/5890.png"
+   }
+  },
+  {
+   "id": 559586,
+   "date": "2027-01-03T14:00:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "Le Mans FC",
+    "logo": "https://crests.football-data.org/535.png"
+   },
+   "away": {
+    "name": "Olympique Lyonnais",
+    "logo": "https://crests.football-data.org/523.png"
+   }
+  },
+  {
+   "id": 560728,
+   "date": "2027-01-03T14:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Chelsea FC",
+    "logo": "https://crests.football-data.org/61.png"
+   },
+   "away": {
+    "name": "Newcastle United FC",
+    "logo": "https://crests.football-data.org/67.png"
+   }
+  },
+  {
+   "id": 564798,
+   "date": "2027-01-03T15:15:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Real Madrid CF",
+    "logo": "https://crests.football-data.org/86.png"
+   },
+   "away": {
+    "name": "Getafe CF",
+    "logo": "https://crests.football-data.org/82.png"
+   }
+  },
+  {
+   "id": 567396,
+   "date": "2027-01-03T15:30:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "home": {
+    "name": "Moreirense FC",
+    "logo": "https://crests.football-data.org/583.png"
+   },
+   "away": {
+    "name": "Académico de Viseu FC",
+    "logo": "https://crests.football-data.org/5527.png"
+   }
+  },
+  {
+   "id": 559591,
+   "date": "2027-01-03T16:15:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "Paris FC",
+    "logo": "https://crests.football-data.org/1045.png"
+   },
+   "away": {
+    "name": "Le Havre AC",
+    "logo": "https://crests.football-data.org/533.png"
+   }
+  },
+  {
+   "id": 559593,
+   "date": "2027-01-03T16:15:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "Lille OSC",
+    "logo": "https://crests.football-data.org/521.png"
+   },
+   "away": {
+    "name": "RC Strasbourg Alsace",
+    "logo": "https://crests.football-data.org/576.png"
+   }
+  },
+  {
+   "id": 560731,
+   "date": "2027-01-03T16:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Manchester City FC",
+    "logo": "https://crests.football-data.org/65.png"
+   },
+   "away": {
+    "name": "Tottenham Hotspur FC",
+    "logo": "https://crests.football-data.org/73.png"
+   }
+  },
+  {
+   "id": 558472,
+   "date": "2027-01-03T17:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Parma Calcio 1913",
+    "logo": "https://crests.football-data.org/112.png"
+   },
+   "away": {
+    "name": "SSC Napoli",
+    "logo": "https://crests.football-data.org/113.png"
+   }
+  },
+  {
+   "id": 564801,
+   "date": "2027-01-03T17:30:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Real Racing Club de Santander",
+    "logo": "https://crests.football-data.org/5335.png"
+   },
+   "away": {
+    "name": "Athletic Club",
+    "logo": "https://crests.football-data.org/77.png"
+   }
+  },
+  {
+   "id": 564802,
+   "date": "2027-01-03T17:30:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Málaga CF",
+    "logo": "https://crests.football-data.org/84.png"
+   },
+   "away": {
+    "name": "Elche CF",
+    "logo": "https://crests.football-data.org/285.png"
+   }
+  },
+  {
+   "id": 558477,
+   "date": "2027-01-03T19:45:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 17",
+   "status": "NS",
+   "home": {
+    "name": "Bologna FC 1909",
+    "logo": "https://crests.football-data.org/103.png"
+   },
+   "away": {
+    "name": "Juventus FC",
+    "logo": "https://crests.football-data.org/109.png"
+   }
+  },
+  {
+   "id": 559585,
+   "date": "2027-01-03T19:45:00Z",
+   "league": "Ligue 1",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "Racing Club de Lens",
+    "logo": "https://crests.football-data.org/546.png"
+   },
+   "away": {
+    "name": "Paris Saint-Germain FC",
+    "logo": "https://crests.football-data.org/524.png"
+   }
+  },
+  {
+   "id": 564804,
+   "date": "2027-01-03T20:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "RC Celta de Vigo",
+    "logo": "https://crests.football-data.org/558.png"
+   },
+   "away": {
+    "name": "RC Deportivo La Coruña",
+    "logo": "https://crests.football-data.org/560.png"
+   }
+  },
+  {
+   "id": 567392,
+   "date": "2027-01-03T20:30:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 16",
+   "status": "NS",
+   "home": {
+    "name": "Vitória SC",
+    "logo": "https://crests.football-data.org/5543.png"
+   },
+   "away": {
+    "name": "Rio Ave FC",
+    "logo": "https://crests.football-data.org/496.png"
+   }
+  },
+  {
+   "id": 564803,
+   "date": "2027-01-04T20:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Real Betis Balompié",
+    "logo": "https://crests.football-data.org/90.png"
+   },
+   "away": {
+    "name": "Deportivo Alavés",
+    "logo": "https://crests.football-data.org/263.png"
+   }
+  },
+  {
+   "id": 567348,
+   "date": "2027-01-04T20:15:00Z",
+   "league": "Primeira Liga",
+   "round": "Regular Season - 11",
+   "status": "NS",
+   "home": {
+    "name": "GD Estoril Praia",
+    "logo": "https://crests.football-data.org/582.png"
+   },
+   "away": {
+    "name": "CS Marítimo",
+    "logo": "https://crests.football-data.org/5575.png"
+   }
+  },
+  {
+   "id": 558461,
+   "date": "2027-01-05T17:30:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Genoa CFC",
+    "logo": "https://crests.football-data.org/107.png"
+   },
+   "away": {
+    "name": "AC Monza",
+    "logo": "https://crests.football-data.org/5911.png"
+   }
+  },
+  {
+   "id": 558462,
+   "date": "2027-01-05T17:30:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Venezia FC",
+    "logo": "https://crests.football-data.org/454.png"
+   },
+   "away": {
+    "name": "AS Roma",
+    "logo": "https://crests.football-data.org/100.png"
+   }
+  },
+  {
+   "id": 560732,
+   "date": "2027-01-05T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Arsenal FC",
+    "logo": "https://crests.football-data.org/57.png"
+   },
+   "away": {
+    "name": "Brentford FC",
+    "logo": "https://crests.football-data.org/402.png"
+   }
+  },
+  {
+   "id": 560735,
+   "date": "2027-01-05T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Brighton & Hove Albion FC",
+    "logo": "https://crests.football-data.org/397.png"
+   },
+   "away": {
+    "name": "AFC Bournemouth",
+    "logo": "https://crests.football-data.org/bournemouth.png"
+   }
+  },
+  {
+   "id": 560736,
+   "date": "2027-01-05T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Nottingham Forest FC",
+    "logo": "https://crests.football-data.org/351.png"
+   },
+   "away": {
+    "name": "Hull City AFC",
+    "logo": "https://crests.football-data.org/322.png"
+   }
+  },
+  {
+   "id": 560738,
+   "date": "2027-01-05T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Everton FC",
+    "logo": "https://crests.football-data.org/62.png"
+   },
+   "away": {
+    "name": "Aston Villa FC",
+    "logo": "https://crests.football-data.org/58.png"
+   }
+  },
+  {
+   "id": 558464,
+   "date": "2027-01-05T19:45:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "AC Milan",
+    "logo": "https://crests.football-data.org/98.png"
+   },
+   "away": {
+    "name": "ACF Fiorentina",
+    "logo": "https://crests.football-data.org/99.png"
+   }
+  },
+  {
+   "id": 560739,
+   "date": "2027-01-05T20:15:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Sunderland AFC",
+    "logo": "https://crests.football-data.org/71.png"
+   },
+   "away": {
+    "name": "Liverpool FC",
+    "logo": "https://crests.football-data.org/64.png"
+   }
+  },
+  {
+   "id": 558465,
+   "date": "2027-01-06T11:30:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Juventus FC",
+    "logo": "https://crests.football-data.org/109.png"
+   },
+   "away": {
+    "name": "Torino FC",
+    "logo": "https://crests.football-data.org/586.png"
+   }
+  },
+  {
+   "id": 558459,
+   "date": "2027-01-06T14:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Frosinone Calcio",
+    "logo": "https://crests.football-data.org/470.png"
+   },
+   "away": {
+    "name": "Bologna FC 1909",
+    "logo": "https://crests.football-data.org/103.png"
+   }
+  },
+  {
+   "id": 558468,
+   "date": "2027-01-06T14:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "US Lecce",
+    "logo": "https://crests.football-data.org/5890.png"
+   },
+   "away": {
+    "name": "Parma Calcio 1913",
+    "logo": "https://crests.football-data.org/112.png"
+   }
+  },
+  {
+   "id": 558466,
+   "date": "2027-01-06T17:00:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "Atalanta BC",
+    "logo": "https://crests.football-data.org/102.png"
+   },
+   "away": {
+    "name": "Como 1907",
+    "logo": "https://crests.football-data.org/7397.png"
+   }
+  },
+  {
+   "id": 560737,
+   "date": "2027-01-06T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Fulham FC",
+    "logo": "https://crests.football-data.org/63.png"
+   },
+   "away": {
+    "name": "Tottenham Hotspur FC",
+    "logo": "https://crests.football-data.org/73.png"
+   }
+  },
+  {
+   "id": 560740,
+   "date": "2027-01-06T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Crystal Palace FC",
+    "logo": "https://crests.football-data.org/354.png"
+   },
+   "away": {
+    "name": "Chelsea FC",
+    "logo": "https://crests.football-data.org/61.png"
+   }
+  },
+  {
+   "id": 560741,
+   "date": "2027-01-06T19:30:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Ipswich Town FC",
+    "logo": "https://crests.football-data.org/349.png"
+   },
+   "away": {
+    "name": "Coventry City FC",
+    "logo": "https://crests.football-data.org/1076.png"
+   }
+  },
+  {
+   "id": 558467,
+   "date": "2027-01-06T19:45:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "SS Lazio",
+    "logo": "https://crests.football-data.org/110.png"
+   },
+   "away": {
+    "name": "FC Internazionale Milano",
+    "logo": "https://crests.football-data.org/108.png"
+   }
+  },
+  {
+   "id": 560733,
+   "date": "2027-01-06T20:15:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Leeds United FC",
+    "logo": "https://crests.football-data.org/341.png"
+   },
+   "away": {
+    "name": "Manchester City FC",
+    "logo": "https://crests.football-data.org/65.png"
+   }
+  },
+  {
+   "date": "2027-01-07T13:35:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Fayha"
+   },
+   "away": {
+    "name": "Neom"
+   },
+   "round": "Regular Season - 18",
+   "id": -20
+  },
+  {
+   "date": "2027-01-07T15:10:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Kholood"
+   },
+   "away": {
+    "name": "Al Ittihad"
+   },
+   "round": "Regular Season - 18",
+   "id": -21
+  },
+  {
+   "date": "2027-01-07T16:30:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Fateh"
+   },
+   "away": {
+    "name": "Al Nassr"
+   },
+   "round": "Regular Season - 18",
+   "id": -22
+  },
+  {
+   "id": 558460,
+   "date": "2027-01-07T17:30:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "US Sassuolo Calcio",
+    "logo": "https://crests.football-data.org/471.png"
+   },
+   "away": {
+    "name": "Udinese Calcio",
+    "logo": "https://crests.football-data.org/115.png"
+   }
+  },
+  {
+   "id": 558463,
+   "date": "2027-01-07T19:45:00Z",
+   "league": "Serie A",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "SSC Napoli",
+    "logo": "https://crests.football-data.org/113.png"
+   },
+   "away": {
+    "name": "Cagliari Calcio",
+    "logo": "https://crests.football-data.org/104.png"
+   }
+  },
+  {
+   "id": 560734,
+   "date": "2027-01-07T20:00:00Z",
+   "league": "Premier League",
+   "round": "Regular Season - 20",
+   "status": "NS",
+   "home": {
+    "name": "Manchester United FC",
+    "logo": "https://crests.football-data.org/66.png"
+   },
+   "away": {
+    "name": "Newcastle United FC",
+    "logo": "https://crests.football-data.org/67.png"
+   }
+  },
+  {
+   "date": "2027-01-08T08:30:00Z",
+   "league": "V.League 2",
+   "status": "NS",
+   "home": {
+    "name": "Long An"
+   },
+   "away": {
+    "name": "Hưng Yên"
+   },
+   "round": "Regular Season - 14",
+   "id": -23
+  },
+  {
+   "date": "2027-01-08T10:00:00Z",
+   "league": "V.League 2",
+   "status": "NS",
+   "home": {
+    "name": "Aurora Sài Gòn United"
+   },
+   "away": {
+    "name": "Đại học Văn Hiến"
+   },
+   "round": "Regular Season - 14",
+   "id": -24
+  },
+  {
+   "date": "2027-01-08T12:15:00Z",
+   "league": "V.League 1",
+   "status": "NS",
+   "home": {
+    "name": "Thể Công–Viettel"
+   },
+   "away": {
+    "name": "Công An TP.HCM"
+   },
+   "round": "Regular Season - 14",
+   "id": -25
+  },
+  {
+   "date": "2027-01-08T13:35:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Faisaly"
+   },
+   "away": {
+    "name": "Al Hilal"
+   },
+   "round": "Regular Season - 18",
+   "id": -26
+  },
+  {
+   "date": "2027-01-08T14:45:00Z",
+   "league": "Saudi Pro League",
+   "status": "NS",
+   "home": {
+    "name": "Al Khaleej"
+   },
+   "away": {
+    "name": "Al Taawoun"
+   },
+   "round": "Regular Season - 18",
+   "id": -27
+  },
+  {
+   "id": 558791,
+   "date": "2027-01-08T19:00:00Z",
+   "league": "Eredivisie",
+   "round": "Regular Season - 18",
+   "status": "NS",
+   "home": {
+    "name": "FC Twente '65",
+    "logo": "https://crests.football-data.org/666.png"
+   },
+   "away": {
+    "name": "Fortuna Sittard",
+    "logo": "https://crests.football-data.org/1920.png"
+   }
+  },
+  {
+   "id": 565908,
+   "date": "2027-01-08T19:30:00Z",
+   "league": "Bundesliga",
+   "round": "Regular Season - 15",
+   "status": "NS",
+   "home": {
+    "name": "Borussia Dortmund",
+    "logo": "https://crests.football-data.org/4.png"
+   },
+   "away": {
+    "name": "1. FSV Mainz 05",
+    "logo": "https://crests.football-data.org/15.png"
+   }
+  },
+  {
+   "id": 564809,
+   "date": "2027-01-08T20:00:00Z",
+   "league": "La Liga",
+   "round": "Regular Season - 19",
+   "status": "NS",
+   "home": {
+    "name": "Elche CF",
+    "logo": "https://crests.football-data.org/285.png"
+   },
+   "away": {
+    "name": "Getafe CF",
+    "logo": "https://crests.football-data.org/82.png"
+   }
   }
+ ],
+ "competitions": {
+  "Premier League": {
+   "emblem": "https://crests.football-data.org/PL.png"
+  },
+  "La Liga": {
+   "emblem": "https://crests.football-data.org/laliga.png"
+  },
+  "Serie A": {
+   "emblem": "https://crests.football-data.org/c111.png"
+  },
+  "Bundesliga": {
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "Ligue 1": {
+   "emblem": "https://crests.football-data.org/FL1.png"
+  },
+  "UEFA Champions League": {
+   "emblem": "https://crests.football-data.org/CL.png"
+  },
+  "Championship": {
+   "emblem": "https://crests.football-data.org/ELC.png"
+  },
+  "Eredivisie": {
+   "emblem": "https://crests.football-data.org/ED.png"
+  },
+  "Primeira Liga": {
+   "emblem": "https://crests.football-data.org/PPL.png"
+  },
+  "Campeonato Brasileiro Série A": {
+   "emblem": "https://crests.football-data.org/bsa.png"
+  }
+ }
 }
