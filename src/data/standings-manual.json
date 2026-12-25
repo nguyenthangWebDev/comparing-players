@@ -736,6 +736,21 @@
         {
           "pos": 1,
           "team": {
+            "name": "Công An Hà Nội"
+          },
+          "played": 13,
+          "won": 9,
+          "draw": 3,
+          "lost": 1,
+          "gf": 26,
+          "ga": 11,
+          "gd": 15,
+          "points": 30,
+          "form": "WWWWW"
+        },
+        {
+          "pos": 2,
+          "team": {
             "name": "Thép Xanh Nam Định"
           },
           "played": 13,
@@ -747,21 +762,6 @@
           "gd": 16,
           "points": 30,
           "form": "DDWWW"
-        },
-        {
-          "pos": 2,
-          "team": {
-            "name": "Công An Hà Nội"
-          },
-          "played": 12,
-          "won": 8,
-          "draw": 3,
-          "lost": 1,
-          "gf": 21,
-          "ga": 9,
-          "gd": 12,
-          "points": 27,
-          "form": "DWWWW"
         },
         {
           "pos": 3,
@@ -903,15 +903,15 @@
           "team": {
             "name": "Bắc Ninh"
           },
-          "played": 12,
+          "played": 13,
           "won": 3,
           "draw": 3,
-          "lost": 6,
-          "gf": 9,
-          "ga": 12,
-          "gd": -3,
+          "lost": 7,
+          "gf": 11,
+          "ga": 17,
+          "gd": -6,
           "points": 12,
-          "form": "DWLLL"
+          "form": "WLLLL"
         },
         {
           "pos": 13,
