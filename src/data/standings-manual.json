@@ -828,15 +828,15 @@
           "team": {
             "name": "Công An TP.HCM"
           },
-          "played": 12,
+          "played": 13,
           "won": 5,
           "draw": 2,
-          "lost": 5,
+          "lost": 6,
           "gf": 18,
-          "ga": 14,
-          "gd": 4,
+          "ga": 17,
+          "gd": 1,
           "points": 17,
-          "form": "LLDWW"
+          "form": "LDWWL"
         },
         {
           "pos": 8,
@@ -916,6 +916,21 @@
         {
           "pos": 13,
           "team": {
+            "name": "Đồng Nai City"
+          },
+          "played": 13,
+          "won": 3,
+          "draw": 2,
+          "lost": 8,
+          "gf": 10,
+          "ga": 19,
+          "gd": -9,
+          "points": 11,
+          "form": "LWLDW"
+        },
+        {
+          "pos": 14,
+          "team": {
             "name": "Thể Công–Viettel"
           },
           "played": 13,
@@ -927,21 +942,6 @@
           "gd": -9,
           "points": 8,
           "form": "LDLDL"
-        },
-        {
-          "pos": 14,
-          "team": {
-            "name": "Đồng Nai City"
-          },
-          "played": 12,
-          "won": 2,
-          "draw": 2,
-          "lost": 8,
-          "gf": 7,
-          "ga": 19,
-          "gd": -12,
-          "points": 8,
-          "form": "LLWLD"
         }
       ]
     },

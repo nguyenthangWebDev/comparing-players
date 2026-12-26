@@ -19,14 +19,18 @@
     {
       "date": "2026-12-26T12:15:00Z",
       "league": "V.League 1",
-      "status": "NS",
+      "status": "FT",
       "home": {
         "name": "Công An TP.HCM"
       },
       "away": {
         "name": "Đồng Nai City"
       },
-      "round": "Regular Season - 12"
+      "round": "Regular Season - 12",
+      "goals": {
+        "home": 0,
+        "away": 3
+      }
     },
     {
       "date": "2026-12-27T16:00:00Z",
@@ -663,6 +667,222 @@
         "name": "Al Shabab"
       },
       "round": "Regular Season - 18"
+    },
+    {
+      "date": "2027-01-09T17:15:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Nottingham Forest"
+      },
+      "away": {
+        "name": "Liverpool"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-09T17:15:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Wrexham"
+      },
+      "away": {
+        "name": "Watford"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-09T17:45:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Aston Villa"
+      },
+      "away": {
+        "name": "Bristol City"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-09T17:45:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Leeds United"
+      },
+      "away": {
+        "name": "Crystal Palace"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-09T20:00:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Exeter City"
+      },
+      "away": {
+        "name": "Man City"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-10T10:00:00Z",
+      "league": "V.League 2",
+      "status": "NS",
+      "home": {
+        "name": "TP.HCM FC"
+      },
+      "away": {
+        "name": "Huế"
+      },
+      "round": "Regular Season - 14"
+    },
+    {
+      "date": "2027-01-10T11:00:00Z",
+      "league": "V.League 1",
+      "status": "NS",
+      "home": {
+        "name": "Hải Phòng"
+      },
+      "away": {
+        "name": "SHB Đà Nẵng"
+      },
+      "round": "Regular Season - 14"
+    },
+    {
+      "date": "2027-01-10T11:00:00Z",
+      "league": "V.League 1",
+      "status": "NS",
+      "home": {
+        "name": "Thép Xanh Nam Định"
+      },
+      "away": {
+        "name": "Thanh Hóa"
+      },
+      "round": "Regular Season - 14"
+    },
+    {
+      "date": "2027-01-10T11:00:00Z",
+      "league": "V.League 2",
+      "status": "NS",
+      "home": {
+        "name": "Thép Cần Thơ"
+      },
+      "away": {
+        "name": "Khatoco Khánh Hòa"
+      },
+      "round": "Regular Season - 14"
+    },
+    {
+      "date": "2027-01-10T12:00:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Coventry City"
+      },
+      "away": {
+        "name": "Barrow"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-10T12:15:00Z",
+      "league": "V.League 1",
+      "status": "NS",
+      "home": {
+        "name": "Hà Nội FC"
+      },
+      "away": {
+        "name": "Công An Hà Nội"
+      },
+      "round": "Regular Season - 14"
+    },
+    {
+      "date": "2027-01-10T13:30:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Mansfield Town"
+      },
+      "away": {
+        "name": "Tottenham"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-10T14:30:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Brentford"
+      },
+      "away": {
+        "name": "Hull City"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-10T14:30:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Grimsby Town"
+      },
+      "away": {
+        "name": "Reading"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-10T14:30:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Norwich City"
+      },
+      "away": {
+        "name": "Derby County"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-10T14:30:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Preston North End"
+      },
+      "away": {
+        "name": "West Ham"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-10T14:30:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "West Brom"
+      },
+      "away": {
+        "name": "Stoke City"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-10T16:30:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Chelsea"
+      },
+      "away": {
+        "name": "Man United"
+      },
+      "round": "3"
     }
   ]
 }
