@@ -2656,20 +2656,35 @@
         {
           "pos": 4,
           "team": {
-            "name": "Al Nassr"
+            "name": "Al Wasl"
           },
-          "played": 5,
+          "played": 6,
           "won": 4,
           "draw": 0,
-          "lost": 1,
-          "gf": 14,
-          "ga": 9,
+          "lost": 2,
+          "gf": 17,
+          "ga": 12,
           "gd": 5,
           "points": 12,
           "form": ""
         },
         {
           "pos": 5,
+          "team": {
+            "name": "Al Nassr"
+          },
+          "played": 6,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "gf": 15,
+          "ga": 11,
+          "gd": 4,
+          "points": 12,
+          "form": ""
+        },
+        {
+          "pos": 6,
           "team": {
             "name": "Al Ahli"
           },
@@ -2684,7 +2699,7 @@
           "form": ""
         },
         {
-          "pos": 6,
+          "pos": 7,
           "team": {
             "name": "Esteghlal"
           },
@@ -2696,21 +2711,6 @@
           "ga": 5,
           "gd": 3,
           "points": 11,
-          "form": ""
-        },
-        {
-          "pos": 7,
-          "team": {
-            "name": "Al Wasl"
-          },
-          "played": 5,
-          "won": 3,
-          "draw": 0,
-          "lost": 2,
-          "gf": 15,
-          "ga": 11,
-          "gd": 4,
-          "points": 9,
           "form": ""
         },
         {
