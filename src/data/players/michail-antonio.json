@@ -6,7 +6,7 @@
   "nationality": "JM",
   "position": "FW",
   "heightCm": 180,
-  "currentTeam": "",
+  "currentTeam": "Watford",
   "externalIds": {
     "wikipedia": "Michail_Antonio"
   },
@@ -502,6 +502,15 @@
       "competitionType": "league",
       "competition": "Qatar Stars League",
       "apps": 4,
+      "goals": 0
+    },
+    {
+      "season": "2026-2027",
+      "team": "Watford",
+      "teamType": "club",
+      "competitionType": "league",
+      "competition": "Championship",
+      "apps": 1,
       "goals": 0
     },
     {
