@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "date": "2026-12-27T16:00:00Z",
-      "league": "AFC Champions League Elite",
-      "status": "FT",
-      "home": {
-        "name": "Al Nassr"
-      },
-      "away": {
-        "name": "Al Wasl"
-      },
-      "round": "Miền Tây",
-      "goals": {
-        "home": 1,
-        "away": 2
-      }
-    },
-    {
       "date": "2026-12-31T13:10:00Z",
       "league": "Saudi Pro League",
       "status": "NS",
