@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "date": "2026-12-26T12:15:00Z",
-      "league": "V.League 1",
-      "status": "FT",
-      "home": {
-        "name": "Công An TP.HCM"
-      },
-      "away": {
-        "name": "Đồng Nai City"
-      },
-      "round": "Regular Season - 12",
-      "goals": {
-        "home": 0,
-        "away": 3
-      }
-    },
-    {
       "date": "2026-12-27T16:00:00Z",
       "league": "AFC Champions League Elite",
       "status": "FT",
@@ -193,22 +177,22 @@
       "league": "Vietnamese National Cup",
       "status": "NS",
       "home": {
-        "name": "Công An TP.HCM"
-      },
-      "away": {
-        "name": "Becamex TP.HCM"
-      },
-      "round": "1/8"
-    },
-    {
-      "date": "2027-01-03T11:00:00Z",
-      "league": "Vietnamese National Cup",
-      "status": "NS",
-      "home": {
         "name": "Ninh Bình"
       },
       "away": {
         "name": "Hưng Yên"
+      },
+      "round": "1/8"
+    },
+    {
+      "date": "2027-01-03T12:15:00Z",
+      "league": "Vietnamese National Cup",
+      "status": "NS",
+      "home": {
+        "name": "Công An TP.HCM"
+      },
+      "away": {
+        "name": "Becamex TP.HCM"
       },
       "round": "1/8"
     },
@@ -869,6 +853,18 @@
       },
       "away": {
         "name": "Man United"
+      },
+      "round": "3"
+    },
+    {
+      "date": "2027-01-11T19:30:00Z",
+      "league": "FA Cup",
+      "status": "NS",
+      "home": {
+        "name": "Blackburn Rovers"
+      },
+      "away": {
+        "name": "Newcastle"
       },
       "round": "3"
     }
