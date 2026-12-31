@@ -523,18 +523,33 @@
           "team": {
             "name": "Al Ittihad"
           },
-          "played": 16,
+          "played": 17,
           "won": 9,
-          "draw": 6,
+          "draw": 7,
           "lost": 1,
-          "gf": 31,
-          "ga": 18,
+          "gf": 33,
+          "ga": 20,
           "gd": 13,
-          "points": 33,
-          "form": "WDDWD"
+          "points": 34,
+          "form": "DDWDD"
         },
         {
           "pos": 6,
+          "team": {
+            "name": "Al Ettifaq"
+          },
+          "played": 17,
+          "won": 7,
+          "draw": 4,
+          "lost": 6,
+          "gf": 24,
+          "ga": 26,
+          "gd": -2,
+          "points": 25,
+          "form": "LLWLW"
+        },
+        {
+          "pos": 7,
           "team": {
             "name": "Al Shabab"
           },
@@ -549,7 +564,7 @@
           "form": "WWLWD"
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": {
             "name": "Neom"
           },
@@ -564,34 +579,19 @@
           "form": "WLLDL"
         },
         {
-          "pos": 8,
+          "pos": 9,
           "team": {
             "name": "Al Kholood"
           },
-          "played": 16,
+          "played": 17,
           "won": 6,
           "draw": 5,
-          "lost": 5,
-          "gf": 27,
-          "ga": 32,
-          "gd": -5,
-          "points": 23,
-          "form": "WWDDW"
-        },
-        {
-          "pos": 9,
-          "team": {
-            "name": "Al Ettifaq"
-          },
-          "played": 16,
-          "won": 6,
-          "draw": 4,
           "lost": 6,
-          "gf": 22,
-          "ga": 25,
-          "gd": -3,
-          "points": 22,
-          "form": "DLLWL"
+          "gf": 28,
+          "ga": 35,
+          "gd": -7,
+          "points": 23,
+          "form": "WDDWL"
         },
         {
           "pos": 10,
@@ -611,6 +611,21 @@
         {
           "pos": 11,
           "team": {
+            "name": "Al Hazem"
+          },
+          "played": 17,
+          "won": 4,
+          "draw": 4,
+          "lost": 9,
+          "gf": 25,
+          "ga": 32,
+          "gd": -7,
+          "points": 16,
+          "form": "LWLLW"
+        },
+        {
+          "pos": 12,
+          "team": {
             "name": "Al Khaleej"
           },
           "played": 16,
@@ -624,22 +639,22 @@
           "form": "WLDLL"
         },
         {
-          "pos": 12,
+          "pos": 13,
           "team": {
             "name": "Al Fayha"
           },
-          "played": 16,
+          "played": 17,
           "won": 3,
           "draw": 6,
-          "lost": 7,
-          "gf": 22,
-          "ga": 28,
-          "gd": -6,
+          "lost": 8,
+          "gf": 23,
+          "ga": 30,
+          "gd": -7,
           "points": 15,
-          "form": "WLWDL"
+          "form": "LWDLL"
         },
         {
-          "pos": 13,
+          "pos": 14,
           "team": {
             "name": "Al Faisaly"
           },
@@ -654,22 +669,22 @@
           "form": "LDLWL"
         },
         {
-          "pos": 14,
+          "pos": 15,
           "team": {
-            "name": "Al Hazem"
+            "name": "Al Taawoun"
           },
-          "played": 16,
-          "won": 3,
-          "draw": 4,
-          "lost": 9,
-          "gf": 22,
-          "ga": 31,
-          "gd": -9,
+          "played": 17,
+          "won": 2,
+          "draw": 7,
+          "lost": 8,
+          "gf": 13,
+          "ga": 26,
+          "gd": -13,
           "points": 13,
-          "form": "LLWLL"
+          "form": "LWDWD"
         },
         {
-          "pos": 15,
+          "pos": 16,
           "team": {
             "name": "Al Riyadh"
           },
@@ -682,21 +697,6 @@
           "gd": -25,
           "points": 13,
           "form": "LLDLL"
-        },
-        {
-          "pos": 16,
-          "team": {
-            "name": "Al Taawoun"
-          },
-          "played": 16,
-          "won": 2,
-          "draw": 6,
-          "lost": 8,
-          "gf": 11,
-          "ga": 24,
-          "gd": -13,
-          "points": 12,
-          "form": "DLWDW"
         },
         {
           "pos": 17,
