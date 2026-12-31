@@ -11,7 +11,7 @@
     "wikipedia": "Cole_Palmer"
   },
   "honours": {
-    "trophies": 7,
+    "trophies": 6,
     "league": 1,
     "continental": 1,
     "worldCup": 0,
@@ -24,7 +24,7 @@
     "type": "import",
     "note": "Wikipedia \"Career statistics\" (CC BY-SA 4.0): apps and goals only; honours counted from the \"Honours\" section (senior titles, runners-up excluded). Reserve teams are flagged (not counted by default); \"Other\" = super cups, Club World Cup and similar. International friendlies are not split out by the source.",
     "url": "https://en.wikipedia.org/wiki/Cole_Palmer",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-30"
   },
   "seasons": [
     {
@@ -269,7 +269,7 @@
       "teamType": "club",
       "competitionType": "league",
       "competition": "Premier League",
-      "apps": 17,
+      "apps": 18,
       "goals": 4
     },
     {
