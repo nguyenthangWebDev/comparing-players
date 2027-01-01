@@ -463,30 +463,30 @@
           "team": {
             "name": "Al Hilal"
           },
-          "played": 16,
-          "won": 14,
+          "played": 17,
+          "won": 15,
           "draw": 1,
           "lost": 1,
-          "gf": 45,
+          "gf": 46,
           "ga": 12,
-          "gd": 33,
-          "points": 43,
-          "form": "WWDWW"
+          "gd": 34,
+          "points": 46,
+          "form": "WDWWW"
         },
         {
           "pos": 2,
           "team": {
             "name": "Al Nassr"
           },
-          "played": 16,
+          "played": 17,
           "won": 13,
           "draw": 1,
-          "lost": 2,
+          "lost": 3,
           "gf": 37,
-          "ga": 17,
-          "gd": 20,
+          "ga": 18,
+          "gd": 19,
           "points": 40,
-          "form": "LWWWW"
+          "form": "WWWWL"
         },
         {
           "pos": 3,
@@ -508,15 +508,15 @@
           "team": {
             "name": "Al Ahli"
           },
-          "played": 16,
+          "played": 17,
           "won": 11,
-          "draw": 1,
+          "draw": 2,
           "lost": 4,
-          "gf": 40,
-          "ga": 24,
+          "gf": 42,
+          "ga": 26,
           "gd": 16,
-          "points": 34,
-          "form": "WWWDW"
+          "points": 35,
+          "form": "WWDWD"
         },
         {
           "pos": 5,
@@ -568,15 +568,15 @@
           "team": {
             "name": "Neom"
           },
-          "played": 16,
+          "played": 17,
           "won": 7,
-          "draw": 2,
+          "draw": 3,
           "lost": 7,
-          "gf": 21,
-          "ga": 18,
+          "gf": 23,
+          "ga": 20,
           "gd": 3,
-          "points": 23,
-          "form": "WLLDL"
+          "points": 24,
+          "form": "LLDLD"
         },
         {
           "pos": 9,
@@ -703,30 +703,30 @@
           "team": {
             "name": "Al Fateh"
           },
-          "played": 16,
+          "played": 17,
           "won": 2,
           "draw": 3,
-          "lost": 11,
+          "lost": 12,
           "gf": 14,
-          "ga": 32,
-          "gd": -18,
+          "ga": 34,
+          "gd": -20,
           "points": 9,
-          "form": "LWLLL"
+          "form": "WLLLL"
         },
         {
           "pos": 18,
           "team": {
             "name": "Abha"
           },
-          "played": 16,
-          "won": 0,
+          "played": 17,
+          "won": 1,
           "draw": 5,
           "lost": 11,
-          "gf": 9,
+          "gf": 11,
           "ga": 24,
-          "gd": -15,
-          "points": 5,
-          "form": "LLDDL"
+          "gd": -13,
+          "points": 8,
+          "form": "LDDLW"
         }
       ]
     },
